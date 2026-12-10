@@ -1,0 +1,3355 @@
+{
+ "doc_id": "scctm-prot-0036",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC3816245",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by-nc",
+  "redistributable_text": false,
+  "scctm_pair_id": 36,
+  "scctm_split": "test",
+  "paired_doc_id": "scctm-res-0036",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/036_PMC3816245.txt",
+  "text_sha256": "0d26c8ed213a18954914d614f57aa65668946d2844059a1eecfafb11ab986818"
+ },
+ "text_removed": "article licence does not allow redistribution; rebuild with release_texts.py rebuild",
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "is_header": false,
+   "start": 0,
+   "end": 214,
+   "text": null,
+   "text_sha256": "5fcc0074d200d82267f38bd5c3db8a7d6428f0e5a23b7bbd904235f0e15fdbe3"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": true,
+   "start": 216,
+   "end": 227,
+   "text": null,
+   "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Introduction"
+   ],
+   "is_header": true,
+   "start": 229,
+   "end": 245,
+   "text": null,
+   "text_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 247,
+   "end": 618,
+   "text": null,
+   "text_sha256": "2797255c48111ec0f7d55adccb85991fd3d8308b422e728a1f87252a71f5c184"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "is_header": true,
+   "start": 620,
+   "end": 644,
+   "text": null,
+   "text_sha256": "03430bca3e6305f4e025d38172afdf79c4ce20039f1a9dc463866f7d3a0b9a84"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "is_header": false,
+   "start": 646,
+   "end": 825,
+   "text": null,
+   "text_sha256": "d6ef1c7b9f1ef5c3421e9d407c867d6950ca500cbc1573c3ed1b425fc67ec7e3"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "is_header": false,
+   "start": 826,
+   "end": 994,
+   "text": null,
+   "text_sha256": "2ca0b4eee4487820bce7b0c116769713bceba96e9177e3afbdfc327b916b45d0"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "is_header": false,
+   "start": 995,
+   "end": 1332,
+   "text": null,
+   "text_sha256": "3ffdec41e6e58b776395d3fc278ac46388cb5f376e962891eb07f0a0aa1daba0"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "is_header": false,
+   "start": 1333,
+   "end": 1692,
+   "text": null,
+   "text_sha256": "11d6a4bbba03f498ae29b4577742958e0839b8a48d66ebea68277fdffb2da4ec"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "is_header": false,
+   "start": 1693,
+   "end": 1837,
+   "text": null,
+   "text_sha256": "ad47923e2d3e7e926e3c885039928033108be7d8f7a468297c45078424fb1778"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "is_header": false,
+   "start": 1838,
+   "end": 2018,
+   "text": null,
+   "text_sha256": "f9158d922c4cb54956cafc7ebb3e05e58efb91e2a086f4875c808bff123a9b09"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "is_header": false,
+   "start": 2019,
+   "end": 2078,
+   "text": null,
+   "text_sha256": "c7d524b6c53c1b6b69330b3b3e575147fbe5decd907e3f5888873411d349bc9b"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Ethics and dissemination"
+   ],
+   "is_header": true,
+   "start": 2080,
+   "end": 2108,
+   "text": null,
+   "text_sha256": "609ebf7ec2c72f797a2abf6a103e3a85eb66d27419fee22ff4ad25ee960ce1d8"
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Ethics and dissemination"
+   ],
+   "is_header": false,
+   "start": 2110,
+   "end": 2265,
+   "text": null,
+   "text_sha256": "9bcf9c77628ae126d1c636d46b3757e0915b3cec202e54a4c85760232808518e"
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "is_header": true,
+   "start": 2267,
+   "end": 2289,
+   "text": null,
+   "text_sha256": "468fa7c7aa1af86444188f40be524c7a3649ea20bd8654aa9b2e0ff50bcf9d27"
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "is_header": false,
+   "start": 2291,
+   "end": 2397,
+   "text": null,
+   "text_sha256": "03b6e17c6ae93b41a8461d95e0de3d56623837391a26834afbcb42c0dce8a7b5"
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "is_header": false,
+   "start": 2398,
+   "end": 2539,
+   "text": null,
+   "text_sha256": "a992598a6a6208be6fa170dc260d619dd9b9c31098ff8e266b41f9a89b4e7a26"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "is_header": false,
+   "start": 2541,
+   "end": 2580,
+   "text": null,
+   "text_sha256": "901ce47ed2e1448159b83534376f85c8cacd0b413fa3fe3d1753e1365a6f44f4"
+  },
+  {
+   "sid": "s0018",
+   "section": "",
+   "section_path": [
+    ""
+   ],
+   "is_header": true,
+   "start": 2582,
+   "end": 2584,
+   "text": null,
+   "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "sid": "s0019",
+   "section": "",
+   "section_path": [
+    "",
+    "Article summary"
+   ],
+   "is_header": true,
+   "start": 2586,
+   "end": 2605,
+   "text": null,
+   "text_sha256": "0ae995a6ab6878ecab229d2c97e7e56cbca23455b3b9a192f9f135488ab2274c"
+  },
+  {
+   "sid": "s0020",
+   "section": "",
+   "section_path": [
+    "",
+    "Strengths and limitations of this study"
+   ],
+   "is_header": true,
+   "start": 2607,
+   "end": 2650,
+   "text": null,
+   "text_sha256": "d7a0cef1d06712302ebc48babf9ae858d01969bad01e54542c544803201c6ff4"
+  },
+  {
+   "sid": "s0021",
+   "section": "",
+   "section_path": [
+    "",
+    "Strengths and limitations of this study"
+   ],
+   "is_header": false,
+   "start": 2654,
+   "end": 2709,
+   "text": null,
+   "text_sha256": "21bcd93fb85fd8228eff17d0a5704161d8dac81d244aa1dcd4f22c0c163a024d"
+  },
+  {
+   "sid": "s0022",
+   "section": "",
+   "section_path": [
+    "",
+    "Strengths and limitations of this study"
+   ],
+   "is_header": false,
+   "start": 2713,
+   "end": 2744,
+   "text": null,
+   "text_sha256": "98b1163d718a8e74da39f53c1f928756a171a1ed47ae0c630503d58aef7c6f0e"
+  },
+  {
+   "sid": "s0023",
+   "section": "",
+   "section_path": [
+    "",
+    "Strengths and limitations of this study"
+   ],
+   "is_header": false,
+   "start": 2748,
+   "end": 2796,
+   "text": null,
+   "text_sha256": "a714ed022929387e639decdadb8d7e8f817d37571f5553d6853996cd0665c573"
+  },
+  {
+   "sid": "s0024",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": true,
+   "start": 2798,
+   "end": 2825,
+   "text": null,
+   "text_sha256": "e35198a8db96133b69fdfeab048e2f4edbf3704c06eda9f7971a0a1a3c279674"
+  },
+  {
+   "sid": "s0025",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 2827,
+   "end": 3011,
+   "text": null,
+   "text_sha256": "50cb8dbf5f9f5880cb636a3820121abafad0461e3df84719175cebe961fc9575"
+  },
+  {
+   "sid": "s0026",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 3012,
+   "end": 3267,
+   "text": null,
+   "text_sha256": "5e572bda86c2f8e895f90c04dae09fd56ce7333c6275442f886ea487757fe161"
+  },
+  {
+   "sid": "s0027",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 3268,
+   "end": 3330,
+   "text": null,
+   "text_sha256": "5a3d498b5d8facf99e464696e11a95ed5371626a07d4288e0bd9577e3513bfe4"
+  },
+  {
+   "sid": "s0028",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 3331,
+   "end": 3478,
+   "text": null,
+   "text_sha256": "fae57f4233c94d45525f933f598a6f9e4ee94d60889f85b2f21478a74caa35f6"
+  },
+  {
+   "sid": "s0029",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 3479,
+   "end": 3647,
+   "text": null,
+   "text_sha256": "8fb66807fe61c400eb4ac8a38b216c17969930a7def576d5cb03745d54a5743c"
+  },
+  {
+   "sid": "s0030",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 3648,
+   "end": 3919,
+   "text": null,
+   "text_sha256": "5407262930e5ee37cbfa84df24145a78123228fd4cf30c6da7e2d9199430c17f"
+  },
+  {
+   "sid": "s0031",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 3921,
+   "end": 4192,
+   "text": null,
+   "text_sha256": "567e9317da187bab347f2a1040df5d69b732c75d42b2338c0addf8004f7c296a"
+  },
+  {
+   "sid": "s0032",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 4193,
+   "end": 4398,
+   "text": null,
+   "text_sha256": "d8283761006f9d0cbec2a272ceb9164f33846993e4b6de0ae4e0377b19898068"
+  },
+  {
+   "sid": "s0033",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 4399,
+   "end": 4702,
+   "text": null,
+   "text_sha256": "7584c2bbb3b5852971c5e68f61ca7ccde13b93e8184afe059daa120151f9aa26"
+  },
+  {
+   "sid": "s0034",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 4703,
+   "end": 5096,
+   "text": null,
+   "text_sha256": "b92ff12358c7d6007e6f7d10015a9ffe7776b7c36c8a57d906bae6835f79d32e"
+  },
+  {
+   "sid": "s0035",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 5098,
+   "end": 5256,
+   "text": null,
+   "text_sha256": "45fd938cd676eb6326481b787b5e5ce393b147806ed05cca7882757b6fa33891"
+  },
+  {
+   "sid": "s0036",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 5257,
+   "end": 5584,
+   "text": null,
+   "text_sha256": "bdcd6f4b0085e6dff1ea27792359af128027b69250b09c7557136aaad8a3ac9e"
+  },
+  {
+   "sid": "s0037",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 5585,
+   "end": 5822,
+   "text": null,
+   "text_sha256": "f6403d8692dc465019b310ea2c8510abd8ba9fcb5cd0ca8a8fa9e991ba8747e5"
+  },
+  {
+   "sid": "s0038",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 5823,
+   "end": 5988,
+   "text": null,
+   "text_sha256": "f664f307179a3052fb5b15c93024ba501e71b83b7a4b79591bc9d7265fe2aaf2"
+  },
+  {
+   "sid": "s0039",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 5990,
+   "end": 6169,
+   "text": null,
+   "text_sha256": "b0b3c50a295d60bb3635173dca701206657893b2abed10eba0029a7e4b0298b9"
+  },
+  {
+   "sid": "s0040",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 6170,
+   "end": 6709,
+   "text": null,
+   "text_sha256": "ed4367c52f8e5c194176f224ea559508a5f9850cd1dedd7ecf761585f98a39da"
+  },
+  {
+   "sid": "s0041",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 6710,
+   "end": 6808,
+   "text": null,
+   "text_sha256": "95766110f1bde71da598d527bede37ecd28a448ff39e4045c3bcd5e9bc7a4567"
+  },
+  {
+   "sid": "s0042",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 6809,
+   "end": 6960,
+   "text": null,
+   "text_sha256": "debcfeac1369e5c7bcd6d0c3448ee5dbca1cfe0dc144afc16268f8b439d2f3c5"
+  },
+  {
+   "sid": "s0043",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "is_header": false,
+   "start": 6961,
+   "end": 7239,
+   "text": null,
+   "text_sha256": "c0394c81da2d45bd21ef860ebba9a4a89a864553b1968ec4a798ae55f58d4043"
+  },
+  {
+   "sid": "s0044",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": true,
+   "start": 7241,
+   "end": 7299,
+   "text": null,
+   "text_sha256": "e274be691bb1ae8872fd98596dde34656f0f5265f1b3c91253cd8acafee841c1"
+  },
+  {
+   "sid": "s0045",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 7301,
+   "end": 7493,
+   "text": null,
+   "text_sha256": "4a8d7520e9a80139d5e53605f56789afaa01f0293ab0a4bdd97bd46a527c82e1"
+  },
+  {
+   "sid": "s0046",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 7494,
+   "end": 7565,
+   "text": null,
+   "text_sha256": "e5c3bf5b4bca46492b360f873ea7fbc653b886eee9e3de3dd8152802d41f8152"
+  },
+  {
+   "sid": "s0047",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 7566,
+   "end": 7713,
+   "text": null,
+   "text_sha256": "51c72b538903f2833d79daf94fa97bbad1ae863f68d78c1dc0777f77da1bbb38"
+  },
+  {
+   "sid": "s0048",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 7714,
+   "end": 7844,
+   "text": null,
+   "text_sha256": "3f66210689199eb8a0a08b9a37bed5ba37bdfd0743c382fd15e9df69ec3e9aec"
+  },
+  {
+   "sid": "s0049",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 7845,
+   "end": 8062,
+   "text": null,
+   "text_sha256": "29a39bfd100c4fadbffc2573f9a68457a73d5c4c39de39224d82be0be577e3c5"
+  },
+  {
+   "sid": "s0050",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 8063,
+   "end": 8315,
+   "text": null,
+   "text_sha256": "a65e9f98efb29510c5ebf50d5c87798ac56cedaf779ea52e65595e36b05229a0"
+  },
+  {
+   "sid": "s0051",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 8316,
+   "end": 8548,
+   "text": null,
+   "text_sha256": "17f81efa687a3324134bafaf5ffd988d12f79b6deb1d25e962e4a77b70b91644"
+  },
+  {
+   "sid": "s0052",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 8549,
+   "end": 8648,
+   "text": null,
+   "text_sha256": "9f6075b18037bc2a3be0688f9e910005f71473c98082bf4759ba4e52e5945e64"
+  },
+  {
+   "sid": "s0053",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 8649,
+   "end": 8780,
+   "text": null,
+   "text_sha256": "dc6071266693f7335cb35141c3fd8bc12587b92f8e5f0cf8bc34f0cc23516ced"
+  },
+  {
+   "sid": "s0054",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 8781,
+   "end": 8963,
+   "text": null,
+   "text_sha256": "81a10065669370e8b4416d1a45dd127767cb22cf3d6f29f5078e40e76f340573"
+  },
+  {
+   "sid": "s0055",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 8964,
+   "end": 9191,
+   "text": null,
+   "text_sha256": "791296cd27d94bfc4265ecf11cf287b4f9311f2023557507cdc18efe604d8989"
+  },
+  {
+   "sid": "s0056",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 9192,
+   "end": 9441,
+   "text": null,
+   "text_sha256": "1acae0fdf310addb1dccfbc6b1369600612a5fb55a36271b78d6671641ba943c"
+  },
+  {
+   "sid": "s0057",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 9442,
+   "end": 9687,
+   "text": null,
+   "text_sha256": "71c64eafb8864173349b2b37bf2f55bbb4da7e7108df907329e50720605ae6f5"
+  },
+  {
+   "sid": "s0058",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 9688,
+   "end": 10082,
+   "text": null,
+   "text_sha256": "c9e1891d1d1982dabe9afdd7f7a800c00823377d67f940ead282c89b30a01418"
+  },
+  {
+   "sid": "s0059",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 10084,
+   "end": 10362,
+   "text": null,
+   "text_sha256": "5827140510b1c45e31217d55c4fac67d0d9e8a6a2596404616fa84508a6ed990"
+  },
+  {
+   "sid": "s0060",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 10363,
+   "end": 10563,
+   "text": null,
+   "text_sha256": "d6280830c9ed93f10aa0195a400986ec6ef233dd4bdba282170584041b75680a"
+  },
+  {
+   "sid": "s0061",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Study objectives (rationale and choice of comparators)"
+   ],
+   "is_header": false,
+   "start": 10565,
+   "end": 10623,
+   "text": null,
+   "text_sha256": "3151771489d6bcfdc5cfdf1a6f7aeec49113f135436d5e8387dfadd7ad43d04e"
+  },
+  {
+   "sid": "s0062",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Trial design"
+   ],
+   "is_header": true,
+   "start": 10625,
+   "end": 10641,
+   "text": null,
+   "text_sha256": "80bf38015970b04466c50e7f867b96db75478036e1de13ff2e594111e065ada8"
+  },
+  {
+   "sid": "s0063",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Trial design"
+   ],
+   "is_header": false,
+   "start": 10643,
+   "end": 10750,
+   "text": null,
+   "text_sha256": "ea31e2b777f0cc95a3fb8c196a1ceaac89daae0f7bfe1f2064a411544c8df497"
+  },
+  {
+   "sid": "s0064",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Hypotheses"
+   ],
+   "is_header": true,
+   "start": 10752,
+   "end": 10766,
+   "text": null,
+   "text_sha256": "b4c36ce1b1c3e95ff8fe5517a0930e788980edc08997cc2633fc3ed941e3ff32"
+  },
+  {
+   "sid": "s0065",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Hypotheses"
+   ],
+   "is_header": false,
+   "start": 10768,
+   "end": 11089,
+   "text": null,
+   "text_sha256": "c38ab1f55d93607288e216ed92e8778e4ab30bc73ebc946b2887dcbcace28ac7"
+  },
+  {
+   "sid": "s0066",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Hypotheses"
+   ],
+   "is_header": false,
+   "start": 11090,
+   "end": 11223,
+   "text": null,
+   "text_sha256": "69788cbfeec6506207072621e689a795053159f1f6526a9814c708d895ec769b"
+  },
+  {
+   "sid": "s0067",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Hypotheses"
+   ],
+   "is_header": false,
+   "start": 11224,
+   "end": 11564,
+   "text": null,
+   "text_sha256": "2c93f84424882c4ee5b39d9f028f55e9a0b8a17d800b3b8fede9d92f74cc7947"
+  },
+  {
+   "sid": "s0068",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Hypotheses"
+   ],
+   "is_header": false,
+   "start": 11565,
+   "end": 11638,
+   "text": null,
+   "text_sha256": "ec2559651b9eb7a5bdbd19d7b71ee8d2db36d49486914ea15ce1deb7286a1de6"
+  },
+  {
+   "sid": "s0069",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale",
+    "Hypotheses"
+   ],
+   "is_header": false,
+   "start": 11639,
+   "end": 11781,
+   "text": null,
+   "text_sha256": "aea087f6884cd0f4b5a3e5656044bd8ecfe4afd67c90d98463792236eabf7c8f"
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "is_header": true,
+   "start": 11783,
+   "end": 11793,
+   "text": null,
+   "text_sha256": "8696622f344183c4f73993a175acb8daa6418a5cc29099e5d2d762cba2d6f7f2"
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study setting"
+   ],
+   "is_header": true,
+   "start": 11795,
+   "end": 11812,
+   "text": null,
+   "text_sha256": "193237834a27e354dcf5f20e1aba307e95a0e689a4cb08599c0a5ca4f49fee31"
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study setting"
+   ],
+   "is_header": false,
+   "start": 11814,
+   "end": 12021,
+   "text": null,
+   "text_sha256": "d1ad6861c2e1d1174171c997d9ec45aaf04940df292e70ed88ea6f785df2c0e7"
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study setting"
+   ],
+   "is_header": false,
+   "start": 12022,
+   "end": 12144,
+   "text": null,
+   "text_sha256": "3b516faea20a6bbf55392cc24122bc79178c32fcc19cc8cb724a9cb0b73bd1b7"
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study setting"
+   ],
+   "is_header": false,
+   "start": 12145,
+   "end": 12308,
+   "text": null,
+   "text_sha256": "641f960aa8521b5e1339485f28f6487e16962bf8790d60c191891eb2b3f95216"
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": true,
+   "start": 12310,
+   "end": 12342,
+   "text": null,
+   "text_sha256": "dd02452fc5e1bf3c070418181f4370d48544a5cc124a495fa5eb80619d532bc6"
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 12344,
+   "end": 12497,
+   "text": null,
+   "text_sha256": "d65bebb57dbd3bc6c96a6c9aed2ac50f89601853463071d123f654f8d7cd36f0"
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 12498,
+   "end": 12666,
+   "text": null,
+   "text_sha256": "2ca0b4eee4487820bce7b0c116769713bceba96e9177e3afbdfc327b916b45d0"
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 12667,
+   "end": 12857,
+   "text": null,
+   "text_sha256": "fb87ef1380987689aa0eb638a4cb7c3fb999e79a53a09afe0bb02a9c7960a4d5"
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 12858,
+   "end": 12993,
+   "text": null,
+   "text_sha256": "7b0bf295ac2e8cd93ee1e05023dbc95bffe27b789d6d559798d49fb9d599202f"
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 12994,
+   "end": 13172,
+   "text": null,
+   "text_sha256": "85437a76a25543eedf5d5e9eeb7a02deb7bb7e0760a68efc8819ebfa9c53e2c0"
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 13173,
+   "end": 13711,
+   "text": null,
+   "text_sha256": "c8c3d7723aa785f81487a27cd12bdfc2dfd35198d3b60f478739e213e6b385ec"
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 13712,
+   "end": 13842,
+   "text": null,
+   "text_sha256": "a68734d3c65554c050a263910a5931e023566f7bdf58887027c6cc2f9e7b2b1e"
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 13843,
+   "end": 14084,
+   "text": null,
+   "text_sha256": "862d58d262f1f3506cbd1a678b643c29c623118ab569475ad628215ce4626bac"
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 14085,
+   "end": 14205,
+   "text": null,
+   "text_sha256": "de1f7826ed835602ce68d173b7abaebfef4c736e9b58d196692e7d389529ffe8"
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 14206,
+   "end": 14375,
+   "text": null,
+   "text_sha256": "640cf7f1ee5bba2aca7bd8120e0fc72ec3d04f63505417b5985ed7ff6605cabc"
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 14376,
+   "end": 14585,
+   "text": null,
+   "text_sha256": "d60d2c3b0c06629d6759a41626d7c3d67fe56befba424d2655a0da5c4bdc394d"
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants and recruitment"
+   ],
+   "is_header": false,
+   "start": 14589,
+   "end": 14615,
+   "text": null,
+   "text_sha256": "fda1b4a7eabb3e2c3c62356b652e244e249f84aeaf9b7a7255d95a292b467afc"
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "is_header": true,
+   "start": 14617,
+   "end": 14634,
+   "text": null,
+   "text_sha256": "01efe430ac737beee83c5636852edb7d1f18f13f9f55efca8855b0e12f0b6bff"
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "is_header": false,
+   "start": 14636,
+   "end": 14859,
+   "text": null,
+   "text_sha256": "97b8d9ad1ac8e37371c354431fb95164488e5198e15aa2cccf8f9a1469f08ae8"
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "is_header": false,
+   "start": 14860,
+   "end": 15087,
+   "text": null,
+   "text_sha256": "9a211a53a23a5832720d91d1b8286fdf13cc2f796ca809e736d1002d8535d092"
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "is_header": false,
+   "start": 15088,
+   "end": 15144,
+   "text": null,
+   "text_sha256": "a4200e48c9bb384ac7161afa9b819644fe78c3670c521278ab9c1dfabbb9f94a"
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "is_header": false,
+   "start": 15145,
+   "end": 15297,
+   "text": null,
+   "text_sha256": "c4b0c7d169db096c4c5b879bb695ed8540feb25f070f0a2535a1137ebdf222ea"
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "is_header": true,
+   "start": 15299,
+   "end": 15316,
+   "text": null,
+   "text_sha256": "7733dad24a0d6ee6a2ecec56b7334a3824cf740a9a8f3b14b739ac864b449e78"
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": true,
+   "start": 15318,
+   "end": 15383,
+   "text": null,
+   "text_sha256": "1257cd3cfd8db0bea7eefca194a5bf3669dff3c8dabc0bd189c4581987e91f5a"
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 15385,
+   "end": 15489,
+   "text": null,
+   "text_sha256": "3bd99499030611349c6c146ec955a14fc5a23c2cc7a466afc4e7fd3beb823616"
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 15490,
+   "end": 15542,
+   "text": null,
+   "text_sha256": "95bfeafd68537d354a46f09319f5e46c18ac1e3889eb11a59bd65347c1b69854"
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 15543,
+   "end": 15808,
+   "text": null,
+   "text_sha256": "79fd15cc7cacf3b4d47c36696aa2b9e96d1552e5cb2f86fe1f85467546ce0cf7"
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 15809,
+   "end": 15960,
+   "text": null,
+   "text_sha256": "ee716a645dc6a1c8fd0341ce049ec2f15bf3df7001f6d1532391a0e1396bd5a8"
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 15961,
+   "end": 16047,
+   "text": null,
+   "text_sha256": "9d85d611815e5fc08f798d0e21278c8af2564a7444b6c6268779127bde08f4aa"
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 16048,
+   "end": 16169,
+   "text": null,
+   "text_sha256": "200a23a669f77abc7e52b948cd0718c690c31f463dd3486a5c5440f7ab7e3e5c"
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 16170,
+   "end": 16292,
+   "text": null,
+   "text_sha256": "b817b6ce3cf69edce2010fc30dbe886687092444dc488ed5205be03ab3514d30"
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 16293,
+   "end": 16361,
+   "text": null,
+   "text_sha256": "36b8a51a8e4e9191ecccfb5d881ca0b1c8b527a0b076b34f05fd74be214838f3"
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 16362,
+   "end": 16469,
+   "text": null,
+   "text_sha256": "50001daf275e7a7d327eb1abec7e43de5f584e8b1d2979bf27c10962b3f39e52"
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 16470,
+   "end": 16615,
+   "text": null,
+   "text_sha256": "deb3e53d217b1e36b0b6dde72093af1693771161926a71515d056734c06a6eee"
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 16616,
+   "end": 16769,
+   "text": null,
+   "text_sha256": "23ca77d789d52b411ac10ae8f0b7d189a1035a9808c6203bbbb9f3ecc2b0a698"
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 16770,
+   "end": 16889,
+   "text": null,
+   "text_sha256": "06900eddffb481265e891f6ca89165d07d27d15286504afbb2ea838099da094d"
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "CBM programme (both positive imagery and control conditions)"
+   ],
+   "is_header": false,
+   "start": 16890,
+   "end": 17140,
+   "text": null,
+   "text_sha256": "95ff1ec9290f91de4a0d551ed752563bf8ff1308bbb69c0f6139b16bed84689f"
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "Positive imagery CBM"
+   ],
+   "is_header": true,
+   "start": 17142,
+   "end": 17167,
+   "text": null,
+   "text_sha256": "5d1f316479a786131cb16f2528c724b8a63282b3b92343a7869fd70396498e65"
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "Positive imagery CBM"
+   ],
+   "is_header": false,
+   "start": 17169,
+   "end": 17255,
+   "text": null,
+   "text_sha256": "41c43e181252e6f45e63e5f12bf821686afee7c40cf28c853350455891ffe988"
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "Positive imagery CBM"
+   ],
+   "is_header": false,
+   "start": 17256,
+   "end": 17329,
+   "text": null,
+   "text_sha256": "a45a653e28c0e2908d2adeffff92074589a7ea57aa28b28d4fc353e0bf4b1cef"
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "Positive imagery CBM"
+   ],
+   "is_header": false,
+   "start": 17330,
+   "end": 17561,
+   "text": null,
+   "text_sha256": "c4f8510883585a2687fd0c298a6798cb9250acc70128b68c187198f3372d355f"
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "Control CBM"
+   ],
+   "is_header": true,
+   "start": 17563,
+   "end": 17579,
+   "text": null,
+   "text_sha256": "2a5b7b2a4d48eed43a52c6a9db1fe5fe683426d4ad21cb9de4efc3524cff2225"
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "Control CBM"
+   ],
+   "is_header": false,
+   "start": 17581,
+   "end": 17890,
+   "text": null,
+   "text_sha256": "2835221d9e0183bf6508d407dad6881314eee1df33d7bd3972af4e2acbdfbf69"
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": true,
+   "start": 17892,
+   "end": 17921,
+   "text": null,
+   "text_sha256": "151bc5eac5c84c5fcd44ef05251d55b6464cce3d5bd57e868cdb9a21e6cb4475"
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 17923,
+   "end": 18064,
+   "text": null,
+   "text_sha256": "0e98d7fec376c0d88732cd39c5b4a13eacf014fc49c03f951106fe5230b234bd"
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 18065,
+   "end": 18228,
+   "text": null,
+   "text_sha256": "4e95842f057065365292ec5b6233e6966462a166e176209e4a35c628743badac"
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 18229,
+   "end": 18438,
+   "text": null,
+   "text_sha256": "331c3d76dccdb7ca5c8c8047264916fc0399e2d1d179e19b0972d9d866534bbd"
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 18439,
+   "end": 18572,
+   "text": null,
+   "text_sha256": "db9b16dd28ddb0f7ce4ce8c3d7ed997aaf1a80a157e1971407b05fe68f442781"
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 18573,
+   "end": 18695,
+   "text": null,
+   "text_sha256": "b399976d3dcd1c60d719c57a3cb3c62e1abd165505b82e78696e4c0fd4290cfd"
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 18696,
+   "end": 18792,
+   "text": null,
+   "text_sha256": "4f46d249e4f5e064be5a38b8c6f10646fd77b63192040f1a007808c9d4839792"
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 18793,
+   "end": 19026,
+   "text": null,
+   "text_sha256": "6ef5ec242a9f214de9677bebc8588e826dbc00f43fd46b5f625ad06ba0d6842a"
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 19027,
+   "end": 19090,
+   "text": null,
+   "text_sha256": "a679698d26572e194b13ba205cc0ff3ad9f14bcd284628cca662cbbab369a46a"
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 19091,
+   "end": 19157,
+   "text": null,
+   "text_sha256": "c3438a00609d58a1ce0f35a66ce49e79f7c67eb3f97870a7dea0c4be7c326f42"
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 19158,
+   "end": 19259,
+   "text": null,
+   "text_sha256": "f6f09331948e0da913984f2e085905429ad7c19d2e1e42875f892dab87d8fe75"
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 19260,
+   "end": 19695,
+   "text": null,
+   "text_sha256": "3c779687de94fded111273bc2450b20c8c1c3a7bd4e397b6986938d532714662"
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 19696,
+   "end": 19846,
+   "text": null,
+   "text_sha256": "f21be0b16e2c629c48a6f867584143ff5fbdc415bdfd45bd7490164e9ca89391"
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions",
+    "iCBT—The Sadness Program"
+   ],
+   "is_header": false,
+   "start": 19847,
+   "end": 19900,
+   "text": null,
+   "text_sha256": "53058f5bd2419dde0ecbc541cdf6dc28a7348bc9029f28217bc19608b2d6bdda"
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures"
+   ],
+   "is_header": true,
+   "start": 19902,
+   "end": 19930,
+   "text": null,
+   "text_sha256": "ec879929768e86af08da18758d0d6b61d62c87fab84aa8ee4c730087f6ea8d4a"
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Beck Depression Inventory—second edition"
+   ],
+   "is_header": true,
+   "start": 19932,
+   "end": 19977,
+   "text": null,
+   "text_sha256": "c603d287c49bb5106fc42ccbbff3a4f22ed93fe405d3a97046ae44a12ddc6a18"
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Beck Depression Inventory—second edition"
+   ],
+   "is_header": false,
+   "start": 19979,
+   "end": 20064,
+   "text": null,
+   "text_sha256": "b1870dcef45951186da26b888823a773cfd59b65dda759139b5913ae006a127c"
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Beck Depression Inventory—second edition"
+   ],
+   "is_header": false,
+   "start": 20065,
+   "end": 20211,
+   "text": null,
+   "text_sha256": "b3a6e076458063224db5311b6986d07edaf5ca597e55ada56d2c25bd5700996e"
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Patient Health Questionnaire"
+   ],
+   "is_header": true,
+   "start": 20213,
+   "end": 20246,
+   "text": null,
+   "text_sha256": "2293da456d8c0f5b54d6317e5ffd2904b7b4055c31799d71f88f6d49b04555c5"
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Patient Health Questionnaire"
+   ],
+   "is_header": false,
+   "start": 20248,
+   "end": 20370,
+   "text": null,
+   "text_sha256": "8e58a4a5cb8ce134c528d3d3620bcde2d04fb540b1f210bb79da8e295e1d7378"
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Patient Health Questionnaire"
+   ],
+   "is_header": false,
+   "start": 20371,
+   "end": 20460,
+   "text": null,
+   "text_sha256": "b88627c8d40bdef98de108782cef9d1c775d70800858d43747bbf82264b6cfea"
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Patient Health Questionnaire"
+   ],
+   "is_header": false,
+   "start": 20461,
+   "end": 20556,
+   "text": null,
+   "text_sha256": "95e4447b90dd9acd17511dd30bcdb8700dedf52039825ad48b7aa4ec3923bee2"
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Patient Health Questionnaire"
+   ],
+   "is_header": false,
+   "start": 20557,
+   "end": 20647,
+   "text": null,
+   "text_sha256": "c918f33e644f95104cc8100572f46e0f22c737741a7a68029e3ae1079c92194f"
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Patient Health Questionnaire"
+   ],
+   "is_header": false,
+   "start": 20648,
+   "end": 20832,
+   "text": null,
+   "text_sha256": "46fbd6766a86a825c2ae15e8951718a82d6c8b2a66ed6ac1be96014f330406da"
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Kessler-10 psychological distress scale"
+   ],
+   "is_header": true,
+   "start": 20834,
+   "end": 20878,
+   "text": null,
+   "text_sha256": "1f80090ec51a1025e9c4d9be1d51442b0083f81aef62a9a0eef637cfc4cd7593"
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Kessler-10 psychological distress scale"
+   ],
+   "is_header": false,
+   "start": 20880,
+   "end": 20996,
+   "text": null,
+   "text_sha256": "525f42452fa7de89276c5cab119aa536f0a6b090a3a5ec8ec3197b1665af3890"
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Kessler-10 psychological distress scale"
+   ],
+   "is_header": false,
+   "start": 20997,
+   "end": 21133,
+   "text": null,
+   "text_sha256": "6edcd8cabdb0ff60be71db5af797a4938da241e76066ed94b0c9baf0a6465a03"
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Kessler-10 psychological distress scale"
+   ],
+   "is_header": false,
+   "start": 21134,
+   "end": 21188,
+   "text": null,
+   "text_sha256": "c0bfcee3cfa92b7258fdeec85636ba903badb8acc4353c5e4960bc3f6e9fa926"
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Kessler-10 psychological distress scale"
+   ],
+   "is_header": false,
+   "start": 21190,
+   "end": 21349,
+   "text": null,
+   "text_sha256": "7cd8abcd8ccff45bd7a385ceca1c8188ad6fed5dd00df354369bcc7cfb3a78e0"
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Ambiguous scenarios test-depression"
+   ],
+   "is_header": true,
+   "start": 21351,
+   "end": 21391,
+   "text": null,
+   "text_sha256": "2ba2e425e0ff0100359fc71841a786af5e8d92a698d95789479c06125dc0e34a"
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Ambiguous scenarios test-depression"
+   ],
+   "is_header": false,
+   "start": 21393,
+   "end": 21589,
+   "text": null,
+   "text_sha256": "407dd849b6bcc0dd4e0a56d1218880c325cd6c79bebe8a2ac5d33d2566d28663"
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Ambiguous scenarios test-depression"
+   ],
+   "is_header": false,
+   "start": 21590,
+   "end": 21632,
+   "text": null,
+   "text_sha256": "3fb71634f2623beb08000b1b59e041a0ca55420d573b911b41d41f10ed0bc599"
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Ambiguous scenarios test-depression"
+   ],
+   "is_header": false,
+   "start": 21633,
+   "end": 21856,
+   "text": null,
+   "text_sha256": "73f1b52bc09cbba10a93afdd6b71125fb3256d68ad109b59f150057a5f597eb0"
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Ambiguous scenarios test-depression"
+   ],
+   "is_header": false,
+   "start": 21857,
+   "end": 21934,
+   "text": null,
+   "text_sha256": "b10b5046583b920434615488f9148f470398db8798be262341ebc416d0bf4a1f"
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Ambiguous scenarios test-depression"
+   ],
+   "is_header": false,
+   "start": 21935,
+   "end": 22040,
+   "text": null,
+   "text_sha256": "683edeba422424fdf737fbeb6c9b5a8c876708dc246d782a593f4faaed1c2b59"
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Diagnostic status"
+   ],
+   "is_header": true,
+   "start": 22042,
+   "end": 22064,
+   "text": null,
+   "text_sha256": "b12ef901bccea7576bbd1a1495b3ebab14b6c3b56d1d1be7573ba2da01ace582"
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Diagnostic status"
+   ],
+   "is_header": false,
+   "start": 22066,
+   "end": 22127,
+   "text": null,
+   "text_sha256": "dacce5e7dd3c13ffcecb6529d7cd11968c12067cf1182d29de4a31830e0d8fe3"
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary outcome measures",
+    "Diagnostic status"
+   ],
+   "is_header": false,
+   "start": 22128,
+   "end": 22193,
+   "text": null,
+   "text_sha256": "10dd41bdd948b20425b23f889b1f0fda7afeae91bea6bc8410d3dc7d165ebeee"
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures"
+   ],
+   "is_header": true,
+   "start": 22195,
+   "end": 22225,
+   "text": null,
+   "text_sha256": "8dfa38dbe235c7e2540b1d4256290441b278a1a89817925fb14d8635be718db6"
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures"
+   ],
+   "is_header": false,
+   "start": 22227,
+   "end": 22368,
+   "text": null,
+   "text_sha256": "94b7d720d439449f5a1756976bd178aacd343e79a22f6e9a4c03aa70f4982967"
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "WHO disability assessment schedule II"
+   ],
+   "is_header": true,
+   "start": 22370,
+   "end": 22412,
+   "text": null,
+   "text_sha256": "695cbafca234afd429be81764e6be979a847730d4b212e8a4450c17c22608733"
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "WHO disability assessment schedule II"
+   ],
+   "is_header": false,
+   "start": 22414,
+   "end": 22708,
+   "text": null,
+   "text_sha256": "9832341dfb0cad09cc40fe0adf3e4f06fd50331e8b172db5053ca6a614bb61f3"
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "WHO disability assessment schedule II"
+   ],
+   "is_header": false,
+   "start": 22709,
+   "end": 22808,
+   "text": null,
+   "text_sha256": "27e8b254f6327c8db5009bca62d2468dd7310549c25adebd278f2783c998974d"
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "WHO disability assessment schedule II"
+   ],
+   "is_header": false,
+   "start": 22809,
+   "end": 22885,
+   "text": null,
+   "text_sha256": "38a4eba4a8012b9f15d41c67051dcaa76e107ba50591573a99c190e283abca34"
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "WHO disability assessment schedule II"
+   ],
+   "is_header": false,
+   "start": 22886,
+   "end": 22946,
+   "text": null,
+   "text_sha256": "68e50daf609607573915dff569ec071b7c3562ac2304e55f6e822494a62751d1"
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "State trait anxiety inventory-trait version"
+   ],
+   "is_header": true,
+   "start": 22948,
+   "end": 22996,
+   "text": null,
+   "text_sha256": "713d65217df52650977ea133e1eecad0f83c0f510b2cab38f5b689efd7cd2967"
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "State trait anxiety inventory-trait version"
+   ],
+   "is_header": false,
+   "start": 22998,
+   "end": 23162,
+   "text": null,
+   "text_sha256": "3e2cd881b1dccb1f99816c3d01fd35914310f969ae79ab16d4793ee467bd78b7"
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "State trait anxiety inventory-trait version"
+   ],
+   "is_header": false,
+   "start": 23163,
+   "end": 23239,
+   "text": null,
+   "text_sha256": "742f5d955cabf90341adb4f062b9344ace0c26363fc5b90efb65e950b470ae20"
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "State trait anxiety inventory-trait version"
+   ],
+   "is_header": false,
+   "start": 23240,
+   "end": 23330,
+   "text": null,
+   "text_sha256": "01631b674f87f7672199df736d3fa9df97a22465d5cc0200d18d7dcf1d9df5b8"
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Repetitive thinking questionnaire-10"
+   ],
+   "is_header": true,
+   "start": 23332,
+   "end": 23373,
+   "text": null,
+   "text_sha256": "b566940376af1147b15db3a274026435232fccba6c63accf71c293559a2fd086"
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Repetitive thinking questionnaire-10"
+   ],
+   "is_header": false,
+   "start": 23375,
+   "end": 23462,
+   "text": null,
+   "text_sha256": "fa14fedcabb3f2bdba1f53916aee1c2e4bf791c7a957b39cf3e5d79d3dc3f6e6"
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Repetitive thinking questionnaire-10"
+   ],
+   "is_header": false,
+   "start": 23463,
+   "end": 23632,
+   "text": null,
+   "text_sha256": "359512835f231ed13f58237f4fc21a71f6e1e0d913f4c92a0e82125a8836a6b7"
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Repetitive thinking questionnaire-10"
+   ],
+   "is_header": false,
+   "start": 23633,
+   "end": 23725,
+   "text": null,
+   "text_sha256": "69101acab55b639c3be2811fb941c832058f5de14b9de28b0e20eff79337a03b"
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Comorbid diagnostic status"
+   ],
+   "is_header": true,
+   "start": 23727,
+   "end": 23758,
+   "text": null,
+   "text_sha256": "ec5f6f0eb32a2a8f9eb784f2d5d5d6f7015b1661854f286b3895fc83a9bbe604"
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Comorbid diagnostic status"
+   ],
+   "is_header": false,
+   "start": 23760,
+   "end": 23925,
+   "text": null,
+   "text_sha256": "40d8840be8006895cc6a21ff8905112b0229b120f73bf9a8c76bcb5986d34195"
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Treatment expectancy and outcomes questionnaire"
+   ],
+   "is_header": true,
+   "start": 23927,
+   "end": 23979,
+   "text": null,
+   "text_sha256": "4ac3e15ee55e47b50bc13e832c74d307b9639aa67c7609cc101502c70676ec00"
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Treatment expectancy and outcomes questionnaire"
+   ],
+   "is_header": false,
+   "start": 23981,
+   "end": 24073,
+   "text": null,
+   "text_sha256": "a986dd58c4bd4289d5f27dd8c83a6f6c4ff606cc8093f3925eb72c89f8d51686"
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Treatment expectancy and outcomes questionnaire"
+   ],
+   "is_header": false,
+   "start": 24074,
+   "end": 24145,
+   "text": null,
+   "text_sha256": "24a3e5ab721f347bfc83209db04220b70f235b283366a81a72a3a956a4057632"
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Treatment expectancy and outcomes questionnaire"
+   ],
+   "is_header": false,
+   "start": 24146,
+   "end": 24296,
+   "text": null,
+   "text_sha256": "948eb8f178eb9c5c1410f55a70a87c9b14df2f4c771cc455c8a823d6137e55f4"
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Treatment expectancy and outcomes questionnaire"
+   ],
+   "is_header": false,
+   "start": 24297,
+   "end": 24338,
+   "text": null,
+   "text_sha256": "b40ce62b890f38728f57b504e6ab908363f3a33d0c76a1fddafc8f163c7087c9"
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Treatment expectancy and outcomes questionnaire"
+   ],
+   "is_header": false,
+   "start": 24339,
+   "end": 24478,
+   "text": null,
+   "text_sha256": "73e0b9ce06a8d065c18da16c761d589d9e61128f74c2beea1c10ef99ebce9fc2"
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary outcome measures",
+    "Treatment expectancy and outcomes questionnaire"
+   ],
+   "is_header": false,
+   "start": 24479,
+   "end": 24522,
+   "text": null,
+   "text_sha256": "68e57857a98ef16df6a89e63836a5929fc378078f308780dd290fe1fc3478cfc"
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures"
+   ],
+   "is_header": true,
+   "start": 24524,
+   "end": 24547,
+   "text": null,
+   "text_sha256": "1e1053da5c23a40defc8f120d6e4837cffd2c4d6f132c256362a85aaa04305fa"
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures"
+   ],
+   "is_header": false,
+   "start": 24549,
+   "end": 24668,
+   "text": null,
+   "text_sha256": "a76afb9f976187ae8408d24b1fa52928d48c2142a2ea4e78710bcb0ac428f660"
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures"
+   ],
+   "is_header": false,
+   "start": 24669,
+   "end": 24939,
+   "text": null,
+   "text_sha256": "c4a9fdf958c3d0856e98bc3856ef1b4fc1dd8675051dee8e2ed5a3b5a9862058"
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures"
+   ],
+   "is_header": false,
+   "start": 24940,
+   "end": 25104,
+   "text": null,
+   "text_sha256": "d1fd6f8983b492f4064792e0d3f16ebfc74976d38245ab7b95ecb7456517b01c"
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Clinical perfectionism questionnaire"
+   ],
+   "is_header": true,
+   "start": 25106,
+   "end": 25147,
+   "text": null,
+   "text_sha256": "c5b36094d0922d9ec47ba00f05ff6a181818e723ffc14b430784d7fe394964e8"
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Clinical perfectionism questionnaire"
+   ],
+   "is_header": false,
+   "start": 25149,
+   "end": 25399,
+   "text": null,
+   "text_sha256": "49836a65965ef347fa7830c31a00e016f5a0b048d0fc1051284bff08bd5d3b5e"
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Clinical perfectionism questionnaire"
+   ],
+   "is_header": false,
+   "start": 25400,
+   "end": 25526,
+   "text": null,
+   "text_sha256": "3f2a7d30b6c687d2fdb95e861c4d293fb75f453e93a0fc7d03f0ca17981cb843"
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Clinical perfectionism questionnaire"
+   ],
+   "is_header": false,
+   "start": 25527,
+   "end": 25591,
+   "text": null,
+   "text_sha256": "55cd89fcfada76944592f27618e0a8da7f6f12e040094e3f57a4aee498f70b8b"
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Clinical perfectionism questionnaire"
+   ],
+   "is_header": false,
+   "start": 25592,
+   "end": 25687,
+   "text": null,
+   "text_sha256": "9e61519dc53ddd340a62b784262340893c1355ceb2d3f19b566a7187f1e924b5"
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Clinical perfectionism questionnaire"
+   ],
+   "is_header": false,
+   "start": 25688,
+   "end": 25836,
+   "text": null,
+   "text_sha256": "8e79e15219efc77f992a6e2ec337d2a36a37020fa001e9e6aa726d5996ebab43"
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Skills of cognitive therapy-patient version"
+   ],
+   "is_header": true,
+   "start": 25838,
+   "end": 25886,
+   "text": null,
+   "text_sha256": "15573604fdd74600bf504acfc5b55856771fa79f862cd70441aa56b6a28b32fd"
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Skills of cognitive therapy-patient version"
+   ],
+   "is_header": false,
+   "start": 25888,
+   "end": 26069,
+   "text": null,
+   "text_sha256": "29e370c610c1b5b8deedc44a658250b25c60faadff8a4f97d326bcde9c907ade"
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Skills of cognitive therapy-patient version"
+   ],
+   "is_header": false,
+   "start": 26070,
+   "end": 26166,
+   "text": null,
+   "text_sha256": "0f855837bcad078fe9e353d2d17f132a60ecd963c6442605cf64529813fa9465"
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Skills of cognitive therapy-patient version"
+   ],
+   "is_header": false,
+   "start": 26167,
+   "end": 26274,
+   "text": null,
+   "text_sha256": "d5dad8620a62a2ded5407011bc6854579c8820450ae6099ee0e30ae2cafd1473"
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Skills of cognitive therapy-patient version"
+   ],
+   "is_header": false,
+   "start": 26275,
+   "end": 26370,
+   "text": null,
+   "text_sha256": "c9c6ebd4fafd020e5d46d1efc1bea65a08b66a181a9907c32f1dd7ab697f3342"
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Skills of cognitive therapy-patient version"
+   ],
+   "is_header": false,
+   "start": 26371,
+   "end": 26453,
+   "text": null,
+   "text_sha256": "f142b7fd9577cbd9619d33e6663db3222d4890a5e5082d76e44344acdcd3585e"
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Additional measures",
+    "Skills of cognitive therapy-patient version"
+   ],
+   "is_header": false,
+   "start": 26454,
+   "end": 26541,
+   "text": null,
+   "text_sha256": "37df6bb1c0327b0ba131d95adac571fd2583c61b61fc6d88a6d368cf5e2c5fab"
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": true,
+   "start": 26543,
+   "end": 26577,
+   "text": null,
+   "text_sha256": "407a750c23300018e71fa44f2975b8436fceb47c50051d15cf989ec6e5bd2315"
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 26579,
+   "end": 26731,
+   "text": null,
+   "text_sha256": "0262b482ff4064bc34b0c28bc06aac4fe8c183db6cddf2c3ac414c165661ef8f"
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 26732,
+   "end": 26909,
+   "text": null,
+   "text_sha256": "8f34389e2f2bc85fb123539e51f25c1104126d4d819451c19e2f39e8d635f66c"
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 26910,
+   "end": 27076,
+   "text": null,
+   "text_sha256": "72a851c4f9b19f5475dbe82a9ee962182e2e2c8fd7a6889ebb42eba42e5ac729"
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 27077,
+   "end": 27172,
+   "text": null,
+   "text_sha256": "727c96960666e565b1ed43454ee79332d5f326c3df28d3a7a025c9947b0a33a9"
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 27173,
+   "end": 27274,
+   "text": null,
+   "text_sha256": "d7575ae076c6ea147fbd5ae848e5ad626ab0fa2e25d6465aceb111ff57ad2215"
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 27276,
+   "end": 27477,
+   "text": null,
+   "text_sha256": "5fddde0ed0eebca677c3855b20759ebf4ac902f0053a5deffd150606d6aec101"
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 27478,
+   "end": 27628,
+   "text": null,
+   "text_sha256": "75c3f87b62124a1a2663002ffd8b1c923865817cac4237dfa5423c1db5472bf9"
+  },
+  {
+   "sid": "s0201",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 27629,
+   "end": 27824,
+   "text": null,
+   "text_sha256": "6d412499d693cb4617cc4613488856c9f2b1fa37eaca026b1cba0098d124087c"
+  },
+  {
+   "sid": "s0202",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 27825,
+   "end": 27883,
+   "text": null,
+   "text_sha256": "25156d696da4c118859efe24555d6b62ea29e7fd5a7789e5c48acf8dcad12b76"
+  },
+  {
+   "sid": "s0203",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 27885,
+   "end": 28050,
+   "text": null,
+   "text_sha256": "a9c2cb64223869e917c9f32917034356cca1a84ba067060b47f6ad0233036a88"
+  },
+  {
+   "sid": "s0204",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 28051,
+   "end": 28183,
+   "text": null,
+   "text_sha256": "c68f4593176c9be503106d8c4c86b35ac89118a776bfda212167f6b3c11b11c3"
+  },
+  {
+   "sid": "s0205",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 28184,
+   "end": 28344,
+   "text": null,
+   "text_sha256": "74244c6d491527d229058a7f8d3e84d8a7876b20a953b7b6772524cb02bfe6e4"
+  },
+  {
+   "sid": "s0206",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection and management"
+   ],
+   "is_header": false,
+   "start": 28345,
+   "end": 28479,
+   "text": null,
+   "text_sha256": "7e5158cabe061b09003a9ae9ba53e2d9712552328c4741c2bbe3b1647ab1e434"
+  },
+  {
+   "sid": "s0207",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": true,
+   "start": 28481,
+   "end": 28504,
+   "text": null,
+   "text_sha256": "f7a575a35fddaa3e67b456ab40179e15be742feee2c18dfe255b95661c09b379"
+  },
+  {
+   "sid": "s0208",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 28506,
+   "end": 28701,
+   "text": null,
+   "text_sha256": "1f6e9576e80fc915a1f0fb0d86108a1ed94406a0257f81b8ae8bcb9c2a62da81"
+  },
+  {
+   "sid": "s0209",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 28702,
+   "end": 28947,
+   "text": null,
+   "text_sha256": "d396692d7be55f8d4ada8b2e5b82efdeb09d0c13e802b3878c1316ea1c2c11bb"
+  },
+  {
+   "sid": "s0210",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 28948,
+   "end": 29039,
+   "text": null,
+   "text_sha256": "5280e5031b9f898733e2e2038b034b8aab83a2ad3be8eb06e9931c2c365593bd"
+  },
+  {
+   "sid": "s0211",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 29040,
+   "end": 29247,
+   "text": null,
+   "text_sha256": "d5d13ebb42c178a13dda73dad285739dba37671e779a2d631515ccfa81400dd4"
+  },
+  {
+   "sid": "s0212",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 29248,
+   "end": 29362,
+   "text": null,
+   "text_sha256": "ca2c8f130511f4734817523d8c0c0584309359395ec72252fe270ed148bc7dd0"
+  },
+  {
+   "sid": "s0213",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 29363,
+   "end": 29517,
+   "text": null,
+   "text_sha256": "93a87fc162388bf62704a2370f285552d46f0945a26701b0679fd874c2f82a0d"
+  },
+  {
+   "sid": "s0214",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 29518,
+   "end": 29695,
+   "text": null,
+   "text_sha256": "f7d80d5560ce153eec795b739c3ca4162e860755f7b1bca7eb228e259b314527"
+  },
+  {
+   "sid": "s0215",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 29696,
+   "end": 29736,
+   "text": null,
+   "text_sha256": "8b69baf30905b6f33c2d5a9f131c49bc231293baba74575a16c9b188367d178f"
+  },
+  {
+   "sid": "s0216",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 29737,
+   "end": 29924,
+   "text": null,
+   "text_sha256": "80c058990a259cd59082e7c8b3d95a846eb25321a9179f13da876b9c1d73b40a"
+  },
+  {
+   "sid": "s0217",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 29925,
+   "end": 30158,
+   "text": null,
+   "text_sha256": "e47d48e6f8c8347c5cefb38f933614b18d887430adca323a06cc01ec88083e35"
+  },
+  {
+   "sid": "s0218",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 30159,
+   "end": 30382,
+   "text": null,
+   "text_sha256": "0b1688ed847b48960546c5cebea36b66e8d8cdfdcfb5ffa3dd40a8399fe58d1f"
+  },
+  {
+   "sid": "s0219",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "is_header": false,
+   "start": 30383,
+   "end": 30474,
+   "text": null,
+   "text_sha256": "c089df5625cc1e9954a57e4625ff5926b37e4a47df87e7d420a07adea9e3ec65"
+  },
+  {
+   "sid": "s0220",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "is_header": true,
+   "start": 30476,
+   "end": 30490,
+   "text": null,
+   "text_sha256": "1dc83f605edf0ae29b9e25c0b6b233972528a78394d5f362b8cbdead1ff75eca"
+  },
+  {
+   "sid": "s0221",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "is_header": false,
+   "start": 30492,
+   "end": 30608,
+   "text": null,
+   "text_sha256": "257819f95a735c8aec925634236a918a3a49c30a80963d45b5cc9089e630175b"
+  },
+  {
+   "sid": "s0222",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "is_header": false,
+   "start": 30609,
+   "end": 30753,
+   "text": null,
+   "text_sha256": "9029b1f31acf105419a238392237bf05a470249843340b3f3996bd921bfc3f8f"
+  },
+  {
+   "sid": "s0223",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "is_header": false,
+   "start": 30754,
+   "end": 30946,
+   "text": null,
+   "text_sha256": "fc99733c31785cd254de46b063b4737f509fd16ee7befd60ed49b403417ff3f1"
+  },
+  {
+   "sid": "s0224",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": true,
+   "start": 30948,
+   "end": 30961,
+   "text": null,
+   "text_sha256": "5eb6cf647d2c5d14a044e2d103dcef4cf0cdc872434c374debc1043092bc4746"
+  },
+  {
+   "sid": "s0225",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 30963,
+   "end": 31113,
+   "text": null,
+   "text_sha256": "550101e896e06084daed7f0fa90a3c0dffdd403a923d4461150afa44279cc044"
+  },
+  {
+   "sid": "s0226",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 31114,
+   "end": 31365,
+   "text": null,
+   "text_sha256": "adb623089b3b0d3cea34d4660f8ce99c25f567adcd171bc4fe5bd8f52b41bfdb"
+  },
+  {
+   "sid": "s0227",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 31367,
+   "end": 31435,
+   "text": null,
+   "text_sha256": "44a11987595a02759a403d32e43432bd37b312091fa7920d463b5b773bd07395"
+  },
+  {
+   "sid": "s0228",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 31436,
+   "end": 31575,
+   "text": null,
+   "text_sha256": "2346461dcc99409208983d0e16d3604d52c50bd3aa923396639fb3bd563c4b4a"
+  },
+  {
+   "sid": "s0229",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 31576,
+   "end": 31827,
+   "text": null,
+   "text_sha256": "a0be6f410307919c1dfb7c01fd5a6f146a7c0a1228d0533b7bdabc499c201ff7"
+  },
+  {
+   "sid": "s0230",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 31828,
+   "end": 31936,
+   "text": null,
+   "text_sha256": "607f7fea49364c314363a4ed1079ad41be25191069e90f45dbcde52ad8fd0c82"
+  },
+  {
+   "sid": "s0231",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 31937,
+   "end": 32249,
+   "text": null,
+   "text_sha256": "81e80a805b46eb8ad9361bc301bbf05f9675b2bae7508c8ac8c7d68655fcf1cb"
+  },
+  {
+   "sid": "s0232",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 32250,
+   "end": 32338,
+   "text": null,
+   "text_sha256": "573071a6b7ae87aa91f44a64dcd48f8d0634e5c1a74016f7660839514b6efac2"
+  },
+  {
+   "sid": "s0233",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 32339,
+   "end": 32606,
+   "text": null,
+   "text_sha256": "cb5b9c02b65503beeddf853ef7a980447b8b5ef1ba6fde740bd510d82b908ce4"
+  },
+  {
+   "sid": "s0234",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 32607,
+   "end": 32767,
+   "text": null,
+   "text_sha256": "01d89b3f6c501e6da887c6cffaef45937f83452b373ca3ef9266c87fc1be9604"
+  },
+  {
+   "sid": "s0235",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "is_header": true,
+   "start": 32769,
+   "end": 32785,
+   "text": null,
+   "text_sha256": "12cbedb8b64aa2f6fea769d3f31adb990b29dc08c7b957226d057ef408a4811c"
+  },
+  {
+   "sid": "s0236",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "is_header": false,
+   "start": 32787,
+   "end": 32835,
+   "text": null,
+   "text_sha256": "a83425785419ec64036d9933752d0281b299beef39c820bf6e053cff6662c9b5"
+  },
+  {
+   "sid": "s0237",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "is_header": false,
+   "start": 32836,
+   "end": 32937,
+   "text": null,
+   "text_sha256": "69e6474e5a00615c02144632ecda217d80299b6f4f66bcd9ad9519eab113041e"
+  },
+  {
+   "sid": "s0238",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "is_header": false,
+   "start": 32938,
+   "end": 33055,
+   "text": null,
+   "text_sha256": "926862856d5f613316c342d9e90ef5f820368360c87ed8a17b22fa111b71e759"
+  },
+  {
+   "sid": "s0239",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "is_header": false,
+   "start": 33056,
+   "end": 33107,
+   "text": null,
+   "text_sha256": "7b5b9d5c3b2a5209cb65c39691b4954818c6ce66d5863a72ae8f8a0daa8750a8"
+  },
+  {
+   "sid": "s0240",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "is_header": true,
+   "start": 33109,
+   "end": 33134,
+   "text": null,
+   "text_sha256": "22cc6d0df9a69eb13d715b61beb4910de020395191ae55ea84b59ec76cbd571e"
+  },
+  {
+   "sid": "s0241",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "is_header": false,
+   "start": 33136,
+   "end": 33156,
+   "text": null,
+   "text_sha256": "b8c28b39ef7dd66508968a4d32e24aad7393e696b94d59c3354105ef078bee4e"
+  },
+  {
+   "sid": "s0242",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "is_header": false,
+   "start": 33158,
+   "end": 33188,
+   "text": null,
+   "text_sha256": "5f19913cf3c76c41d75c3cdafb148a5d7b53b399da814ef4fdb82a099ec4a81f"
+  },
+  {
+   "sid": "s0243",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": true,
+   "start": 33190,
+   "end": 33202,
+   "text": null,
+   "text_sha256": "ad6fb546c8b88ca54685d9d84088589f6541b808f25027c422c1bfac467c5616"
+  },
+  {
+   "sid": "s0244",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 33204,
+   "end": 33245,
+   "text": null,
+   "text_sha256": "4b43245731f6256c45d0dcb2171daba8dd690b8b8add349775ebf931ca022687"
+  },
+  {
+   "sid": "s0245",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 33246,
+   "end": 33294,
+   "text": null,
+   "text_sha256": "3c8650211206bb4555bf5eb7cf229c15b3b94c35c7bdf501fb1f7fd8b0ed6011"
+  },
+  {
+   "sid": "s0246",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 33295,
+   "end": 33389,
+   "text": null,
+   "text_sha256": "45ae99ec9851daf2f0b59d1c531a0e6236bc2cf55a5e1353b3a5ab8694ee87ca"
+  },
+  {
+   "sid": "s0247",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 33391,
+   "end": 33519,
+   "text": null,
+   "text_sha256": "6961e710313d05d23cf6985fab65f8dad511455ae50b59123a3b0dc07386de73"
+  },
+  {
+   "sid": "s0248",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 33520,
+   "end": 33701,
+   "text": null,
+   "text_sha256": "5ef5fbca4311ba4b6983524788a427cb42566540145376ce8ffa54c5cd2d2b1f"
+  },
+  {
+   "sid": "s0249",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 33702,
+   "end": 33841,
+   "text": null,
+   "text_sha256": "2e6c1d3d259ce4ee6ce796c8e61983d2e87f694b6457243bbe002287de6a081c"
+  },
+  {
+   "sid": "s0250",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 33842,
+   "end": 34083,
+   "text": null,
+   "text_sha256": "38e857bdaf9eb63cc11a17462804a9a33f24075f5bdb1e8249874f1daec3a265"
+  },
+  {
+   "sid": "s0251",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 34085,
+   "end": 34205,
+   "text": null,
+   "text_sha256": "e4d9be23e2bb556d2ea0479d1ce1985e5dc10890a04551bb30b91c65ece68061"
+  },
+  {
+   "sid": "s0252",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 34207,
+   "end": 34278,
+   "text": null,
+   "text_sha256": "1defa37cf4868ac71de5bd28f98612d7b334def497dcc704be6056d98ba4233b"
+  }
+ ],
+ "title_sha256": "5fcc0074d200d82267f38bd5c3db8a7d6428f0e5a23b7bbd904235f0e15fdbe3"
+}

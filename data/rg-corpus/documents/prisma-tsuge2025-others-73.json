@@ -1,0 +1,703 @@
+{
+ "doc_id": "prisma-tsuge2025-others-73",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Electroacupuncture for postoperative pain in mixed hemorrhoids: A meta-analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_others_73",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9771204",
+  "doi": "10.1097/md.0000000000032247",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "620414865eba4c41e3396185c89e52dcb523a0fa25594dc459af1110ab01394f",
+  "prisma_ai_release": "prisma-ai-share-others",
+  "prisma_ai_release_note": "PRISMA-AI-Share repository only (Tsuge 'others' cohort; not in the Zenodo release)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "MIT (repository licence)",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "unclear",
+  "prisma_era_basis": "cites neither; published 2021 or later"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Electroacupuncture for postoperative pain in mixed hemorrhoids: A meta-analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Background:"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "To investigate the efficacy of electroacupuncture for postoperative pain in mixed hemorrhoids."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Methods:"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Randomized controlled trials were searched in PubMed and Cochrane Library."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "The risk of bias assessment tool was used to assess methodological quality."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Stata 14.0 software was used for meta-analysis."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Weighted mean differences were calculated if all outcome variables were reported the same way, while standardized mean differences (SMD) were calculated if they were different."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Results:"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "From 27 identified studies, 5 Chinese studies (465 patients) were included in this meta-analysis."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "The electroacupuncture group had significantly lower postoperative pain scores compared with the control group at 6 hours postoperatively (SMD = –0.89, 95% CI: –1.091 to –0.692; P < .001), at 12 hours postoperatively (SMD = –1.089, 95% CI: –1.336 to –0.843; P < .001), at 24 hours postoperatively (SMD = –0.548, 95% CI: –0.721 to –0.374; P = .547), and 72 hours postoperatively (SMD = –1.089, 95% CI: –1.336 to –0.843; P < .001)."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Conclusion:"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "Electroacupuncture can improve pain after surgery for mixed hemorrhoids."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "It is an effective method to improve the pain after hemorrhoidectomy, which deserves further research and promotion."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "Keywords: electroacupuncture, mixed hemorrhoids, postoperative pain"
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "Postoperative pain after hemorrhoidectomy for mixed hemorrhoids affects patient prognosis."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "The main causes of pain in postoperative patients are related to surgical manipulations, such as tissue excision, ligation, local compression, et cetera, that directly damage the tissues, leading to inflammatory reactions and pain.[1,2] In addition, the perianal region is rich in nerve endings.[3,4] Severe postoperative pain decreases the prognosis and quality of life and can cause serious psychological damage to the patients.[5] Therefore, effective postoperative analgesia is the key to improving patients’ quality of life and prognosis."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "Enhanced recovery after surgery is effective and comprehensive for reducing the surgery recovery time and includes various components such as early ambulation, pain control, early enteral nutrition, and minimally invasive surgery.[6,7]"
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "Acupuncture has a long history of treating pain."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "Acupuncture is 1 of the most popular treatment modalities of traditional Chinese medicine and has been used for more than 3000 years in the east Asian region, combined with herbal medicine and tuina therapy, and it is known to activate the nervous systems.[8] Nevertheless, clinical studies on the efficacy of acupuncture are lacking due to the difficulty of implementing double-blind trials and the complicated assessment of the effectiveness of acupuncture."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "Positive controls are more relevant for clinicians in clinical acupuncture studies than blank controls.[9] Yuan et al systematically evaluated the literature and concluded that acupuncture is more effective than blank controls, but no studies have been done on positive controls.[10]"
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "The Yellow Emperor’s Classic of Internal Medicine clearly stated the efficacy of acupuncture.[11] In recent years, modern medical practitioners have used scientific methods to innovate continuously, combining traditional acupuncture with modern electric current technology to form a new method effective in treating postoperative pain.[12,13] Electroacupuncture has shown good effects in many postoperative analgesic fields, such as pain after thoracotomy, abdominal pain after intestinal obstruction, pain after total hip replacement, pain after joint replacement, et cetera.[14–18] This meta-analysis will investigate the efficacy of electroacupuncture for postoperative pain in mixed hemorrhoids."
+  },
+  {
+   "sid": "s0023",
+   "section": "2. Method",
+   "text": "2. Method"
+  },
+  {
+   "sid": "s0024",
+   "section": "2. Method",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0025",
+   "section": "2. Method",
+   "text": "Literature search"
+  },
+  {
+   "sid": "s0026",
+   "section": "2. Method",
+   "text": "Randomized controlled trials (RCTs) comparing electroacupuncture for postoperative pain in mixed hemorrhoids and evaluating its efficacy on pain relief were searched in PubMed and Cochrane Library from database inception up to December 2021."
+  },
+  {
+   "sid": "s0027",
+   "section": "2. Method",
+   "text": "The literature search was conducted using the following English terms: acusector, electropuncture, hemorrhoid, hemorrhoidectomy, postoperative pain, and randomized controlled trials."
+  },
+  {
+   "sid": "s0028",
+   "section": "2. Method",
+   "text": "The references cited by the relevant studies were searched manually."
+  },
+  {
+   "sid": "s0029",
+   "section": "2. Method",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0030",
+   "section": "2. Method",
+   "text": "Inclusion and exclusion criteria"
+  },
+  {
+   "sid": "s0031",
+   "section": "2. Method",
+   "text": "The inclusion criteria were as follows: RCT, with no restriction regarding blinding; Patients underwent open (Milligan Morgan or external peel and tie) or closed hemorrhoidectomy (Ferguson hemorrhoidectomy); Patients in the electroacupuncture group received electroacupuncture or/and electroacupuncture combination treatment before or after surgery; Postoperative pain was assessed within 1 week and/or 2 to 4 weeks after hemorrhoidectomy."
+  },
+  {
+   "sid": "s0032",
+   "section": "2. Method",
+   "text": "The exclusion criteria were as follows: Non-randomized controlled clinical trials or RCT with incorrect randomization methods; Unclear or no diagnostic criteria or diagnostic criteria inconsistent with mixed hemorrhoids; The experimental group did not include acupuncture the experimental and control groups were a comparison of the efficacy of 2 acupuncture therapies; Multiple submissions or duplicate publications; Animal, cell, or histological studies."
+  },
+  {
+   "sid": "s0033",
+   "section": "2. Method",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0034",
+   "section": "2. Method",
+   "text": "Data extraction"
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Method",
+   "text": "Data from the included studies were extracted independently by 2 investigators."
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Method",
+   "text": "The data included baseline characteristics of the literature (author, year of publication, and country of trial), case information (sample size of trial and control groups, and type of surgery), and outcome assessment characteristics (time point of postoperative pain assessment)."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Method",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Method",
+   "text": "Literature quality assessment"
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Method",
+   "text": "The risk of bias assessment tool recommended by the Cochrane Handbook for Systematic Reviews of Interventions v5.1.0 was used to assess the methodological quality of the studies.[19] The assessment included randomization methods, allocation concealment methods, implementation of blinding, completeness of outcome data, selective reporting of study results, and other sources of bias."
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Method",
+   "text": "All items were rated as “yes,” “no,” and “unclear.” The assessment was performed independently by 2 investigators."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Method",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Method",
+   "text": "Statistical analysis"
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Method",
+   "text": "The meta-analysis was performed using the Stata 14.0 software."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Method",
+   "text": "Postoperative pain scores were used as outcome variables, and weighted mean differences were calculated if all outcome variables were reported in the same way, while standardized mean differences (SMD) were calculated if they were different."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Method",
+   "text": "Due to some clinical heterogeneity among the included studies, the effect indicators were combined using the random-effects model."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Method",
+   "text": "The test for publication bias was completed by observing the symmetry of the funnel plot and by Begg’s test and Egger’s test."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Method",
+   "text": "2.6."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Method",
+   "text": "Ethics approval and consent to participate"
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Method",
+   "text": "This article is a meta-analysis."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Method",
+   "text": "The data comes from published articles and does not require ethical approval."
+  },
+  {
+   "sid": "s0051",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0052",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0053",
+   "section": "3. Results",
+   "text": "Literature search screening and inclusion and bias evaluation"
+  },
+  {
+   "sid": "s0054",
+   "section": "3. Results",
+   "text": "Twenty-seven records were identified."
+  },
+  {
+   "sid": "s0055",
+   "section": "3. Results",
+   "text": "After removing 9 duplicates, 18 records were screened."
+  },
+  {
+   "sid": "s0056",
+   "section": "3. Results",
+   "text": "Two were excluded for animal or no patient study, 4 for no interventions, and 3 as irrelevant."
+  },
+  {
+   "sid": "s0057",
+   "section": "3. Results",
+   "text": "Nine reports were retrieved and assessed for eligibility."
+  },
+  {
+   "sid": "s0058",
+   "section": "3. Results",
+   "text": "Four reports had no available data and were excluded."
+  },
+  {
+   "sid": "s0059",
+   "section": "3. Results",
+   "text": "Therefore, 5 Chinese RCTs[20–24] were included in this meta-analysis, including 465 patients: 270 in the electroacupuncture or combined electroacupuncture group and 195 in the control group."
+  },
+  {
+   "sid": "s0060",
+   "section": "3. Results",
+   "text": "The characteristics of the included studies are shown in Table 1."
+  },
+  {
+   "sid": "s0061",
+   "section": "3. Results",
+   "text": "The quality evaluation indexes of the included RCTs were satisfied, except that none of them used blinding, and the overall bias of the included literature was small because the effect of whether blinding was used on the results was relatively small."
+  },
+  {
+   "sid": "s0062",
+   "section": "3. Results",
+   "text": "Table 2 shows the quality of the included studies."
+  },
+  {
+   "sid": "s0063",
+   "section": "3. Results",
+   "text": "Figure 1 shows the literature search process."
+  },
+  {
+   "sid": "s0064",
+   "section": "3. Results",
+   "text": "Characteristics of the included studies."
+  },
+  {
+   "sid": "s0065",
+   "section": "3. Results",
+   "text": "Quality evaluation for Cochrane tool."
+  },
+  {
+   "sid": "s0066",
+   "section": "3. Results",
+   "text": "Flow chart for inclusion in the literature."
+  },
+  {
+   "sid": "s0067",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0068",
+   "section": "3. Results",
+   "text": "Postoperative pain evaluation"
+  },
+  {
+   "sid": "s0069",
+   "section": "3. Results",
+   "text": "3.2.1."
+  },
+  {
+   "sid": "s0070",
+   "section": "3. Results",
+   "text": "6 Hours postoperatively."
+  },
+  {
+   "sid": "s0071",
+   "section": "3. Results",
+   "text": "Of the included studies, 4 reported the visual analog scale (VAS) scores at 6 hours postoperatively, with heterogeneity among studies (I2 = 91.2%, P < .001)."
+  },
+  {
+   "sid": "s0072",
+   "section": "3. Results",
+   "text": "The meta-analysis using the random-effects model showed that patients in the electroacupuncture group had significantly lower postoperative pain scores compared with the control group (SMD = –0.89, 95% CI: –1.091 to –0.692; P < .001)."
+  },
+  {
+   "sid": "s0073",
+   "section": "3. Results",
+   "text": "The funnel plot was symmetrical, with P > .1 for Begg’s test and P > .1 for Egger’s test, suggesting no publication bias."
+  },
+  {
+   "sid": "s0074",
+   "section": "3. Results",
+   "text": "Figure 2 shows the results."
+  },
+  {
+   "sid": "s0075",
+   "section": "3. Results",
+   "text": "SMD of 2 groups after 6 hours postoperatively."
+  },
+  {
+   "sid": "s0076",
+   "section": "3. Results",
+   "text": "Electroacupuncture group had significantly lower postoperative pain scores compared with the control group (SMD = - 0.89, 95% CI: -1.091– -0.692; P = .000)."
+  },
+  {
+   "sid": "s0077",
+   "section": "3. Results",
+   "text": "SMD = standardized mean difference."
+  },
+  {
+   "sid": "s0078",
+   "section": "3. Results",
+   "text": "3.2.2."
+  },
+  {
+   "sid": "s0079",
+   "section": "3. Results",
+   "text": "12 Hours postoperatively."
+  },
+  {
+   "sid": "s0080",
+   "section": "3. Results",
+   "text": "Of the included studies, 3 reported the VAS scores at 12 hours postoperatively, with heterogeneity among studies (I2 = 95.8%, P < .001)."
+  },
+  {
+   "sid": "s0081",
+   "section": "3. Results",
+   "text": "The meta-analysis using the random-effects model showed that the patients in the electroacupuncture group had significantly lower postoperative pain scores than the control group (SMD = –1.089, 95% CI: –1.336 to –0.843; P < .001)."
+  },
+  {
+   "sid": "s0082",
+   "section": "3. Results",
+   "text": "The funnel plot was symmetrical, with P > .1 for Begg’s test and P > .1 for Egger’s test, suggesting no publication bias."
+  },
+  {
+   "sid": "s0083",
+   "section": "3. Results",
+   "text": "Figure 3 shows the results."
+  },
+  {
+   "sid": "s0084",
+   "section": "3. Results",
+   "text": "SMD of 2 groups after 12 hours postoperatively."
+  },
+  {
+   "sid": "s0085",
+   "section": "3. Results",
+   "text": "Electroacupuncture group had significantly lower postoperative pain scores compared with the control group (SMD = -1.089 95% CI: -1.336– -0.843; P = .000)."
+  },
+  {
+   "sid": "s0086",
+   "section": "3. Results",
+   "text": "SMD = standardized mean difference."
+  },
+  {
+   "sid": "s0087",
+   "section": "3. Results",
+   "text": "3.2.3."
+  },
+  {
+   "sid": "s0088",
+   "section": "3. Results",
+   "text": "24 Hours postoperatively."
+  },
+  {
+   "sid": "s0089",
+   "section": "3. Results",
+   "text": "All 5 included studies reported the VAS scores at 24 hours postoperatively, with no heterogeneity between studies (I2 = 0.00%, P < .001)."
+  },
+  {
+   "sid": "s0090",
+   "section": "3. Results",
+   "text": "The meta-analysis using the fixed-effects model showed that the patients in the electroacupuncture group had significantly lower postoperative pain scores than the control group (SMD = –0.548, 95% CI: –0.721 to –0.374; P = .547)."
+  },
+  {
+   "sid": "s0091",
+   "section": "3. Results",
+   "text": "The funnel plot was symmetrical, with P > .1 for Begg’s test and P > .1 for Egger’s test, suggesting no publication bias."
+  },
+  {
+   "sid": "s0092",
+   "section": "3. Results",
+   "text": "Figure 4 shows the results."
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Results",
+   "text": "SMD of 2 groups after 24 hours postoperatively."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "Electroacupuncture group had significantly lower postoperative pain scores compared with the control group (SMD = -0.548 95% CI: -0.721– -0.374; P = .547)."
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "SMD = standardized mean difference."
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "3.2.4."
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Results",
+   "text": "72 Hours postoperatively."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "Three studies reported VAS at 72 hours postoperatively, with heterogeneity among studies (I2 = 89.16%, P < .001)."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "The meta-analysis using the random-effects model showed that the patients in the electroacupuncture group had significantly lower postoperative pain scores compared with the control group (SMD = –1.089, 95% CI: –1.336 to –0.843; P < .001), The funnel plot was symmetrical, with P > .1 for Begg’s test and P > .1 for Egger’s test, suggesting that there was no publication bias."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "Figure 5 shows the results."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "SMD of 2 groups after 72 hours postoperatively."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "Patients in the electroacupuncture group had significantly lower postoperative pain scores compared with the control group (SMD = -1.089 95% CI: -1.336– -0.843; P = .000)."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "SMD = standardized mean difference."
+  },
+  {
+   "sid": "s0104",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0105",
+   "section": "4. Discussion",
+   "text": "The main method of analgesia is to block the transmission path of injurious stimuli and increase the body’s pain threshold, using, for example, oral or intramuscular analgesic drugs, local injection of long-acting analgesics, epidural injection analgesia, self-administered analgesia, over-the-top analgesia, balance analgesia, et cetera."
+  },
+  {
+   "sid": "s0106",
+   "section": "4. Discussion",
+   "text": "Nevertheless, there are disadvantages such as large adverse reactions, being expensive, and being addictive, and there is no recognized best solution."
+  },
+  {
+   "sid": "s0107",
+   "section": "4. Discussion",
+   "text": "In recent years, standardized pain management has been strongly advocated internationally, with the basic principles of effective pain relief and minimizing the adverse effects of drugs and treatment costs.[25] Acupuncture, as an important part of traditional Chinese medicine, has the advantages of simplicity, convenience, and experimentation and is widely used for postoperative pain in mixed hemorrhoids.[26,27]"
+  },
+  {
+   "sid": "s0108",
+   "section": "4. Discussion",
+   "text": "This study showed that electroacupuncture significantly alleviated the pain of patients after mixed hemorrhoidectomy, and the patient’s pain scores were significantly lower at 6, 12, 24, and 72 hours after hemorrhoidectomy compared with the control group."
+  },
+  {
+   "sid": "s0109",
+   "section": "4. Discussion",
+   "text": "The commonly used acupuncture points included in the included studies were Chengshan, Baliao, Changqiang, and Xiaoliao."
+  },
+  {
+   "sid": "s0110",
+   "section": "4. Discussion",
+   "text": "From the anatomical structure, the Ciliao, Zhongliao, and Xialiao points are located at the exit of the sacral nerve, which contains 4 nerve fibers with different functions: parasympathetic afferent and efferent fibers, and motor and sensory fibers of the somatic nerve.[28] The afferent and efferent fibers of the somatic and visceral nerves are closely connected to the brain and spinal cord through the central and peripheral nervous systems, so by stimulating the sacral nerve, the complex neural connections can be used to exert positive and extensive neurohumoral regulation on the organs in the pelvis.[29] Therefore, from the perspective of traditional Chinese medicine, electroacupuncture of the Baliao points can unblock the meridians, regulate the Qi, and move blood to dissipate stasis."
+  },
+  {
+   "sid": "s0111",
+   "section": "4. Discussion",
+   "text": "Electroacupuncture of the Baliao points can not only reduce the pressure in the anus, rectum, and pelvic floor and correct the dysfunction of the pelvic floor muscle synergy, but also reduce the inhibitory effect of the parasympathetic nerve, regulate the function of the bladder and urethra, and reduce postoperative complications.[30] The Chengshan point is important in treating hemorrhoid disease in ancient records and fusions have mentioned that the acupuncture prescription of Chengshan in combination with Changqiang is a typical prescription of distant and near matching points.[26] Chengshan point has the efficacy of opening and activating the meridians, warming the meridians, transforming dampness, and strengthening the spleen and kidney.[31,32]"
+  },
+  {
+   "sid": "s0112",
+   "section": "4. Discussion",
+   "text": "The strengths of this study include: the included literature were all randomized controlled trials, which have a certain degree of credibility; and the literature search is more comprehensive, and no language restrictions were set, which reduces the occurrence of selection bias and makes the results more reliable."
+  },
+  {
+   "sid": "s0113",
+   "section": "4. Discussion",
+   "text": "The limitations of this study include: the number of studies being too small to deepen the analysis of the acupuncture points taken, the number of treatments, and the duration of needle retention; The analysis of mixed hemorrhoids with different conditions was not done, and in the future, with the increasing number of related studies, the above deficiencies can be analyzed and explained in relevant updates; Negative studies on the subject could not be identified."
+  },
+  {
+   "sid": "s0114",
+   "section": "4. Discussion",
+   "text": "Of course, publishing negative results is not easy, and the subject may suffer from a publication bias, even though the funnel plots and Begg’s and Eggers’s did not detect such bias, the results must be considered unreliable when there are < 10 studies.[33]"
+  },
+  {
+   "sid": "s0115",
+   "section": "4. Discussion",
+   "text": "In conclusion, based on current evidence, it is believed that electroacupuncture can improve the pain of patients with mixed hemorrhoids after surgery and is an effective method to improve the pain after hemorrhoidectomy, which deserves further research and promotion."
+  },
+  {
+   "sid": "s0116",
+   "section": "Author contributions",
+   "text": "Author contributions"
+  },
+  {
+   "sid": "s0117",
+   "section": "Author contributions",
+   "text": "Data curation: Binglin Du."
+  },
+  {
+   "sid": "s0118",
+   "section": "Author contributions",
+   "text": "Formal analysis: Binglin Du."
+  },
+  {
+   "sid": "s0119",
+   "section": "Author contributions",
+   "text": "Investigation: Binglin Du."
+  },
+  {
+   "sid": "s0120",
+   "section": "Author contributions",
+   "text": "Methodology: Xin Zhong."
+  },
+  {
+   "sid": "s0121",
+   "section": "Author contributions",
+   "text": "Resources: Zhongmiao Xu."
+  },
+  {
+   "sid": "s0122",
+   "section": "Author contributions",
+   "text": "Writing – original draft: Binglin Du."
+  },
+  {
+   "sid": "s0123",
+   "section": "Author contributions",
+   "text": "Writing – review & editing: Xin Zhong."
+  },
+  {
+   "sid": "s0124",
+   "section": "Body",
+   "text": "Abbreviations:RCT = randomized controlled trialsSMD = standardized mean differenceVAS = visual analog scale"
+  },
+  {
+   "sid": "s0125",
+   "section": "Body",
+   "text": "All data generated or analyzed during this study are included in this published article [and its supplementary information files]."
+  },
+  {
+   "sid": "s0126",
+   "section": "Body",
+   "text": "The authors have no funding and conflicts of interest to disclose."
+  },
+  {
+   "sid": "s0127",
+   "section": "Body",
+   "text": "This article is a meta-analysis."
+  },
+  {
+   "sid": "s0128",
+   "section": "Body",
+   "text": "The data comes from published articles and does not require ethical approval."
+  },
+  {
+   "sid": "s0129",
+   "section": "Body",
+   "text": "How to cite this article: Du B, Xu Z, Zhong X. Electroacupuncture for postoperative pain in mixed hemorrhoids: A meta-analysis."
+  },
+  {
+   "sid": "s0130",
+   "section": "Body",
+   "text": "Medicine 2022;101:50(e32247)."
+  },
+  {
+   "sid": "s0131",
+   "section": "Contributor Information",
+   "text": "Contributor Information"
+  },
+  {
+   "sid": "s0132",
+   "section": "Contributor Information",
+   "text": "Binglin Du, Email: xuezhongmiao0000@sina.com."
+  },
+  {
+   "sid": "s0133",
+   "section": "Contributor Information",
+   "text": "Zhongmiao Xu, Email: doczhong@126.com."
+  },
+  {
+   "sid": "s0134",
+   "section": "References",
+   "text": "References"
+  }
+ ]
+}

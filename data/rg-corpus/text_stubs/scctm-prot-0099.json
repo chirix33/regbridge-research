@@ -1,0 +1,2716 @@
+{
+ "doc_id": "scctm-prot-0099",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC3165063",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": null,
+  "redistributable_text": false,
+  "scctm_pair_id": 99,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0099",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/099_PMC3165063.txt",
+  "text_sha256": "6b7bf39ef373c8d72c0fd969da7a3211332eac2ada187d901bce4914c07bed61"
+ },
+ "text_removed": "article licence does not allow redistribution; rebuild with release_texts.py rebuild",
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "is_header": false,
+   "start": 0,
+   "end": 186,
+   "text": null,
+   "text_sha256": "f54923e3a0391989531c2aa45751f900376f37e83164a7036e4f4ebd7983ff05"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": true,
+   "start": 188,
+   "end": 199,
+   "text": null,
+   "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Objective"
+   ],
+   "is_header": true,
+   "start": 201,
+   "end": 214,
+   "text": null,
+   "text_sha256": "3b20adc3b2ce1c15ea6880c3151baabea06f5ba9132c18a9b969fc5299a7d655"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Objective"
+   ],
+   "is_header": false,
+   "start": 216,
+   "end": 380,
+   "text": null,
+   "text_sha256": "b861dcf9a39ea61300724a21d891ce0d926aeebd7f2407c368b1e1e42a6b90f3"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Design"
+   ],
+   "is_header": true,
+   "start": 382,
+   "end": 392,
+   "text": null,
+   "text_sha256": "0072e6b934945d5ba08f9729e00847391922f2f6026a435e704634fb93bf4502"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Design"
+   ],
+   "is_header": false,
+   "start": 394,
+   "end": 425,
+   "text": null,
+   "text_sha256": "52dca9f596dca929d485f2a8939b65db6c74c9b5976c40ce11c7b1edf2c99cbf"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Setting"
+   ],
+   "is_header": true,
+   "start": 427,
+   "end": 438,
+   "text": null,
+   "text_sha256": "818cd8d91aea3a1689455f009f49e87fe7fa647fa2c4b9f09072dd1c33d52ca5"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Setting"
+   ],
+   "is_header": false,
+   "start": 440,
+   "end": 468,
+   "text": null,
+   "text_sha256": "1d72b4f191b496f8b68e7b9c35e7dee8049a6b22da3233a5c0f1c88d27848ce1"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Patient(s)"
+   ],
+   "is_header": true,
+   "start": 470,
+   "end": 484,
+   "text": null,
+   "text_sha256": "f5256670b5adae56dee0e6770757606865e3e2302ee83589b637ba380067711f"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Patient(s)"
+   ],
+   "is_header": false,
+   "start": 486,
+   "end": 540,
+   "text": null,
+   "text_sha256": "48d58ddd294774088d040361440bc15efbfe0e0bac529008a8e49fd12dfea83c"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Intervention(s)"
+   ],
+   "is_header": true,
+   "start": 542,
+   "end": 561,
+   "text": null,
+   "text_sha256": "477ce426dc78b3d7862b5eae84a1c81c14969a840542d88487fa38578b08c69f"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Intervention(s)"
+   ],
+   "is_header": false,
+   "start": 563,
+   "end": 742,
+   "text": null,
+   "text_sha256": "d7afa4af70105603e3acfd414f8c3ede5c91f5255a3f2ebfe5c815a1c84d98e6"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Main Outcome Measure(s)"
+   ],
+   "is_header": true,
+   "start": 744,
+   "end": 771,
+   "text": null,
+   "text_sha256": "3dff0a2a641eee30e9bc262130036b5011ae75d55601c1fe9554d430bfa57199"
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Main Outcome Measure(s)"
+   ],
+   "is_header": false,
+   "start": 773,
+   "end": 889,
+   "text": null,
+   "text_sha256": "6cc6c5e21920a7b4dae92b6dda0c95e2512566dc90f2791cb2d1b89de018abf1"
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Main Outcome Measure(s)"
+   ],
+   "is_header": false,
+   "start": 890,
+   "end": 1110,
+   "text": null,
+   "text_sha256": "172b808f487ee3bd2fad5ab5c2f671505ca9f4f63be65d32baea24b7d44eccba"
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "is_header": true,
+   "start": 1112,
+   "end": 1123,
+   "text": null,
+   "text_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd"
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "is_header": false,
+   "start": 1125,
+   "end": 1183,
+   "text": null,
+   "text_sha256": "d56bfd5da81bdda38193fac5d2ae7200318cada479fec86218d9c7766f8c784e"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusions"
+   ],
+   "is_header": true,
+   "start": 1185,
+   "end": 1200,
+   "text": null,
+   "text_sha256": "26201645fb14d83d4f7ae7385e5c4ef2e8411313b311d178ce54c0eb65a1bd9b"
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusions"
+   ],
+   "is_header": false,
+   "start": 1202,
+   "end": 1402,
+   "text": null,
+   "text_sha256": "3132f033ba21e19c29438ac9f82bcbb6afc38483c3a9d7433f22326103081417"
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusions"
+   ],
+   "is_header": false,
+   "start": 1404,
+   "end": 1527,
+   "text": null,
+   "text_sha256": "08672f16ae74240da612ab1352c4624890875c993840aeb8a181f6010596b9f2"
+  },
+  {
+   "sid": "s0020",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": true,
+   "start": 1529,
+   "end": 1544,
+   "text": null,
+   "text_sha256": "348348036267fa046df6956d6bff62c93c2f7b89c711056c6a8cdcab6dd4a8e7"
+  },
+  {
+   "sid": "s0021",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 1546,
+   "end": 1647,
+   "text": null,
+   "text_sha256": "51a9957b8684951b78048a99937544c4e1b63ad26b574931786dbbec9fa146e1"
+  },
+  {
+   "sid": "s0022",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 1648,
+   "end": 1778,
+   "text": null,
+   "text_sha256": "8524522bbb979f51142ec331dfd539e3daf602e58f2b1fb5d71d87cd3d6132cb"
+  },
+  {
+   "sid": "s0023",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 1780,
+   "end": 1850,
+   "text": null,
+   "text_sha256": "b0580e08a771c6ef98f3e32b813725451bc7258f956cf1331ca47815c8957b34"
+  },
+  {
+   "sid": "s0024",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 1851,
+   "end": 1949,
+   "text": null,
+   "text_sha256": "f1385935a3f097eafc6a49c0f1be578f55a8a1840dc0fd38795d45607c352b25"
+  },
+  {
+   "sid": "s0025",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 1950,
+   "end": 2042,
+   "text": null,
+   "text_sha256": "9bb1fb0091ea3b4745de0a3e100c7db338e5a7a9d5e353be6cc8ad4ed137252d"
+  },
+  {
+   "sid": "s0026",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2044,
+   "end": 2154,
+   "text": null,
+   "text_sha256": "02d733990165869f1bab0e38d481477d0be5f2ebe668b94814ce5c3153d0413f"
+  },
+  {
+   "sid": "s0027",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2155,
+   "end": 2514,
+   "text": null,
+   "text_sha256": "777642e01db20a7f5d8a4e4d6b3b3e2d16e5f44bacfbe62e18fd85ad0e022523"
+  },
+  {
+   "sid": "s0028",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2516,
+   "end": 2586,
+   "text": null,
+   "text_sha256": "e8afca2eb8b2213fb87adf5cb153376663dad547c87983923c8c92cdeb865a13"
+  },
+  {
+   "sid": "s0029",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2587,
+   "end": 2653,
+   "text": null,
+   "text_sha256": "cab2b7d00ad956b4b86d7e6d03ddca9160275ef2920239f54dc53825f484d12d"
+  },
+  {
+   "sid": "s0030",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2654,
+   "end": 2897,
+   "text": null,
+   "text_sha256": "134f0d508b582aae76716dd7047b731193c6e1812e97b64d7a8ac2c96652d695"
+  },
+  {
+   "sid": "s0031",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2899,
+   "end": 2984,
+   "text": null,
+   "text_sha256": "1abd94b3b24453ec3ccec8981e06ebe5d50959de755e4128e94fb5d8ef970e5e"
+  },
+  {
+   "sid": "s0032",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2985,
+   "end": 3077,
+   "text": null,
+   "text_sha256": "a0af2277e5d3264321ab9b9f05a44efac1e577f268d6526f7d2b7b533a26dc0d"
+  },
+  {
+   "sid": "s0033",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3078,
+   "end": 3200,
+   "text": null,
+   "text_sha256": "26f905b259d9fc5055d8b68b182bd9238aa0746f7605f5edd2aaaa02864fb263"
+  },
+  {
+   "sid": "s0034",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3201,
+   "end": 3382,
+   "text": null,
+   "text_sha256": "4b8a81abc6dbc74c2119a6ec47ab3653522e7a6beb435361f66d5d835a72aaef"
+  },
+  {
+   "sid": "s0035",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3384,
+   "end": 3551,
+   "text": null,
+   "text_sha256": "3ffafa61656660206734aa7755b9bdf78c968a8026fc013f2202bf4c8e89db97"
+  },
+  {
+   "sid": "s0036",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3552,
+   "end": 3628,
+   "text": null,
+   "text_sha256": "3b90bd415db61c01c3fd778bc39e02b0c66d2e1d04a84b4ee4988bbca34f8e59"
+  },
+  {
+   "sid": "s0037",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3629,
+   "end": 3666,
+   "text": null,
+   "text_sha256": "7ed240b54c76d819bff41df36775afbb35bc919440ec8eef8e252b093a51ca0d"
+  },
+  {
+   "sid": "s0038",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3667,
+   "end": 3754,
+   "text": null,
+   "text_sha256": "a10967cd83f70f3f654ff31536988432d12286a1495bccd1cbd560e35ca365c1"
+  },
+  {
+   "sid": "s0039",
+   "section": "INTRODUCTION",
+   "section_path": [
+    "INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3755,
+   "end": 3841,
+   "text": null,
+   "text_sha256": "16a11deb4401cb240f30b908c92eeb7301d5e36c3392b9c26e77b22a11faca5d"
+  },
+  {
+   "sid": "s0040",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS"
+   ],
+   "is_header": true,
+   "start": 3843,
+   "end": 3867,
+   "text": null,
+   "text_sha256": "c47361c1c5f7d04a0b33aea632a62390528afd19b73b65d0509f7ce55004355d"
+  },
+  {
+   "sid": "s0041",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": true,
+   "start": 3869,
+   "end": 3881,
+   "text": null,
+   "text_sha256": "d4b1ea5708dd532930a85188b45aff6f0a3ed458500c7577e0127a538eb0d100"
+  },
+  {
+   "sid": "s0042",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 3883,
+   "end": 4049,
+   "text": null,
+   "text_sha256": "d65efec5252a608e662c1c364ceaab99e2edb14ff801f348de114c64b5e604d6"
+  },
+  {
+   "sid": "s0043",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 4050,
+   "end": 4144,
+   "text": null,
+   "text_sha256": "345a31741543094cbad9604cf1c27867c33f3b8da3df42431d35e3ce6577f659"
+  },
+  {
+   "sid": "s0044",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 4145,
+   "end": 4250,
+   "text": null,
+   "text_sha256": "fc3a584048439afc58c5b5246d131d1756b73e3dce1a1fc7edfc70de5b11d13f"
+  },
+  {
+   "sid": "s0045",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 4251,
+   "end": 4438,
+   "text": null,
+   "text_sha256": "948ca6c844ba8b0b52eb72457095346c2b1a19f1f460b3cf7bb3395599367068"
+  },
+  {
+   "sid": "s0046",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 4439,
+   "end": 4541,
+   "text": null,
+   "text_sha256": "4f0fb742f4490f9b04785a8d239888173faca71bade29b7e54d72a573f973c84"
+  },
+  {
+   "sid": "s0047",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 4542,
+   "end": 4626,
+   "text": null,
+   "text_sha256": "9e1d7d3d965cc93974360b017ea16d38e1d345549101a593805c966f33f60a1e"
+  },
+  {
+   "sid": "s0048",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 4628,
+   "end": 4767,
+   "text": null,
+   "text_sha256": "402d679c171c9d02f6b8cbc722802520052d0604878710f6eddeec4248b42245"
+  },
+  {
+   "sid": "s0049",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 4768,
+   "end": 4934,
+   "text": null,
+   "text_sha256": "058085781e73b2c2e34d6e1b6b4bdcbd75e6adaf5a4adab314c4fdad69a8d182"
+  },
+  {
+   "sid": "s0050",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 4935,
+   "end": 5031,
+   "text": null,
+   "text_sha256": "7392f6383b40a85fd4cfb228a4a754c06c268bd4f1371a7694768a991c77cede"
+  },
+  {
+   "sid": "s0051",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 5032,
+   "end": 5150,
+   "text": null,
+   "text_sha256": "afbc285c55355fbf4da7cbbf099698827d43c03e2c8966236886d8bb508eb66a"
+  },
+  {
+   "sid": "s0052",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 5152,
+   "end": 5270,
+   "text": null,
+   "text_sha256": "161cdf81e7446a6f4586473cc87fefcc430c22a0c2b0f6038e9b5330eaf0d25b"
+  },
+  {
+   "sid": "s0053",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 5271,
+   "end": 5487,
+   "text": null,
+   "text_sha256": "5997a2894fd7389ec1ff540ea368bfdb009bcfa00366e8032e10c35c89bb18f0"
+  },
+  {
+   "sid": "s0054",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 5488,
+   "end": 5595,
+   "text": null,
+   "text_sha256": "f6bf061c521941341f4275dadfd5c87cee88326a7b32da91bcb5954a5a2b1595"
+  },
+  {
+   "sid": "s0055",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 5597,
+   "end": 5673,
+   "text": null,
+   "text_sha256": "d7c4063fbbd57ab06374a01158fc66654da61f43b2187280fa0f1a5b44c750e6"
+  },
+  {
+   "sid": "s0056",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 5674,
+   "end": 5919,
+   "text": null,
+   "text_sha256": "a2947e5d668757a5423f5479270447cfd340479298303452c291772fcd2bfc6f"
+  },
+  {
+   "sid": "s0057",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 5921,
+   "end": 5993,
+   "text": null,
+   "text_sha256": "5b7fa78ec3a9414c7fa0c13884b7059c0bb04b91abc0cfaebcb7b51375f8cbbf"
+  },
+  {
+   "sid": "s0058",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 5994,
+   "end": 6131,
+   "text": null,
+   "text_sha256": "892d87d2fa7c1d51aa436cfab4684ca175fc1764bc36e2edc7731ee10db46874"
+  },
+  {
+   "sid": "s0059",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 6132,
+   "end": 6294,
+   "text": null,
+   "text_sha256": "d8ed5a413d749c79fdfdad79592c6e647630b4f8e57cec66256dffcd03a32a92"
+  },
+  {
+   "sid": "s0060",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 6296,
+   "end": 6407,
+   "text": null,
+   "text_sha256": "82501cf3ad2866ce933457a98ecb6fea8d6f69797066e4c7e036a9f0b279f35f"
+  },
+  {
+   "sid": "s0061",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 6408,
+   "end": 6490,
+   "text": null,
+   "text_sha256": "c7c0595b4ec9bb4c046ca5e82a9ff245324c41d6fc57ee2f679e62c308bf4e42"
+  },
+  {
+   "sid": "s0062",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 6491,
+   "end": 6549,
+   "text": null,
+   "text_sha256": "ee87dccd3692f88e9025a73dbcd8222c533beacaa0d90c662d6fb0d65fcb52a2"
+  },
+  {
+   "sid": "s0063",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 6550,
+   "end": 6681,
+   "text": null,
+   "text_sha256": "5e5d036805b7b2536801c1b278e14ced241a58286fdeceab8a6efd9fe3590447"
+  },
+  {
+   "sid": "s0064",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 6682,
+   "end": 6717,
+   "text": null,
+   "text_sha256": "691e15f39bd5a03612749371e3066ed01bb2d796a1f0d762c5594fec00d395c1"
+  },
+  {
+   "sid": "s0065",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Overview"
+   ],
+   "is_header": false,
+   "start": 6719,
+   "end": 6747,
+   "text": null,
+   "text_sha256": "267a7e1f095f2d8cd83ae357b2fa445fc9dbe8ef392c559add9bfcc7d7616e58"
+  },
+  {
+   "sid": "s0066",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": true,
+   "start": 6749,
+   "end": 6769,
+   "text": null,
+   "text_sha256": "26c93269c76fbfe85744af42fc5367b9bfe4b6cfff539dd9a897e7c21950599a"
+  },
+  {
+   "sid": "s0067",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 6771,
+   "end": 6862,
+   "text": null,
+   "text_sha256": "fc44e7f5f39578c37a6a7c09dcceec1f60732d3c8be1a53ac4e9ec7bcbd4ecd7"
+  },
+  {
+   "sid": "s0068",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 6863,
+   "end": 7097,
+   "text": null,
+   "text_sha256": "bfb9e2288292c1a55ad20dd0276cb80743726bcf16d9ca3aff01549d9fe3f02a"
+  },
+  {
+   "sid": "s0069",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 7098,
+   "end": 7274,
+   "text": null,
+   "text_sha256": "5ddc1945ea8449a8278754ab8f4edd51d27efb5c4c2adf0ff9d0174c7d5b895e"
+  },
+  {
+   "sid": "s0070",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 7276,
+   "end": 7438,
+   "text": null,
+   "text_sha256": "e059fffd607b6ca5ba9c6062c496156e88d6702d54fde78db70a1048bb4e3f0a"
+  },
+  {
+   "sid": "s0071",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 7439,
+   "end": 7587,
+   "text": null,
+   "text_sha256": "ece15059d26736b3857fc6af24f581f5ced1ce0c0055ce4da7a703c456802e3d"
+  },
+  {
+   "sid": "s0072",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 7588,
+   "end": 7716,
+   "text": null,
+   "text_sha256": "f46d250b8b2ef135572ce36603ec2b8e31fa51b34405083cf0f77a1c5fec14f8"
+  },
+  {
+   "sid": "s0073",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 7717,
+   "end": 7870,
+   "text": null,
+   "text_sha256": "85b8dcc32e78ae24acc6ac5e3cede8d1bbdb195e836dc9a3258e6bc8736e60f3"
+  },
+  {
+   "sid": "s0074",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 7871,
+   "end": 7951,
+   "text": null,
+   "text_sha256": "6ac9ab3d9dc04132669571992d6f5c2c2bc8fb3e65480145fdbf47f6f1ba0562"
+  },
+  {
+   "sid": "s0075",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 7952,
+   "end": 8156,
+   "text": null,
+   "text_sha256": "57e7a77250d6068e282978b9d5791e545a462a812dab3f9f7c666ed88980b324"
+  },
+  {
+   "sid": "s0076",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 8157,
+   "end": 8211,
+   "text": null,
+   "text_sha256": "34f77b9b2768df4c806f946aca02c8878b11d00ebfee32a02911774ec1765925"
+  },
+  {
+   "sid": "s0077",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 8213,
+   "end": 8257,
+   "text": null,
+   "text_sha256": "b51ecb9338391fa01ed30322c4240e0330a6f449643df15857b50dae872d6e5c"
+  },
+  {
+   "sid": "s0078",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 8259,
+   "end": 8345,
+   "text": null,
+   "text_sha256": "6d579e455a3ae28c07d1128f09b59b62a7f1b36119e1c99b3b59dde167c9ae19"
+  },
+  {
+   "sid": "s0079",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 8346,
+   "end": 8548,
+   "text": null,
+   "text_sha256": "e131d37cc07ea77a282e84f1680633220ab49b0387819e95ddcc74a5df5b0c93"
+  },
+  {
+   "sid": "s0080",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population"
+   ],
+   "is_header": false,
+   "start": 8549,
+   "end": 8693,
+   "text": null,
+   "text_sha256": "3beb2871277cf8603f7cf7655b8b8987d9c1346e69f91540778fe5e46e1eb42d"
+  },
+  {
+   "sid": "s0081",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Women desiring childbearing"
+   ],
+   "is_header": true,
+   "start": 8695,
+   "end": 8727,
+   "text": null,
+   "text_sha256": "e2332db60d323710989a7b337759595bbaf168c96fdc6b02b70d5e952f2c9328"
+  },
+  {
+   "sid": "s0082",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Women desiring childbearing"
+   ],
+   "is_header": false,
+   "start": 8729,
+   "end": 8855,
+   "text": null,
+   "text_sha256": "f9a0f16bd2292264498b4970cf0cf3b087b42a9e87c0dbc09f98f9afe02a71d0"
+  },
+  {
+   "sid": "s0083",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Women desiring childbearing"
+   ],
+   "is_header": false,
+   "start": 8856,
+   "end": 8952,
+   "text": null,
+   "text_sha256": "bc22ab7f937b94466d42854cd34bd5d59caa1fe9bedec7f0a349eecd16333499"
+  },
+  {
+   "sid": "s0084",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Women desiring childbearing"
+   ],
+   "is_header": false,
+   "start": 8953,
+   "end": 9084,
+   "text": null,
+   "text_sha256": "c8fd2750beff76689ba86c23dd00f177c45bfe1e350fa6d4798af97cd466a890"
+  },
+  {
+   "sid": "s0085",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Women desiring childbearing"
+   ],
+   "is_header": false,
+   "start": 9085,
+   "end": 9270,
+   "text": null,
+   "text_sha256": "350990083b7cd686270ad2bccf13ce17afa8ee18b3c2212bbc6f1fb46276fc86"
+  },
+  {
+   "sid": "s0086",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Women desiring childbearing"
+   ],
+   "is_header": false,
+   "start": 9271,
+   "end": 9377,
+   "text": null,
+   "text_sha256": "7dacbb6012a05ef46b380b0bbb6c684149488136f4e7dc4b331c26d7f4c366c1"
+  },
+  {
+   "sid": "s0087",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Women desiring childbearing"
+   ],
+   "is_header": false,
+   "start": 9378,
+   "end": 9440,
+   "text": null,
+   "text_sha256": "7397e272db44f9622a898498bd471bf9219c6ed479525cfb7e4b7875ce355654"
+  },
+  {
+   "sid": "s0088",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Comorbidity"
+   ],
+   "is_header": true,
+   "start": 9442,
+   "end": 9458,
+   "text": null,
+   "text_sha256": "9e4933652381797d76fd2e05c2f04fbfc1aca385ae043fdf53afce13d7b72abb"
+  },
+  {
+   "sid": "s0089",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Comorbidity"
+   ],
+   "is_header": false,
+   "start": 9460,
+   "end": 9578,
+   "text": null,
+   "text_sha256": "5c8f421abe0a8b54721bbbf3dffde5c750663256e1a6a00321340b35d5cde6ad"
+  },
+  {
+   "sid": "s0090",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Study population",
+    "Comorbidity"
+   ],
+   "is_header": false,
+   "start": 9579,
+   "end": 9904,
+   "text": null,
+   "text_sha256": "4c9a34f066bc83c133b07820267c09ef85bcff96f6c0549cff9a1e70f0a88d32"
+  },
+  {
+   "sid": "s0091",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Recruitment strategies"
+   ],
+   "is_header": true,
+   "start": 9906,
+   "end": 9932,
+   "text": null,
+   "text_sha256": "2bd0e90d6b4b585a24b0cabc1aedea09a26efe5955349f0b0c4074f99309c65b"
+  },
+  {
+   "sid": "s0092",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Recruitment strategies"
+   ],
+   "is_header": false,
+   "start": 9934,
+   "end": 10119,
+   "text": null,
+   "text_sha256": "0851c01d690dfd9973586b8dec0c1c9e4c2ea2ad07d79060267ea82d3a22eb61"
+  },
+  {
+   "sid": "s0093",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Recruitment strategies"
+   ],
+   "is_header": false,
+   "start": 10120,
+   "end": 10227,
+   "text": null,
+   "text_sha256": "2a9489c07014b18014fc1523c2e97d7aa25d9302350f2759e3e895ed715d6af7"
+  },
+  {
+   "sid": "s0094",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Recruitment strategies"
+   ],
+   "is_header": false,
+   "start": 10228,
+   "end": 10302,
+   "text": null,
+   "text_sha256": "28e8e2e802f9fca56c8783f48fab9c0362741e34cbe7ecf3f21deda22e754fea"
+  },
+  {
+   "sid": "s0095",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Recruitment strategies"
+   ],
+   "is_header": false,
+   "start": 10303,
+   "end": 10312,
+   "text": null,
+   "text_sha256": "8ba738614d67b9a28f43d262c90a6cd9e55ab31ed1b4639a96a5c3f8861b1cb3"
+  },
+  {
+   "sid": "s0096",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Recruitment strategies"
+   ],
+   "is_header": false,
+   "start": 10314,
+   "end": 10438,
+   "text": null,
+   "text_sha256": "eaf3e812aa57696e4b68a5df59009ba7aadfbc544a55c373ae16146a75dd71a2"
+  },
+  {
+   "sid": "s0097",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Recruitment strategies"
+   ],
+   "is_header": false,
+   "start": 10439,
+   "end": 10534,
+   "text": null,
+   "text_sha256": "5cf133196e6980c53222567de0c078a950f1d859c8fc251587ed61d1192adf27"
+  },
+  {
+   "sid": "s0098",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": true,
+   "start": 10536,
+   "end": 10564,
+   "text": null,
+   "text_sha256": "5fd09d5da4f285aea0fad0128d6069189d7373bba4fa99a2cee01542a8e94b01"
+  },
+  {
+   "sid": "s0099",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 10566,
+   "end": 10738,
+   "text": null,
+   "text_sha256": "47f57aa22aaac1184b6109a72a5ec4e5f22d6b25d402a4b306fea9a4c9a5ac3e"
+  },
+  {
+   "sid": "s0100",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 10739,
+   "end": 10809,
+   "text": null,
+   "text_sha256": "e40bddef4dc687a793e959a856396cf0b4fe958a653bd94ca3e1f211c1a8bf57"
+  },
+  {
+   "sid": "s0101",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 10810,
+   "end": 10881,
+   "text": null,
+   "text_sha256": "53540225c989c04ce990548c9436dd359345fa08f3476becc39e0b1ba69965b7"
+  },
+  {
+   "sid": "s0102",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 10883,
+   "end": 11020,
+   "text": null,
+   "text_sha256": "72b614b2d6854cc12b67ea6b7e68d8f92ecc18ec54fd4e479a182185c084603e"
+  },
+  {
+   "sid": "s0103",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 11021,
+   "end": 11158,
+   "text": null,
+   "text_sha256": "d476e23b6b976cd41bf72318cc8c4f4ee237bdb046f10ec293ef161cbfa73ad5"
+  },
+  {
+   "sid": "s0104",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 11159,
+   "end": 11258,
+   "text": null,
+   "text_sha256": "35b3f6e5230953b6369fcbc64c68f70e963fbb22ecc2ca61c4e087eda82cea7f"
+  },
+  {
+   "sid": "s0105",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 11259,
+   "end": 11407,
+   "text": null,
+   "text_sha256": "8af2825db22c1738bbb696059f597adc0d8bdaa16ca55b0a8d9afa937d93595c"
+  },
+  {
+   "sid": "s0106",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 11408,
+   "end": 11640,
+   "text": null,
+   "text_sha256": "675584f9ec304d6b0690d4aae549c3aa700c5b09e38f05ddf5cebeff81773c31"
+  },
+  {
+   "sid": "s0107",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 11641,
+   "end": 11783,
+   "text": null,
+   "text_sha256": "994db43190a403d3fe60718bb0d1784a30262cfee18d60df77326205d88e56eb"
+  },
+  {
+   "sid": "s0108",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 11784,
+   "end": 11950,
+   "text": null,
+   "text_sha256": "f9bd46f14d05cb953c7877c9fcf0883fa09f2c93f67b0baf3f0b79416d8c2ac0"
+  },
+  {
+   "sid": "s0109",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 11951,
+   "end": 11998,
+   "text": null,
+   "text_sha256": "b0691f09251880c745ffcccb4ec2d234a75e5c3dd8d625d25b3d9dca9911f851"
+  },
+  {
+   "sid": "s0110",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 11999,
+   "end": 12052,
+   "text": null,
+   "text_sha256": "d28990d9544eb226e28a1b9345d0f8ae444a978046af542aacf8cba87dc38491"
+  },
+  {
+   "sid": "s0111",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 12054,
+   "end": 12089,
+   "text": null,
+   "text_sha256": "b4b32d777406460ea8d614e060776bc6a4d8b98da6a93263169b5ca05dad6368"
+  },
+  {
+   "sid": "s0112",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Pre-treatment assessment"
+   ],
+   "is_header": false,
+   "start": 12091,
+   "end": 12127,
+   "text": null,
+   "text_sha256": "433a1a41e4ac9829941d4fe8e55c4ab94c3d08117cd36abc8b19e71907c569ca"
+  },
+  {
+   "sid": "s0113",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Randomization"
+   ],
+   "is_header": true,
+   "start": 12129,
+   "end": 12146,
+   "text": null,
+   "text_sha256": "023cb80bf5be3a793b61ac3415376a7fc0bf9c732689b663c27654cbbedba04e"
+  },
+  {
+   "sid": "s0114",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Randomization"
+   ],
+   "is_header": false,
+   "start": 12148,
+   "end": 12362,
+   "text": null,
+   "text_sha256": "af9e448692405b358e7ff95ec63156010b8ebaf7b142f640136076083ecb8660"
+  },
+  {
+   "sid": "s0115",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Randomization"
+   ],
+   "is_header": false,
+   "start": 12363,
+   "end": 12445,
+   "text": null,
+   "text_sha256": "5cb59cbc2fc72a0f7dc960d18f3d1c48ff427193b8545a338b3652247c8f2f4f"
+  },
+  {
+   "sid": "s0116",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Randomization"
+   ],
+   "is_header": false,
+   "start": 12446,
+   "end": 12619,
+   "text": null,
+   "text_sha256": "15b6918e973ae0fe8dd9f89244bd46eb26e52c114a6b090d1f3943cd7fe43ee4"
+  },
+  {
+   "sid": "s0117",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Randomization"
+   ],
+   "is_header": false,
+   "start": 12620,
+   "end": 12755,
+   "text": null,
+   "text_sha256": "e44c003d32270833556cbc4f56f2cba1303dd33ef0b28b74c17c5e96d0e36e7b"
+  },
+  {
+   "sid": "s0118",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Uterine Artery Embolization Procedure"
+   ],
+   "is_header": true,
+   "start": 12757,
+   "end": 12798,
+   "text": null,
+   "text_sha256": "d8cacf221be12ac880474ba64d65babf66ce2055d23f78e791b0d32d6f0932c4"
+  },
+  {
+   "sid": "s0119",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Uterine Artery Embolization Procedure"
+   ],
+   "is_header": false,
+   "start": 12800,
+   "end": 12874,
+   "text": null,
+   "text_sha256": "0e2ee7f5974ceead2ed3994e083499dd94a9947d9608485f3cf334ce35e07be8"
+  },
+  {
+   "sid": "s0120",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Uterine Artery Embolization Procedure"
+   ],
+   "is_header": false,
+   "start": 12875,
+   "end": 13061,
+   "text": null,
+   "text_sha256": "b91eb592e294c9e4c4523dd75ffac3ff41dffc1337986fe9e1fc8e2e3edb224a"
+  },
+  {
+   "sid": "s0121",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Uterine Artery Embolization Procedure"
+   ],
+   "is_header": false,
+   "start": 13063,
+   "end": 13251,
+   "text": null,
+   "text_sha256": "767d9f610ea1f6de8a67c62d0177e6ff4e0cc95c21cabb72f44961d89bcb294f"
+  },
+  {
+   "sid": "s0122",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Uterine Artery Embolization Procedure"
+   ],
+   "is_header": false,
+   "start": 13252,
+   "end": 13386,
+   "text": null,
+   "text_sha256": "c2299d82e3cd5eb5ac9a1a248aacd242e61e753b2d530c416d01f3e20899d7d8"
+  },
+  {
+   "sid": "s0123",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Uterine Artery Embolization Procedure"
+   ],
+   "is_header": false,
+   "start": 13387,
+   "end": 13643,
+   "text": null,
+   "text_sha256": "975f7e03d5f7e9cf6ecb5f06a3025cc674ccdf83c1eb2c4d3b07b67164f848b4"
+  },
+  {
+   "sid": "s0124",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Magnetic Resonance guided Focused Ultrasound Procedure"
+   ],
+   "is_header": true,
+   "start": 13645,
+   "end": 13703,
+   "text": null,
+   "text_sha256": "ded7eac2c3134886743aabfe001269ec551d4ff28976b8676b29c57b9a4f06d2"
+  },
+  {
+   "sid": "s0125",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Magnetic Resonance guided Focused Ultrasound Procedure"
+   ],
+   "is_header": false,
+   "start": 13705,
+   "end": 13789,
+   "text": null,
+   "text_sha256": "983c7d3e7c749c12c28a2e2d16aa3bb7a505b2af9cec92992da4e734c9a5134c"
+  },
+  {
+   "sid": "s0126",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Magnetic Resonance guided Focused Ultrasound Procedure"
+   ],
+   "is_header": false,
+   "start": 13790,
+   "end": 13890,
+   "text": null,
+   "text_sha256": "c4cfc14f580e8666ae8a058f05da00b179f38806976fb59cc7a0218bba18e0ca"
+  },
+  {
+   "sid": "s0127",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Magnetic Resonance guided Focused Ultrasound Procedure"
+   ],
+   "is_header": false,
+   "start": 13891,
+   "end": 14046,
+   "text": null,
+   "text_sha256": "678adf416c2c80edb529045a601f959da57b49933c5b1e37086db81e37f1e584"
+  },
+  {
+   "sid": "s0128",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Magnetic Resonance guided Focused Ultrasound Procedure"
+   ],
+   "is_header": false,
+   "start": 14047,
+   "end": 14078,
+   "text": null,
+   "text_sha256": "e18ece8c0a3adee1b7d0d6d30de3c6fd8df1b2239467f5306b3674db1dec2111"
+  },
+  {
+   "sid": "s0129",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Magnetic Resonance guided Focused Ultrasound Procedure"
+   ],
+   "is_header": false,
+   "start": 14080,
+   "end": 14225,
+   "text": null,
+   "text_sha256": "06e2ff1a5f2c0733840ef8f60b574b4c27e051294370094b14526c5d57d59605"
+  },
+  {
+   "sid": "s0130",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Magnetic Resonance guided Focused Ultrasound Procedure"
+   ],
+   "is_header": false,
+   "start": 14226,
+   "end": 14361,
+   "text": null,
+   "text_sha256": "c23c8c8d2edce5b5a99c362ef12c26025c285d38ccd0bb82d401df02ee8b2262"
+  },
+  {
+   "sid": "s0131",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": true,
+   "start": 14363,
+   "end": 14392,
+   "text": null,
+   "text_sha256": "a48a84f0ef2905c22f94e29b101c74eab31611718a1ee1c2982cbecda65ade66"
+  },
+  {
+   "sid": "s0132",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 14394,
+   "end": 14510,
+   "text": null,
+   "text_sha256": "dae52d5526c2b7b023a0cd2d30bda3fda4df2d0349822744118467b4689742ba"
+  },
+  {
+   "sid": "s0133",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 14511,
+   "end": 14667,
+   "text": null,
+   "text_sha256": "6b4584e0ea0ba736199ccbe6233057a87f432411991094e050d3fdd404e6b779"
+  },
+  {
+   "sid": "s0134",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 14668,
+   "end": 14787,
+   "text": null,
+   "text_sha256": "afebe310290b6b0b3bb4c27b08ee2a7742e1f8c73849667796e0d2c34960b8fe"
+  },
+  {
+   "sid": "s0135",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 14789,
+   "end": 14926,
+   "text": null,
+   "text_sha256": "91c7f4e5b7cb102a5854f847bf3fb9beb78828233e814b8e9e59c4f2191f047c"
+  },
+  {
+   "sid": "s0136",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 14927,
+   "end": 15040,
+   "text": null,
+   "text_sha256": "23240b0d8ddb5d00a28ac4f492449d74e3a69de24e451e772be91e19cbfa875d"
+  },
+  {
+   "sid": "s0137",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 15041,
+   "end": 15124,
+   "text": null,
+   "text_sha256": "7646c81d87222bbbe1e46200a19125f3883d1b6354ca1871d6f2d659d1c23f16"
+  },
+  {
+   "sid": "s0138",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 15126,
+   "end": 15229,
+   "text": null,
+   "text_sha256": "3543a3a3bd08e9beff417323fa9eba256bb71d2f53327ad47f2926066ec7386e"
+  },
+  {
+   "sid": "s0139",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 15230,
+   "end": 15338,
+   "text": null,
+   "text_sha256": "a657ed1ce9cd3f1fefc2061371f3e94691b89ee3790a3687c5a2700e66aec04b"
+  },
+  {
+   "sid": "s0140",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 15339,
+   "end": 15468,
+   "text": null,
+   "text_sha256": "50a49d34723a8fe4ddf2dc6a279ac3dba60352d8e9f0bed763cbd574a06c84a1"
+  },
+  {
+   "sid": "s0141",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 15470,
+   "end": 15599,
+   "text": null,
+   "text_sha256": "4989a07a56446b7ec2ce0163c41e57dc59d12b33bfa673ac2866f7b3ff3d5df2"
+  },
+  {
+   "sid": "s0142",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Post-procedure management"
+   ],
+   "is_header": false,
+   "start": 15600,
+   "end": 15790,
+   "text": null,
+   "text_sha256": "2257547c06921c76ccb0e674528985fad7514ba7690a44219113e0b18864a554"
+  },
+  {
+   "sid": "s0143",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Ovarian impairment"
+   ],
+   "is_header": true,
+   "start": 15792,
+   "end": 15814,
+   "text": null,
+   "text_sha256": "a041b1e509b239be4cab89c99f87004e041e7c67ddf7f8f17f4006c529d0bd8e"
+  },
+  {
+   "sid": "s0144",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Ovarian impairment"
+   ],
+   "is_header": false,
+   "start": 15816,
+   "end": 15959,
+   "text": null,
+   "text_sha256": "a3965f0b4b83369d4acfc3ea0e308ca549d96aa0c39cefa05ee10174b3de6a24"
+  },
+  {
+   "sid": "s0145",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Ovarian impairment"
+   ],
+   "is_header": false,
+   "start": 15960,
+   "end": 16234,
+   "text": null,
+   "text_sha256": "c4447021e3a688efeedd0f849fa60f834132cf9ad6a6a7565bf61ff97706ffe3"
+  },
+  {
+   "sid": "s0146",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Ovarian impairment"
+   ],
+   "is_header": false,
+   "start": 16236,
+   "end": 16350,
+   "text": null,
+   "text_sha256": "0067586ca2acb2da080dcbd4b5c40f25139baae0431afac2b2381d67734fe706"
+  },
+  {
+   "sid": "s0147",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Ovarian impairment"
+   ],
+   "is_header": false,
+   "start": 16351,
+   "end": 16512,
+   "text": null,
+   "text_sha256": "07998b4f1e9d810e2c124721c8c80c9a40b99c94ae8f9dbc321f80ffdcab7cdd"
+  },
+  {
+   "sid": "s0148",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Ovarian impairment"
+   ],
+   "is_header": false,
+   "start": 16513,
+   "end": 16663,
+   "text": null,
+   "text_sha256": "891679fcd1e6ef205f50f0f07e2e356d42ac8b3eea4c5af68c0efbbd5a9e7e0b"
+  },
+  {
+   "sid": "s0149",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Economic analysis"
+   ],
+   "is_header": true,
+   "start": 16665,
+   "end": 16686,
+   "text": null,
+   "text_sha256": "092b171052e8785c118db606e4f283e9421f0732c5b819f29a6e3b5d98014cde"
+  },
+  {
+   "sid": "s0150",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Economic analysis"
+   ],
+   "is_header": false,
+   "start": 16688,
+   "end": 17030,
+   "text": null,
+   "text_sha256": "9e0a92c2bc28c67c9dc106e5d025b686c341dfbb4dbc922603fff0a5e9f0b14b"
+  },
+  {
+   "sid": "s0151",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Economic analysis"
+   ],
+   "is_header": false,
+   "start": 17031,
+   "end": 17289,
+   "text": null,
+   "text_sha256": "0f79113f6c8dacebf2e3b63f1898f20ad0ee15e3c348f8ab8975d982d5198006"
+  },
+  {
+   "sid": "s0152",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Economic analysis"
+   ],
+   "is_header": false,
+   "start": 17290,
+   "end": 17383,
+   "text": null,
+   "text_sha256": "0c3119c5837b5ebffce346e7f51e0ed6d92b99c74cc1f9e23feb2bb3046511c5"
+  },
+  {
+   "sid": "s0153",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Economic analysis"
+   ],
+   "is_header": false,
+   "start": 17384,
+   "end": 17543,
+   "text": null,
+   "text_sha256": "c76d4f99c0d9e073a8e4dc01ae5f5670ab75f67cede2b20a40314f20ed600558"
+  },
+  {
+   "sid": "s0154",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Economic analysis"
+   ],
+   "is_header": false,
+   "start": 17544,
+   "end": 17719,
+   "text": null,
+   "text_sha256": "bcd68137388f08eefc7fd5b7c9b5f6bbb94f134da443b72831375e560ebe27fd"
+  },
+  {
+   "sid": "s0155",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": true,
+   "start": 17721,
+   "end": 17765,
+   "text": null,
+   "text_sha256": "5684d5804214effe54fa4df8c7091034dc74ab80dd0a88f8e3bf1efc5d91a8e4"
+  },
+  {
+   "sid": "s0156",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 17767,
+   "end": 17928,
+   "text": null,
+   "text_sha256": "43791fe272349b33e4441e0ff7c65ee8ebbf01c941eca2892ef54d8bf71637bf"
+  },
+  {
+   "sid": "s0157",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 17929,
+   "end": 17978,
+   "text": null,
+   "text_sha256": "4940ef73395ca54c2e23a5ae95aa7161d62d8df29fa70fce1253be84f57b8109"
+  },
+  {
+   "sid": "s0158",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 17979,
+   "end": 18127,
+   "text": null,
+   "text_sha256": "c62b5b664960f845a8a775f5ac0bd48d1875cef5c220df2cb590e251a9f34001"
+  },
+  {
+   "sid": "s0159",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 18128,
+   "end": 18313,
+   "text": null,
+   "text_sha256": "533db1231c792ed6cb11875e09ccedea37c532092f9a30039463cfde791038a2"
+  },
+  {
+   "sid": "s0160",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 18315,
+   "end": 18501,
+   "text": null,
+   "text_sha256": "13057902c40cf2e10342c3e6d63d64328f053007f2ccf4ebd6cac0db513da98f"
+  },
+  {
+   "sid": "s0161",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 18502,
+   "end": 18599,
+   "text": null,
+   "text_sha256": "78712883a6bd1041e3bc963ae405acbd7151812909c66ec592ef7e4aba6cec15"
+  },
+  {
+   "sid": "s0162",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 18600,
+   "end": 18743,
+   "text": null,
+   "text_sha256": "13d97fe313b51b776583ed95c8f49b55ccd3b1ec23ec75127e6587feb1139b5d"
+  },
+  {
+   "sid": "s0163",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 18744,
+   "end": 18907,
+   "text": null,
+   "text_sha256": "3c3c45685f28ee924f7dc9d3ddbc98f211d17588424339199a6d2832ca5a7ea2"
+  },
+  {
+   "sid": "s0164",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 18908,
+   "end": 19169,
+   "text": null,
+   "text_sha256": "ff010006a10ed3811d64155023b928ed89d8c78d7f0b38cf736a3f6573bcbb3f"
+  },
+  {
+   "sid": "s0165",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 19170,
+   "end": 19332,
+   "text": null,
+   "text_sha256": "a6331fef675f496327e18d37958b10c75732dba6430825915baef2694df6ecae"
+  },
+  {
+   "sid": "s0166",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 19333,
+   "end": 19524,
+   "text": null,
+   "text_sha256": "19b3c56961e522c4ae9f0d2e31d58f4aff497a40078a50886ce6797464a6655f"
+  },
+  {
+   "sid": "s0167",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Data management and statistical analysis"
+   ],
+   "is_header": false,
+   "start": 19525,
+   "end": 19727,
+   "text": null,
+   "text_sha256": "bff6e3a00e9feb050fd5d0352b2d7bbf3f1cbfb3ea25fbe06130c75648858025"
+  },
+  {
+   "sid": "s0168",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Partnerships to Extend Access"
+   ],
+   "is_header": true,
+   "start": 19729,
+   "end": 19762,
+   "text": null,
+   "text_sha256": "d99b2e7993a631e30b977ab0d64923d95a5ac2b78ce92d4d378f704046fade36"
+  },
+  {
+   "sid": "s0169",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Partnerships to Extend Access"
+   ],
+   "is_header": false,
+   "start": 19764,
+   "end": 19866,
+   "text": null,
+   "text_sha256": "209d48ef0305bca40d1564e252b605035c2aa7bad3aa840b007bb40284f48b24"
+  },
+  {
+   "sid": "s0170",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Partnerships to Extend Access"
+   ],
+   "is_header": false,
+   "start": 19867,
+   "end": 19990,
+   "text": null,
+   "text_sha256": "a04cbd328e11e876f3de8d86f52252b8dda95c7f91145fb0d7314028ab790b7e"
+  },
+  {
+   "sid": "s0171",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Partnerships to Extend Access"
+   ],
+   "is_header": false,
+   "start": 19991,
+   "end": 20140,
+   "text": null,
+   "text_sha256": "4a5603d1cda1307f4c9e8d88368bdc43d891df60d7b77dc98c24a03259db7336"
+  },
+  {
+   "sid": "s0172",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Partnerships to Extend Access"
+   ],
+   "is_header": false,
+   "start": 20141,
+   "end": 20333,
+   "text": null,
+   "text_sha256": "a07e3467dc4426ff9fcf5b19b281d48a12c9df686cef7b0c24d1030425a46ad0"
+  },
+  {
+   "sid": "s0173",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Partnerships to Extend Access"
+   ],
+   "is_header": false,
+   "start": 20335,
+   "end": 20441,
+   "text": null,
+   "text_sha256": "103f531262474883731f96a4532f8465d6bad76489f29bf0c8ac3502f9b53b7f"
+  },
+  {
+   "sid": "s0174",
+   "section": "MATERIALS AND METHODS",
+   "section_path": [
+    "MATERIALS AND METHODS",
+    "Partnerships to Extend Access"
+   ],
+   "is_header": false,
+   "start": 20442,
+   "end": 20564,
+   "text": null,
+   "text_sha256": "049187f6bedec684709434cd3a782c48f46d8129ff7c7643212e4aa2cc179493"
+  },
+  {
+   "sid": "s0175",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": true,
+   "start": 20566,
+   "end": 20579,
+   "text": null,
+   "text_sha256": "94b9a866f2231d54e3d2f35d43b748dda9a5a4e278e5883051ffd50aa262cd19"
+  },
+  {
+   "sid": "s0176",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 20581,
+   "end": 20707,
+   "text": null,
+   "text_sha256": "b625d96c3ccaf52cf3f7515d714f349cd47e89f199897d396b3c4cd3d8cb1e8e"
+  },
+  {
+   "sid": "s0177",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 20708,
+   "end": 20936,
+   "text": null,
+   "text_sha256": "309934f6428aef4909d76db31214f38c7787bd272f564faa2e1a7b794602715f"
+  },
+  {
+   "sid": "s0178",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 20937,
+   "end": 21128,
+   "text": null,
+   "text_sha256": "a99543c171b85fd86e9fb0a945b5c0eefc12894f0a58af479065dd0ed62e0d88"
+  },
+  {
+   "sid": "s0179",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21129,
+   "end": 21253,
+   "text": null,
+   "text_sha256": "b66381d953f1e1027846c75b9e34d278c7987dc18d73cf0fe3622ebebbd758be"
+  },
+  {
+   "sid": "s0180",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21254,
+   "end": 21453,
+   "text": null,
+   "text_sha256": "ea3d570a0f26f232a7b23850d693dd4f2c2b21b802645c4277cd8815481084ca"
+  },
+  {
+   "sid": "s0181",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21455,
+   "end": 21563,
+   "text": null,
+   "text_sha256": "8fcb7916c04f65f51afc41930a130520c3e15933c6ec9236e196611f6e94146d"
+  },
+  {
+   "sid": "s0182",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21564,
+   "end": 21650,
+   "text": null,
+   "text_sha256": "66afdbf8b35781388346f2f75f8703c0aa6eff4fc067a1ef337fd9be05799d97"
+  },
+  {
+   "sid": "s0183",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21651,
+   "end": 21796,
+   "text": null,
+   "text_sha256": "b3e5bf80acec8d37a168085662090699fcd58c44ef601ddf39f6242e6bc1bc13"
+  },
+  {
+   "sid": "s0184",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21797,
+   "end": 22061,
+   "text": null,
+   "text_sha256": "8be5599451871969c993adf98d56af58b27bef0308df07c5df3294cbfb7402fe"
+  },
+  {
+   "sid": "s0185",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 22063,
+   "end": 22127,
+   "text": null,
+   "text_sha256": "be1d2662482f4ad6d44c2b96a11d8758e1db913d7681194002273e97d865e26e"
+  },
+  {
+   "sid": "s0186",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 22128,
+   "end": 22386,
+   "text": null,
+   "text_sha256": "ccf9273caf76cb7f50030051f2ee3c56f19682a8cab25fd7d947e5c5c8dd6a44"
+  },
+  {
+   "sid": "s0187",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 22387,
+   "end": 22468,
+   "text": null,
+   "text_sha256": "dc7b1e1f26c3a72d921037029100be4a2b3b4c220df034bf8cfb4c10048917fe"
+  },
+  {
+   "sid": "s0188",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 22469,
+   "end": 22646,
+   "text": null,
+   "text_sha256": "b5602d9423ef62280ece6b64a0484fcee1feae4a83af38254c2de41695d5c66d"
+  },
+  {
+   "sid": "s0189",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 22648,
+   "end": 22828,
+   "text": null,
+   "text_sha256": "e8c0727d35eefad1ee2d1a87906dd373d4b8f39171a2ec13208b5046f1cbf2b1"
+  },
+  {
+   "sid": "s0190",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 22829,
+   "end": 22921,
+   "text": null,
+   "text_sha256": "72747ffcc389bb1ba94d4008558606eac32e6139b86b64d3a00cbcc4f71f2a67"
+  },
+  {
+   "sid": "s0191",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 22923,
+   "end": 22989,
+   "text": null,
+   "text_sha256": "8476f2d16cd7e78157e2b51af598f7f7845cf99774d54221cd41e266ebc6b480"
+  },
+  {
+   "sid": "s0192",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 22990,
+   "end": 23184,
+   "text": null,
+   "text_sha256": "b2361d93e0e2a24163dbce6366b319d266890e2096d3d8e0b1f8d21be8189877"
+  },
+  {
+   "sid": "s0193",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 23185,
+   "end": 23369,
+   "text": null,
+   "text_sha256": "4e93da8e439edef0662e7445ecfe68c6b619f5951b12b2c345965732005f33a0"
+  },
+  {
+   "sid": "s0194",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 23371,
+   "end": 23445,
+   "text": null,
+   "text_sha256": "8a8422248e8f8520d453b2535044f271713add9adb377c7041fdec6699ffde6f"
+  },
+  {
+   "sid": "s0195",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 23446,
+   "end": 23607,
+   "text": null,
+   "text_sha256": "a9bb304683e8016bf968413df2554c8d6fc776d250542ef04021ca4491b678df"
+  },
+  {
+   "sid": "s0196",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 23608,
+   "end": 23724,
+   "text": null,
+   "text_sha256": "19df57bf765b60749ee84776ae30ff7130e66b21c12c99bc0c322663fc54b4dc"
+  },
+  {
+   "sid": "s0197",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 23725,
+   "end": 23734,
+   "text": null,
+   "text_sha256": "a812dc5fff7483a91690b22bd9a66eee3fc659d63b37a6cc8545886f8d3ef888"
+  },
+  {
+   "sid": "s0198",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 23735,
+   "end": 23738,
+   "text": null,
+   "text_sha256": "dc431e512123fdab6220b13b71529e29466f32e5829e1b2583f2e3b6efba87df"
+  },
+  {
+   "sid": "s0199",
+   "section": "DISCUSSION",
+   "section_path": [
+    "DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 23739,
+   "end": 23981,
+   "text": null,
+   "text_sha256": "1c65bc57107b35e4e2e966b6ba0103a4376fe785d1207a91f84473405a15423e"
+  },
+  {
+   "sid": "s0200",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "is_header": true,
+   "start": 23983,
+   "end": 24001,
+   "text": null,
+   "text_sha256": "4be0f860ee3560910d50596233fe802eeecf0972c7a9de427a76ae9a622e2ea1"
+  },
+  {
+   "sid": "s0201",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "is_header": false,
+   "start": 24003,
+   "end": 24214,
+   "text": null,
+   "text_sha256": "d338e8f3a20c65d2344fe23427f72fe64398c3e404dd421e79901f8208ef1937"
+  },
+  {
+   "sid": "s0202",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "is_header": false,
+   "start": 24215,
+   "end": 24336,
+   "text": null,
+   "text_sha256": "6f0ff9123baaad9e356f16a7310ccd58d038405ebd8c08b475b9fe38a5403533"
+  },
+  {
+   "sid": "s0203",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "is_header": false,
+   "start": 24338,
+   "end": 24546,
+   "text": null,
+   "text_sha256": "60627d68e5fa6c843dc65bae36f8ebbaa9025325396557ba6cc3c96bb3458820"
+  },
+  {
+   "sid": "s0204",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "is_header": false,
+   "start": 24547,
+   "end": 24707,
+   "text": null,
+   "text_sha256": "31fa543f4dfda1fb48399cea25e5873e5ef51cddb6e94f07e73f376a37f7dae3"
+  },
+  {
+   "sid": "s0205",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "is_header": false,
+   "start": 24708,
+   "end": 24877,
+   "text": null,
+   "text_sha256": "44263790ac0180b83d8907e2526a54cd858f46c2254c27c1291feb2002332e31"
+  },
+  {
+   "sid": "s0206",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": true,
+   "start": 24879,
+   "end": 24891,
+   "text": null,
+   "text_sha256": "ad6fb546c8b88ca54685d9d84088589f6541b808f25027c422c1bfac467c5616"
+  },
+  {
+   "sid": "s0207",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 24893,
+   "end": 25001,
+   "text": null,
+   "text_sha256": "35fe473d434d5c68d92bf260cef2711c0593b690fa9dc1a6ff2e70c9e85e8e86"
+  },
+  {
+   "sid": "s0208",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25002,
+   "end": 25086,
+   "text": null,
+   "text_sha256": "f9bebcd31798fa0d95a8524dbe0cac9bcea76a2d8e19643ec69e98d6f521754b"
+  },
+  {
+   "sid": "s0209",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25087,
+   "end": 25224,
+   "text": null,
+   "text_sha256": "dcb811c8e55c6ffd243d110c43bbee88bcc01dbc227819f9542d5e67b2e299e2"
+  },
+  {
+   "sid": "s0210",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25225,
+   "end": 25389,
+   "text": null,
+   "text_sha256": "88041d76e34480bec957d54d968e271d1068e6269fbf2b2ad8f070e5f0057569"
+  }
+ ],
+ "title_sha256": "f54923e3a0391989531c2aa45751f900376f37e83164a7036e4f4ebd7983ff05"
+}

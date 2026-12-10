@@ -1,0 +1,863 @@
+{
+ "doc_id": "prisma-suda2025-143",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Effectiveness of Mechanical Chest Compression Devices over Manual Cardiopulmonary Resuscitation: A Systematic Review with Meta-analysis and Trial Sequential Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Suda2025_143",
+  "cohort": "suda2025",
+  "pmcid": "PMC8328162",
+  "doi": "10.5811/westjem.2021.3.50932",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "6bf95392f14e3cdcd452b451e1eca39140a7232dd898008cdd2427b7c6217581",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/suda2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Suda et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2009",
+  "prisma_era_basis": "cites or mentions PRISMA 2009 and not PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Effectiveness of Mechanical Chest Compression Devices over Manual Cardiopulmonary Resuscitation: A Systematic Review with Meta-analysis and Trial Sequential Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Our goal was to systematically review contemporary literature comparing the relative effectiveness of two mechanical compression devices (LUCAS and AutoPulse) to manual compression for achieving return of spontaneous circulation (ROSC) in patients undergoing cardiopulmonary resuscitation (CPR) after an out-of-hospital cardiac arrest (OHCA)."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "We searched medical databases systematically for randomized controlled trials (RCT) and observational studies published between January 1, 2000–October 1, 2020 that compared mechanical chest compression (using any device) with manual chest compression following OHCA."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "We only included studies in the English language that reported ROSC outcomes in adult patients in non-trauma settings to conduct random-effects metanalysis and trial sequence analysis (TSA)."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Multivariate meta-regression was performed using preselected covariates to account for heterogeneity."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "We assessed for risk of biases in randomization, allocation sequence concealment, blinding, incomplete outcome data, and selective outcome reporting."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Results"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "A total of 15 studies (n = 18474), including six RCTs, two cluster RCTs, five retrospective case-control, and two phased prospective cohort studies, were pooled for analysis."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "The pooled estimates’ summary effect did not indicate a significant difference (Mantel-Haenszel odds ratio = 1.16, 95% confidence interval, 0.97 to 1.39, P = 0.11, I2 = 0.83) between mechanical and manual compressions during CPR for ROSC."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "The TSA showed firm evidence supporting the lack of improvement in ROSC using mechanical compression devices."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "The Z-curves successfully crossed the TSA futility boundary for ROSC, indicating sufficient evidence to draw firm conclusions regarding these outcomes."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Multivariate meta-regression demonstrated that 100% of the between-study variation could be explained by differences in average age, the proportion of females, cardiac arrests with shockable rhythms, witnessed cardiac arrest, bystander CPR, and the average time for emergency medical services (EMS) arrival in the study samples, with the latter three attaining statistical significance."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "Mechanical compression devices for resuscitation in cardiac arrests are not associated with improved rates of ROSC."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Their use may be more beneficial in non-ideal situations such as lack of bystander CPR, unwitnessed arrest, and delayed EMS response times."
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "Studies done to date have enough power to render further studies on this comparison futile."
+  },
+  {
+   "sid": "s0018",
+   "section": "INTRODUCTION",
+   "text": "INTRODUCTION"
+  },
+  {
+   "sid": "s0019",
+   "section": "INTRODUCTION",
+   "text": "Sudden out-of-hospital cardiac arrests (OHCA) are significant causes of morbidity and mortality both in the US and worldwide."
+  },
+  {
+   "sid": "s0020",
+   "section": "INTRODUCTION",
+   "text": "About 326,200 OHCAs are resuscitated annually by emergency medical services (EMS) with a survival rate of approximately 12% in the US.1 Early and high-quality cardiopulmonary resuscitation (CPR) has been identified as a critical factor for survival during resuscitation.2 To achieve high quality, the American Heart Association recommends a chest compression rate of 100–120 per minute and a compression depth of at least 5 centimeters during CPR.1 However, various challenges in the field settings threaten to make the CPR delivered by EMS personnel suboptimal."
+  },
+  {
+   "sid": "s0021",
+   "section": "INTRODUCTION",
+   "text": "These include a lack of enough human resources, fatigue, competing tasks on arrival, and the challenge of continuing CPR in a moving ambulance."
+  },
+  {
+   "sid": "s0022",
+   "section": "INTRODUCTION",
+   "text": "In the early 2000s, two mechanical compression devices (AutoPulse [Zoll Medical Corporation, Chelmsford, MA] and LUCAS [Physio-Control/Jolife AB, Lund, Sweden]) were approved by the US Food and Drug Administration (FDA) to help surmount these challenges."
+  },
+  {
+   "sid": "s0023",
+   "section": "INTRODUCTION",
+   "text": "The AutoPulse device is a load-distributing band device in which a wide band fits circumferentially around the chest wall."
+  },
+  {
+   "sid": "s0024",
+   "section": "INTRODUCTION",
+   "text": "This band is automated to shorten and lengthen alternately to provide compressions."
+  },
+  {
+   "sid": "s0025",
+   "section": "INTRODUCTION",
+   "text": "The LUCAS device belongs to a different category of piston devices: A piston mounted on a circumferential frame uses a power source to move up and down forcefully, simulating manual compressions."
+  },
+  {
+   "sid": "s0026",
+   "section": "INTRODUCTION",
+   "text": "Theoretically, these mechanical devices should help eliminate the problems associated with fatigue, manpower, and CPR consistency, whether in the field or during transport."
+  },
+  {
+   "sid": "s0027",
+   "section": "INTRODUCTION",
+   "text": "They also help free up the ambulance crew for other tasks related to resuscitation."
+  },
+  {
+   "sid": "s0028",
+   "section": "INTRODUCTION",
+   "text": "Studies done on porcine models have shown improved coronary perfusion and end-tidal CO2 achieved with mechanical compressions during transport.3 However, results from clinical trials have been conflicting."
+  },
+  {
+   "sid": "s0029",
+   "section": "INTRODUCTION",
+   "text": "Some studies have shown a benefit, while others demonstrated no difference in outcomes using mechanical compressions."
+  },
+  {
+   "sid": "s0030",
+   "section": "INTRODUCTION",
+   "text": "Our goal in this systematic review was to synthesize studies comparing outcomes from mechanical and manual CPR during OHCA regardless of presenting rhythm."
+  },
+  {
+   "sid": "s0031",
+   "section": "METHODS",
+   "text": "METHODS"
+  },
+  {
+   "sid": "s0032",
+   "section": "METHODS",
+   "text": "Search Strategy"
+  },
+  {
+   "sid": "s0033",
+   "section": "METHODS",
+   "text": "We used a prespecified protocol and a clear, reproducible plan for a literature search and synthesis as per the Preferred Reporting Items for Systematic Reviews and Metaanalyses (PRISMA) statement.4 The review protocol has not been registered."
+  },
+  {
+   "sid": "s0034",
+   "section": "METHODS",
+   "text": "PubMed, Embase, Scopus, Google Scholar, CINAHL, and Cochrane databases were systematically searched for related articles published between January 1–October 1, 2020."
+  },
+  {
+   "sid": "s0035",
+   "section": "METHODS",
+   "text": "In all electronic databases, the following search strategy was implemented, and these phrases were queried (in the title/abstract, keywords and their MeSH subheadings) with appropriate restrictions: “Cardiopulmonary resuscitation” AND “out-of-hospital cardiac arrests” AND “mechanical compression devices” AND “return of spontaneous circulation.” We scanned the included studies’ reference lists or relevant reviews identified through the search along with available gray literature to ensure saturation."
+  },
+  {
+   "sid": "s0036",
+   "section": "METHODS",
+   "text": "We concluded the inquiry on November 5, 2020."
+  },
+  {
+   "sid": "s0037",
+   "section": "METHODS",
+   "text": "Eligibility Criteria"
+  },
+  {
+   "sid": "s0038",
+   "section": "METHODS",
+   "text": "We included peer-reviewed human studies of adult (age >18 years) cardiac arrests (CA) comparing mechanical vs manual compression outcomes in out-of-hospital settings, reported in English, only from North American and European countries with comparable advanced EMS."
+  },
+  {
+   "sid": "s0039",
+   "section": "METHODS",
+   "text": "We excluded case reports, narrative reviews, commentaries, letters, abstracts, mannequin/animal studies, and studies using mechanical devices other than Autopulse or LUCAS for resuscitation."
+  },
+  {
+   "sid": "s0040",
+   "section": "METHODS",
+   "text": "The cases were patients in non-trauma settings who received chest compressions with a mechanical device, and controls included similar patients who received them manually."
+  },
+  {
+   "sid": "s0041",
+   "section": "METHODS",
+   "text": "Authors (MS, JC) participated in each phase of the review (screening, eligibility, and inclusion)."
+  },
+  {
+   "sid": "s0042",
+   "section": "METHODS",
+   "text": "Titles and abstracts were individually evaluated by two authors (MS, JC) to identify and assess key articles."
+  },
+  {
+   "sid": "s0043",
+   "section": "METHODS",
+   "text": "Two authors (MS, JC) independently reviewed the entire manuscript and registered justification for exclusions."
+  },
+  {
+   "sid": "s0044",
+   "section": "METHODS",
+   "text": "Discrepancies were addressed by arbitration by a third reviewer."
+  },
+  {
+   "sid": "s0045",
+   "section": "METHODS",
+   "text": "Outcome"
+  },
+  {
+   "sid": "s0046",
+   "section": "METHODS",
+   "text": "We chose ROSC for 20 minutes or more after resuscitation in an OHCA as the primary outcome."
+  },
+  {
+   "sid": "s0047",
+   "section": "METHODS",
+   "text": "Our presumption was this outcome most directly reflects the acute effects of the CPR."
+  },
+  {
+   "sid": "s0048",
+   "section": "METHODS",
+   "text": "Long-term outcomes, such as survival to discharge and neurological outcomes, were more likely influenced by post-resuscitation care."
+  },
+  {
+   "sid": "s0049",
+   "section": "METHODS",
+   "text": "Data Collection"
+  },
+  {
+   "sid": "s0050",
+   "section": "METHODS",
+   "text": "Two authors (MS, JC), using a standardized data extraction method, extracted information from each study independently; conflicts were resolved by consensus."
+  },
+  {
+   "sid": "s0051",
+   "section": "METHODS",
+   "text": "The following data points were extracted: name of the first author; year of study; sample size; number of participants per treatment arm; study design; type of device used; time delay in mechanical compressions; inclusion and exclusion criteria; average age, gender (percentage female); percentage of witnessed arrests; the percentage receiving bystander CPR; percentage with an initial shockable rhythm; time in minutes of EMS arrival; and primary outcome (ROSC)."
+  },
+  {
+   "sid": "s0052",
+   "section": "METHODS",
+   "text": "Risk of Bias Assessment"
+  },
+  {
+   "sid": "s0053",
+   "section": "METHODS",
+   "text": "We used the Newcastle-Ottawa scale (NOS) to measure the risk of bias in observational studies.5 The following classes were rated per study: low bias risk (8–9 points); moderate bias risk (5–7 points); and high bias risk (0–4 points)."
+  },
+  {
+   "sid": "s0054",
+   "section": "METHODS",
+   "text": "The modified Cochrane risk of bias tool was used to assess risk of bias in randomized controlled trials (RCT).6 This tool considers selection, performance, detection, attrition, reporting, and other biases."
+  },
+  {
+   "sid": "s0055",
+   "section": "METHODS",
+   "text": "Three reviewers (MC, JC, RC) evaluated the likelihood of bias independently, and any conflict was resolved by consensus."
+  },
+  {
+   "sid": "s0056",
+   "section": "METHODS",
+   "text": "Statistical Analysis"
+  },
+  {
+   "sid": "s0057",
+   "section": "METHODS",
+   "text": "The RCTs and observational studies included compared outcomes of mechanical and manual compressions during OHCA resuscitations."
+  },
+  {
+   "sid": "s0058",
+   "section": "METHODS",
+   "text": "Meta-analysis was performed for studies reporting ROSC of patients in both groups assuming independence of results from other reported endpoints."
+  },
+  {
+   "sid": "s0059",
+   "section": "METHODS",
+   "text": "Due to anticipated heterogeneity, we calculated summary statistics using a random-effects model."
+  },
+  {
+   "sid": "s0060",
+   "section": "METHODS",
+   "text": "In all cases, meta-analyses were performed using the Mantel–Haenszel (M-H) method for dichotomous data to estimate pooled odds ratios (OR)."
+  },
+  {
+   "sid": "s0061",
+   "section": "METHODS",
+   "text": "Statistical heterogeneity was assessed using Q-values and I2 statistics."
+  },
+  {
+   "sid": "s0062",
+   "section": "METHODS",
+   "text": "We performed the metanalysis, metaregression, and assessment of publication bias using Comprehensive Meta-Analysis software (Biostat Inc., Englewood, NJ).7"
+  },
+  {
+   "sid": "s0063",
+   "section": "METHODS",
+   "text": "Next, we performed trial sequence analysis (TSA) to assess the quality of available data and conclusions from the meta-analysis."
+  },
+  {
+   "sid": "s0064",
+   "section": "METHODS",
+   "text": "This applies sequential monitoring boundaries to a meta-analysis by calculating sample sizes contributed by included studies, known as information size (IS)."
+  },
+  {
+   "sid": "s0065",
+   "section": "METHODS",
+   "text": "A Z-curve is constructed by cumulative evidence of trials added over time."
+  },
+  {
+   "sid": "s0066",
+   "section": "METHODS",
+   "text": "If this curve crosses the alpha boundary of significance, then sufficient evidence favoring the intervention has been achieved."
+  },
+  {
+   "sid": "s0067",
+   "section": "METHODS",
+   "text": "However, if it crosses the futility boundary, the cumulative evidence is adequate to indicate no effect for the intervention examined.8 Applying TSA boundaries guard against the risk of false-positive (type-I error) and false-negative (type-II error) results."
+  },
+  {
+   "sid": "s0068",
+   "section": "METHODS",
+   "text": "We maintained the two-sided type-I error rate at 5% (alpha boundary) and calculated the required IS with 80% power, assuming a 20% relative risk reduction for mechanical compressions."
+  },
+  {
+   "sid": "s0069",
+   "section": "METHODS",
+   "text": "We conducted the analysis using TSA software, Copenhagen Trial Unit, version 0.9.5.10 Beta9 (Centre for Clinical Intervention Research, Copenhagen, Denmark)."
+  },
+  {
+   "sid": "s0070",
+   "section": "METHODS",
+   "text": "To explore intrinsic differences between studies expected to influence the effect size, we performed random effects (maximum likelihood method) univariate and multivariate meta-regression analyses."
+  },
+  {
+   "sid": "s0071",
+   "section": "METHODS",
+   "text": "The potential sources of variability defined a priori were average age, gender (percentage female), percentage of witnessed arrests, the percentage receiving bystander CPR, percentage with an initial shockable rhythm, and time in minutes of EMS arrival."
+  },
+  {
+   "sid": "s0072",
+   "section": "RESULTS",
+   "text": "RESULTS"
+  },
+  {
+   "sid": "s0073",
+   "section": "RESULTS",
+   "text": "Study Selection"
+  },
+  {
+   "sid": "s0074",
+   "section": "RESULTS",
+   "text": "The search identified 398 articles (Figure 1), which were culled to 201 potentially eligible studies after removing duplicates."
+  },
+  {
+   "sid": "s0075",
+   "section": "RESULTS",
+   "text": "No articles were added from a manual search of references; however, one was added through gray literature sources (www.clinicaltrials.gov)."
+  },
+  {
+   "sid": "s0076",
+   "section": "RESULTS",
+   "text": "In all, we excluded 180 studies (120 irrelevant to the present context, 28 case reports, eight conference abstracts without full publication, 19 pre-clinical or mannequin studies, and five commentaries) after review of their titles and abstracts."
+  },
+  {
+   "sid": "s0077",
+   "section": "RESULTS",
+   "text": "We excluded 16 after full-text assessments of the remaining 31 articles because 11 were meta-analyses, four were studies conducted in inpatient settings, and one used cerebral perfusion as the resuscitation outcome.10 And we excluded all four articles reporting inpatient CA including one by Koster et al that considered resuscitations in the emergency department as OHCA resuscitations.11 A resulting total of 15 studies were included in meta-analysis for the primary outcome."
+  },
+  {
+   "sid": "s0078",
+   "section": "RESULTS",
+   "text": "Altogether, these studies consisted of 8685 resuscitations in the mechanical compression arm and 9789 in the manual compression arm."
+  },
+  {
+   "sid": "s0079",
+   "section": "RESULTS",
+   "text": "Study Characteristics"
+  },
+  {
+   "sid": "s0080",
+   "section": "RESULTS",
+   "text": "Of the 15 studies selected (Table 1), six were RCTs and nine were observational studies."
+  },
+  {
+   "sid": "s0081",
+   "section": "RESULTS",
+   "text": "Of the RCTs, three were conducted using the AutoPulse device (n = 5119),12 13 14 and the remainder involved the LUCAS device (n = 7209).15 16 17 Of the nine observational studies, two were cluster RCTs,18 19 two were phased prospective cohort studies,20 21 and the rest were retrospective case-control studies.22 23 24 25 26 Four of the observational studies used the LUCAS device (n = 3018), and the remaining five (n = 3508) used AutoPulse."
+  },
+  {
+   "sid": "s0082",
+   "section": "RESULTS",
+   "text": "All studies were published between 2006–2016 and had sample sizes ranging from 133 to 4471."
+  },
+  {
+   "sid": "s0083",
+   "section": "RESULTS",
+   "text": "Risk of Bias Assessment"
+  },
+  {
+   "sid": "s0084",
+   "section": "RESULTS",
+   "text": "Most observational studies were found to have a low or moderate risk of bias according to the NOS scale (Appendix 1)."
+  },
+  {
+   "sid": "s0085",
+   "section": "RESULTS",
+   "text": "The studies that had a comparably higher risk of bias in the group failed to control for any confounding factors by design, thereby losing out on the “comparability” score.26 24 The RCTs, however, collectively had a higher risk of bias (Appendix 2)."
+  },
+  {
+   "sid": "s0086",
+   "section": "RESULTS",
+   "text": "Randomized sequence generation was adequately performed in only two trials,13 27 and allocation sequence concealment was adequate in only one.13 Given the nature of the intervention, blinding participants in the field is not possible, resulting in increased performance bias in all studies."
+  },
+  {
+   "sid": "s0087",
+   "section": "RESULTS",
+   "text": "However, the PARAMEDIC trial achieved low assessor bias by blinding research nurses.15 Attrition bias was low overall for the ROSC outcome."
+  },
+  {
+   "sid": "s0088",
+   "section": "RESULTS",
+   "text": "Also noteworthy is that the ASPIRE trial had high “other” biases because it was stopped early due to interim evidence of worse outcomes in the intervention arm.12"
+  },
+  {
+   "sid": "s0089",
+   "section": "RESULTS",
+   "text": "Primary Outcome"
+  },
+  {
+   "sid": "s0090",
+   "section": "RESULTS",
+   "text": "Meta-analysis summary statistics showed that mechanical chest compressions did not significantly improve ROSC (relative risk (RR) 0.80, 95% confidence interval (CI), 0.61, 1.04, P = 0.10; I2 = 65%) (Figure 2) when compared with manual chest compressions in patients undergoing resuscitation after OHCA (M–H odds ratio (OR) = 1.16, 95% CI, 0.97, 1.39, P = 0.11)."
+  },
+  {
+   "sid": "s0091",
+   "section": "RESULTS",
+   "text": "Heterogeneity was high with I2 = 83.07% and Q-value of 82.74."
+  },
+  {
+   "sid": "s0092",
+   "section": "RESULTS",
+   "text": "Multivariate Meta-regression Model"
+  },
+  {
+   "sid": "s0093",
+   "section": "RESULTS",
+   "text": "Multivariate meta-regression, performed to try to explain high between-studies variations in association between ROSC and mechanical vs manual CPR, revealed that the following covariates had an effect: average age (log OR = −0.02, standard error [SE] = 0.02); gender distribution (log OR = 0.02, SE = 0.01); percentage of witnessed arrests (log OR = 0.01, SE= 0.01); percentage of bystander CPR (log OR = −0.03, SE = 0.00); time lag for EMS arrival (log OR = 0.14, SE = 0.04); and percentage of shockable rhythm (log OR = −0.02, SE = 0.01) (Appendix 3)."
+  },
+  {
+   "sid": "s0094",
+   "section": "RESULTS",
+   "text": "Only three of these, the percentage of witnessed OHCA, the percentage receiving bystander CPR, and time lag for EMS arrival, achieved significance at the P <0.05 level (Figure 3)."
+  },
+  {
+   "sid": "s0095",
+   "section": "RESULTS",
+   "text": "There was a decreasing benefit of mechanical over manual CPR for ROSC with increasing percentages of witnessed arrests and increasing percentage of bystander CPR; however, the benefit increased with delays in EMS response."
+  },
+  {
+   "sid": "s0096",
+   "section": "RESULTS",
+   "text": "Altogether, they explained 100% of the between-study heterogeneity."
+  },
+  {
+   "sid": "s0097",
+   "section": "RESULTS",
+   "text": "Trial Sequence Analysis"
+  },
+  {
+   "sid": "s0098",
+   "section": "RESULTS",
+   "text": "Applying the TSA boundaries to favorable ROSC outcomes showed that an IS of 25933 was required to achieve 80% power."
+  },
+  {
+   "sid": "s0099",
+   "section": "RESULTS",
+   "text": "This IS could not be acquired from the pooled studies."
+  },
+  {
+   "sid": "s0100",
+   "section": "RESULTS",
+   "text": "However, the Z-curve crossed the futility boundary even though it failed to cross the conventional or TSA boundaries (Figure 4)."
+  },
+  {
+   "sid": "s0101",
+   "section": "RESULTS",
+   "text": "This indicates firm cumulative power from the available literature to support the lack of association between outcome and intervention."
+  },
+  {
+   "sid": "s0102",
+   "section": "RESULTS",
+   "text": "Publication Bias"
+  },
+  {
+   "sid": "s0103",
+   "section": "RESULTS",
+   "text": "Visual inspection of the SE and precision plots for the analysis (Figure 5) suggest asymmetry with an under-representation of negative studies with lesser precision and smaller effect sizes."
+  },
+  {
+   "sid": "s0104",
+   "section": "RESULTS",
+   "text": "Classic fail-safe N analysis (alpha = 0.05) placed the number of missing studies at 31."
+  },
+  {
+   "sid": "s0105",
+   "section": "RESULTS",
+   "text": "Corroborating inspection findings, Egger’s regression test with the null hypothesis of no small study effects was not rejected at P <0.05 (estimated bias coefficient = 0.75 ± 1.31)."
+  },
+  {
+   "sid": "s0106",
+   "section": "RESULTS",
+   "text": "Overall, we assessed some risk of publication bias, especially for smaller studies."
+  },
+  {
+   "sid": "s0107",
+   "section": "DISCUSSION",
+   "text": "DISCUSSION"
+  },
+  {
+   "sid": "s0108",
+   "section": "DISCUSSION",
+   "text": "Summary of Findings"
+  },
+  {
+   "sid": "s0109",
+   "section": "DISCUSSION",
+   "text": "The overall proportion of successful resuscitations in OHCA remains dismal."
+  },
+  {
+   "sid": "s0110",
+   "section": "DISCUSSION",
+   "text": "Although mechanical chest compression devices have been around for the last 40 years, we have seen a recent surge in interest because of FDA and American Hospital Association approvals of their usage, resuscitation guidelines stressing correct delivery of compressions, and lighter and more portable devices, making them more user-friendly and less time-consuming.28"
+  },
+  {
+   "sid": "s0111",
+   "section": "DISCUSSION",
+   "text": "We synthesized studies performed in the last 20 years only, assuming that the effects of resuscitations can be captured only in the context of guiding protocols."
+  },
+  {
+   "sid": "s0112",
+   "section": "DISCUSSION",
+   "text": "Because earlier protocols for chest compressions were different from present-day protocols, this would have introduced pipeline bias into the analysis."
+  },
+  {
+   "sid": "s0113",
+   "section": "DISCUSSION",
+   "text": "To maintain uniformity of guidelines, we excluded studies from outside of North America and Europe."
+  },
+  {
+   "sid": "s0114",
+   "section": "DISCUSSION",
+   "text": "Finally, we excluded studies using non-FDA approved compression devices such as the Thumper (Michigan Instruments, Grand Rapids, MI) and mechanical life-vest or nonautomated ones such as the impedance threshold device, assuming non-comparability of outcomes.29"
+  },
+  {
+   "sid": "s0115",
+   "section": "DISCUSSION",
+   "text": "Our analysis failed to demonstrate a significant advantage in using mechanical devices."
+  },
+  {
+   "sid": "s0116",
+   "section": "DISCUSSION",
+   "text": "Meta-regression, however, showed greater benefit over manual CPR in the absence of witnesses at the time of arrest, lack of bystander CPR, or delay in EMS arrival."
+  },
+  {
+   "sid": "s0117",
+   "section": "DISCUSSION",
+   "text": "Thus, we derive that they do have a place in non-ideal resuscitations where early initiation of quality CPR has not been possible."
+  },
+  {
+   "sid": "s0118",
+   "section": "DISCUSSION",
+   "text": "Trial sequence analysis suggested that sufficient evidence has already been accumulated to refute superiority of mechanical over manual compressions convincingly."
+  },
+  {
+   "sid": "s0119",
+   "section": "DISCUSSION",
+   "text": "It indicates the futility in further investigations into the improvement of ROSC with use of mechanical devices."
+  },
+  {
+   "sid": "s0120",
+   "section": "DISCUSSION",
+   "text": "Strengths"
+  },
+  {
+   "sid": "s0121",
+   "section": "DISCUSSION",
+   "text": "The main strength of our analysis was the inclusion of a large number of studies that increased its statistical power."
+  },
+  {
+   "sid": "s0122",
+   "section": "DISCUSSION",
+   "text": "To our knowledge, this is the first meta-analysis to use TSA to confirm the sufficiency of accumulated evidence."
+  },
+  {
+   "sid": "s0123",
+   "section": "DISCUSSION",
+   "text": "Moreover, the study has high external validity from including studies from various European and North American countries."
+  },
+  {
+   "sid": "s0124",
+   "section": "DISCUSSION",
+   "text": "Prior Studies"
+  },
+  {
+   "sid": "s0125",
+   "section": "DISCUSSION",
+   "text": "Most notable, of the prior studies synthesizing evidence for or against mechanical compression devices, is the Cochrane systematic review by Wang et al published in 2011 and updated twice in 2016 and 2018.30 They included all RCTs that were ever done and concluded that CPR with mechanical devices did not result in improved ROSC."
+  },
+  {
+   "sid": "s0126",
+   "section": "DISCUSSION",
+   "text": "Ong et al synthesized 10 studies that included only one RCT, with four evaluating compression adequacy and six evaluating survival outcomes."
+  },
+  {
+   "sid": "s0127",
+   "section": "DISCUSSION",
+   "text": "They reported that, although compressions adequacy was better, outcomes were similar to those of mechanical devices.31 Westfall et al synthesized 11 observational and one pilot RCT and concluded that mechanical devices with load distributing bands had better ROSC outcomes than manual CPR.32 Although they also performed meta-regression, unlike our study, none of their covariates significantly accounted for between-study variations."
+  },
+  {
+   "sid": "s0128",
+   "section": "DISCUSSION",
+   "text": "However, this study was funded by Zoll, the manufacturers of the AutoPulse device, and therefore its findings may be called into question."
+  },
+  {
+   "sid": "s0129",
+   "section": "DISCUSSION",
+   "text": "Gates et al included five RCTs in their study and performed subgroup analysis for the type of device used, either LUCAS or AutoPulse."
+  },
+  {
+   "sid": "s0130",
+   "section": "DISCUSSION",
+   "text": "They found no difference in outcomes for either device vs manual compressions.33"
+  },
+  {
+   "sid": "s0131",
+   "section": "DISCUSSION",
+   "text": "Bonnes et al performed a subgroup analysis of five RCTs and 15 observational studies."
+  },
+  {
+   "sid": "s0132",
+   "section": "DISCUSSION",
+   "text": "While observational studies showed some advantages from mechanical compressions, the RCTs did not indicate any difference."
+  },
+  {
+   "sid": "s0133",
+   "section": "DISCUSSION",
+   "text": "Contrary to our meta-regression analysis, they showed a decreasing benefit of mechanical compressions with longer EMS response delay.34 Tang et al analyzed the same fivc RCTs but conducted subgroup analysis for outcomes."
+  },
+  {
+   "sid": "s0134",
+   "section": "DISCUSSION",
+   "text": "They found worse outcomes for ROSC from using mechanical CPR and advised against it.35 Li et al summarized the effects from nine studies, both RCTs and observational in the out-patient settings, and three in the inpatient settings."
+  },
+  {
+   "sid": "s0135",
+   "section": "DISCUSSION",
+   "text": "They concluded that manual compressions were more likely to achieve ROSC when compared to load-distributing bands.36 Khan et al performed a Bayesian network meta-analysis of seven RCTs comparing the safety and efficacy of both types of CPR; manual compression was found to be more effective than AutoPulse and had a lesser risk of adverse effects.37 Zhu et al synthesized nine RCTs and six cohort studies and found no difference in a variety of resuscitation outcomes between manual and mechanical CPR."
+  },
+  {
+   "sid": "s0136",
+   "section": "DISCUSSION",
+   "text": "Their subgroup analyses for the type of device used (AutoPulse and LUCAS) also resulted in a similar conclusion as ours.38"
+  },
+  {
+   "sid": "s0137",
+   "section": "DISCUSSION",
+   "text": "Of note, this metanalysis attains the largest sample size to date, primarily from including the Buckler et al observational study that uses the CARES registry.39 Lameijer et al and Couper et al conducted meta-analyses of studies conducted only in inpatient settings and reported a definite advantage using mechanical compression.40,41 Appendix 4 contains studies that we considered but eventually excluded from our meta-analysis with the respective exclusion criteria."
+  },
+  {
+   "sid": "s0138",
+   "section": "LIMITATIONS",
+   "text": "LIMITATIONS"
+  },
+  {
+   "sid": "s0139",
+   "section": "LIMITATIONS",
+   "text": "The primary limitation was the necessity for using observational studies."
+  },
+  {
+   "sid": "s0140",
+   "section": "LIMITATIONS",
+   "text": "Even though these are considered inferior to RCTs, the nature of our question makes both types comparable."
+  },
+  {
+   "sid": "s0141",
+   "section": "LIMITATIONS",
+   "text": "Of all the RCTs we considered, none included blinding of the participant because it is impossible for EMS personnel not to know when they are using a compression device and when they are performing manual compressions."
+  },
+  {
+   "sid": "s0142",
+   "section": "LIMITATIONS",
+   "text": "Selection bias in RCTs was comparable to observational studies, with most using clusters rather than true randomizations."
+  },
+  {
+   "sid": "s0143",
+   "section": "LIMITATIONS",
+   "text": "Because ROSC was considered as the only outcome, there was almost no attrition bias in either RCTs or observational studies."
+  },
+  {
+   "sid": "s0144",
+   "section": "LIMITATIONS",
+   "text": "One could argue about inherent calculation bias in observational studies; however, almost all considered here were of high quality with low risk of bias."
+  },
+  {
+   "sid": "s0145",
+   "section": "LIMITATIONS",
+   "text": "Second, the design of each study was different."
+  },
+  {
+   "sid": "s0146",
+   "section": "LIMITATIONS",
+   "text": "There was no uniform protocol for CPR administration and an absence of data regarding CPR quality in all studies."
+  },
+  {
+   "sid": "s0147",
+   "section": "LIMITATIONS",
+   "text": "Indicators of quality CPR such as cerebral perfusion, resuscitative tracheoesophageal echocardiography, and end tidal CO2 were absent from all studies considered."
+  },
+  {
+   "sid": "s0148",
+   "section": "LIMITATIONS",
+   "text": "Third, there were also differences in composition of teams of first responders."
+  },
+  {
+   "sid": "s0149",
+   "section": "LIMITATIONS",
+   "text": "The initial response could occur with teams of only police/firefighters or with more advanced paramedics/physician teams."
+  },
+  {
+   "sid": "s0150",
+   "section": "LIMITATIONS",
+   "text": "There were differences in regional policies governing such teams and training regarding usage of mechanical compression devices."
+  },
+  {
+   "sid": "s0151",
+   "section": "LIMITATIONS",
+   "text": "Fourth, field conditions for each study were different."
+  },
+  {
+   "sid": "s0152",
+   "section": "LIMITATIONS",
+   "text": "Logistic differences such as location of the arrest, distance from the hospital, traffic negotiated by ambulance, and safety of manual compressions in transit were not accounted for."
+  },
+  {
+   "sid": "s0153",
+   "section": "LIMITATIONS",
+   "text": "Fifth, equipment factors for the ambulance and compression devices were very different."
+  },
+  {
+   "sid": "s0154",
+   "section": "LIMITATIONS",
+   "text": "The type of ambulance, its average capacity and speed, time to deployment of mechanical compression after starting resuscitation, the possibility of a patient randomized to the mechanical arm not fitting in the device could have added to the heterogeneity."
+  },
+  {
+   "sid": "s0155",
+   "section": "LIMITATIONS",
+   "text": "Finally, even though it made sense to include only nonpregnant adults because of the uniform size of the machines, stratification by age and gender would have yielded more credible results."
+  },
+  {
+   "sid": "s0156",
+   "section": "CONCLUSION",
+   "text": "CONCLUSION"
+  },
+  {
+   "sid": "s0157",
+   "section": "CONCLUSION",
+   "text": "The use of mechanical devices during CPR does not lead to improvement in ROSC outcomes even though it improves the quality of CPR."
+  },
+  {
+   "sid": "s0158",
+   "section": "CONCLUSION",
+   "text": "Nevertheless, we do recommend the availability of these devices as an option to EMS personnel as insurance against fatigue, lack of manpower, and other situations in the field precluding early initiation of high-quality manual CPR."
+  },
+  {
+   "sid": "s0159",
+   "section": "CONCLUSION",
+   "text": "We established futility of additional trials to determine the utility in the context of out-of-hospital cardiac arrest; nevertheless, we recommend high-quality random controlled trials in inpatient settings."
+  },
+  {
+   "sid": "s0160",
+   "section": "CONCLUSION",
+   "text": "Positive results from a recent pilot study for the COMPRESS trial by Couper et al has been an encouraging development in this direction.42"
+  },
+  {
+   "sid": "s0161",
+   "section": "Supplementary Information",
+   "text": "Supplementary Information"
+  },
+  {
+   "sid": "s0162",
+   "section": "Back matter",
+   "text": "Section Editor: Mark I. Langdorf, MD, MHPE"
+  },
+  {
+   "sid": "s0163",
+   "section": "Back matter",
+   "text": "Full text available through open access at http://escholarship.org/uc/uciem_westjem"
+  },
+  {
+   "sid": "s0164",
+   "section": "Back matter",
+   "text": "Conflicts of Interest: By the WestJEM article submission agreement, all authors are required to disclose all affiliations, funding sources and financial or management relationships that could be perceived as potential sources of bias."
+  },
+  {
+   "sid": "s0165",
+   "section": "Back matter",
+   "text": "No author has professional or financial relationships with any companies that are relevant to this study."
+  },
+  {
+   "sid": "s0166",
+   "section": "Back matter",
+   "text": "There are no conflicts of interest or sources of funding to declare."
+  }
+ ]
+}

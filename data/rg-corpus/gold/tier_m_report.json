@@ -1,0 +1,530 @@
+{
+ "crosswalk_sha256": {
+  "spirit-2013-2025": "8b3e7894fa00f3c9afc219b466985281790428e38d9280b275655aee76c1bb19",
+  "consort-2010-2025": "b77a8adbbeafb68abc067d90a4e9f21b1202eb1e7bdd3acaf3a9375a83c04cf9"
+ },
+ "mechanical_items": {
+  "spirit-2013-2025": [
+   "SPIRIT-2025:14a",
+   "SPIRIT-2025:14b",
+   "SPIRIT-2025:18",
+   "SPIRIT-2025:20",
+   "SPIRIT-2025:21a",
+   "SPIRIT-2025:21b",
+   "SPIRIT-2025:23",
+   "SPIRIT-2025:24a",
+   "SPIRIT-2025:24b",
+   "SPIRIT-2025:24c",
+   "SPIRIT-2025:25b",
+   "SPIRIT-2025:27a",
+   "SPIRIT-2025:27b",
+   "SPIRIT-2025:27c",
+   "SPIRIT-2025:32b",
+   "SPIRIT-2025:33",
+   "SPIRIT-2025:34",
+   "SPIRIT-2025:3a",
+   "SPIRIT-2025:3b",
+   "SPIRIT-2025:5",
+   "SPIRIT-2025:8"
+  ],
+  "consort-2010-2025": [
+   "CONSORT-2025:10",
+   "CONSORT-2025:12a",
+   "CONSORT-2025:17a",
+   "CONSORT-2025:19",
+   "CONSORT-2025:22b",
+   "CONSORT-2025:25",
+   "CONSORT-2025:26",
+   "CONSORT-2025:29",
+   "CONSORT-2025:30"
+  ]
+ },
+ "removed_edges": {
+  "spirit-2013-2025": [
+   "xw-spirit-0059",
+   "xw-spirit-0060"
+  ],
+  "consort-2010-2025": []
+ },
+ "items_not_mechanical": {
+  "spirit-2013-2025": [
+   {
+    "item": "SPIRIT-2025:10",
+    "edges": [
+     "xw-spirit-0019:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:11",
+    "edges": [
+     "xw-spirit-0020:ADDED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:12",
+    "edges": [
+     "xw-spirit-0021:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:13",
+    "edges": [
+     "xw-spirit-0022:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:15a",
+    "edges": [
+     "xw-spirit-0025:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:15b",
+    "edges": [
+     "xw-spirit-0026:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:15c",
+    "edges": [
+     "xw-spirit-0027:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:15d",
+    "edges": [
+     "xw-spirit-0028:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:16",
+    "edges": [
+     "xw-spirit-0029:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:17",
+    "edges": [
+     "xw-spirit-0030:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:19",
+    "edges": [
+     "xw-spirit-0032:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:1a",
+    "edges": [
+     "xw-spirit-0001:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:1b",
+    "edges": [
+     "xw-spirit-0002:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:2",
+    "edges": [
+     "xw-spirit-0003:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:22",
+    "edges": [
+     "xw-spirit-0037:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:25a",
+    "edges": [
+     "xw-spirit-0042:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:26",
+    "edges": [
+     "xw-spirit-0044:REVISED:hard",
+     "xw-spirit-0045:MERGED_INTO:advisory"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:27d",
+    "edges": [
+     "xw-spirit-0049:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:28a",
+    "edges": [
+     "xw-spirit-0050:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:28b",
+    "edges": [
+     "xw-spirit-0051:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:29",
+    "edges": [
+     "xw-spirit-0052:REVISED:advisory"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:30",
+    "edges": [
+     "xw-spirit-0053:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:31",
+    "edges": [
+     "xw-spirit-0054:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:32a",
+    "edges": [
+     "xw-spirit-0055:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:3c",
+    "edges": [
+     "xw-spirit-0006:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:3d",
+    "edges": [
+     "xw-spirit-0007:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:4",
+    "edges": [
+     "xw-spirit-0008:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:6",
+    "edges": [
+     "xw-spirit-0011:MERGED_INTO:advisory",
+     "xw-spirit-0012:SPLIT_INTO:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:7a",
+    "edges": [
+     "xw-spirit-0013:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:7b",
+    "edges": [
+     "xw-spirit-0014:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:9a",
+    "edges": [
+     "xw-spirit-0017:REVISED:hard"
+    ]
+   },
+   {
+    "item": "SPIRIT-2025:9b",
+    "edges": [
+     "xw-spirit-0018:REVISED:hard"
+    ]
+   }
+  ],
+  "consort-2010-2025": [
+   {
+    "item": "CONSORT-2025:11",
+    "edges": [
+     "xw-consort-0014:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:12b",
+    "edges": [
+     "xw-consort-0016:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:13",
+    "edges": [
+     "xw-consort-0017:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:14",
+    "edges": [
+     "xw-consort-0018:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:15",
+    "edges": [
+     "xw-consort-0019:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:16a",
+    "edges": [
+     "xw-consort-0020:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:16b",
+    "edges": [
+     "xw-consort-0021:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:17b",
+    "edges": [
+     "xw-consort-0024:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:18",
+    "edges": [
+     "xw-consort-0025:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:1a",
+    "edges": [
+     "xw-consort-0001:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:1b",
+    "edges": [
+     "xw-consort-0002:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:2",
+    "edges": [
+     "xw-consort-0003:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:20a",
+    "edges": [
+     "xw-consort-0027:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:20b",
+    "edges": [
+     "xw-consort-0028:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:21a",
+    "edges": [
+     "xw-consort-0029:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:21b",
+    "edges": [
+     "xw-consort-0030:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:21c",
+    "edges": [
+     "xw-consort-0031:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:21d",
+    "edges": [
+     "xw-consort-0032:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:22a",
+    "edges": [
+     "xw-consort-0033:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:23a",
+    "edges": [
+     "xw-consort-0035:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:23b",
+    "edges": [
+     "xw-consort-0036:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:24a",
+    "edges": [
+     "xw-consort-0037:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:24b",
+    "edges": [
+     "xw-consort-0038:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:27",
+    "edges": [
+     "xw-consort-0043:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:28",
+    "edges": [
+     "xw-consort-0044:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:3",
+    "edges": [
+     "xw-consort-0004:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:4",
+    "edges": [
+     "xw-consort-0005:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:5a",
+    "edges": [
+     "xw-consort-0006:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:5b",
+    "edges": [
+     "xw-consort-0007:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:6",
+    "edges": [
+     "xw-consort-0008:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:7",
+    "edges": [
+     "xw-consort-0009:REVISED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:8",
+    "edges": [
+     "xw-consort-0010:ADDED:hard"
+    ]
+   },
+   {
+    "item": "CONSORT-2025:9",
+    "edges": [
+     "xw-consort-0011:REVISED:hard"
+    ]
+   }
+  ]
+ },
+ "skipped": {
+  "spirit-2013-2025": {
+   "TM-8 unknown (old item not annotated)": 500,
+   "removed item without legacy content (no row)": 183
+  },
+  "consort-2010-2025": {
+   "TM-7 unknown (old item not annotated in corpus)": 219,
+   "TM-8 unknown (old item not annotated)": 200
+  }
+ },
+ "wording_items": {
+  "spirit-2013-2025": [
+   "SPIRIT-2025:12",
+   "SPIRIT-2025:13",
+   "SPIRIT-2025:15b",
+   "SPIRIT-2025:15c",
+   "SPIRIT-2025:15d",
+   "SPIRIT-2025:16",
+   "SPIRIT-2025:19",
+   "SPIRIT-2025:1a",
+   "SPIRIT-2025:1b",
+   "SPIRIT-2025:2",
+   "SPIRIT-2025:22",
+   "SPIRIT-2025:25a",
+   "SPIRIT-2025:28a",
+   "SPIRIT-2025:28b",
+   "SPIRIT-2025:30",
+   "SPIRIT-2025:31",
+   "SPIRIT-2025:32a",
+   "SPIRIT-2025:3c",
+   "SPIRIT-2025:3d",
+   "SPIRIT-2025:7a",
+   "SPIRIT-2025:9a",
+   "SPIRIT-2025:9b"
+  ],
+  "consort-2010-2025": [
+   "CONSORT-2025:11",
+   "CONSORT-2025:13",
+   "CONSORT-2025:16a",
+   "CONSORT-2025:16b",
+   "CONSORT-2025:17b",
+   "CONSORT-2025:18",
+   "CONSORT-2025:1a",
+   "CONSORT-2025:1b",
+   "CONSORT-2025:2",
+   "CONSORT-2025:20a",
+   "CONSORT-2025:20b",
+   "CONSORT-2025:21d",
+   "CONSORT-2025:22a",
+   "CONSORT-2025:23b",
+   "CONSORT-2025:28",
+   "CONSORT-2025:5a",
+   "CONSORT-2025:6",
+   "CONSORT-2025:9"
+  ]
+ },
+ "old_labels_sha256": "61f72a47911fb77af1d6062db3f13de820d659b117a0060c0e5be92efb377be4",
+ "wording_rows": 3300,
+ "wording_counts": {
+  "consort-2010-2025|ADD_REQUIRED_CONTENT": 429,
+  "consort-2010-2025|REUSE_AS_IS": 84,
+  "consort-2010-2025|REUSE_WITH_NEW_CONTEXT": 1087,
+  "spirit-2013-2025|ADD_REQUIRED_CONTENT": 474,
+  "spirit-2013-2025|REUSE_WITH_NEW_CONTEXT": 1226
+ },
+ "counts_by_pair_decision": {
+  "consort-2010-2025|ADD_REQUIRED_CONTENT": 127,
+  "consort-2010-2025|BREAK_LINEAGE_AND_REAUTHOR": 354,
+  "consort-2010-2025|REUSE_WITH_NEW_CONTEXT": 200,
+  "spirit-2013-2025|ADD_REQUIRED_CONTENT": 668,
+  "spirit-2013-2025|BREAK_LINEAGE_AND_REAUTHOR": 1028,
+  "spirit-2013-2025|DO_NOT_REUSE": 17,
+  "spirit-2013-2025|REUSE_WITH_NEW_CONTEXT": 404
+ },
+ "counts_by_rule": {
+  "TM-2": 604,
+  "TM-3": 1382,
+  "TM-4": 795,
+  "TM-5": 17
+ },
+ "rows_total": 2798,
+ "stale_ref_sentences": 12,
+ "gold_sha256": "fccec1245c7893e14a341f4c60324e4f4489eb40edfae1cf70aa285a4a32bde6"
+}

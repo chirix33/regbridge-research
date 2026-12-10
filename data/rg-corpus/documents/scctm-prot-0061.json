@@ -1,0 +1,3401 @@
+{
+ "doc_id": "scctm-prot-0061",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC6869182",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 61,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0061",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/061_PMC6869182.txt",
+  "text_sha256": "401fda3612df87722d8d4ca827c261b5049726eff42ac991df68a6e7e869151c"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Delivery of home-based postpartum contraception in rural Guatemalan women: a cluster-randomized trial protocol",
+   "is_header": false,
+   "start": 0,
+   "end": 110
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 112,
+   "end": 123
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 125,
+   "end": 139
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Postpartum contraception is important to prevent unintended and closely spaced pregnancies following childbirth.",
+   "is_header": false,
+   "start": 141,
+   "end": 253
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 255,
+   "end": 266
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "This study is a cluster-randomized trial of communities in rural Guatemala where women receive ante- and postnatal care through a community-based nursing program.",
+   "is_header": false,
+   "start": 268,
+   "end": 430
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "When nurses visit women for their postpartum visit in the intervention clusters, instead of providing only routine care that includes postpartum contraceptive education and counseling, the nurses will also bring a range of barrier, short-acting, and long-acting contraceptives that will be offered and administered in the home setting, after routine clinical care is provided.",
+   "is_header": false,
+   "start": 431,
+   "end": 807
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 809,
+   "end": 823
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "A barrier to postpartum contraception is access to medications and devices.",
+   "is_header": false,
+   "start": 825,
+   "end": 900
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Our study removes some access barriers (distance, time, cost) by providing contraception in the home.",
+   "is_header": false,
+   "start": 901,
+   "end": 1002
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "We also trained community nurses to place implants, which are a type of long-acting reversible contraceptive method that was previously only available in the closest town which is about an hour away by vehicular travel.",
+   "is_header": false,
+   "start": 1003,
+   "end": 1222
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Therefore, our study examines how home-based delivery of routinely available contraceptives and the less routinely available implant may be associated with increased uptake of postpartum contraception within 3 months of childbirth.",
+   "is_header": false,
+   "start": 1223,
+   "end": 1454
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "The potential implications of this study include that nurses may be able to be trained to safely provide contraceptives, including placing implants, in the home setting, and provision of home-based contraception may be an effective way of delivering an evidence-based intervention for preventing unintended and closely spaced pregnancies in the postpartum period.",
+   "is_header": false,
+   "start": 1455,
+   "end": 1818
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 1820,
+   "end": 1842
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Clinicaltrials.gov,  NCT04005391.",
+   "is_header": false,
+   "start": 1844,
+   "end": 1877
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Retrospectively registered on 1 July 2019.",
+   "is_header": false,
+   "start": 1878,
+   "end": 1920
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Keywords: Postpartum contraception, Long-acting reversible contraceptives, Implant, Nursing, Community programming, Cluster-randomized trial",
+   "is_header": false,
+   "start": 1922,
+   "end": 2062
+  },
+  {
+   "sid": "s0017",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Introduction",
+   "is_header": true,
+   "start": 2064,
+   "end": 2079
+  },
+  {
+   "sid": "s0018",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Background and rationale",
+   "is_header": true,
+   "start": 2081,
+   "end": 2109
+  },
+  {
+   "sid": "s0019",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Postpartum contraception is important for preventing unintended and closely spaced pregnancies following childbirth as well as to avoid future pregnancy in mothers who have achieved their desired family size [1].",
+   "is_header": false,
+   "start": 2111,
+   "end": 2323
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Proper pregnancy spacing can prevent maternal and perinatal morbidity and mortality [1].",
+   "is_header": false,
+   "start": 2324,
+   "end": 2412
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Globally, there is a significant unmet need for postpartum contraception [1].",
+   "is_header": false,
+   "start": 2413,
+   "end": 2490
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "In Guatemala, one prior study in a community close to our study site suggests about two-thirds of women reportedly have an unmet need for postpartum contraception [2].",
+   "is_header": false,
+   "start": 2491,
+   "end": 2658
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Historically, in our community of interest, which is in the rural southwest corner of Guatemala bordering Mexico, a large majority (88%) of a convenience sample of women in our community-based care program self-reported postpartum contraceptive use.",
+   "is_header": false,
+   "start": 2660,
+   "end": 2909
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "However, 72% of these women were using injectable contraceptives, which are considered to be short-acting and are less effective at preventing unintended and closely spaced pregnancies; the second most common method was sterilization (21%).",
+   "is_header": false,
+   "start": 2910,
+   "end": 3150
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "For the remaining women who did not seek sterilization or injectable contraceptives, 0.5% of them reportedly used contraceptive pills, 0.5% used condoms, 0.5% used lactational amenorrhea, and 1.6% reportedly relied on natural family planning.",
+   "is_header": false,
+   "start": 3151,
+   "end": 3393
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Less than 4% of women were using long-acting reversible contraceptives (intrauterine devices or implants), which are more effective at preventing unintended and closely spaced pregnancies than injectable contraceptives (Harrison: Postpartum contraception in rural Guatemala: results of a quality improvement database, unpublished).",
+   "is_header": false,
+   "start": 3394,
+   "end": 3725
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "The providers in the community had not been trained in implant and intrauterine device placement, so the closest place to have a device placed was the most proximate town to our communities, which is an hour away by vehicular travel.",
+   "is_header": false,
+   "start": 3726,
+   "end": 3959
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Additional historical barriers to the use of family planning discovered through qualitative research in our study communities included knowledge, access to methods, fear of adverse events, and a woman garnering her partner’s approval [3].",
+   "is_header": false,
+   "start": 3960,
+   "end": 4198
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Ideas from the community women for future educational programming included teaching about how birth control methods work, how to talk to partners about birth spacing, and myth debunking, and they requested the location and time of teaching to occur at peripartum and pediatric visits [3].",
+   "is_header": false,
+   "start": 4199,
+   "end": 4487
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background and rationale"
+   ],
+   "text": "Therefore, based on these preliminary data, our prospective research question is: if we train the community-based nurses to place contraceptive implants, and offer women placement of these implants in the home at their postpartum visit (among other routinely available contraceptive methods), will this service increase the uptake of contraceptive implants in our communities of interest?",
+   "is_header": false,
+   "start": 4489,
+   "end": 4877
+  },
+  {
+   "sid": "s0031",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Specific objectives or hypotheses"
+   ],
+   "text": "Specific objectives or hypotheses",
+   "is_header": true,
+   "start": 4879,
+   "end": 4916
+  },
+  {
+   "sid": "s0032",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Specific objectives or hypotheses"
+   ],
+   "text": "The specific objective of our study is to observe whether home delivery of the contraceptive implant increases utilization of the device above the baseline rate of 3.2% in this population where the use of postpartum contraception is historically common among women.",
+   "is_header": false,
+   "start": 4918,
+   "end": 5183
+  },
+  {
+   "sid": "s0033",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Specific objectives or hypotheses"
+   ],
+   "text": "Our hypothesis, based on published data from other settings, is that if women receive proper counseling about all contraceptive methods, the uptake of long-acting reversible contraceptives (which in this study includes only the contraceptive implant) will be about 11% for contraceptive implants [4].",
+   "is_header": false,
+   "start": 5184,
+   "end": 5484
+  },
+  {
+   "sid": "s0034",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Specific objectives or hypotheses"
+   ],
+   "text": "Our secondary objectives are to observe if the home-based contraceptive delivery intervention featured in our study is associated with overall increased contraceptive uptake, continuation, and satisfaction in the intervention compared to the control clusters.",
+   "is_header": false,
+   "start": 5486,
+   "end": 5745
+  },
+  {
+   "sid": "s0035",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Specific objectives or hypotheses"
+   ],
+   "text": "We hypothesize that with increased uptake of the implant we will see higher continuation rates and contraceptive satisfaction in the intervention clusters.",
+   "is_header": false,
+   "start": 5746,
+   "end": 5901
+  },
+  {
+   "sid": "s0036",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Specific objectives or hypotheses"
+   ],
+   "text": "We also hypothesize that increased contraceptive uptake, continuation, and satisfaction may be associated with reduced short-interval, repeat pregnancy rates, and so we also aim to survey participants on their pregnancy status at enrollment and 3 and 12 months after enrollment.",
+   "is_header": false,
+   "start": 5902,
+   "end": 6180
+  },
+  {
+   "sid": "s0037",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Trial design"
+   ],
+   "text": "Trial design",
+   "is_header": true,
+   "start": 6182,
+   "end": 6198
+  },
+  {
+   "sid": "s0038",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Trial design"
+   ],
+   "text": "Our protocol features an interventional, cluster-randomized, unmasked, parallel group trial design.",
+   "is_header": false,
+   "start": 6200,
+   "end": 6299
+  },
+  {
+   "sid": "s0039",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Trial design"
+   ],
+   "text": "Our eight study communities were randomized in a 1:1 allocation ratio to either the intervention or control arms of the study, and our study is designed on a superiority framework.",
+   "is_header": false,
+   "start": 6300,
+   "end": 6480
+  },
+  {
+   "sid": "s0040",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes"
+   ],
+   "text": "Methods: participants, interventions, and outcomes",
+   "is_header": true,
+   "start": 6482,
+   "end": 6535
+  },
+  {
+   "sid": "s0041",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "Study setting",
+   "is_header": true,
+   "start": 6537,
+   "end": 6554
+  },
+  {
+   "sid": "s0042",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "The study setting is in the home of women enrolled in the “Madres Sanas” community-based nursing program offered by the Fundación para la Salud Integral de los Guatemaltecos (FSIG) [5].",
+   "is_header": false,
+   "start": 6556,
+   "end": 6741
+  },
+  {
+   "sid": "s0043",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "FSIG supports a community-based clinic called the Center for Human Development in a region of Guatemala informally referred to as the southwest Trifinio [5].",
+   "is_header": false,
+   "start": 6742,
+   "end": 6899
+  },
+  {
+   "sid": "s0044",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "This region is at the intersection of the boundaries of three departments in Guatemala, and as such no single department takes responsibility for the health of the migrant workers that reside there [5].",
+   "is_header": false,
+   "start": 6900,
+   "end": 7102
+  },
+  {
+   "sid": "s0045",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "This impoverished area has a population of around 25,000 people and experiences poor pregnancy outcomes [5].",
+   "is_header": false,
+   "start": 7103,
+   "end": 7211
+  },
+  {
+   "sid": "s0046",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "This is why the University of Colorado Center for Global Health, in partnership with AgroAmerica, built the Center for Human Development clinic and initiated the community-based maternal and perinatal care programs, called Madres Sanas and Ninos Sanos, respectively [5].",
+   "is_header": false,
+   "start": 7212,
+   "end": 7482
+  },
+  {
+   "sid": "s0047",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "Madres Sanas is executed by teams of Guatemalan community nurses.",
+   "is_header": false,
+   "start": 7484,
+   "end": 7549
+  },
+  {
+   "sid": "s0048",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "The nurse teams are comprised of two nurses who are responsible for a segment of the communities in the region.",
+   "is_header": false,
+   "start": 7550,
+   "end": 7661
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "There are ten communities in the Madres Sanas program that are combined into eight clusters; our biostatistician did this in order to achieve similar cluster sizes, determined according to the number of births by community in 2017.",
+   "is_header": false,
+   "start": 7662,
+   "end": 7893
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "Because our study enrolls women at their final Madres Sanas visit, which is a postpartum visit that occurs about 40 days after delivery, the cluster size was based on delivery volume of the communities.",
+   "is_header": false,
+   "start": 7894,
+   "end": 8096
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "The nurse teams are assigned by the nursing supervisor to their respective communities.",
+   "is_header": false,
+   "start": 8097,
+   "end": 8184
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "They drive auto rickshaws provided by the Center for Human Development out to the communities to conduct their home visits, which includes four antenatal visits and two postpartum visits.",
+   "is_header": false,
+   "start": 8185,
+   "end": 8372
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "During the visits the nurses both provide clinical care and collect quality improvement and research data, and as such serve a dual function in their role.",
+   "is_header": false,
+   "start": 8373,
+   "end": 8528
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "As noted, this study takes place at the final Madres Sanas visit, which occurs 40 days after delivery.",
+   "is_header": false,
+   "start": 8529,
+   "end": 8631
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "Routine clinical care, including postpartum contraceptive education, culminates at this time, although counseling on postpartum contraception begins at the initial enrollment visit during pregnancy.",
+   "is_header": false,
+   "start": 8632,
+   "end": 8830
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "After routine clinical care is provided, the nurses offer enrollment in our study.",
+   "is_header": false,
+   "start": 8831,
+   "end": 8913
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "Figure 1 shows a map of the study communities [5].",
+   "is_header": false,
+   "start": 8914,
+   "end": 8964
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Study setting"
+   ],
+   "text": "Fig. 1 Map of the southwest Trifinio area of Guatemala where our study is being executed",
+   "is_header": false,
+   "start": 8966,
+   "end": 9054
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Eligibility criteria"
+   ],
+   "text": "Eligibility criteria",
+   "is_header": true,
+   "start": 9056,
+   "end": 9080
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Eligibility criteria"
+   ],
+   "text": "All women capable of providing informed consent who participate in the Madres Sanas program and have a 40-day postpartum visit are eligible to enroll in the study if they are between the ages of 15–35 years and have not already started a contraceptive method.",
+   "is_header": false,
+   "start": 9082,
+   "end": 9341
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Eligibility criteria"
+   ],
+   "text": "Those unable or unwilling to provide consent are excluded.",
+   "is_header": false,
+   "start": 9342,
+   "end": 9400
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "Interventions",
+   "is_header": true,
+   "start": 9402,
+   "end": 9419
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "All study activities and procedures begin at the 40-day postpartum visit, which is the sixth and final scheduled visit of the Madres Sanas program.",
+   "is_header": false,
+   "start": 9421,
+   "end": 9568
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "At this visit the community nurses perform routine maternal and neonatal clinical care, which includes, amongst other activities, final counseling and education about postpartum contraception.",
+   "is_header": false,
+   "start": 9569,
+   "end": 9761
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "In intervention clusters, nurse teams bring a kit with them to the visit.",
+   "is_header": false,
+   "start": 9762,
+   "end": 9835
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "After the visit they describe the study and offer consent.",
+   "is_header": false,
+   "start": 9836,
+   "end": 9894
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "Once a woman has discussed the risks, benefits, and alternatives with her providers and determines she wishes to participate in the study, she signs the consent form and the nurses offer her condoms, contraceptive pills, a medroxyprogesterone contraceptive injection, or the levonorgestrel implant.",
+   "is_header": false,
+   "start": 9895,
+   "end": 10193
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "The kit is stocked with 10 condoms (Vive Amor®), one pack of pills (Segura Plus®), one syringe of medroxyprogesterone (Cyclofem®), and one implant (Jadelle®) for each postpartum visit planned for that day.",
+   "is_header": false,
+   "start": 10194,
+   "end": 10399
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "It also contains all the necessary materials to place the implant or administer the injection under sterile conditions, such as alcohol swabs and sterile gloves and so forth.",
+   "is_header": false,
+   "start": 10400,
+   "end": 10574
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "All contraceptives are purchased using study funds and are sourced from a local provider of contraceptive medications and devices.",
+   "is_header": false,
+   "start": 10576,
+   "end": 10706
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "All contraceptives are routinely available and approved for distribution in Guatemala.",
+   "is_header": false,
+   "start": 10707,
+   "end": 10793
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "Because these are routinely available medications and we are not testing their effectiveness as contraceptives, there are no criteria for discontinuing or modifying allocated interventions for a given trial participant (such as changing the drug dosing).",
+   "is_header": false,
+   "start": 10794,
+   "end": 11048
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "Women are, however, screened for contraindications to the contraceptive methods provided using the Medical Eligibility Criteria [6].",
+   "is_header": false,
+   "start": 11049,
+   "end": 11181
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "The nurses have a laminated Spanish language version of the eligibility criteria chart included in their kit for use during study enrollment.",
+   "is_header": false,
+   "start": 11182,
+   "end": 11323
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "As this is a pragmatic trial, there are no restrictions on care and interventions that are permitted or prohibited during the trial.",
+   "is_header": false,
+   "start": 11324,
+   "end": 11456
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "For example, if a participant did not initiate a contraceptive method at the Madres Sanas nurse visit and wishes to, she can seek the method in the community.",
+   "is_header": false,
+   "start": 11457,
+   "end": 11615
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "Conversely, if she chose a method and opted for the implant but does not like it, she is free to remove it at any time.",
+   "is_header": false,
+   "start": 11616,
+   "end": 11735
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "The nurses will either remove it in the home setting or advise the woman to present to the Center for Human Development where they can remove it and potentially initiate a new method.",
+   "is_header": false,
+   "start": 11736,
+   "end": 11919
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "The initial contraceptive provided in the study setting is free, but any contraceptives sought or utilized after the study enrollment visit is the woman’s responsibility to locate and finance.",
+   "is_header": false,
+   "start": 11920,
+   "end": 12112
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Interventions"
+   ],
+   "text": "Study contraceptives are only provided in the home setting by the nurses at the enrollment visit and are not available or offered at any subsequent visit.",
+   "is_header": false,
+   "start": 12113,
+   "end": 12267
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes"
+   ],
+   "text": "Outcomes",
+   "is_header": true,
+   "start": 12269,
+   "end": 12281
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes"
+   ],
+   "text": "Our primary outcome is the proportion of women using the contraceptive implant at 3 months after enrollment in the intervention clusters as compared to the control clusters.",
+   "is_header": false,
+   "start": 12283,
+   "end": 12456
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes"
+   ],
+   "text": "We are planning a difference in differences analysis of proportions.",
+   "is_header": false,
+   "start": 12457,
+   "end": 12525
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes"
+   ],
+   "text": "Our secondary outcomes are to also compare overall contraceptive uptake, continuation, satisfaction, and pregnancy rates between study arms.",
+   "is_header": false,
+   "start": 12526,
+   "end": 12666
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes"
+   ],
+   "text": "All these data are collected by maternal self-report through enrollment, 3-month, and 12-month surveys.",
+   "is_header": false,
+   "start": 12667,
+   "end": 12770
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes"
+   ],
+   "text": "The clinical relevance of our primary outcome is that we have the potential to reduce unintended and short-interval pregnancies by increasing utilization of a highly effective method of postpartum contraception (the implant).",
+   "is_header": false,
+   "start": 12772,
+   "end": 12997
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes"
+   ],
+   "text": "The clinical relevance of monitoring continuation, satisfaction, and pregnancy rates is to observe the acceptability of the implants in the community; for example, it is possible that we find a significant primary outcome we also find that women did not like the implant and took it out before 3 months.",
+   "is_header": false,
+   "start": 12998,
+   "end": 13301
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes"
+   ],
+   "text": "This will provide important information to contextualize our primary outcome.",
+   "is_header": false,
+   "start": 13302,
+   "end": 13379
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Primary outcome"
+   ],
+   "text": "Primary outcome",
+   "is_header": true,
+   "start": 13381,
+   "end": 13401
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Primary outcome"
+   ],
+   "text": "The primary outcome of this study is use of the contraceptive implant at 3 months postpartum.",
+   "is_header": false,
+   "start": 13403,
+   "end": 13496
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Primary outcome"
+   ],
+   "text": "Postpartum implant use will be measured as the proportion of women in each arm of the trial who self-report using a contraceptive implant when they complete their 3-month survey.",
+   "is_header": false,
+   "start": 13498,
+   "end": 13676
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Primary outcome"
+   ],
+   "text": "The timepoint for this will be 3 months following enrollment in the study.",
+   "is_header": false,
+   "start": 13677,
+   "end": 13751
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "Key secondary outcomes",
+   "is_header": true,
+   "start": 13753,
+   "end": 13780
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "Postpartum contraceptive use will be measured as the proportion of women in each arm of the trial who self-report using a contraceptive method when they complete their 3-month survey.",
+   "is_header": false,
+   "start": 13782,
+   "end": 13965
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "The timepoint for this will be 3 months following enrollment in the study.",
+   "is_header": false,
+   "start": 13966,
+   "end": 14040
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "Postpartum contraceptive continuation will be measured as the proportion of women in each arm of the trial who self-report using a contraceptive method when they complete their 12-month survey.",
+   "is_header": false,
+   "start": 14042,
+   "end": 14235
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "The timepoint for this will be 3 and 12 months following enrollment in the study.",
+   "is_header": false,
+   "start": 14236,
+   "end": 14317
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "Postpartum contraceptive satisfaction will be measured as the proportion of women in each arm of the trial who self-report satisfaction (if they are using a contraceptive method) with that method when they complete their 3-month and 12-month survey.",
+   "is_header": false,
+   "start": 14319,
+   "end": 14568
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "The timepoint for this will be 3 and 12 months following enrollment in the study.",
+   "is_header": false,
+   "start": 14569,
+   "end": 14650
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "Short-interval pregnancy will be measured as the proportion of women in each arm of the trial who self-report repeat pregnancy when they complete their enrollment, 3-month, and 12-month surveys.",
+   "is_header": false,
+   "start": 14652,
+   "end": 14846
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Outcomes",
+    "Key secondary outcomes"
+   ],
+   "text": "The timepoint for this will be at enrollment and 3 and 12 months following enrollment in the study.",
+   "is_header": false,
+   "start": 14847,
+   "end": 14946
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Participant timeline"
+   ],
+   "text": "Participant timeline",
+   "is_header": true,
+   "start": 14948,
+   "end": 14972
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Participant timeline"
+   ],
+   "text": "Women are enrolled as part of their routine postpartum visit in the Madres Sanas program that occurs about 40 days after a delivery.",
+   "is_header": false,
+   "start": 14974,
+   "end": 15106
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Participant timeline"
+   ],
+   "text": "Three months after study enrollment, women are either called or visited in their home to complete a survey regarding their current contraceptive use, potential contraceptive continuation, satisfaction with any contraceptive they might be using, and whether or not they have been pregnant since the delivery of their last child.",
+   "is_header": false,
+   "start": 15107,
+   "end": 15434
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Participant timeline"
+   ],
+   "text": "Similar questions are asked 12 months after study enrollment to observe our secondary outcomes; after the 12-month survey is conducted the study activities are considered complete.",
+   "is_header": false,
+   "start": 15435,
+   "end": 15615
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Participant timeline"
+   ],
+   "text": "Figure 2 describes the study activities.",
+   "is_header": false,
+   "start": 15616,
+   "end": 15656
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Participant timeline"
+   ],
+   "text": "Fig. 2 Study activities",
+   "is_header": false,
+   "start": 15658,
+   "end": 15681
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Sample size"
+   ],
+   "text": "Sample size",
+   "is_header": true,
+   "start": 15683,
+   "end": 15698
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Sample size"
+   ],
+   "text": "Based on previously collected data, we expect that during the timeframe of our study around 260 women will meet the eligibility criteria over the course of 1 year.",
+   "is_header": false,
+   "start": 15700,
+   "end": 15863
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Sample size"
+   ],
+   "text": "This study, with 200 women enrolled (100 in intervention clusters and 100 in control clusters) will be powered to detect a change in Jadelle® uptake rates from 3% to 15% at 85% power and 5% significance, with an intraclass correlation of 2% (Fig. 3).",
+   "is_header": false,
+   "start": 15864,
+   "end": 16114
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Sample size"
+   ],
+   "text": "Fig. 3 Sample size calculation",
+   "is_header": false,
+   "start": 16116,
+   "end": 16146
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "Recruitment",
+   "is_header": true,
+   "start": 16148,
+   "end": 16163
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "As part of our educational efforts within the Madres Sanas program we use flipcharts.",
+   "is_header": false,
+   "start": 16165,
+   "end": 16250
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "These flipcharts are spiral-bound, laminated compilations of images that represent health-care concepts.",
+   "is_header": false,
+   "start": 16251,
+   "end": 16355
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "As some women in our community are not literate and because many people are visual learners, the nurses bring flipcharts that are specific to the visit they are executing to help guide them and their patients through the educational sessions that are a component of every care session.",
+   "is_header": false,
+   "start": 16356,
+   "end": 16641
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "These flipcharts have been shown to be a great way to both structure the visits and to ensure that important concepts are covered, and they have worked well at imparting information.",
+   "is_header": false,
+   "start": 16642,
+   "end": 16824
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "As such, our main strategy for achieving adequate participant enrollment was to create a study flipchart and an informed consent flipchart to illustrate the main concepts of the study and to help the nurses standardize and ensure a proper informed consent process.",
+   "is_header": false,
+   "start": 16825,
+   "end": 17089
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "The nurses also bring contraceptive educational materials with them to antepartum visits.",
+   "is_header": false,
+   "start": 17091,
+   "end": 17180
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "They introduce the idea of optimizing child health by optimizing pregnancy spacing.",
+   "is_header": false,
+   "start": 17181,
+   "end": 17264
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "The nurses have a model arm with an implant in it that women can palpate, contraceptive pill packs, sample intrauterine devices, and condoms, so that over the course of their antenatal care women are able to touch and visualize different contraceptive methods.",
+   "is_header": false,
+   "start": 17265,
+   "end": 17525
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "This allows them to become more comfortable with the concept of postpartum contraception/pregnancy spacing and the various options; thus, when the study is offered at the end of their Madres Sanas experience, they have some familiarity and health literacy with respect to the options offered as part of the study.",
+   "is_header": false,
+   "start": 17526,
+   "end": 17839
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods: participants, interventions, and outcomes",
+   "section_path": [
+    "Methods: participants, interventions, and outcomes",
+    "Recruitment"
+   ],
+   "text": "Our final strategy for achieving adequate participant enrollment to reach our target sample size is to offer enrollment to all women at their Madres Sanas postpartum visit who meet our inclusion and exclusion criteria.",
+   "is_header": false,
+   "start": 17840,
+   "end": 18058
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions"
+   ],
+   "text": "Methods: assignment of interventions",
+   "is_header": true,
+   "start": 18060,
+   "end": 18099
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Sequence generation"
+   ],
+   "text": "Sequence generation",
+   "is_header": true,
+   "start": 18101,
+   "end": 18124
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Sequence generation"
+   ],
+   "text": "The first step, as noted previously, was to divide our Madres Sanas communities into study clusters.",
+   "is_header": false,
+   "start": 18126,
+   "end": 18226
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Sequence generation"
+   ],
+   "text": "We were able to obtain historical data about the number of enrollees/births by community to get a sense of the volume of births in each area.",
+   "is_header": false,
+   "start": 18227,
+   "end": 18368
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Sequence generation"
+   ],
+   "text": "We combined some smaller communities into larger study clusters in order to obtain an expected birth rate of about 100 births per nurse team (nurse teams have varying numbers of clusters) per year for a total of about 300 expected births in 1 year.",
+   "is_header": false,
+   "start": 18369,
+   "end": 18617
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Sequence generation"
+   ],
+   "text": "Once the clusters were assigned by expected birth volume, which we expect to translate to eventual postpartum visits, the allocation sequence was generated.",
+   "is_header": false,
+   "start": 18618,
+   "end": 18774
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Allocation and concealment mechanism"
+   ],
+   "text": "Allocation and concealment mechanism",
+   "is_header": true,
+   "start": 18776,
+   "end": 18816
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Allocation and concealment mechanism"
+   ],
+   "text": "The initial allocation sequence was generated by our data analyst using SAS to assign the clusters to either the intervention or the control arm of the trial.",
+   "is_header": false,
+   "start": 18818,
+   "end": 18976
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Allocation and concealment mechanism"
+   ],
+   "text": "Once the nurses were educated about the study and understood all study procedures and activities, they were informed about the cluster assignment.",
+   "is_header": false,
+   "start": 18977,
+   "end": 19123
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Allocation and concealment mechanism"
+   ],
+   "text": "One of the nurse teams was not assigned an intervention group and the nursing supervisor requested that each nurse team have an intervention and a control group.",
+   "is_header": false,
+   "start": 19124,
+   "end": 19285
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Allocation and concealment mechanism"
+   ],
+   "text": "As such, the allocation sequence was rerun to accommodate the real- world constraints of the study to appease the study staff in order to proceed with study activities; this will be addressed as a limitation of our study when we publish our results.",
+   "is_header": false,
+   "start": 19286,
+   "end": 19535
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Allocation and concealment mechanism"
+   ],
+   "text": "The communities, assigned to clusters, are described with their nurse team (as indicated by team color) in Table 1.",
+   "is_header": false,
+   "start": 19536,
+   "end": 19651
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Allocation and concealment mechanism"
+   ],
+   "text": "Table 1 Communities combined into clusters and nurse teams (by color) with predicted deliveries per cluster",
+   "is_header": false,
+   "start": 19653,
+   "end": 19764
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Implementation"
+   ],
+   "text": "Implementation",
+   "is_header": true,
+   "start": 19766,
+   "end": 19784
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Implementation"
+   ],
+   "text": "It is the responsibility of the nurse to enroll patients in the study and to only offer home-based contraceptives to women living in intervention clusters.",
+   "is_header": false,
+   "start": 19786,
+   "end": 19941
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Implementation"
+   ],
+   "text": "If the nurses incorrectly offer the intervention in control clusters this will bias our study towards the null hypothesis of there being no difference in the uptake of the contraceptive implant.",
+   "is_header": false,
+   "start": 19942,
+   "end": 20136
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Blinding"
+   ],
+   "text": "Blinding",
+   "is_header": true,
+   "start": 20138,
+   "end": 20150
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods: assignment of interventions",
+   "section_path": [
+    "Methods: assignment of interventions",
+    "Blinding"
+   ],
+   "text": "Our study did not involve any blinding procedures; neither the nurses nor the participants were blinded to their assignment, so there was no unblinding necessary.",
+   "is_header": false,
+   "start": 20152,
+   "end": 20314
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis"
+   ],
+   "text": "Methods: data collection, management, and analysis",
+   "is_header": true,
+   "start": 20316,
+   "end": 20369
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "Data collection methods",
+   "is_header": true,
+   "start": 20371,
+   "end": 20398
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "We have quality improvement data prior to study initiation that was collected from June 2017 to September 2018 by the Madres Sanas community nurses.",
+   "is_header": false,
+   "start": 20400,
+   "end": 20548
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "This database includes antepartum, intrapartum, and postpartum quality improvement data collected by our community nurses during routine antenatal and postnatal care visits.",
+   "is_header": false,
+   "start": 20549,
+   "end": 20722
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "The data are collected on tablets and transmitted through the Research Electronic Data Capture (REDCap) application [7].",
+   "is_header": false,
+   "start": 20723,
+   "end": 20843
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "REDCap is a secure, HIPAA-compliant web-based application designed for data collection for research studies [7].",
+   "is_header": false,
+   "start": 20844,
+   "end": 20956
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "It provides an easy-to-use data entry system with data validation, the ability to import data from external sources (such as Guatemala), automated exports to statistical software, audit trails, branching logic and calculations, and sophisticated tools for building and managing online surveys [7].",
+   "is_header": false,
+   "start": 20957,
+   "end": 21254
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "As the community nurses have been using this software for years, our study links to the Madres Sanas dataset but involves separate forms in a separate REDCap database.",
+   "is_header": false,
+   "start": 21255,
+   "end": 21422
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "The nurses will use REDCap and the same methods to collect enrollment and follow-up data on participants as they do during routine visits to collect general pregnancy outcomes data for our quality improvement database; these study data will be transmitted to password- protected servers at the University of Colorado.",
+   "is_header": false,
+   "start": 21423,
+   "end": 21740
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "There are cluster-specific REDCap forms that are collected on enrollment, at 3 months, and at 12 months following enrollment.",
+   "is_header": false,
+   "start": 21741,
+   "end": 21866
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "These surveys are included in Additional file 1.",
+   "is_header": false,
+   "start": 21867,
+   "end": 21915
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "The schedule of enrolment, interventions, and assessments are shown in Fig. 4.",
+   "is_header": false,
+   "start": 21916,
+   "end": 21994
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data collection methods"
+   ],
+   "text": "Fig. 4 Schedule of enrolment, interventions, and assessments",
+   "is_header": false,
+   "start": 21997,
+   "end": 22057
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data management"
+   ],
+   "text": "Data management",
+   "is_header": true,
+   "start": 22059,
+   "end": 22078
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data management"
+   ],
+   "text": "Our study supports a data manager who reviews the study data on a biweekly basis for inconsistencies and provides a study dashboard of study progress in terms of enrollment, retention, and follow-up.",
+   "is_header": false,
+   "start": 22080,
+   "end": 22279
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data management"
+   ],
+   "text": "Our plans to promote participant retention and to complete follow-up include having the nurse teams conduct the 3- and 12-month surveys on their own enrollees from their own communities.",
+   "is_header": false,
+   "start": 22280,
+   "end": 22466
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Data management"
+   ],
+   "text": "In this way, the personal relationship that was built during the antepartum and postpartum care programming is continued after enrollment in an effort to provide continuity of the relationship through study activities.",
+   "is_header": false,
+   "start": 22467,
+   "end": 22685
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Statistical methods"
+   ],
+   "text": "Statistical methods",
+   "is_header": true,
+   "start": 22687,
+   "end": 22710
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Statistical methods"
+   ],
+   "text": "To analyze our primary outcome we are planning a difference in differences analysis of the proportion of women actively using a contraceptive implant 3 months after enrollment in intervention clusters as compared to control clusters.",
+   "is_header": false,
+   "start": 22712,
+   "end": 22945
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Statistical methods"
+   ],
+   "text": "We plan to provide an unadjusted analysis and an adjusted analysis for any cluster characteristics that are imbalanced between the two study arms.",
+   "is_header": false,
+   "start": 22946,
+   "end": 23092
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Statistical methods"
+   ],
+   "text": "Once our primary outcome is assessed, we will likely use multivariate modeling to determine characteristics of women in each study arm who used any postpartum contraception within 3 months of delivery as compared to those who did not, in both adjusted and unadjusted analysis.",
+   "is_header": false,
+   "start": 23093,
+   "end": 23369
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Statistical methods"
+   ],
+   "text": "We plan to use descriptive statistics to compare our other secondary outcomes between study arms (continuation and satisfaction).",
+   "is_header": false,
+   "start": 23370,
+   "end": 23499
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Statistical methods"
+   ],
+   "text": "Finally, we will likely perform survival analysis of time to repeat pregnancy by study arm to observe if there is any statistically significant difference in the time to repeat pregnancy of women who became pregnant by 12 months in the study groups.",
+   "is_header": false,
+   "start": 23500,
+   "end": 23749
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods: data collection, management, and analysis",
+   "section_path": [
+    "Methods: data collection, management, and analysis",
+    "Statistical methods"
+   ],
+   "text": "We plan to use intention-to-treat in our analysis.",
+   "is_header": false,
+   "start": 23750,
+   "end": 23800
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring"
+   ],
+   "text": "Methods: monitoring",
+   "is_header": true,
+   "start": 23802,
+   "end": 23824
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Data monitoring"
+   ],
+   "text": "Data monitoring",
+   "is_header": true,
+   "start": 23826,
+   "end": 23845
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Data monitoring"
+   ],
+   "text": "This study does not have a data monitoring committee because we are not testing the safety or efficacy of a new intervention but rather the association of increasing access to the postpartum contraceptive implant with uptake of the device.",
+   "is_header": false,
+   "start": 23847,
+   "end": 24086
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Data monitoring"
+   ],
+   "text": "Do not have any predefined stopping guidelines.",
+   "is_header": false,
+   "start": 24087,
+   "end": 24134
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Data monitoring"
+   ],
+   "text": "No one will have access to any interim results that might influence a decision to terminate the trial early (Additional file 2).",
+   "is_header": false,
+   "start": 24135,
+   "end": 24263
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "Harms",
+   "is_header": true,
+   "start": 24265,
+   "end": 24274
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "The Center for Human Development has a close relationship with the community it serves.",
+   "is_header": false,
+   "start": 24276,
+   "end": 24363
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "It meets regularly with community leaders from each community that comprise the Community Advisory Board, which approved the study before its execution.",
+   "is_header": false,
+   "start": 24364,
+   "end": 24516
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "The community leaders permitted the Center for Human Development to develop the community-based nursing programs and help set the priorities for care in the programs.",
+   "is_header": false,
+   "start": 24517,
+   "end": 24683
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "They meet monthly with the Center for Human Development leadership to discuss issues related to the provision of care in the community.",
+   "is_header": false,
+   "start": 24684,
+   "end": 24819
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "In addition to the Community Advisory Board as a mechanism for communication between these clinical and research partners, the community nurses themselves serve as a genuine link between the community and FSIG/the Center for Human Development.",
+   "is_header": false,
+   "start": 24820,
+   "end": 25063
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "The nurses are in the communities 5 days a week providing preventative care and managing pregnancy and neonatal/early childhood complications.",
+   "is_header": false,
+   "start": 25064,
+   "end": 25206
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "As such, our main plans for collecting, assessing, reporting, and managing solicited and spontaneous reported adverse events or other unintended effects of our trial intervention depend on the nurses, the Community Advisory Board, and the women themselves.",
+   "is_header": false,
+   "start": 25207,
+   "end": 25463
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "We will not be monitoring specifically for adverse effects of study medications as they are not themselves under study.",
+   "is_header": false,
+   "start": 25464,
+   "end": 25583
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "Therefore, we depend on women to contact their community nurse and, if they do not feel comfortable, their community leadership regarding any adverse events they are experiencing.",
+   "is_header": false,
+   "start": 25584,
+   "end": 25763
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "The nurses share their work cell phone numbers and patients call them and the nursing supervisor frequently.",
+   "is_header": false,
+   "start": 25764,
+   "end": 25872
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "Patients also know that the Center for Human Development clinic is open to provide care to them at any time.",
+   "is_header": false,
+   "start": 25873,
+   "end": 25981
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "In this way, we hope that the community safety net established through trust and partnership between the Center for Human Development and the community will help with finding and managing adverse events during the study.",
+   "is_header": false,
+   "start": 25982,
+   "end": 26202
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Harms"
+   ],
+   "text": "There are also standard operating procedures for the study staff to follow if any of these adverse events occur.",
+   "is_header": false,
+   "start": 26203,
+   "end": 26315
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Auditing"
+   ],
+   "text": "Auditing",
+   "is_header": true,
+   "start": 26317,
+   "end": 26329
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Auditing"
+   ],
+   "text": "The Principal Investigator (PI) and the Senior Foreign Investigator (SFI) are responsible for auditing trial conduct in person, while the data manager audits the actual data being entered on a biweekly basis.",
+   "is_header": false,
+   "start": 26331,
+   "end": 26539
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Auditing"
+   ],
+   "text": "Our team meets as a group to discuss study activities every other week, and data issues and inconsistencies are often addressed at that time.",
+   "is_header": false,
+   "start": 26540,
+   "end": 26681
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Auditing"
+   ],
+   "text": "Between the PI, SFI, and other co-investigators on the study, site visits are made every 1 to 3 months to observe study activities and to provide audit and feedback on the consent process and data entry.",
+   "is_header": false,
+   "start": 26682,
+   "end": 26885
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods: monitoring",
+   "section_path": [
+    "Methods: monitoring",
+    "Auditing"
+   ],
+   "text": "There are no planned procedures for an independent audit of trial conduct.",
+   "is_header": false,
+   "start": 26886,
+   "end": 26960
+  },
+  {
+   "sid": "s0189",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination"
+   ],
+   "text": "Ethics and dissemination",
+   "is_header": true,
+   "start": 26962,
+   "end": 26989
+  },
+  {
+   "sid": "s0190",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Research ethics approval"
+   ],
+   "text": "Research ethics approval",
+   "is_header": true,
+   "start": 26991,
+   "end": 27019
+  },
+  {
+   "sid": "s0191",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Research ethics approval"
+   ],
+   "text": "This study protocol, the data collection forms, and the consent form were approved by both the Colorado Multiple Institutional Review Board and their International Research Advisory Committee (COMIRB no. 17–1314) in the USA and by the Instituto de Nurtición de Centro América y Panamá (INCAP) in Guatemala (CIE-REV 076/2018), as well as by the Community Advisory Board.",
+   "is_header": false,
+   "start": 27021,
+   "end": 27390
+  },
+  {
+   "sid": "s0192",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Research ethics approval"
+   ],
+   "text": "Both ethics review committees are providing ongoing review of the study as it is being conducted.",
+   "is_header": false,
+   "start": 27391,
+   "end": 27488
+  },
+  {
+   "sid": "s0193",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Protocol amendments"
+   ],
+   "text": "Protocol amendments",
+   "is_header": true,
+   "start": 27490,
+   "end": 27513
+  },
+  {
+   "sid": "s0194",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Protocol amendments"
+   ],
+   "text": "Any protocol modifications will be communicated to COMIRB and INCAP at the time of modification and again on annual review according to the procedures of the ethics review committees.",
+   "is_header": false,
+   "start": 27515,
+   "end": 27698
+  },
+  {
+   "sid": "s0195",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Consent"
+   ],
+   "text": "Consent",
+   "is_header": true,
+   "start": 27700,
+   "end": 27711
+  },
+  {
+   "sid": "s0196",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Consent"
+   ],
+   "text": "The community nurses who double as the study staff for this project will obtain informed consent and assent from potential trial participants or authorized surrogates using the flipchart and the informed consent documentation, as previously described.",
+   "is_header": false,
+   "start": 27713,
+   "end": 27964
+  },
+  {
+   "sid": "s0197",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Consent"
+   ],
+   "text": "The consent includes language about the use of patient data for analysis but no patient identifiers except study cluster are of relevance to the primary outcome.",
+   "is_header": false,
+   "start": 27965,
+   "end": 28126
+  },
+  {
+   "sid": "s0198",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Consent"
+   ],
+   "text": "No biological specimens are being collected that might be used for ancillary studies.",
+   "is_header": false,
+   "start": 28127,
+   "end": 28212
+  },
+  {
+   "sid": "s0199",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Consent"
+   ],
+   "text": "Personal information about the participants is collected on study forms and stored in REDCap, as previously described.",
+   "is_header": false,
+   "start": 28213,
+   "end": 28331
+  },
+  {
+   "sid": "s0200",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Consent"
+   ],
+   "text": "We plan to and have ethics approval to link our forms by the participants’ Madres Sanas identification number to use routinely collected quality improvement sociodemographic and pregnancy data to describe the women included in our study sample.",
+   "is_header": false,
+   "start": 28332,
+   "end": 28576
+  },
+  {
+   "sid": "s0201",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Confidentiality"
+   ],
+   "text": "Confidentiality",
+   "is_header": true,
+   "start": 28578,
+   "end": 28597
+  },
+  {
+   "sid": "s0202",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Confidentiality"
+   ],
+   "text": "The data is stored on a password-protected server at the University of Colorado.",
+   "is_header": false,
+   "start": 28599,
+   "end": 28679
+  },
+  {
+   "sid": "s0203",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Confidentiality"
+   ],
+   "text": "No one will be able to access the data other than team members listed on the institutional review board application, and data access will be monitored by the data manager.",
+   "is_header": false,
+   "start": 28680,
+   "end": 28851
+  },
+  {
+   "sid": "s0204",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Confidentiality"
+   ],
+   "text": "After the trial is complete data will be kept until the ethics approvals are no longer able to be renewed, at which point the data will be destroyed.",
+   "is_header": false,
+   "start": 28852,
+   "end": 29001
+  },
+  {
+   "sid": "s0205",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Access to data"
+   ],
+   "text": "Access to data",
+   "is_header": true,
+   "start": 29003,
+   "end": 29021
+  },
+  {
+   "sid": "s0206",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Access to data"
+   ],
+   "text": "The PI, SFI, and data manager will have access to the final trial dataset, as outlined in the institutional review board approval.",
+   "is_header": false,
+   "start": 29023,
+   "end": 29153
+  },
+  {
+   "sid": "s0207",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Access to data"
+   ],
+   "text": "If other members of the team wish to access the data we will have to pursue an ethical review addendum, but we have no plans to broaden access to the dataset at this time.",
+   "is_header": false,
+   "start": 29154,
+   "end": 29325
+  },
+  {
+   "sid": "s0208",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Access to data"
+   ],
+   "text": "We have no contractual agreements specific to this dataset, but the relationship between the University of Colorado and FSIG is mediated by a memorandum of understanding.",
+   "is_header": false,
+   "start": 29326,
+   "end": 29496
+  },
+  {
+   "sid": "s0209",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Ancillary and post-trial care"
+   ],
+   "text": "Ancillary and post-trial care",
+   "is_header": true,
+   "start": 29498,
+   "end": 29531
+  },
+  {
+   "sid": "s0210",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Ancillary and post-trial care"
+   ],
+   "text": "Patients have access to the community nurses and the clinic at the Center for Human Development for ancillary and post-trial care.",
+   "is_header": false,
+   "start": 29533,
+   "end": 29663
+  },
+  {
+   "sid": "s0211",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Ancillary and post-trial care"
+   ],
+   "text": "Care related to any adverse outcomes of any contraceptive use will be covered by study funds, but routine contraceptive management and care will not be covered under study protocols.",
+   "is_header": false,
+   "start": 29664,
+   "end": 29846
+  },
+  {
+   "sid": "s0212",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Ancillary and post-trial care"
+   ],
+   "text": "We do not intend to compensate participants who suffer harm from the trial beyond providing treatment for adverse outcomes of trial participation.",
+   "is_header": false,
+   "start": 29847,
+   "end": 29993
+  },
+  {
+   "sid": "s0213",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Dissemination policy"
+   ],
+   "text": "Dissemination policy",
+   "is_header": true,
+   "start": 29995,
+   "end": 30019
+  },
+  {
+   "sid": "s0214",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Dissemination policy"
+   ],
+   "text": "We plan to communicate trial results to the Community Advisory Board as a way of communicating back to the community and the study participants as we do not have a convenient way to provide results to the women such as a mailing or email address.",
+   "is_header": false,
+   "start": 30021,
+   "end": 30267
+  },
+  {
+   "sid": "s0215",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Dissemination policy"
+   ],
+   "text": "We intend to disseminate the results to health-care professionals and the public via publication of abstracts, manuscripts, and oral presentations at Guatemalan and American obstetric and gynecologic conferences.",
+   "is_header": false,
+   "start": 30268,
+   "end": 30480
+  },
+  {
+   "sid": "s0216",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Dissemination policy"
+   ],
+   "text": "We do not currently have any publication restrictions.",
+   "is_header": false,
+   "start": 30481,
+   "end": 30535
+  },
+  {
+   "sid": "s0217",
+   "section": "Ethics and dissemination",
+   "section_path": [
+    "Ethics and dissemination",
+    "Dissemination policy"
+   ],
+   "text": "Authorship will include the same members of the team and authorship as the protocol and we do not intend to use professional writers.",
+   "is_header": false,
+   "start": 30536,
+   "end": 30669
+  },
+  {
+   "sid": "s0218",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "Trial status",
+   "is_header": true,
+   "start": 30671,
+   "end": 30686
+  },
+  {
+   "sid": "s0219",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "This is protocol version v05-Oct-2017.",
+   "is_header": false,
+   "start": 30688,
+   "end": 30726
+  },
+  {
+   "sid": "s0220",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "The date of first enrollment was 23 October 2018.",
+   "is_header": false,
+   "start": 30727,
+   "end": 30776
+  },
+  {
+   "sid": "s0221",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "The study is anticipated to be fully enrolled by 31 December 2019, and we anticipate our final study data to be collected by 31 December 2020.",
+   "is_header": false,
+   "start": 30777,
+   "end": 30919
+  },
+  {
+   "sid": "s0222",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information",
+   "is_header": true,
+   "start": 30921,
+   "end": 30949
+  },
+  {
+   "sid": "s0223",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Additional file 1.",
+   "is_header": false,
+   "start": 30951,
+   "end": 30969
+  },
+  {
+   "sid": "s0224",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Data collection forms.(66K, pdf)",
+   "is_header": false,
+   "start": 30970,
+   "end": 31002
+  },
+  {
+   "sid": "s0225",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Additional file 2.",
+   "is_header": false,
+   "start": 31004,
+   "end": 31022
+  },
+  {
+   "sid": "s0226",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "SPIRIT checklist.(122K, doc)",
+   "is_header": false,
+   "start": 31023,
+   "end": 31051
+  },
+  {
+   "sid": "s0227",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 31053,
+   "end": 31072
+  },
+  {
+   "sid": "s0228",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "We thank all the women and men involved in the collection of the data analyzed in this work and all the women who participated in the study — their health, well-being, and successful pregnancy outcomes are the motivation for performing this work.",
+   "is_header": false,
+   "start": 31074,
+   "end": 31320
+  },
+  {
+   "sid": "s0229",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "The findings presented in this paper represent the views of the named authors only, and not the views of their institutions or organizations.",
+   "is_header": false,
+   "start": 31321,
+   "end": 31462
+  },
+  {
+   "sid": "s0230",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 31464,
+   "end": 31480
+  },
+  {
+   "sid": "s0231",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "COMIRB| Colorado Multiple Institutional Review Board and their International Research Advisory Committee",
+   "is_header": false,
+   "start": 31481,
+   "end": 31585
+  },
+  {
+   "sid": "s0232",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 31586,
+   "end": 31593
+  },
+  {
+   "sid": "s0233",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "FSIG| Fundación para la Salud Integral de los Guatemaltecos",
+   "is_header": false,
+   "start": 31594,
+   "end": 31653
+  },
+  {
+   "sid": "s0234",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "INCAP| Instituto de Nurtición de Centro América y Panamá",
+   "is_header": false,
+   "start": 31654,
+   "end": 31710
+  },
+  {
+   "sid": "s0235",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PI| Principal Investigator",
+   "is_header": false,
+   "start": 31711,
+   "end": 31737
+  },
+  {
+   "sid": "s0236",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "REDCap| Research Electronic Data Capture",
+   "is_header": false,
+   "start": 31738,
+   "end": 31778
+  },
+  {
+   "sid": "s0237",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SFI| Senior Foreign Investigator",
+   "is_header": false,
+   "start": 31779,
+   "end": 31811
+  },
+  {
+   "sid": "s0238",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 31813,
+   "end": 31838
+  },
+  {
+   "sid": "s0239",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "For this trial, there is no coordinating center, steering committee, or endpoint adjudication committee.",
+   "is_header": false,
+   "start": 31840,
+   "end": 31944
+  },
+  {
+   "sid": "s0240",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "The data manager is listed below, as are all the individuals involved in trial oversight.",
+   "is_header": false,
+   "start": 31945,
+   "end": 32034
+  },
+  {
+   "sid": "s0241",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "PI: MSH is the PI and is involved in study design, protocol development, and ethics approval.",
+   "is_header": false,
+   "start": 32035,
+   "end": 32128
+  },
+  {
+   "sid": "s0242",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "SB-M is the SFI and is involved in protocol translation, ethics approval, and study execution.",
+   "is_header": false,
+   "start": 32129,
+   "end": 32223
+  },
+  {
+   "sid": "s0243",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "CR is the study coordinator and is involved in recruitment and retention.",
+   "is_header": false,
+   "start": 32224,
+   "end": 32297
+  },
+  {
+   "sid": "s0244",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "AJ-Z is the data manager and is involved in data quality.",
+   "is_header": false,
+   "start": 32298,
+   "end": 32355
+  },
+  {
+   "sid": "s0245",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "GH is a co-investigator and is involved as a content expert, in study design, and in protocol development.",
+   "is_header": false,
+   "start": 32356,
+   "end": 32462
+  },
+  {
+   "sid": "s0246",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "SS is the data analyst and is involved in data analysis and randomization.",
+   "is_header": false,
+   "start": 32463,
+   "end": 32537
+  },
+  {
+   "sid": "s0247",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "EJ-C is the biostatistician and is involved in the data analysis plan and randomization.",
+   "is_header": false,
+   "start": 32538,
+   "end": 32626
+  },
+  {
+   "sid": "s0248",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "AB is the foreign co-investigator and is involved in community programming.",
+   "is_header": false,
+   "start": 32627,
+   "end": 32702
+  },
+  {
+   "sid": "s0249",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "EA is the Director of FSIG Research and is involved in study site management of research infrastructure.",
+   "is_header": false,
+   "start": 32703,
+   "end": 32807
+  },
+  {
+   "sid": "s0250",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "SB is a co- investigator and is involved in study site management of clinical infrastructure.",
+   "is_header": false,
+   "start": 32808,
+   "end": 32901
+  },
+  {
+   "sid": "s0251",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "JS is a senior co-investigator and is involved as a content expert, in study design and in protocol development.",
+   "is_header": false,
+   "start": 32902,
+   "end": 33014
+  },
+  {
+   "sid": "s0252",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors read and approved the final manuscript.",
+   "is_header": false,
+   "start": 33015,
+   "end": 33066
+  },
+  {
+   "sid": "s0253",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 33068,
+   "end": 33078
+  },
+  {
+   "sid": "s0254",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "Funding was obtained from the Eunice Kennedy Shriver National Institute of Child Health and Human Development Women’s Reproductive Health Research Fellowship (5K12HD001271–18).",
+   "is_header": false,
+   "start": 33080,
+   "end": 33256
+  },
+  {
+   "sid": "s0255",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "The primary sponsor is the University of Colorado School of Medicine, Department of Obstetrics and Gynecology (Nanette Santoro, Nanette.santoro@ucdenver.edu).",
+   "is_header": false,
+   "start": 33257,
+   "end": 33415
+  },
+  {
+   "sid": "s0256",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "The study sponsor provided feedback on the study design, but since approving the aims and study design has not had any role in collection, management, analysis, or interpretation of data, the writing of this report, or the decision to submit this report for publication.",
+   "is_header": false,
+   "start": 33417,
+   "end": 33687
+  },
+  {
+   "sid": "s0257",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "The primary sponsor does not have ultimate authority over any of these activities, but does have ultimate authority over the funding.",
+   "is_header": false,
+   "start": 33688,
+   "end": 33821
+  },
+  {
+   "sid": "s0258",
+   "section": "Availability of data and materials",
+   "section_path": [
+    "Availability of data and materials"
+   ],
+   "text": "Availability of data and materials",
+   "is_header": true,
+   "start": 33823,
+   "end": 33860
+  },
+  {
+   "sid": "s0259",
+   "section": "Availability of data and materials",
+   "section_path": [
+    "Availability of data and materials"
+   ],
+   "text": "We intend to publish the protocol but have no plans to provide the participant-level dataset at this time.",
+   "is_header": false,
+   "start": 33862,
+   "end": 33968
+  },
+  {
+   "sid": "s0260",
+   "section": "Availability of data and materials",
+   "section_path": [
+    "Availability of data and materials"
+   ],
+   "text": "As this study is funded by the National Institutes of Health, the dataset may be required to become publicly available at some point in the future.",
+   "is_header": false,
+   "start": 33969,
+   "end": 34116
+  },
+  {
+   "sid": "s0261",
+   "section": "Availability of data and materials",
+   "section_path": [
+    "Availability of data and materials"
+   ],
+   "text": "Statistical code will be provided by specific request.",
+   "is_header": false,
+   "start": 34117,
+   "end": 34171
+  },
+  {
+   "sid": "s0262",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval and consent to participate",
+   "is_header": true,
+   "start": 34173,
+   "end": 34218
+  },
+  {
+   "sid": "s0263",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "This study protocol, the data collection forms, and the consent form were approved by both the COMIRB (no. 17–1314; approved 19 October 2017; re- approved 14 September 2018; contact: COMIRB@ucdenver.edu; 1.303.724.1055) in the USA and by INCAP in Guatemala (CIE-REV 076/2018; approved 13 July 2018; contact: www.cipec-incap.org; 502.2315.7900), as well as by the Community Advisory Board.",
+   "is_header": false,
+   "start": 34220,
+   "end": 34608
+  },
+  {
+   "sid": "s0264",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Both ethics review committees are providing ongoing review of the study as it is being conducted.",
+   "is_header": false,
+   "start": 34609,
+   "end": 34706
+  },
+  {
+   "sid": "s0265",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Consent for publication",
+   "is_header": true,
+   "start": 34708,
+   "end": 34734
+  },
+  {
+   "sid": "s0266",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 34736,
+   "end": 34751
+  },
+  {
+   "sid": "s0267",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 34753,
+   "end": 34775
+  },
+  {
+   "sid": "s0268",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 34777,
+   "end": 34835
+  },
+  {
+   "sid": "s0269",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Footnotes",
+   "is_header": true,
+   "start": 34837,
+   "end": 34849
+  },
+  {
+   "sid": "s0270",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Publisher’s Note",
+   "is_header": false,
+   "start": 34851,
+   "end": 34867
+  },
+  {
+   "sid": "s0271",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 34869,
+   "end": 34987
+  },
+  {
+   "sid": "s0272",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 34989,
+   "end": 35015
+  },
+  {
+   "sid": "s0273",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Margo S.",
+   "is_header": false,
+   "start": 35017,
+   "end": 35025
+  },
+  {
+   "sid": "s0274",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Harrison, Phone: 303.724.2938, Email: ude.revnedcu@nosirrah.ogram.",
+   "is_header": false,
+   "start": 35026,
+   "end": 35092
+  },
+  {
+   "sid": "s0275",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Saskia Bunge-Montes, Email: ude.revnedcu@setnomegnub.aiksas.",
+   "is_header": false,
+   "start": 35094,
+   "end": 35154
+  },
+  {
+   "sid": "s0276",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Claudia Rivera, Email: moc.liamg@ucgisf.arevir.aidualc.",
+   "is_header": false,
+   "start": 35156,
+   "end": 35211
+  },
+  {
+   "sid": "s0277",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Andrea Jimenez-Zambrano, Email: ude.revnedcu@onarbmaz-zenemij.aerdna.",
+   "is_header": false,
+   "start": 35213,
+   "end": 35282
+  },
+  {
+   "sid": "s0278",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Gretchen Heinrichs, Email: gro.ahhd@shcirnieh.nehcterg.",
+   "is_header": false,
+   "start": 35284,
+   "end": 35339
+  },
+  {
+   "sid": "s0279",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Sharon Scarbro, Email: ude.revnednu@orbracs.norahs.",
+   "is_header": false,
+   "start": 35341,
+   "end": 35392
+  },
+  {
+   "sid": "s0280",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Elizabeth Juarez-Colunga, Email: ude.revnedcu@agnuloc-zerauj.htebazilE.",
+   "is_header": false,
+   "start": 35394,
+   "end": 35465
+  },
+  {
+   "sid": "s0281",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Antonio Bolanos, Email: ude.revnedcu@sonalob.oinotna.",
+   "is_header": false,
+   "start": 35467,
+   "end": 35520
+  },
+  {
+   "sid": "s0282",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Edwin Asturias, Email: ude.revnedcu@sairutsa.niwde.",
+   "is_header": false,
+   "start": 35522,
+   "end": 35573
+  },
+  {
+   "sid": "s0283",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Stephen Berman, Email: ude.revnedcu@namreb.nehpets.",
+   "is_header": false,
+   "start": 35575,
+   "end": 35626
+  },
+  {
+   "sid": "s0284",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Jeanelle Sheeder, Email: ude.revnedcu@redeehs.ellenaej.",
+   "is_header": false,
+   "start": 35628,
+   "end": 35683
+  },
+  {
+   "sid": "s0285",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information",
+   "is_header": true,
+   "start": 35685,
+   "end": 35713
+  },
+  {
+   "sid": "s0286",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information accompanies this paper at 10.1186/s13063-019-3735-3.",
+   "is_header": false,
+   "start": 35715,
+   "end": 35793
+  }
+ ],
+ "title": "Delivery of home-based postpartum contraception in rural Guatemalan women: a cluster-randomized trial protocol"
+}

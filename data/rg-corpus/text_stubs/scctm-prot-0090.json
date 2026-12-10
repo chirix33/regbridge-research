@@ -1,0 +1,3108 @@
+{
+ "doc_id": "scctm-prot-0090",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC5898565",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by-nc-nd",
+  "redistributable_text": false,
+  "scctm_pair_id": 90,
+  "scctm_split": "valid",
+  "paired_doc_id": "scctm-res-0090",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/090_PMC5898565.txt",
+  "text_sha256": "6e4505478e868cc349616fdc897b88b99369869e287a26afd00f9f5728abbcc5"
+ },
+ "text_removed": "article licence does not allow redistribution; rebuild with release_texts.py rebuild",
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "is_header": false,
+   "start": 0,
+   "end": 249,
+   "text": null,
+   "text_sha256": "4cd35657e4e6311edeb2d013a25294dbb5ab31820beca9b2f9bc50007f9fb06f"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": true,
+   "start": 251,
+   "end": 262,
+   "text": null,
+   "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 264,
+   "end": 369,
+   "text": null,
+   "text_sha256": "1e6596e11b0bf58f3281673a451dc6cc8dffb499aa4227a308d56979985e30c5"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 370,
+   "end": 552,
+   "text": null,
+   "text_sha256": "a4c2be1c71fed510b649661f99074ffdfd3448e03c68cde140623be528859cc1"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 553,
+   "end": 703,
+   "text": null,
+   "text_sha256": "ae10d780e46ba4f3fb16f9cbc2eccea0292124f04c88cbae655431d3c2c18fb2"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 704,
+   "end": 920,
+   "text": null,
+   "text_sha256": "657a9a193eef5fed825fae97ed591c0f90a396b8041dac5216ac738618213e4a"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 921,
+   "end": 1021,
+   "text": null,
+   "text_sha256": "945f3d27a686d0dceba21f29ccca22028181e4109f9b1bf3c6c7ecedab6d7df1"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1022,
+   "end": 1118,
+   "text": null,
+   "text_sha256": "d8cf62bca84b2aaab658c887cd353c29cf0724c409459ee8897dad06b2254ecc"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1119,
+   "end": 1222,
+   "text": null,
+   "text_sha256": "e5f0eaf8e18f9c23c493dc660aea8b019aa35805b34dcb0f0265c094d4cb9318"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1223,
+   "end": 1568,
+   "text": null,
+   "text_sha256": "27f672e6757cef881b38afaea8d493e8d93274ae3b30502123c110b06035ca5a"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1569,
+   "end": 1634,
+   "text": null,
+   "text_sha256": "fe52bab010ab4da0e5b456ae9fa05fbd4c54216bbe3c3a6c667286f892561dd8"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1635,
+   "end": 1754,
+   "text": null,
+   "text_sha256": "a98116ed1aa9baacdff4066b51746b5c7c0478c27aad3688c00026acaea99278"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1756,
+   "end": 1831,
+   "text": null,
+   "text_sha256": "5b313fe94793f541d52bbf75a6812aaef8bc7fecab7a5aa2cea9bc17dba33385"
+  },
+  {
+   "sid": "s0013",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": true,
+   "start": 1833,
+   "end": 1866,
+   "text": null,
+   "text_sha256": "91a79343ab60e63e9d37b345f0dddd9a8ac521c3e7af4fa8960ebfc62d42cc50"
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 1868,
+   "end": 2035,
+   "text": null,
+   "text_sha256": "91ed5e184017671778031cbb4513ceec5a207d936831c2b3b32975f496386564"
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 2036,
+   "end": 2312,
+   "text": null,
+   "text_sha256": "53a9f8f0f0397a8baa2a3e623f48309b23616cb868794cb276dd5c9881fd0ee8"
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 2313,
+   "end": 2438,
+   "text": null,
+   "text_sha256": "44fcfd7a1f01c4a3462368aad6d45d845255cc8e057b98d6e5ae304f4900e21c"
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 2440,
+   "end": 2585,
+   "text": null,
+   "text_sha256": "3c951ecb10ff3c262455988d23375e03cd699ac99499dea586d46b604826e4fe"
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 2586,
+   "end": 2728,
+   "text": null,
+   "text_sha256": "3b988387ee0f1bde735c3f65ef724f4f8aac18d4599326e70ed4aa92e74cc4f3"
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 2729,
+   "end": 2928,
+   "text": null,
+   "text_sha256": "e75fead8bc56cb25df021e114e52e79cc2c026edd92a4abca07c0648578f1fbf"
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 2929,
+   "end": 3209,
+   "text": null,
+   "text_sha256": "0790df522eb6199d5168933c38ff5e0424cb144baf9f969a14af5e8f84db1352"
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 3210,
+   "end": 3528,
+   "text": null,
+   "text_sha256": "232a325593ff0fe6441f7fbb520b8cab58a28b0175ab1ef1a8ded80b5780e65c"
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 3529,
+   "end": 3722,
+   "text": null,
+   "text_sha256": "ed841ae3c87d26e0f9ad3121676b7632a0c5f378eb08cd7464fa453febd0280a"
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 3724,
+   "end": 3931,
+   "text": null,
+   "text_sha256": "42adbd442abd4153171fa702219329ef9834c8f5fd026aa29394fc338d705ffa"
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 3932,
+   "end": 4122,
+   "text": null,
+   "text_sha256": "21f7ca7f44a7e4d0c57b8662828efa7aefa541be283b0c821175a054ecf525ed"
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 4123,
+   "end": 4282,
+   "text": null,
+   "text_sha256": "1852dbfc15aa40a6d91abce8d8648de2eefaf4b11467c316429dcb58f040ddc5"
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 4283,
+   "end": 4380,
+   "text": null,
+   "text_sha256": "9fd473d6ea15cabb15cd1c1b700bfda51de965ef8698ef0ebe69c289b5417000"
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 4381,
+   "end": 4609,
+   "text": null,
+   "text_sha256": "c4d46698b315be42ad28eab99ad465051e4a2803551b383b63647e137f3af768"
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction and background",
+   "section_path": [
+    "1. Introduction and background"
+   ],
+   "is_header": false,
+   "start": 4610,
+   "end": 4722,
+   "text": null,
+   "text_sha256": "036bd6fcfde9cc77c9abf60e96ca034562c09a7606154b8c87ea654485bba0a7"
+  },
+  {
+   "sid": "s0029",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population"
+   ],
+   "is_header": true,
+   "start": 4724,
+   "end": 4766,
+   "text": null,
+   "text_sha256": "5d5b9cb2b648f46e148053e4104820114d7a789bf39afa9fb124dc5a22c3d7a3"
+  },
+  {
+   "sid": "s0030",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.1. Study design"
+   ],
+   "is_header": true,
+   "start": 4768,
+   "end": 4789,
+   "text": null,
+   "text_sha256": "2420451239eb8fa750ad03e304cd75a2759ca631b9829f39b423656ac747a598"
+  },
+  {
+   "sid": "s0031",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 4791,
+   "end": 4968,
+   "text": null,
+   "text_sha256": "b58aa0eaacb04866f747d3f2fe6723147e21ad8d6d6f06c2171fc144cc63c497"
+  },
+  {
+   "sid": "s0032",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 4969,
+   "end": 5047,
+   "text": null,
+   "text_sha256": "05e2ca6232a395e413837bc06996e998a5a7e5b67037e8cac0088523b4eabb01"
+  },
+  {
+   "sid": "s0033",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 5048,
+   "end": 5274,
+   "text": null,
+   "text_sha256": "c4b184e843d5d51d5fc36340bc75d030b2b26973316a551d132840c281a56f76"
+  },
+  {
+   "sid": "s0034",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 5275,
+   "end": 5402,
+   "text": null,
+   "text_sha256": "a4b3951c1fac6ee7b0538befe21d9f47b819cb3352e655a622125abd5efc6f11"
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 5403,
+   "end": 5612,
+   "text": null,
+   "text_sha256": "5804ae20394752b0de00dff7ba5a3bfb561edebda13e264a0dcb43bc1091b610"
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.2. Research aims and hypothesis"
+   ],
+   "is_header": true,
+   "start": 5614,
+   "end": 5651,
+   "text": null,
+   "text_sha256": "438afab9afba9dbfe1b51ae44ee8adbf36c12592df8b734f50f1b85e29755455"
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.2. Research aims and hypothesis"
+   ],
+   "is_header": false,
+   "start": 5653,
+   "end": 5802,
+   "text": null,
+   "text_sha256": "15e61413c81a0b130eaa01602a54d21b6d01224c393ea8e72c8a3a645e44803e"
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.2. Research aims and hypothesis"
+   ],
+   "is_header": false,
+   "start": 5803,
+   "end": 6019,
+   "text": null,
+   "text_sha256": "3c309263e100bb7cf90728c7d0e58363602ac67ae8f83bb8bf5a5c4e3772290d"
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.2. Research aims and hypothesis"
+   ],
+   "is_header": false,
+   "start": 6021,
+   "end": 6463,
+   "text": null,
+   "text_sha256": "6f6c527eab418f6f5764c23d1857fd0cb6b3be14938537d8aedc24daa57ef5a0"
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.2. Research aims and hypothesis"
+   ],
+   "is_header": false,
+   "start": 6464,
+   "end": 6691,
+   "text": null,
+   "text_sha256": "4ee007fa01e9c7316ddb8a546c7ce2137db1fe815ed52199dc37035565c9bf0a"
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": true,
+   "start": 6693,
+   "end": 6751,
+   "text": null,
+   "text_sha256": "c5f28ceae8683fb53c7f462da496132639e3a96ce810c21bf6c86914733593cd"
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": false,
+   "start": 6753,
+   "end": 7019,
+   "text": null,
+   "text_sha256": "568784b0c005cb97e62ebbd8b2e103f70c731bb35e12edb8c084fde76b9c241b"
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": false,
+   "start": 7020,
+   "end": 7230,
+   "text": null,
+   "text_sha256": "2a964c296f62703fbe70d62277b81f178d26adc8eb4f72e3a7df67113d4c2c16"
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": false,
+   "start": 7231,
+   "end": 7380,
+   "text": null,
+   "text_sha256": "697f6463084a9c6498a48e6df1249c78a3b4fbf07383ae18ae94f6e8ffb0932a"
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": false,
+   "start": 7382,
+   "end": 7600,
+   "text": null,
+   "text_sha256": "a4dc3c62e7c9d9e98cdb48dca2cbf91fb9173268d81c3996508ca65671d8fa5b"
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": false,
+   "start": 7601,
+   "end": 7673,
+   "text": null,
+   "text_sha256": "d911a92ac96d66146eb6917bc4b94c22cb6f4e45b6e6edd0653225202c5621a4"
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": false,
+   "start": 7674,
+   "end": 7881,
+   "text": null,
+   "text_sha256": "d6f5ad8dccf9c47ed6fb3afd979fd4c4cd043165a28bb12d8a46b695b5002b98"
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": false,
+   "start": 7883,
+   "end": 8154,
+   "text": null,
+   "text_sha256": "f7439c57e6be23292aeb457fb5f24e61800f3a479b0361bce66b5cd66758f111"
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.3. Study population and inclusion/exclusion criteria"
+   ],
+   "is_header": false,
+   "start": 8155,
+   "end": 8415,
+   "text": null,
+   "text_sha256": "6276354c2c94a0d15f986e90813b7d5515cabd5179c66139bf4ddd9b01b59c1b"
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.4. Recruitment procedures"
+   ],
+   "is_header": true,
+   "start": 8417,
+   "end": 8448,
+   "text": null,
+   "text_sha256": "292bb764af2bdc745359f44536daab13dfaa6ba11002285a9ddc1d55faec5468"
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.4. Recruitment procedures"
+   ],
+   "is_header": false,
+   "start": 8450,
+   "end": 8628,
+   "text": null,
+   "text_sha256": "c2c544d708fc2de8f202dfa2d8cc890b4f1da6f6e6c52c50136e7f00f636ce1f"
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.4. Recruitment procedures"
+   ],
+   "is_header": false,
+   "start": 8629,
+   "end": 8778,
+   "text": null,
+   "text_sha256": "9feb4a4f8a42d7e17a5fe3f96365d3b0869d6faaa16741219cb61a680b3e6e01"
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.4. Recruitment procedures"
+   ],
+   "is_header": false,
+   "start": 8779,
+   "end": 8909,
+   "text": null,
+   "text_sha256": "8ea84219511fdf66ab89e1b1ea938472776e2047fafe292cca0597763118ee42"
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design"
+   ],
+   "is_header": true,
+   "start": 8911,
+   "end": 8984,
+   "text": null,
+   "text_sha256": "b12fd5cafdd2d59e9fcf6efc3d3495300986a9f33bf2a6fb58d5019a4fa680e0"
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations"
+   ],
+   "is_header": true,
+   "start": 8986,
+   "end": 9025,
+   "text": null,
+   "text_sha256": "524b64c0113d5ebef289f3081d99045e72d6fc7287e8541bf97a7625e1e02070"
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations"
+   ],
+   "is_header": false,
+   "start": 9027,
+   "end": 9331,
+   "text": null,
+   "text_sha256": "b21f67d2db8827f4c379a66b38c192b7a89603717a69b2eec88485b783283745"
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations"
+   ],
+   "is_header": false,
+   "start": 9333,
+   "end": 9581,
+   "text": null,
+   "text_sha256": "cf78887e18c12cdf3ac44e51afdfd58721b3ac49809ab149a7407b4c5048d054"
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations"
+   ],
+   "is_header": false,
+   "start": 9582,
+   "end": 9874,
+   "text": null,
+   "text_sha256": "327d424baf0690e4fc668d668c58c133db5f30a1c106876f0ad9a86b9a9a6e9d"
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations"
+   ],
+   "is_header": false,
+   "start": 9875,
+   "end": 10042,
+   "text": null,
+   "text_sha256": "ea89c91e446d0c7fa8c6992735b602e7837caa1cd59674c7dbe69688082a43d2"
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.1. Study medication preparation, storage and administration"
+   ],
+   "is_header": true,
+   "start": 10044,
+   "end": 10115,
+   "text": null,
+   "text_sha256": "dae477b16f82e1735054299da26814c8d5110c4eef287f95a7b031241b56cfff"
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.1. Study medication preparation, storage and administration"
+   ],
+   "is_header": false,
+   "start": 10117,
+   "end": 10254,
+   "text": null,
+   "text_sha256": "656e1e51fd68b0db98b83660de170e0b3ca79077f4ce68075b82fbba004acd0f"
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.1. Study medication preparation, storage and administration"
+   ],
+   "is_header": false,
+   "start": 10255,
+   "end": 10336,
+   "text": null,
+   "text_sha256": "0c6449cee06a1ae5a63b521b756489e43424c6e1ff32214f5f56e785d9b0cc5f"
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.1. Study medication preparation, storage and administration"
+   ],
+   "is_header": false,
+   "start": 10337,
+   "end": 10438,
+   "text": null,
+   "text_sha256": "4bf4020a57febe54990178d5912551652878e3ed2211925f5e6069bddd929a09"
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.1. Study medication preparation, storage and administration"
+   ],
+   "is_header": false,
+   "start": 10440,
+   "end": 10605,
+   "text": null,
+   "text_sha256": "5b0669c923412aea54cbf32875f7118eb3da64dc33860d4009821b9f1d86d841"
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.1. Study medication preparation, storage and administration"
+   ],
+   "is_header": false,
+   "start": 10606,
+   "end": 10797,
+   "text": null,
+   "text_sha256": "61380c5761c28f16e17fc129a9552bdbb0636be9f038ec6e90a20771e8d2e885"
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.1. Study medication preparation, storage and administration"
+   ],
+   "is_header": false,
+   "start": 10798,
+   "end": 11100,
+   "text": null,
+   "text_sha256": "959d359411896d28fa888c89ae1708e23faa0b1386540272709352fb6213addd"
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.1. Study medication preparation, storage and administration"
+   ],
+   "is_header": false,
+   "start": 11101,
+   "end": 11221,
+   "text": null,
+   "text_sha256": "970a44bbdddc35c0d59c3b7dca1b3cb6ef45e32031107c322760c2951dcb70c7"
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.2. Timing of randomization"
+   ],
+   "is_header": true,
+   "start": 11223,
+   "end": 11261,
+   "text": null,
+   "text_sha256": "f93a5b650c92673004c99d298dd88ed24f8287200e925de9d489e3123aa3e629"
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.2. Timing of randomization"
+   ],
+   "is_header": false,
+   "start": 11263,
+   "end": 11483,
+   "text": null,
+   "text_sha256": "026f0ad1290789f73fb4ce7bba471ae6b2ec12de3351761c7debee7fd10ace3d"
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.2. Timing of randomization"
+   ],
+   "is_header": false,
+   "start": 11484,
+   "end": 11626,
+   "text": null,
+   "text_sha256": "4581347a416a9316729633b4e7df16ff1d9bc7e37aad06591903142adafb1f41"
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.1. Final design considerations",
+    "2.5.1.2. Timing of randomization"
+   ],
+   "is_header": false,
+   "start": 11627,
+   "end": 11746,
+   "text": null,
+   "text_sha256": "c3dbcb157d71d6691a8e66f16f5c373d3089dc280f09b00ed7b48886584b4a6f"
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.2. Study team and site"
+   ],
+   "is_header": true,
+   "start": 11748,
+   "end": 11779,
+   "text": null,
+   "text_sha256": "36e3cc7cd680edb3a8611ade74f8fbf61ae0a67b5eedf4ad3bf81a28aa2cfe18"
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.2. Study team and site"
+   ],
+   "is_header": false,
+   "start": 11781,
+   "end": 11945,
+   "text": null,
+   "text_sha256": "1bdb84d7e177c265446af53c5671fb5f9fb1406539c32ea65ee7b96f65e6a9be"
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.5. Protocol development, design issues and alternative study design",
+    "2.5.2. Study team and site"
+   ],
+   "is_header": false,
+   "start": 11946,
+   "end": 12070,
+   "text": null,
+   "text_sha256": "924569d0735dff296120133b0d799bf6769092dbeffd5a123b26de3e61c25914"
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": true,
+   "start": 12072,
+   "end": 12094,
+   "text": null,
+   "text_sha256": "4a149f6f0fed58b15515b0d9ea15ed1678a9c09d2b0ed1f4840bfb4ae35f7d80"
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12096,
+   "end": 12274,
+   "text": null,
+   "text_sha256": "131fa4a6dfa3165e185eb1ab05720a26a119aa7a62fc82e9513837c142b87f2a"
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12275,
+   "end": 12535,
+   "text": null,
+   "text_sha256": "b414215d729a17aa16fd06cd3622108fb413d6dbdbf1255cf9ad1b421e8385b1"
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12536,
+   "end": 12598,
+   "text": null,
+   "text_sha256": "9e3cf72d8c0034492a7d3b21d3890b376055687ffc1d772861f5c7e07ba55d82"
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12600,
+   "end": 12630,
+   "text": null,
+   "text_sha256": "6d9825992e477438cd589f8e5c8a8c0462f1e3c56bee4e0ee455bc5e49227904"
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12632,
+   "end": 12716,
+   "text": null,
+   "text_sha256": "c6441fb1206e930913577119e446e85ae29ee15f69ec5ab0ae076c3ac388ee0b"
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12717,
+   "end": 12806,
+   "text": null,
+   "text_sha256": "26f23a5eb1822a7d0b8f90208735f5890b60df25df24a9febecaad34fdf0bab1"
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12808,
+   "end": 12859,
+   "text": null,
+   "text_sha256": "0b43c00f7ca9427325609355c982813ded89819d2ad784d3281da61fdda7f6f6"
+  },
+  {
+   "sid": "s0083",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12861,
+   "end": 12873,
+   "text": null,
+   "text_sha256": "55c341462a6d73308c9d0ee95d5a844b9fe568b1c693b5e19bc43a07a1e14bfd"
+  },
+  {
+   "sid": "s0084",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12875,
+   "end": 12959,
+   "text": null,
+   "text_sha256": "3fb91cacd38c9a72a3a6693fb8f09a669f736acc23262ab92e9c0479f80bdcad"
+  },
+  {
+   "sid": "s0085",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 12961,
+   "end": 13011,
+   "text": null,
+   "text_sha256": "a13a5134c7fa89b3db8ef43458ed01fecbea6c33f69421a290ec0009246427b6"
+  },
+  {
+   "sid": "s0086",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 13013,
+   "end": 13027,
+   "text": null,
+   "text_sha256": "dfa3194f88653f5e2f54274f82703f55872753d6a190ea00beaa93412533b3e3"
+  },
+  {
+   "sid": "s0087",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 13029,
+   "end": 13100,
+   "text": null,
+   "text_sha256": "93ec553451998d01268a1f2d0c6ecce38439e405872d618815afb16f16ecb8aa"
+  },
+  {
+   "sid": "s0088",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.6. Randomization"
+   ],
+   "is_header": false,
+   "start": 13102,
+   "end": 13165,
+   "text": null,
+   "text_sha256": "5a77520654639a34743797ac8d1f8f26ca501dbc7f3994c01e70d60b39ff9567"
+  },
+  {
+   "sid": "s0089",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": true,
+   "start": 13167,
+   "end": 13204,
+   "text": null,
+   "text_sha256": "02fb7e43e958fcc9264a38067bc482da5fa469d81a56caa8bf1926e4a75447ea"
+  },
+  {
+   "sid": "s0090",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 13206,
+   "end": 13257,
+   "text": null,
+   "text_sha256": "90748bce866737c04adedd5f908dd826092e07e6105059592e77e4e2581bf520"
+  },
+  {
+   "sid": "s0091",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 13258,
+   "end": 13663,
+   "text": null,
+   "text_sha256": "c55e4bf73a19ee6915d3814b92a9a2c3e6bf7c07976725c61b3801bf3ac45d5d"
+  },
+  {
+   "sid": "s0092",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 13664,
+   "end": 13988,
+   "text": null,
+   "text_sha256": "937107a17077f9459bcbe57391a7b07abb3f032ada91b4aea7ffb2f9c3f03ad8"
+  },
+  {
+   "sid": "s0093",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 13989,
+   "end": 14068,
+   "text": null,
+   "text_sha256": "d79d6b577c1c88655717374aa4e20c19a13f51b1622d6048774a675fd99d9114"
+  },
+  {
+   "sid": "s0094",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 14069,
+   "end": 14311,
+   "text": null,
+   "text_sha256": "0d8fb65bc471a4844d18557590be5a66a8885865759c86c185967a818fd451c9"
+  },
+  {
+   "sid": "s0095",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 14312,
+   "end": 14542,
+   "text": null,
+   "text_sha256": "a403d5fe36a4fa94656f45ff6cce17adaba105290c19aaa64e146c4f6abe5e0b"
+  },
+  {
+   "sid": "s0096",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 14543,
+   "end": 14681,
+   "text": null,
+   "text_sha256": "20383afe13d48238f9894301d9eaf0417db6d1f369f28fcf861cac2b69492419"
+  },
+  {
+   "sid": "s0097",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 14682,
+   "end": 14781,
+   "text": null,
+   "text_sha256": "625bc4d2003c0688f2d09e4f9f67da932d81c29c24d3ab76dbaaf504989ecd19"
+  },
+  {
+   "sid": "s0098",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 14782,
+   "end": 14858,
+   "text": null,
+   "text_sha256": "34f8c392acaed964a0ef502af5fb62f2b72a77196b31c656bbe5c89a9139fa43"
+  },
+  {
+   "sid": "s0099",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 14859,
+   "end": 14968,
+   "text": null,
+   "text_sha256": "4ea28c0e01ab84ecc094ebfd82ee8ca5d2446926e47ce67f009cb6f1efc93667"
+  },
+  {
+   "sid": "s0100",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 14970,
+   "end": 14992,
+   "text": null,
+   "text_sha256": "55f1eba59f1694cf0708610421ee1eb63c0393dfec5bbeb47d0419f03e50005b"
+  },
+  {
+   "sid": "s0101",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 14994,
+   "end": 15245,
+   "text": null,
+   "text_sha256": "cc7ef1b6293b5b812853312b8ae1f357daf620499106b9f167d42cf9bb29bcdb"
+  },
+  {
+   "sid": "s0102",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 15246,
+   "end": 15374,
+   "text": null,
+   "text_sha256": "62406ffade700168652d9b62e7754fbc51cc741c0907dc3ada71fc46c6d72cff"
+  },
+  {
+   "sid": "s0103",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 15375,
+   "end": 15618,
+   "text": null,
+   "text_sha256": "12eab9f10a607a7c97f2f6de4a1e7686814639e35715e759473fa4e7b829c746"
+  },
+  {
+   "sid": "s0104",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.7. Ovarian stimulation protocol"
+   ],
+   "is_header": false,
+   "start": 15619,
+   "end": 15801,
+   "text": null,
+   "text_sha256": "3c65225053eb2aef341c76fe48f389f299b898b4769e784255d0896e5ccf428f"
+  },
+  {
+   "sid": "s0105",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": true,
+   "start": 15803,
+   "end": 15848,
+   "text": null,
+   "text_sha256": "556e54f37229a47eed05c38a1af85899599d2d324d73b2901c306d61f6e4a0bc"
+  },
+  {
+   "sid": "s0106",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 15850,
+   "end": 15904,
+   "text": null,
+   "text_sha256": "e86836ce50d9ec16a1bb242ac97b85b2c38bcec65ae62c787b81e85bfa1cd9c2"
+  },
+  {
+   "sid": "s0107",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 15905,
+   "end": 15987,
+   "text": null,
+   "text_sha256": "5ebaa466982b6a92b4888638132de32360d82faf18e700e7ce6273edbc62c010"
+  },
+  {
+   "sid": "s0108",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 15988,
+   "end": 16056,
+   "text": null,
+   "text_sha256": "c896553c3b3be23e664022a8601507388a9f9300cb363bd7040e83c690bb199d"
+  },
+  {
+   "sid": "s0109",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 16057,
+   "end": 16139,
+   "text": null,
+   "text_sha256": "44d552cad195a74dd8be8b960e4baae6a7de0a9cd1fdc4583b8411c342c152d2"
+  },
+  {
+   "sid": "s0110",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 16140,
+   "end": 16228,
+   "text": null,
+   "text_sha256": "0389214ae1b473faf8ec86a376ac88e852f8609e34916a2b4f2ed3ca456ba389"
+  },
+  {
+   "sid": "s0111",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 16229,
+   "end": 16400,
+   "text": null,
+   "text_sha256": "cd2a678002c6db71873557556a4477924819fb14f95d8c253df61a5cd7d8ad85"
+  },
+  {
+   "sid": "s0112",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 16401,
+   "end": 16553,
+   "text": null,
+   "text_sha256": "e9044c8d7848a052f4870082c2f9ba6c6e8059408f3681343b7fcb5ad82389a0"
+  },
+  {
+   "sid": "s0113",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 16554,
+   "end": 16762,
+   "text": null,
+   "text_sha256": "8e1a14c488a7758e216ee4b5cc42935b0991473e661931d4ffe003c9ce863868"
+  },
+  {
+   "sid": "s0114",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 16763,
+   "end": 16827,
+   "text": null,
+   "text_sha256": "8921871ae0113f90920d2cad624c15da3da9ae7548741a81e609b95dc8bb06d8"
+  },
+  {
+   "sid": "s0115",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.8. Study specific visits and procedures"
+   ],
+   "is_header": false,
+   "start": 16829,
+   "end": 16857,
+   "text": null,
+   "text_sha256": "2a964569542cab36272bf1752e2abe80e9f0b1510fd09917d7e387e268d6e53a"
+  },
+  {
+   "sid": "s0116",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.9. Study assessments"
+   ],
+   "is_header": true,
+   "start": 16859,
+   "end": 16885,
+   "text": null,
+   "text_sha256": "6f327ed6efb816465dbd370ca2603e31c91424f71c55c45dd8e41720387d0dd1"
+  },
+  {
+   "sid": "s0117",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.9. Study assessments"
+   ],
+   "is_header": false,
+   "start": 16887,
+   "end": 16940,
+   "text": null,
+   "text_sha256": "77072140ed799c8c5f33dea5b8a3279a2d5e8b4e2a16a22c3cfb31ba704f7cde"
+  },
+  {
+   "sid": "s0118",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.9. Study assessments"
+   ],
+   "is_header": false,
+   "start": 16941,
+   "end": 17104,
+   "text": null,
+   "text_sha256": "0df4deef603144e6569e883ae8e2e866f2069fbfba59a9567473abad81e94d16"
+  },
+  {
+   "sid": "s0119",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.9. Study assessments"
+   ],
+   "is_header": false,
+   "start": 17105,
+   "end": 17302,
+   "text": null,
+   "text_sha256": "70954cf579e293809d9ba7d8bb84b06edf8d52b8b9874640538d9ecd9844f974"
+  },
+  {
+   "sid": "s0120",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.9. Study assessments"
+   ],
+   "is_header": false,
+   "start": 17303,
+   "end": 17499,
+   "text": null,
+   "text_sha256": "8021b014c361d7e156b9b1621fef9acf32297def81e8f0f7af5b1d430c747d47"
+  },
+  {
+   "sid": "s0121",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.9. Study assessments"
+   ],
+   "is_header": false,
+   "start": 17500,
+   "end": 17626,
+   "text": null,
+   "text_sha256": "63a46343146c5584a363413d0486dd99b4cbd87d93d728f448459232b77e6d60"
+  },
+  {
+   "sid": "s0122",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.9. Study assessments"
+   ],
+   "is_header": false,
+   "start": 17627,
+   "end": 17778,
+   "text": null,
+   "text_sha256": "a5b3fe684dae603e5857ccd18301fe883d00de035f88bfbe16e1ad276e1cb589"
+  },
+  {
+   "sid": "s0123",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": true,
+   "start": 17780,
+   "end": 17820,
+   "text": null,
+   "text_sha256": "3f9c3dd67f256faca172376be3f99969caf652fc0ab34c18ff8d5ce43dbfccc1"
+  },
+  {
+   "sid": "s0124",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": false,
+   "start": 17822,
+   "end": 18031,
+   "text": null,
+   "text_sha256": "e38349b6aba3956d4fc792eddec0cd69d95c2aa1a86821432537013a69f59c51"
+  },
+  {
+   "sid": "s0125",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": false,
+   "start": 18032,
+   "end": 18264,
+   "text": null,
+   "text_sha256": "a130280bfbb8fa68932ad4800b2ef013b40966d4b698ac623cebc53848de1487"
+  },
+  {
+   "sid": "s0126",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": false,
+   "start": 18265,
+   "end": 18398,
+   "text": null,
+   "text_sha256": "510b3ac80efa65e6baf438f8e0770ece9788f72c2ea2e2441b0a668291cbc23e"
+  },
+  {
+   "sid": "s0127",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": false,
+   "start": 18399,
+   "end": 18584,
+   "text": null,
+   "text_sha256": "cf79dbab1ce027a447dc8be9d2dedb74b7db1497a5387abd72f57753c86ddfd5"
+  },
+  {
+   "sid": "s0128",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": false,
+   "start": 18585,
+   "end": 18853,
+   "text": null,
+   "text_sha256": "8c7d52644f1b2085c38bdc86c730278c6e50e69c9af20732436ee3418c7256ba"
+  },
+  {
+   "sid": "s0129",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": false,
+   "start": 18854,
+   "end": 18939,
+   "text": null,
+   "text_sha256": "e928e89e7292bf2d7092e10cfcdcaf81803d8afd3aa8f5e14f3a031460a4e551"
+  },
+  {
+   "sid": "s0130",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": false,
+   "start": 18940,
+   "end": 19037,
+   "text": null,
+   "text_sha256": "fbb7daae2ef7d6ef2f937d240bb6b8a272176d6da48974dca0706861e5a41f1a"
+  },
+  {
+   "sid": "s0131",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes"
+   ],
+   "is_header": false,
+   "start": 19038,
+   "end": 19151,
+   "text": null,
+   "text_sha256": "178f76f06f32c59da099f65bc39a0db5b1e4d20fdd0d90908cae3db5e0784321"
+  },
+  {
+   "sid": "s0132",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.1. Data and safety monitoring"
+   ],
+   "is_header": true,
+   "start": 19153,
+   "end": 19192,
+   "text": null,
+   "text_sha256": "663ae6b89aee61f4429ced3ba88ad5cff87bf9624e4f95a58b12bc6525b232c9"
+  },
+  {
+   "sid": "s0133",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.1. Data and safety monitoring"
+   ],
+   "is_header": false,
+   "start": 19194,
+   "end": 19272,
+   "text": null,
+   "text_sha256": "1703f55f0eafb334bf4f2f75e423c9e30334c6c9cfdf24d20837f97c59f9cbc1"
+  },
+  {
+   "sid": "s0134",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.1. Data and safety monitoring"
+   ],
+   "is_header": false,
+   "start": 19273,
+   "end": 19502,
+   "text": null,
+   "text_sha256": "55fc1185a3602738e7c4dd8f9b3f12ecf79b05378680f2e495b68607b9fcf868"
+  },
+  {
+   "sid": "s0135",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.1. Data and safety monitoring"
+   ],
+   "is_header": false,
+   "start": 19503,
+   "end": 19696,
+   "text": null,
+   "text_sha256": "4363f4097eaa3ab3f493ea42a993aad54e59e6994f8330da687015362de73bdd"
+  },
+  {
+   "sid": "s0136",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.1. Data and safety monitoring"
+   ],
+   "is_header": false,
+   "start": 19697,
+   "end": 19875,
+   "text": null,
+   "text_sha256": "482b94f5c3a622606d71e442cc4472448b50ef92e34a2d6543dba892f4110e99"
+  },
+  {
+   "sid": "s0137",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": true,
+   "start": 19877,
+   "end": 19928,
+   "text": null,
+   "text_sha256": "72f0cddc741cddc4e9e3f3423da6745837cdfaa3141dcc02785b50f4ebee576d"
+  },
+  {
+   "sid": "s0138",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 19930,
+   "end": 20089,
+   "text": null,
+   "text_sha256": "c430628a5a4b54ba02e01e42d86cc139b462768f8890f778c86f119afc1f9b9b"
+  },
+  {
+   "sid": "s0139",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20090,
+   "end": 20166,
+   "text": null,
+   "text_sha256": "20feab4847ecacc1deb0fbeba0b2ff9bf71c41586f37fce54316bfac9de7e45f"
+  },
+  {
+   "sid": "s0140",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20167,
+   "end": 20244,
+   "text": null,
+   "text_sha256": "c4e5d31f429690780bcf1e772165dfb9e41ab404dec4e46eb18c03d5e39ed2e1"
+  },
+  {
+   "sid": "s0141",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20245,
+   "end": 20312,
+   "text": null,
+   "text_sha256": "48af46c71f22057f582e05fddf11105bc2fff1d327c40bd5d6d962e645073a12"
+  },
+  {
+   "sid": "s0142",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20313,
+   "end": 20432,
+   "text": null,
+   "text_sha256": "401509dd4c066f4ba38cd2ded6acdaff8ffe51e8c0b11621b89f3810934bc34e"
+  },
+  {
+   "sid": "s0143",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20433,
+   "end": 20560,
+   "text": null,
+   "text_sha256": "e285347600c35f06485400e300f1440bc67f45a1753606bd870ca69df5a5a0fa"
+  },
+  {
+   "sid": "s0144",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20561,
+   "end": 20650,
+   "text": null,
+   "text_sha256": "d9a4831916a4af271f0cab0ad672ea0f48d3187f4f57a386be94f3734b186fe2"
+  },
+  {
+   "sid": "s0145",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20651,
+   "end": 20774,
+   "text": null,
+   "text_sha256": "cb077e6f34ee0511a4511ad275d96d8adbc59e7c56bf2b876d0aaa248e8684c4"
+  },
+  {
+   "sid": "s0146",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20775,
+   "end": 20914,
+   "text": null,
+   "text_sha256": "16ed8f8f04762662f454b6550c06b3039aaf1d5cec67cd32ebf45318ca3f8494"
+  },
+  {
+   "sid": "s0147",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.10. Primary and secondary outcomes",
+    "2.10.2. Interim safety and efficiency analysis"
+   ],
+   "is_header": false,
+   "start": 20915,
+   "end": 21034,
+   "text": null,
+   "text_sha256": "0a524aad40677a0d892729087576182c6b4f479ce681c7aac717cdeef5fff4d8"
+  },
+  {
+   "sid": "s0148",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis"
+   ],
+   "is_header": true,
+   "start": 21036,
+   "end": 21066,
+   "text": null,
+   "text_sha256": "3c91fb5fb0f641ebe4d287cd9e78ed2e32d18e8ddb2d48a2db662acb60aab42e"
+  },
+  {
+   "sid": "s0149",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.1. Power and sample size"
+   ],
+   "is_header": true,
+   "start": 21068,
+   "end": 21102,
+   "text": null,
+   "text_sha256": "87bc80c42726b68a1de907d327021e7bcbb4d31155c6c786d5d36e2989edc36b"
+  },
+  {
+   "sid": "s0150",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.1. Power and sample size"
+   ],
+   "is_header": false,
+   "start": 21104,
+   "end": 21355,
+   "text": null,
+   "text_sha256": "b9c72578098a4b1796f0b054fab7ea8445332ed61b9b6be0224867292da06fb7"
+  },
+  {
+   "sid": "s0151",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.1. Power and sample size"
+   ],
+   "is_header": false,
+   "start": 21356,
+   "end": 21470,
+   "text": null,
+   "text_sha256": "e2ca1ff48ee87b3043aaef1888cb11d92726f077bea3f4417b6fabda75fee0f7"
+  },
+  {
+   "sid": "s0152",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.1. Power and sample size"
+   ],
+   "is_header": false,
+   "start": 21471,
+   "end": 21733,
+   "text": null,
+   "text_sha256": "8aa3b7c17791d07e3614cab2f3baac91b062ef8d90c2c08186071f55b74ac455"
+  },
+  {
+   "sid": "s0153",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.1. Power and sample size"
+   ],
+   "is_header": false,
+   "start": 21735,
+   "end": 22016,
+   "text": null,
+   "text_sha256": "3948375fc9132b3c7e470fbf24d66ea363e70a2c157e0658270bdbbf2c7caf1b"
+  },
+  {
+   "sid": "s0154",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": true,
+   "start": 22018,
+   "end": 22069,
+   "text": null,
+   "text_sha256": "62612b9a08140e23c9f5e63b74eddf303a0d4e33d3f75605d78e5410aad55c3a"
+  },
+  {
+   "sid": "s0155",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 22071,
+   "end": 22211,
+   "text": null,
+   "text_sha256": "5bc5116349947c3e48758e0eba05c9e07f639215f305e54c5bf444512184f07b"
+  },
+  {
+   "sid": "s0156",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 22212,
+   "end": 22345,
+   "text": null,
+   "text_sha256": "eea08a285f433f945c92c0b9a99e60e160538e95d7edd1b3fc3d09b624419704"
+  },
+  {
+   "sid": "s0157",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 22347,
+   "end": 22617,
+   "text": null,
+   "text_sha256": "63dce165a4771dc05aa13639cec71c5ae68fa61d01c1c23ff09888a9be3a4c30"
+  },
+  {
+   "sid": "s0158",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 22618,
+   "end": 22771,
+   "text": null,
+   "text_sha256": "7e5a9f9c884a901afd89eead28637e585643f79677d7e76362f5298ab343a63d"
+  },
+  {
+   "sid": "s0159",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 22772,
+   "end": 22834,
+   "text": null,
+   "text_sha256": "c1ca32bd08c4e21a0f918452412d784df0afe7e491a15c2c463479d891f4b338"
+  },
+  {
+   "sid": "s0160",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 22836,
+   "end": 23116,
+   "text": null,
+   "text_sha256": "4e6f8c88e1d720ad72ba196f0eb588a51d012c5fb00c034c2566e5690205ed0b"
+  },
+  {
+   "sid": "s0161",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 23117,
+   "end": 23270,
+   "text": null,
+   "text_sha256": "7e5a9f9c884a901afd89eead28637e585643f79677d7e76362f5298ab343a63d"
+  },
+  {
+   "sid": "s0162",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 23271,
+   "end": 23354,
+   "text": null,
+   "text_sha256": "02259d03d0486369d97ced31819bf627a2c9ff98d7d2b004751da7bffaa066f3"
+  },
+  {
+   "sid": "s0163",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.2. Primary and secondary outcome analyses"
+   ],
+   "is_header": false,
+   "start": 23355,
+   "end": 23417,
+   "text": null,
+   "text_sha256": "c1ca32bd08c4e21a0f918452412d784df0afe7e491a15c2c463479d891f4b338"
+  },
+  {
+   "sid": "s0164",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.3. Missing data and dropouts"
+   ],
+   "is_header": true,
+   "start": 23419,
+   "end": 23457,
+   "text": null,
+   "text_sha256": "b345f3756629a0a374f29cd8e25c04eb443ddc9b58b06e980cff6bcbf0ce3948"
+  },
+  {
+   "sid": "s0165",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.3. Missing data and dropouts"
+   ],
+   "is_header": false,
+   "start": 23459,
+   "end": 23591,
+   "text": null,
+   "text_sha256": "be01a7a78137348a9f51582765fee03f0f435b12a1ef80a60f89f681ea436eb1"
+  },
+  {
+   "sid": "s0166",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.3. Missing data and dropouts"
+   ],
+   "is_header": false,
+   "start": 23592,
+   "end": 23693,
+   "text": null,
+   "text_sha256": "70a32069fe8a8e9ea5af0ac27793228e8a8565ae469533016c8bff9b4a351fec"
+  },
+  {
+   "sid": "s0167",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.3. Missing data and dropouts"
+   ],
+   "is_header": false,
+   "start": 23694,
+   "end": 23757,
+   "text": null,
+   "text_sha256": "7e47b289a875c31c461a20b957ea26d0b59d1e35e4922b39fbcb71b3a2efb02b"
+  },
+  {
+   "sid": "s0168",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.3. Missing data and dropouts"
+   ],
+   "is_header": false,
+   "start": 23758,
+   "end": 23854,
+   "text": null,
+   "text_sha256": "ca7ac36ef1cd12b0afdf4a738d8c054eac6470d231a52221352f2838dbac6ead"
+  },
+  {
+   "sid": "s0169",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.3. Missing data and dropouts"
+   ],
+   "is_header": false,
+   "start": 23855,
+   "end": 23921,
+   "text": null,
+   "text_sha256": "3d10b71339cca4d492092a5e24bd190fd47f2e4e6431f5bd05863d316f6f7e68"
+  },
+  {
+   "sid": "s0170",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.3. Missing data and dropouts"
+   ],
+   "is_header": false,
+   "start": 23922,
+   "end": 24021,
+   "text": null,
+   "text_sha256": "3de397e6c42df34704b5a9f7e55ee9b1dfe3d789de9961630a1958ee9c0bcbfe"
+  },
+  {
+   "sid": "s0171",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.11. Statistical analysis",
+    "2.11.3. Missing data and dropouts"
+   ],
+   "is_header": false,
+   "start": 24022,
+   "end": 24073,
+   "text": null,
+   "text_sha256": "4ea965d34770ae116c710ae4c45d97922bb0f6a8ee928f3b2d2d434ed630af03"
+  },
+  {
+   "sid": "s0172",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies"
+   ],
+   "is_header": true,
+   "start": 24075,
+   "end": 24102,
+   "text": null,
+   "text_sha256": "4f5c7d13e6f538900dfbbcddde9087d6897f5a149bfa1793445dbe367c167b4e"
+  },
+  {
+   "sid": "s0173",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": true,
+   "start": 24104,
+   "end": 24158,
+   "text": null,
+   "text_sha256": "e4433c3ab2a3145835359d5d0aa7a019257b2a619f954b6af22e7779913eaefe"
+  },
+  {
+   "sid": "s0174",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 24160,
+   "end": 24402,
+   "text": null,
+   "text_sha256": "c1e504b47fadc4bd030b6de95ce2ee186ae38439681045ab7b10cba7ee5daaed"
+  },
+  {
+   "sid": "s0175",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 24403,
+   "end": 24517,
+   "text": null,
+   "text_sha256": "ae9c6a89cfa1beb955acc1eacab1a1958079dbb0cae37f6f748a82be2447d120"
+  },
+  {
+   "sid": "s0176",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 24518,
+   "end": 24613,
+   "text": null,
+   "text_sha256": "7f7d16839c0c82cd56640b06a81b76c3f4ff9760b334fa0b807518823b66f123"
+  },
+  {
+   "sid": "s0177",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 24614,
+   "end": 24691,
+   "text": null,
+   "text_sha256": "95e4bbe7a141eb25cb7e558f6cc7511074d5cdc7899d3656c6e95f7836178c3d"
+  },
+  {
+   "sid": "s0178",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 24692,
+   "end": 24889,
+   "text": null,
+   "text_sha256": "80216e87d1c5fd29bdb5b3475ed68efcc93c30de6ac9454d63fcb7a04a79210f"
+  },
+  {
+   "sid": "s0179",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 24891,
+   "end": 25092,
+   "text": null,
+   "text_sha256": "26e2347018f21d912891c2e43a975d80aed2cc35aa391b89020b1883aa738f49"
+  },
+  {
+   "sid": "s0180",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 25093,
+   "end": 25170,
+   "text": null,
+   "text_sha256": "c548b7525c461d27139ed8f202298c9a3346a6c6304684e2ea289c4a2b387c50"
+  },
+  {
+   "sid": "s0181",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 25172,
+   "end": 25361,
+   "text": null,
+   "text_sha256": "314fb76882f435289eadcf1f1d580b221c32d49cbf6e3de228d33102bda83269"
+  },
+  {
+   "sid": "s0182",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.1. Independent corpora luteal function study"
+   ],
+   "is_header": false,
+   "start": 25362,
+   "end": 25486,
+   "text": null,
+   "text_sha256": "da7929d7b2b183b2f31fc9956d4f521e9f018fa3850b4f1116bda70cff4cf331"
+  },
+  {
+   "sid": "s0183",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.2. Quality of life survey"
+   ],
+   "is_header": true,
+   "start": 25488,
+   "end": 25523,
+   "text": null,
+   "text_sha256": "dfd91b0ab8f5e834a1d2362234be3abb948ccbe354fe3d4bed39917d35c103d6"
+  },
+  {
+   "sid": "s0184",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.2. Quality of life survey"
+   ],
+   "is_header": false,
+   "start": 25525,
+   "end": 25778,
+   "text": null,
+   "text_sha256": "0334b7fe14f9035e55a317d196819fb73f8518eafe9338d597f4bc89cadc560d"
+  },
+  {
+   "sid": "s0185",
+   "section": "2. Research design and study population",
+   "section_path": [
+    "2. Research design and study population",
+    "2.12. Ancillary studies",
+    "2.12.2. Quality of life survey"
+   ],
+   "is_header": false,
+   "start": 25779,
+   "end": 25914,
+   "text": null,
+   "text_sha256": "f071d2effe96667f08e68409817f8afd2ed8354caad2ffe31ac9c0f4764f8ffe"
+  },
+  {
+   "sid": "s0186",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results"
+   ],
+   "is_header": true,
+   "start": 25916,
+   "end": 25929,
+   "text": null,
+   "text_sha256": "c3fea7138f4bb51688359fa370115de73c95fc2601dbf4e5411368aa2da343c0"
+  },
+  {
+   "sid": "s0187",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.1. Trial registration and conduct"
+   ],
+   "is_header": true,
+   "start": 25931,
+   "end": 25970,
+   "text": null,
+   "text_sha256": "4be2544e396753d20819aff2035a5ad82c4a8d89856ef51a88dd31d53f94298b"
+  },
+  {
+   "sid": "s0188",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.1. Trial registration and conduct"
+   ],
+   "is_header": false,
+   "start": 25972,
+   "end": 26162,
+   "text": null,
+   "text_sha256": "cf61005571fa864cf890bcf51db9ccad73191e84d90c548ccc009ff21e99b868"
+  },
+  {
+   "sid": "s0189",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.1. Trial registration and conduct"
+   ],
+   "is_header": false,
+   "start": 26163,
+   "end": 26301,
+   "text": null,
+   "text_sha256": "011cfc677678ec10957e13e37a8fbea315ca04e51f740c63afe8405e175f5e41"
+  },
+  {
+   "sid": "s0190",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.1. Trial registration and conduct"
+   ],
+   "is_header": false,
+   "start": 26302,
+   "end": 26376,
+   "text": null,
+   "text_sha256": "762327e79cce28cf9234eca10c9c5774a657efc8aa90abccbfc1a27b33dd55d2"
+  },
+  {
+   "sid": "s0191",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.1. Trial registration and conduct"
+   ],
+   "is_header": false,
+   "start": 26377,
+   "end": 26437,
+   "text": null,
+   "text_sha256": "b25dc00618f8dc9bdcd307f0d75faa86e36b4fb47244483097f8395d90af2c92"
+  },
+  {
+   "sid": "s0192",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.1. Trial registration and conduct"
+   ],
+   "is_header": false,
+   "start": 26439,
+   "end": 26503,
+   "text": null,
+   "text_sha256": "b4fbfeac3d0013e862bf4005a5d0f04a9dc46e763cd87ccb33143e5ebc6d8835"
+  },
+  {
+   "sid": "s0193",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.1. Trial registration and conduct"
+   ],
+   "is_header": false,
+   "start": 26504,
+   "end": 26681,
+   "text": null,
+   "text_sha256": "7d6028fd5f3af4b58781a86acb3d002a715baf8e24bdf4917f8051d9e604c375"
+  },
+  {
+   "sid": "s0194",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.2. Study funding and control"
+   ],
+   "is_header": true,
+   "start": 26683,
+   "end": 26717,
+   "text": null,
+   "text_sha256": "86a81002f6eec6fe85de16304208e811244af20e6a608e155fb1358e35af5dbb"
+  },
+  {
+   "sid": "s0195",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.2. Study funding and control"
+   ],
+   "is_header": false,
+   "start": 26719,
+   "end": 26835,
+   "text": null,
+   "text_sha256": "d3b6fc3a09b723087bbc8a5a22b2dd47c76b4d22eeb18711a08be2e9784faa50"
+  },
+  {
+   "sid": "s0196",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.2. Study funding and control"
+   ],
+   "is_header": false,
+   "start": 26836,
+   "end": 27023,
+   "text": null,
+   "text_sha256": "4f46c2732b57dc5335dd821270a9da52733d4454581a0afc14e72386f042e769"
+  },
+  {
+   "sid": "s0197",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.3. Study reporting"
+   ],
+   "is_header": true,
+   "start": 27025,
+   "end": 27049,
+   "text": null,
+   "text_sha256": "24ff2f7d2d0bf80f125f33b58d91671d1802bf7eee6065d9cec4d43facf5870a"
+  },
+  {
+   "sid": "s0198",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.3. Study reporting"
+   ],
+   "is_header": false,
+   "start": 27051,
+   "end": 27196,
+   "text": null,
+   "text_sha256": "2f7518c26b87f75e6f36013c601d5f7b0c7a16dca8718aa37eb8e4862ba6cdbb"
+  },
+  {
+   "sid": "s0199",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.3. Study reporting"
+   ],
+   "is_header": false,
+   "start": 27197,
+   "end": 27500,
+   "text": null,
+   "text_sha256": "867abfb1beb81a5236217f59cbad8e987a008aad7caf7b5bf0ac82bf4bd69b89"
+  },
+  {
+   "sid": "s0200",
+   "section": "3. Results",
+   "section_path": [
+    "3. Results",
+    "3.3. Study reporting"
+   ],
+   "is_header": false,
+   "start": 27501,
+   "end": 27898,
+   "text": null,
+   "text_sha256": "628cdaf25ef12efefc3bb8613af3fbec6562c7ab487be965d3f70bcbd33d2b02"
+  },
+  {
+   "sid": "s0201",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": true,
+   "start": 27900,
+   "end": 27916,
+   "text": null,
+   "text_sha256": "54c664ce8062f3812d51572c3ccda3547491a3d7290297d6101285c373d7fc49"
+  },
+  {
+   "sid": "s0202",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 27918,
+   "end": 28088,
+   "text": null,
+   "text_sha256": "51225330ffea839ba28714caa188d911e680e2f468b3bb97d5a94799fa83f558"
+  },
+  {
+   "sid": "s0203",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 28089,
+   "end": 28198,
+   "text": null,
+   "text_sha256": "cb27801cd881460bd955562f852bd2a2f97eddf94f198b9b94027b397501cdec"
+  },
+  {
+   "sid": "s0204",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 28199,
+   "end": 28248,
+   "text": null,
+   "text_sha256": "240743b8cf8aa2669d81ce8c766f8631e39fe02b9c8b6f9ff1df5ba0028626db"
+  },
+  {
+   "sid": "s0205",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 28249,
+   "end": 28527,
+   "text": null,
+   "text_sha256": "8860708ea89deea403139092e190d38915afdb0e78bcea6dca46f21c032c47f4"
+  },
+  {
+   "sid": "s0206",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 28529,
+   "end": 28795,
+   "text": null,
+   "text_sha256": "169cfba2b74f98aa0f3a83325b283313c46a42c7ae58273bc886be2fdf2e8db7"
+  },
+  {
+   "sid": "s0207",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 28796,
+   "end": 28989,
+   "text": null,
+   "text_sha256": "35a875299b760e279e119552ed3377d23aacdcdc420d05289ea4ac91f32c34a2"
+  },
+  {
+   "sid": "s0208",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 28990,
+   "end": 29140,
+   "text": null,
+   "text_sha256": "d39397a2e1c0fb5db710a4d26851e82e7797d4dd341fcefd822fac3dd2a339f3"
+  },
+  {
+   "sid": "s0209",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 29142,
+   "end": 29311,
+   "text": null,
+   "text_sha256": "3c67c2836b45052e7101b07cc5ffc9ff1e610c212d08facf06b33a093fd5b005"
+  },
+  {
+   "sid": "s0210",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 29312,
+   "end": 29445,
+   "text": null,
+   "text_sha256": "acc254589e161b6f57db2b3cf54bc742b42765c2f905a689e72601476a4746e1"
+  },
+  {
+   "sid": "s0211",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 29447,
+   "end": 29559,
+   "text": null,
+   "text_sha256": "d293adf0f0f74b91a0d98832f816bfad1efbc1b038f2d138ab0373f05b1de9bc"
+  },
+  {
+   "sid": "s0212",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 29560,
+   "end": 29666,
+   "text": null,
+   "text_sha256": "7008953dcf8ad00f486337e6a7af9a0a242323b639cf3d53083bfcf37a4b9914"
+  },
+  {
+   "sid": "s0213",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 29667,
+   "end": 29834,
+   "text": null,
+   "text_sha256": "553897d1498d6b5dbcefe4fac9d9f2daef2d6d6308d0b5678fce2a2f1622f4fa"
+  },
+  {
+   "sid": "s0214",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 29835,
+   "end": 30028,
+   "text": null,
+   "text_sha256": "756e5824a8c1db0805d793088ebdbf032a2c0e8ed20aaed504ceaca826e7be8c"
+  },
+  {
+   "sid": "s0215",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 30030,
+   "end": 30133,
+   "text": null,
+   "text_sha256": "ef709736cebb406a41923229099e1279c91e7bc9bfb899308aa528ebf1474c15"
+  },
+  {
+   "sid": "s0216",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 30134,
+   "end": 30315,
+   "text": null,
+   "text_sha256": "24b298e527451a4c4cef9a20355cbc5ca12c352e73ab0a81e2fbc10e7a78798c"
+  },
+  {
+   "sid": "s0217",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 30316,
+   "end": 30617,
+   "text": null,
+   "text_sha256": "cd69caf58c920b8ec54558ba4dc38fe9e6f08681605357459cbd89dcc2dad62a"
+  },
+  {
+   "sid": "s0218",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 30618,
+   "end": 30759,
+   "text": null,
+   "text_sha256": "5a202cd99ef50888af02c5675c77f8da1d99284d5fd3e1a3516085fb8e31fb84"
+  },
+  {
+   "sid": "s0219",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 30760,
+   "end": 30836,
+   "text": null,
+   "text_sha256": "a6c8419c854088e82e744faef09fa66f1168f568a3bbd5fe31443c36e00f142e"
+  },
+  {
+   "sid": "s0220",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 30837,
+   "end": 30916,
+   "text": null,
+   "text_sha256": "e341e053145b8d0029c8fcf88bfd20c4490069eb0e6618db83d3d8073f1e6e96"
+  },
+  {
+   "sid": "s0221",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 30917,
+   "end": 31056,
+   "text": null,
+   "text_sha256": "5c2a77cfa7a4b0f561efcafd79105bca17f8688c5e0477182f5f757163cba0c9"
+  },
+  {
+   "sid": "s0222",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 31057,
+   "end": 31210,
+   "text": null,
+   "text_sha256": "0e3fb4d29157bd54e78dde38d60c83e4338c92a893cacf030b3f3ab7f7f7320f"
+  },
+  {
+   "sid": "s0223",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 31211,
+   "end": 31359,
+   "text": null,
+   "text_sha256": "a0e1d3f4312c0faeca3306549e88c4d69b50aeb3534cb11fd8e99e1270dcf36e"
+  },
+  {
+   "sid": "s0224",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 31360,
+   "end": 31465,
+   "text": null,
+   "text_sha256": "e9508917264b00825df2ee59f84c7704472837b84387629941f2e0281faff55b"
+  },
+  {
+   "sid": "s0225",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 31466,
+   "end": 31560,
+   "text": null,
+   "text_sha256": "291ce29b54a1eb8867a3fad79d2158b97501ebca83ecaa6a01f7a526d7e45324"
+  },
+  {
+   "sid": "s0226",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 31561,
+   "end": 31742,
+   "text": null,
+   "text_sha256": "495061d012cf3fad5ab6c6e71511600cdc2e2baa9868c0e03eeaf562764e2b2a"
+  },
+  {
+   "sid": "s0227",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 31744,
+   "end": 31979,
+   "text": null,
+   "text_sha256": "ebd80da95a9e74ff81095d79ded8cdbe85d8f20c120aac472a6628deb5b71f33"
+  },
+  {
+   "sid": "s0228",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 31980,
+   "end": 32119,
+   "text": null,
+   "text_sha256": "8368001100c4bed59a0ec48a5ab2757dd1b4b601a450c683fdd71a99b2126e7c"
+  },
+  {
+   "sid": "s0229",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 32120,
+   "end": 32283,
+   "text": null,
+   "text_sha256": "6b21644611626be69644eefda98b872cfaa09a4de1e3318e899c94df01cc6356"
+  },
+  {
+   "sid": "s0230",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 32284,
+   "end": 32386,
+   "text": null,
+   "text_sha256": "fc9254b7dff996dd82bf78ed77c82e03c425fc26bb5581afe48521bbcd9ac80a"
+  },
+  {
+   "sid": "s0231",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 32387,
+   "end": 32565,
+   "text": null,
+   "text_sha256": "32e97c64087c981681e5e80219e162cc9566a7bef567f94807980a9bce6b71aa"
+  },
+  {
+   "sid": "s0232",
+   "section": "4. Discussion",
+   "section_path": [
+    "4. Discussion"
+   ],
+   "is_header": false,
+   "start": 32567,
+   "end": 32794,
+   "text": null,
+   "text_sha256": "4eccacf0d323a58a9c1967138d734a0305ad83956023dc8be9d39709fe2a4fe1"
+  },
+  {
+   "sid": "s0233",
+   "section": "Funding source",
+   "section_path": [
+    "Funding source"
+   ],
+   "is_header": true,
+   "start": 32796,
+   "end": 32813,
+   "text": null,
+   "text_sha256": "cb22c5e503d8cbfd98d7093f686126c8705e4d60e38afe47bb01caa2d7d5e01f"
+  },
+  {
+   "sid": "s0234",
+   "section": "Funding source",
+   "section_path": [
+    "Funding source"
+   ],
+   "is_header": false,
+   "start": 32815,
+   "end": 32967,
+   "text": null,
+   "text_sha256": "c4a2a375399f88d3617ceab96175c7422a71fd2d28f6bba65760bf1b2e5e4ea5"
+  },
+  {
+   "sid": "s0235",
+   "section": "Funding source",
+   "section_path": [
+    "Funding source"
+   ],
+   "is_header": false,
+   "start": 32968,
+   "end": 32981,
+   "text": null,
+   "text_sha256": "54ba8a3cb92b8051980e0687331d3c3ccba6a1ba2be587341beeb6b463195839"
+  }
+ ],
+ "title_sha256": "4cd35657e4e6311edeb2d013a25294dbb5ab31820beca9b2f9bc50007f9fb06f"
+}

@@ -1,0 +1,1633 @@
+{
+ "doc_id": "prisma-tsuge2025-others-47",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Non-invasive brain stimulation associated mirror therapy for upper-limb rehabilitation after stroke: Systematic review and meta-analysis of randomized clinical trials",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_others_47",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9345505",
+  "doi": "10.3389/fneur.2022.918956",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "db6b26f26f25b3a9cdd71f85c9612ef8b77b1d666a895e72dcea203e714babeb",
+  "prisma_ai_release": "prisma-ai-share-others",
+  "prisma_ai_release_note": "PRISMA-AI-Share repository only (Tsuge 'others' cohort; not in the Zenodo release)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "MIT (repository licence)",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2009",
+  "prisma_era_basis": "cites or mentions PRISMA 2009 and not PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Non-invasive brain stimulation associated mirror therapy for upper-limb rehabilitation after stroke: Systematic review and meta-analysis of randomized clinical trials"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Background"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Non-invasive brain stimulation (NIBS) techniques and mirror therapy (MT) are promising rehabilitation measures for stroke."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "While the combination of MT and NIBS has been employed for post-stroke upper limb motor functional rehabilitation, its effectiveness has not been examined."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Objective"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "This study aimed to evaluate the effectiveness of combined MT and NIBS in the recovery of upper limb motor function in stroke patients."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "The search was carried out in PubMed, EMBASE, Cochrane Library, Web of Science, Science Direct, CNKI, WANFANG and VIP until December 2021."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Randomized clinical trials (RCTs) comparing MT or NIBS alone with the combination of NIBS and MT in improving upper extremity motor recovery after stroke were selected."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "A meta-analysis was performed to calculate the mean differences (MD) or the standard mean differences (SMD) and 95% confidence intervals (CI) with random-effect models."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "Subgroup analyses were also conducted according to the types of control group, the types of NIBS, stimulation timing and phase poststroke."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Results"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "A total of 12 articles, including 17 studies with 628 patients, were reviewed in the meta-analysis."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "In comparison with MT or NIBS alone, the combined group significantly improved body structure and function (MD = 5.97; 95% CI: 5.01–6.93; P < 0.05), activity levels (SMD = 0.82; 95% CI 0.61–1.02; P < 0.05)."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "For cortical excitability, the motor evoked potential cortical latency (SMD = −1.05; 95% CI:−1.57–−0.52; P < 0.05) and the central motor conduction time (SMD=-1.31 95% CI:−2.02-−0.61; P < 0.05) of the combined group were significantly shortened."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "A non-significant homogeneous summary effect size was found for MEP amplitude (SMD = 0.47; 95%CI = −0.29 to 1.23; P = 0.23)."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Subgroup analysis showed that there is an interaction between the stimulation sequence and the combined treatment effect."
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "text": "In this meta-analysis of randomized clinical trials, in comparison to the control groups, MT combined with NIBS promoted the recovery of upper extremity motor function after stroke, which was reflected in the analysis of body structure and function, activity levels, and cortical excitability."
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "text": "Systematic review registration"
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "text": "https://www.crd.york.ac.uk/prospero/, identifier CRD42022304455."
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "text": "From 1990 to 2019, the global burden of stroke increased significantly."
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "text": "The absolute number of stroke incidence increased by 70.0%, deaths from stroke increased by 43.0%, and disability-adjusted life-years (DALYs) due to stroke increased by 32.0%."
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "text": "Stroke remained the second-leading cause of death and the third-leading cause of death and disability globally (1)."
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "text": "Furthermore, approximately 80% of stroke patients have residual limb dysfunctions, of which upper limb dysfunction is one of the most common comorbidities (2)."
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "text": "Upper limb impairment is generally considered to be persistent and disabling (3)."
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "text": "More than half of patients with upper limb dysfunction will still suffer from this condition many months to years after stroke, which significantly reduce the ability of patients to live independently (4)."
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "text": "Therefore, improving upper limb function is a core element of post-stroke rehabilitation."
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "text": "Many possible interventions have been developed to help patients maximize the recovery of upper extremity function."
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "text": "In a pilot study, Altschuler et al. (5) found that mirror therapy (MT) may provide a beneficial adjunctive treatment for stroke patients."
+  },
+  {
+   "sid": "s0031",
+   "section": "Introduction",
+   "text": "In this therapy, visual feedback is employed to stimulate the motor cortex of the cerebral hemisphere and activate the mirror neuron system to improve brain plasticity."
+  },
+  {
+   "sid": "s0032",
+   "section": "Introduction",
+   "text": "Several recent reviews and meta-analyses have concluded that, compared with other physical practice, MT has a better therapeutic efficacy on upper limb motor function and activities of daily living in stroke patients, primarily with improvements in the Fugl-Meyer Assessment Upper Extremity (FMA-UE) and the Modified Barthel Index (MBI) (6–8)."
+  },
+  {
+   "sid": "s0033",
+   "section": "Introduction",
+   "text": "On the other hand, non-invasive brain stimulation (NIBS) has been widely used in clinical practice."
+  },
+  {
+   "sid": "s0034",
+   "section": "Introduction",
+   "text": "Its therapeutic effect has also been affirmed."
+  },
+  {
+   "sid": "s0035",
+   "section": "Introduction",
+   "text": "NIBS can modulate the cortical excitability and neuroplasticity of cerebral cortical neurons (9)."
+  },
+  {
+   "sid": "s0036",
+   "section": "Introduction",
+   "text": "The two most common techniques used for NIBS are repetitive transcranial magnetic stimulation (rTMS) and transcranial direct current stimulation (tDCS) (10)."
+  },
+  {
+   "sid": "s0037",
+   "section": "Introduction",
+   "text": "Recently, many studies have combined MT with tDCS, and MT with rTMS, which represents a promising therapeutic approach for post-stroke upper limb functional rehabilitation (11, 12)."
+  },
+  {
+   "sid": "s0038",
+   "section": "Introduction",
+   "text": "Nevertheless, there are no systematic reviews and meta-analyses to confirm the synergistic effect of MT and NIBS in upper limb rehabilitation in stroke patients."
+  },
+  {
+   "sid": "s0039",
+   "section": "Introduction",
+   "text": "Therefore, this systematic review and meta-analysis aims to evaluate the efficacy of combined MT and NIBS in the rehabilitation of upper limb motor function in stroke patients in comparison with the application of MT or NIBS alone."
+  },
+  {
+   "sid": "s0040",
+   "section": "Materials and methods",
+   "text": "Materials and methods"
+  },
+  {
+   "sid": "s0041",
+   "section": "Materials and methods",
+   "text": "The study was conducted with the PRISMA Protocol (13) for systematic reviews of randomized controlled trials."
+  },
+  {
+   "sid": "s0042",
+   "section": "Materials and methods",
+   "text": "The protocol has been registered on PROSPERO (registration number CRD42022304455)."
+  },
+  {
+   "sid": "s0043",
+   "section": "Materials and methods",
+   "text": "Search strategy and selection criteria"
+  },
+  {
+   "sid": "s0044",
+   "section": "Materials and methods",
+   "text": "We searched in the following databases for relevant literature: PubMed, EMBASE, Cochrane Library, Web of Science, Science Direct, CNKI, WANFANG and VIP."
+  },
+  {
+   "sid": "s0045",
+   "section": "Materials and methods",
+   "text": "All articles up to December 2021 have been searched without any country, language, or article type restrictions."
+  },
+  {
+   "sid": "s0046",
+   "section": "Materials and methods",
+   "text": "Reference lists of all selected articles were independently screened to identify additional studies missed in the initial search."
+  },
+  {
+   "sid": "s0047",
+   "section": "Materials and methods",
+   "text": "The following search terms were used: “stroke,” “cerebrovascular accident,” “upper limb,” “hand function,” “mirror therapy,” “mirror visual feedback,” “rehabilitation,” “hemiparesis,” “non-invasive brain stimulation,” “TMS,” “rTMS,” and “tDCS.”"
+  },
+  {
+   "sid": "s0048",
+   "section": "Materials and methods",
+   "text": "Two authors independently screened studies according to the inclusion and exclusion criteria."
+  },
+  {
+   "sid": "s0049",
+   "section": "Materials and methods",
+   "text": "First, the titles and abstracts of the articles were read to exclude articles that clearly did not meet the inclusion criteria."
+  },
+  {
+   "sid": "s0050",
+   "section": "Materials and methods",
+   "text": "Subsequently, by reading the full text, the final decision on whether to include the study was made."
+  },
+  {
+   "sid": "s0051",
+   "section": "Materials and methods",
+   "text": "The differences between the two authors were resolved by consensus."
+  },
+  {
+   "sid": "s0052",
+   "section": "Materials and methods",
+   "text": "A third examiner was invited to assist the article selection process if necessary."
+  },
+  {
+   "sid": "s0053",
+   "section": "Materials and methods",
+   "text": "Eligibility criteria"
+  },
+  {
+   "sid": "s0054",
+   "section": "Materials and methods",
+   "text": "Study participants include adult patients with upper extremity dysfunction caused by stroke."
+  },
+  {
+   "sid": "s0055",
+   "section": "Materials and methods",
+   "text": "Randomized controlled trials (RCTs) in which active NIBS was added before, during, or after MT to improve the prognosis of upper limb were included."
+  },
+  {
+   "sid": "s0056",
+   "section": "Materials and methods",
+   "text": "Two types of NIBS were evaluated: tDCS and rTMS."
+  },
+  {
+   "sid": "s0057",
+   "section": "Materials and methods",
+   "text": "Studies using NIBS and MT alone, or in combination with each other's sham stimulation as controls were included."
+  },
+  {
+   "sid": "s0058",
+   "section": "Materials and methods",
+   "text": "With regard to outcome measures, studies with the following items in reference to the International Classification of Functioning, Disability and Health (ICF) (2) were included: (a) body structure/function domain [e.g., Fugl Meyer Assessment Upper Extremity (FMA-UE)]; (b) activity levels [e.g., Modified Barthel Index (MBI), Action Research Arm Test (ARAT), Box and Blocks Test (BBT)]; (c) Neurophysiological Indicators [e.g., the amplitude of the motor evoked potential (MEP), cortical latency of MEP (MEP-CL), and central motor conduction time (CMCT)]."
+  },
+  {
+   "sid": "s0059",
+   "section": "Materials and methods",
+   "text": "Articles with sample sizes of fewer than 10 participants and those with incomplete data were excluded."
+  },
+  {
+   "sid": "s0060",
+   "section": "Materials and methods",
+   "text": "Data extraction and quality assessment"
+  },
+  {
+   "sid": "s0061",
+   "section": "Materials and methods",
+   "text": "Two authors independently extracted data from each selected study."
+  },
+  {
+   "sid": "s0062",
+   "section": "Materials and methods",
+   "text": "When disagreement occurs, a third author assisted the team to reach consensus."
+  },
+  {
+   "sid": "s0063",
+   "section": "Materials and methods",
+   "text": "The following information was extracted: study characteristics (authors, year of publication, countries, sample sizes, age, gender, disease course, affected limbs and types of stroke) and intervention details (intervention measures, treatment time, stimulated sites, treatment parameters, and outcome measures)."
+  },
+  {
+   "sid": "s0064",
+   "section": "Materials and methods",
+   "text": "We also analyzed possible adverse events."
+  },
+  {
+   "sid": "s0065",
+   "section": "Materials and methods",
+   "text": "In addition, if more than one outcome for activity levels exists, we select the outcome in the following order: MBI > ARAT > BBT."
+  },
+  {
+   "sid": "s0066",
+   "section": "Materials and methods",
+   "text": "Authors assessed the risk of bias using the Cochrane's Risk of Bias tool (14), including the terms of adequate sequence generation, allocation concealment, blinding, incomplete outcome data, selective reporting of the outcome, and other sources of bias."
+  },
+  {
+   "sid": "s0067",
+   "section": "Materials and methods",
+   "text": "Rare scoring discrepancies were resolved after discussion with the third author."
+  },
+  {
+   "sid": "s0068",
+   "section": "Materials and methods",
+   "text": "Results of bias assessment were presented in a figure and a graph indicating low, high, or unclear risk of bias for each of the 6 items in each trial."
+  },
+  {
+   "sid": "s0069",
+   "section": "Materials and methods",
+   "text": "Statistical analysis"
+  },
+  {
+   "sid": "s0070",
+   "section": "Materials and methods",
+   "text": "The outcomes in both the treatment and control groups after the intervention period were extracted."
+  },
+  {
+   "sid": "s0071",
+   "section": "Materials and methods",
+   "text": "Quantitative synthesis was performed using RevMan 5.4."
+  },
+  {
+   "sid": "s0072",
+   "section": "Materials and methods",
+   "text": "P values ≤ 0.05 were considered statistically significant."
+  },
+  {
+   "sid": "s0073",
+   "section": "Materials and methods",
+   "text": "All outcomes in this study were continuous variables."
+  },
+  {
+   "sid": "s0074",
+   "section": "Materials and methods",
+   "text": "For studies in which the same scale was used to evaluate the outcome, mean difference (MD) with 95% confidence interval (CI) were calculated."
+  },
+  {
+   "sid": "s0075",
+   "section": "Materials and methods",
+   "text": "For outcomes assessed by different scales (e.g., activity levels), standardized mean difference (SMD) with 95% CI were analyzed."
+  },
+  {
+   "sid": "s0076",
+   "section": "Materials and methods",
+   "text": "Since there are many differences in the measurement of motor evoked potentials with transcranial magnetic stimulators among the selected studies, such as coil type, stimulation intensity, target muscle location, we calculated SMD with 95% CI."
+  },
+  {
+   "sid": "s0077",
+   "section": "Materials and methods",
+   "text": "We assessed heterogeneity among included studies using the I2 statistical method, in which significant heterogeneity is indicated for I2 > 50%."
+  },
+  {
+   "sid": "s0078",
+   "section": "Materials and methods",
+   "text": "In cases of moderate or high heterogeneity, to confirm whether our findings were not driven by a single study, a leave-one-out sensitivity analysis was also performed by iteratively removing one study at a time."
+  },
+  {
+   "sid": "s0079",
+   "section": "Materials and methods",
+   "text": "Funnel plot analysis was performed to evaluate the potential for publication bias for meta-analysis."
+  },
+  {
+   "sid": "s0080",
+   "section": "Materials and methods",
+   "text": "Regardless of the magnitude of heterogeneity, we used a random-effect model for our analysis because we included studies of tDCS or rTMS."
+  },
+  {
+   "sid": "s0081",
+   "section": "Materials and methods",
+   "text": "If there were two combined NIBS and MT treatment groups (e.g., in different order) or two control groups (e.g., NIBS alone and MT alone) in an article, we separated this article into two independent studies."
+  },
+  {
+   "sid": "s0082",
+   "section": "Materials and methods",
+   "text": "The targeted intervention of our study was the combination of MT and NIBS, which is the experimental arm in all analyses."
+  },
+  {
+   "sid": "s0083",
+   "section": "Materials and methods",
+   "text": "We segmented the results according to the types of control group and established two distinct subgroups for comparison: MT and NIBS."
+  },
+  {
+   "sid": "s0084",
+   "section": "Materials and methods",
+   "text": "In addition, subgroup analyses were also conducted according to the types of NIBS, stimulation timing and phase poststroke."
+  },
+  {
+   "sid": "s0085",
+   "section": "Materials and methods",
+   "text": "Forest plots were used to represent the results of the meta-analysis."
+  },
+  {
+   "sid": "s0086",
+   "section": "Results",
+   "text": "Results"
+  },
+  {
+   "sid": "s0087",
+   "section": "Results",
+   "text": "Search results"
+  },
+  {
+   "sid": "s0088",
+   "section": "Results",
+   "text": "The search strategy proposed retrieved a total of 347 articles."
+  },
+  {
+   "sid": "s0089",
+   "section": "Results",
+   "text": "After removing duplicates, the number was reduced to 269."
+  },
+  {
+   "sid": "s0090",
+   "section": "Results",
+   "text": "A total of 248 articles were excluded by reading the title and abstract, and another 24 were selected for full-text reading."
+  },
+  {
+   "sid": "s0091",
+   "section": "Results",
+   "text": "Finally, this systematic review and meta-analysis included 12 articles with a total of 628 patients."
+  },
+  {
+   "sid": "s0092",
+   "section": "Results",
+   "text": "The Figure 1 depicts the flow diagram."
+  },
+  {
+   "sid": "s0093",
+   "section": "Results",
+   "text": "Flow diagram of the search process and study selection."
+  },
+  {
+   "sid": "s0094",
+   "section": "Results",
+   "text": "Characteristics of the trials"
+  },
+  {
+   "sid": "s0095",
+   "section": "Results",
+   "text": "The characteristics of participants in the trials selected for this systematic review and meta-analysis are shown in Table 1 (11, 12, 15–24)."
+  },
+  {
+   "sid": "s0096",
+   "section": "Results",
+   "text": "The characteristics of interventions are shown in Table 2."
+  },
+  {
+   "sid": "s0097",
+   "section": "Results",
+   "text": "The age range of the study subjects is 51–74 years."
+  },
+  {
+   "sid": "s0098",
+   "section": "Results",
+   "text": "All participants were in the subacute or chronic post-stroke phase."
+  },
+  {
+   "sid": "s0099",
+   "section": "Results",
+   "text": "Key characteristics of the studies included in the systematic review."
+  },
+  {
+   "sid": "s0100",
+   "section": "Results",
+   "text": "Interventions reported in the meta-analysis."
+  },
+  {
+   "sid": "s0101",
+   "section": "Results",
+   "text": "Among the 13 studies, there were three studies (11, 19, 22) that had two combined intervention groups."
+  },
+  {
+   "sid": "s0102",
+   "section": "Results",
+   "text": "Each of the above studies is divided into two different studies (Yang J et al., A: Prior-MT + rTMS; Yang J et al., B: Prior-rTMS + MT; Jin MX et al., A and Liao WW et al., A: Prior-tDCS + MT; Jin MX et al., B and Liao WW et al., B: Concurrent-tDCS + MT)."
+  },
+  {
+   "sid": "s0103",
+   "section": "Results",
+   "text": "Two studies (21, 23) with two control groups were divided in two (Chen H et al., A: NIBS alone; Chen H et al., B: MT alone; Wang Q, A: NIBS alone; Wang Q, B: MT alone)."
+  },
+  {
+   "sid": "s0104",
+   "section": "Results",
+   "text": "Therefore, 12 publications with 17 studies were enrolled for the meta-analysis."
+  },
+  {
+   "sid": "s0105",
+   "section": "Results",
+   "text": "With regard to NIBS, 7 studies used rTMS while 10 used tDCS."
+  },
+  {
+   "sid": "s0106",
+   "section": "Results",
+   "text": "For control groups, 11 studies had MT alone while 6 studies had NIBS alone."
+  },
+  {
+   "sid": "s0107",
+   "section": "Results",
+   "text": "For stimulation timing, 8 studies used NIBS before MT, 4 used NIBS during MT, and only one used NIBS after MT."
+  },
+  {
+   "sid": "s0108",
+   "section": "Results",
+   "text": "The remaining studies did not specify the stimulation timing for both."
+  },
+  {
+   "sid": "s0109",
+   "section": "Results",
+   "text": "For phase poststroke, 8 studies were completed in the subacute phase, 9 studies were completed in the chronic phase."
+  },
+  {
+   "sid": "s0110",
+   "section": "Results",
+   "text": "Quality assessment"
+  },
+  {
+   "sid": "s0111",
+   "section": "Results",
+   "text": "All literatures mentioned the random grouping in the text."
+  },
+  {
+   "sid": "s0112",
+   "section": "Results",
+   "text": "Fifteen studies of 10 articles reported appropriate random sequence generation methods, including random number table, computer random number system, and lottery."
+  },
+  {
+   "sid": "s0113",
+   "section": "Results",
+   "text": "The remaining studies only mentioned the randomization and did not specify the specific grouping method."
+  },
+  {
+   "sid": "s0114",
+   "section": "Results",
+   "text": "Fifteen studies of 10 articles reported the method of random allocation concealment while the rest did not mention this topic."
+  },
+  {
+   "sid": "s0115",
+   "section": "Results",
+   "text": "Seven studies of 5 articles presented blinding of participants or personnel, 8 studies of 6 articles presented blinding of outcome assessment, and the rest did not specify blinding methods."
+  },
+  {
+   "sid": "s0116",
+   "section": "Results",
+   "text": "One study had unbalanced missing data while the remaining studies reported complete outcomes."
+  },
+  {
+   "sid": "s0117",
+   "section": "Results",
+   "text": "There was no selective reporting in all studies and other risk of bias could not be determined."
+  },
+  {
+   "sid": "s0118",
+   "section": "Results",
+   "text": "The risk of bias of the included RCTs is shown in Figure 2."
+  },
+  {
+   "sid": "s0119",
+   "section": "Results",
+   "text": "A sensitivity analysis showed that pooled effect size was not overaffected by the specific study, indicating the result was relatively robust."
+  },
+  {
+   "sid": "s0120",
+   "section": "Results",
+   "text": "(A) Risk of bias summary, (B) Risk of bias graph."
+  },
+  {
+   "sid": "s0121",
+   "section": "Results",
+   "text": "Publication bias"
+  },
+  {
+   "sid": "s0122",
+   "section": "Results",
+   "text": "Funnel plots were generated for each observation index (Supplementary Figure 1)."
+  },
+  {
+   "sid": "s0123",
+   "section": "Results",
+   "text": "As can be seen from the funnel plots, the included studies were generally symmetric and concentrated, suggesting no substantial evidence of publication bias."
+  },
+  {
+   "sid": "s0124",
+   "section": "Results",
+   "text": "Main analysis"
+  },
+  {
+   "sid": "s0125",
+   "section": "Results",
+   "text": "Body structure/function domain"
+  },
+  {
+   "sid": "s0126",
+   "section": "Results",
+   "text": "Sixteen studies assessed the FMA-UE as an outcome measure of body structure/function domain."
+  },
+  {
+   "sid": "s0127",
+   "section": "Results",
+   "text": "Overall, the combined intervention induced a significant improvement on body structure/function in comparison to the control group (MD = 5.97; 95% CI: 5.01–6.93; P < 0.05) (Figure 3)."
+  },
+  {
+   "sid": "s0128",
+   "section": "Results",
+   "text": "The forest plot shows that statistical heterogeneity was not observed (I2 = 10%; P = 0.34)."
+  },
+  {
+   "sid": "s0129",
+   "section": "Results",
+   "text": "Forest plot of trails comparing NIBS combined with MT vs. NIBS or MT alone for body structure/functional domains."
+  },
+  {
+   "sid": "s0130",
+   "section": "Results",
+   "text": "Activity levels"
+  },
+  {
+   "sid": "s0131",
+   "section": "Results",
+   "text": "Twelve studies assessed activity levels."
+  },
+  {
+   "sid": "s0132",
+   "section": "Results",
+   "text": "Seven studies used MBI, 2 used ARAT, and 3 used BBT."
+  },
+  {
+   "sid": "s0133",
+   "section": "Results",
+   "text": "Overall, the combined intervention induced a significant improvement on activity levels in comparison to the control group (SMD = 0.82; 95% CI: 0.61–1.02; P < 0.05) (Figure 4)."
+  },
+  {
+   "sid": "s0134",
+   "section": "Results",
+   "text": "The forest plot shows that statistical heterogeneity was not observed (I2 = 24%; P = 0.21)."
+  },
+  {
+   "sid": "s0135",
+   "section": "Results",
+   "text": "Forest plot of trails comparing NIBS combined with MT vs. NIBS or MT alone for activity levels."
+  },
+  {
+   "sid": "s0136",
+   "section": "Results",
+   "text": "Neurophysiological indicators"
+  },
+  {
+   "sid": "s0137",
+   "section": "Results",
+   "text": "MEP-CL"
+  },
+  {
+   "sid": "s0138",
+   "section": "Results",
+   "text": "Ten studies measured motor evoked potential cortical latency."
+  },
+  {
+   "sid": "s0139",
+   "section": "Results",
+   "text": "Compared to the control group, the latency of the combined intervention group was significantly shorter (SMD = −1.05; 95% CI:−1.57-−0.52, P < 0.05) (Figure 5)."
+  },
+  {
+   "sid": "s0140",
+   "section": "Results",
+   "text": "There was significant heterogeneity between studies (I2 = 86%; P < 0.05)."
+  },
+  {
+   "sid": "s0141",
+   "section": "Results",
+   "text": "Forest plot of trails comparing NIBS combined with MT vs. NIBS or MT alone for motor evoked potential cortical latency [MEP-CL]."
+  },
+  {
+   "sid": "s0142",
+   "section": "Results",
+   "text": "CMCT"
+  },
+  {
+   "sid": "s0143",
+   "section": "Results",
+   "text": "Eight studies measured central motor conduction time."
+  },
+  {
+   "sid": "s0144",
+   "section": "Results",
+   "text": "Compared with the control group, the CMCT of the combined intervention group was significantly shortened (SMD = −1.00; 95% CI:−1.43-−0.57; P < 0.05) (Figure 6)."
+  },
+  {
+   "sid": "s0145",
+   "section": "Results",
+   "text": "There was significant heterogeneity between studies (I2 = 77%; P < 0.05)."
+  },
+  {
+   "sid": "s0146",
+   "section": "Results",
+   "text": "Forest plot of trails comparing NIBS combined with MT vs. NIBS or MT alone for central motor conduction time [CMCT]."
+  },
+  {
+   "sid": "s0147",
+   "section": "Results",
+   "text": "MEP amplitude"
+  },
+  {
+   "sid": "s0148",
+   "section": "Results",
+   "text": "Only 2 studies evaluated MEP amplitude."
+  },
+  {
+   "sid": "s0149",
+   "section": "Results",
+   "text": "NIBS combined with MT did not modify the amplitude of MEPs when compared to the control group (SMD = 0.47; 95% CI:−0.29–1.23; P > 0.05) (Figure 7)."
+  },
+  {
+   "sid": "s0150",
+   "section": "Results",
+   "text": "There was no significant heterogeneity (I2 = 33%; P = 0.22)."
+  },
+  {
+   "sid": "s0151",
+   "section": "Results",
+   "text": "Forest plot of trails comparing NIBS combined with MT vs. NIBS or MT alone for motor evoked potential [MEP] amplitude."
+  },
+  {
+   "sid": "s0152",
+   "section": "Results",
+   "text": "Adverse events"
+  },
+  {
+   "sid": "s0153",
+   "section": "Results",
+   "text": "Li (24) reported that one patient in the intervention group (rTMS combined with MT) developed epilepsy."
+  },
+  {
+   "sid": "s0154",
+   "section": "Results",
+   "text": "Cho and Cha (16) reported that 2 headache patients dropped out of the study during tDCS application."
+  },
+  {
+   "sid": "s0155",
+   "section": "Results",
+   "text": "Kim and Yim (17) reported that 4 patients in the intervention group (HF-rTMS combined with TOMT) dropped out due to scalp pain or personal reasons."
+  },
+  {
+   "sid": "s0156",
+   "section": "Results",
+   "text": "We do not know whether these adverse events are related to their experiment designs."
+  },
+  {
+   "sid": "s0157",
+   "section": "Results",
+   "text": "No adverse reactions were reported in other articles."
+  },
+  {
+   "sid": "s0158",
+   "section": "Results",
+   "text": "Subgroup analysis"
+  },
+  {
+   "sid": "s0159",
+   "section": "Results",
+   "text": "Subgroup analyses (defined according to the types of control group, NIBS paradigm, stimulation time and phase poststroke) are shown in Figure 8."
+  },
+  {
+   "sid": "s0160",
+   "section": "Results",
+   "text": "Subgroup analyses (defined according to the types of control group, NIBS paradigm, stimulation time and phase poststroke) are shown, (A) is body structure/functional domain, (B) is activity levels, (C) is neurophysiological Indicators."
+  },
+  {
+   "sid": "s0161",
+   "section": "Results",
+   "text": "Body structure/function domain"
+  },
+  {
+   "sid": "s0162",
+   "section": "Results",
+   "text": "For the types of control group, we found significant results for both subgroups: (1) NIBS alone (MD = 6.16; 95% CI: 4.08–8.24; P < 0.05; I2 = 64%) and (2) MT alone (MD = 5.51; 95% CI: 4.22–6.81; P < 0.05; I2 = 0%)."
+  },
+  {
+   "sid": "s0163",
+   "section": "Results",
+   "text": "For NIBS paradigm, the results were significant for both rTMS (MD = 7.92; 95% CI: 6.22–9.61; P < 0.05; I2 = 5%) and tDCS (MD = 5.14; 95% CI: 4.12–6.16; P < 0.05; I2 = 0%)."
+  },
+  {
+   "sid": "s0164",
+   "section": "Results",
+   "text": "For stimulation timing, we found significant results in both the first two subgroups: (1) before MT (MD = 5.71; 95% CI: 4.41–7.01; P < 0.05; I2 = 0%) and (2) during MT (MD = 4.60; 95% CI: 2.93–6.27; P < 0.05; I2 = 0%)."
+  },
+  {
+   "sid": "s0165",
+   "section": "Results",
+   "text": "No significant results were found in the last subgroup: (3) after MT (MD = 3.47; 95% CI:−2.74–9.68; P = 0.27)."
+  },
+  {
+   "sid": "s0166",
+   "section": "Results",
+   "text": "For phase poststroke, the results were significant for the subacute (MD = 6.00; 95% CI: 4.59–7.41; P < 0.05; I2 = 54%) and chronic (MD = 5.88; 95% CI: 3.50–8.26; P < 0.05; I2 = 0%)."
+  },
+  {
+   "sid": "s0167",
+   "section": "Results",
+   "text": "The above results regarding body structure/function domain are shown in (Figure 8A)."
+  },
+  {
+   "sid": "s0168",
+   "section": "Results",
+   "text": "Activity levels"
+  },
+  {
+   "sid": "s0169",
+   "section": "Results",
+   "text": "For the types of control group, we found significant results for both subgroups: (1) NIBS alone (SMD = 0.86; 95% CI: 0.59–1.12; P < 0.05; I2 = 0%) and (2) MT alone (SMD = 0.77; 95% CI: 0.44–1.10, P < 0.05, I2 = 46%)."
+  },
+  {
+   "sid": "s0170",
+   "section": "Results",
+   "text": "For NIBS paradigm, the results were significant for both rTMS (SMD = 0.75; 95% CI: 0.45–1.05; P <0.05; I2 = 0%) and tDCS (SMD = 0.85; 95% CI: 0.54–1.16; P < 0.05; I2 = 48%)."
+  },
+  {
+   "sid": "s0171",
+   "section": "Results",
+   "text": "For stimulation timing, we found significant results in both subgroups: (1) before MT (SMD = 1.04; 95% CI: 0.60–1.48; P < 0.05; I2 = 52%) and (2) during MT (SMD = .49; 95% CI: 0.09–0.89; P < 0.05; I2 = 24%)."
+  },
+  {
+   "sid": "s0172",
+   "section": "Results",
+   "text": "For phase poststroke, the results were significant for the subacute (SMD = 0.88; 95% CI: 0.61–1.14; P < 0.05; I2 = 38%) and chronic (SMD = 0.68; 95% CI: 0.35–1.02; P < 0.05; I2 = 0%)."
+  },
+  {
+   "sid": "s0173",
+   "section": "Results",
+   "text": "The above results regarding activity levels are shown in (Figure 8B)."
+  },
+  {
+   "sid": "s0174",
+   "section": "Results",
+   "text": "Neurophysiological indicators"
+  },
+  {
+   "sid": "s0175",
+   "section": "Results",
+   "text": "For the types of control group, we found that MEP-CL in both subgroups were significantly shortened: (1) NIBS alone (SMD = −1.26; 95% CI:−2.42-−0.09; P < 0.05; I2 = 92%) and (2) MT alone (SMD = −0.90; 95% CI:−1.45-−0.36, P < 0.05; I2 = 77%)."
+  },
+  {
+   "sid": "s0176",
+   "section": "Results",
+   "text": "Likewise, CMCT was significantly improved in both groups: (1) NIBS alone (SMD = −1.44; 95% CI:−1.89-−0.99; P < 0.05; I2 = 49%) and (2) MT alone (SMD = −0.71; 95% CI:−1.24-−0.17; P < 0.05; I2 = 75%)."
+  },
+  {
+   "sid": "s0177",
+   "section": "Results",
+   "text": "However, we found no significant difference in MEP amplitude, whether compared with rTMS alone (SMD = 0.07; 95% CI:−0.82–0.97; P = 0.87), or MT alone (SMD = 0.85; 95% CI:−0.01–1.71; P = 0.05)."
+  },
+  {
+   "sid": "s0178",
+   "section": "Results",
+   "text": "For NIBS paradigm, we found that MEP-CL in both subgroups were significantly shortened: (1) rTMS (SMD = −0.73; 95% CI:−1.21-−0.25; P < 0.05; I2 = 73%) and (2) tDCS (SMD = −1.84; 95% CI:−3.32-−0.35; P < 0.05; I2 = 94%)."
+  },
+  {
+   "sid": "s0179",
+   "section": "Results",
+   "text": "Likewise, CMCT was significantly improved in both groups: (1) rTMS (SMD = −0.77; 95% CI:−1.41-−0.14; P < 0.05; I2 = 83%) and (2) tDCS (SMD = −1.31; 95% CI:−1.63-−1.00; P < 0.05; I2 = 0%)."
+  },
+  {
+   "sid": "s0180",
+   "section": "Results",
+   "text": "For stimulation timing, a statistically significant effect on both subgroups was present before MT: (1) MEP-CL (SMD = −1.73; 95% CI:−2.47-−0.99; P < 0.05; I2 = 83%) and (2) CMCT (SMD = −1.31; 95% CI:−1.73-−0.89; P < 0.05; I2 = 56%)."
+  },
+  {
+   "sid": "s0181",
+   "section": "Results",
+   "text": "Conversely, no statistically significant effect on both subgroups was present after MT: (1) MEP-CL (SMD = −0.55; 95% CI:−1.28–0.18; P = 0.14) and (2) CMCT (SMD = 0.29; 95% CI:−0.44–1.02; P = 0.44)."
+  },
+  {
+   "sid": "s0182",
+   "section": "Results",
+   "text": "For phase poststroke, MEP-CL in both subgroups were significantly shortened: (1) subacute (SMD = −1.29; 95% CI:−2.13-−0.45; P < 0.05; I2 = 92%) and (2) chronic (SMD = −0.72; 95% CI:−1.07-−0.38; P < 0.05; I2 = 0%)."
+  },
+  {
+   "sid": "s0183",
+   "section": "Results",
+   "text": "There was a significant decrease in the CMCT during the subacute phases (SMD = −1.27; 95% CI:−1.76-−0.78; P < 0.05; I2 = 76%)."
+  },
+  {
+   "sid": "s0184",
+   "section": "Results",
+   "text": "In chronic phases, however, this phenomenon was not observed (SMD = −0.49; 95% CI:−1.20–0.22; P = 0.18; I2 = 71%)."
+  },
+  {
+   "sid": "s0185",
+   "section": "Results",
+   "text": "For MEP amplitude, no statistically significant effect on both subgroups was present: (1) subacute (SMD = 0.07; 95% CI:−0.82–0.97; P = 0.87), and (2) chronic (SMD = .85; 95% CI:−0.01–1.71; P = 0.05)."
+  },
+  {
+   "sid": "s0186",
+   "section": "Results",
+   "text": "The above results regarding neurophysiological indicators are shown in (Figure 8C)."
+  },
+  {
+   "sid": "s0187",
+   "section": "Discussion",
+   "text": "Discussion"
+  },
+  {
+   "sid": "s0188",
+   "section": "Discussion",
+   "text": "Twelve articles were included in this meta-analysis."
+  },
+  {
+   "sid": "s0189",
+   "section": "Discussion",
+   "text": "Since some articles were divided into two studies, a total of 17 studies of 628 patients were included in the analysis."
+  },
+  {
+   "sid": "s0190",
+   "section": "Discussion",
+   "text": "We analyzed the effect of combined treatment of MT and NIBS on the recovery of upper extremity motor function in stroke patients."
+  },
+  {
+   "sid": "s0191",
+   "section": "Discussion",
+   "text": "Comparing combination therapy to NIBS or MT alone to evaluate a real synergistic effect has important clinical implications (25)."
+  },
+  {
+   "sid": "s0192",
+   "section": "Discussion",
+   "text": "In view of the results, we concluded that the combined treatment of NIBS and MT is more effective than single treatments for the recovery of upper extremity motor function after stroke."
+  },
+  {
+   "sid": "s0193",
+   "section": "Discussion",
+   "text": "Similar results were observed by Luo et al. (26)."
+  },
+  {
+   "sid": "s0194",
+   "section": "Discussion",
+   "text": "Despite of the high heterogeneity, their results indicated that combining MT with another rehabilitation therapy was more effective than single rehabilitation therapies for the upper extremity of stroke patients."
+  },
+  {
+   "sid": "s0195",
+   "section": "Discussion",
+   "text": "Contrary to our findings, Saavedra-Garcia et al. (27) concluded that the combination of MT with electrical stimulation resulted in similar improvements in upper extremity motor function relative to MT alone."
+  },
+  {
+   "sid": "s0196",
+   "section": "Discussion",
+   "text": "However, the difference between these studies and the present study is that the combined effect of MT and NIBS was not detected."
+  },
+  {
+   "sid": "s0197",
+   "section": "Discussion",
+   "text": "Similarly, a recent meta-analysis showed that NIBS combined with other therapies was effective in improving upper extremity motor function and activities of daily living in acute/subacute stroke patients, but not in chronic stroke patients (28)."
+  },
+  {
+   "sid": "s0198",
+   "section": "Discussion",
+   "text": "In contrast, a meta-analysis by Reis et al. (29) indicated that there were not enough data about the benefits of NIBS as an additional intervention to robotic-assisted therapy on upper extremity motor function or activity in stroke patients."
+  },
+  {
+   "sid": "s0199",
+   "section": "Discussion",
+   "text": "Therefore, to the best of our knowledge, this study is the first meta-analysis summarizing the findings on MT combined with NIBS in upper limb motor function recovery after stroke."
+  },
+  {
+   "sid": "s0200",
+   "section": "Discussion",
+   "text": "The results of this study were divided into three categories: evaluation of body structure/function, activity levels and cortical excitability."
+  },
+  {
+   "sid": "s0201",
+   "section": "Discussion",
+   "text": "We used FMA-UE, the most frequently employed scale to evaluate the therapeutic effect of upper limb motor function after stroke, to evaluate body structure/function (30)."
+  },
+  {
+   "sid": "s0202",
+   "section": "Discussion",
+   "text": "Compared to the control group, the FMA-UE score of the combined treatment group was significantly improved, indicating an enhancement of the upper limb motor function of patients in the combined treatment group."
+  },
+  {
+   "sid": "s0203",
+   "section": "Discussion",
+   "text": "In terms of activity levels (such as ADL/BBT/ARAT), seven studies evaluated MBI, two studies evaluated ARAT and three studies evaluated BBT."
+  },
+  {
+   "sid": "s0204",
+   "section": "Discussion",
+   "text": "Similar to FMA-UE changes, these scores also showed better improvement in the combined treatment group."
+  },
+  {
+   "sid": "s0205",
+   "section": "Discussion",
+   "text": "In these two results, no significant heterogeneity was observed, which increased the reliability of the results."
+  },
+  {
+   "sid": "s0206",
+   "section": "Discussion",
+   "text": "Using neuroelectrophysiological indicators to predict functional recovery is very important in stroke."
+  },
+  {
+   "sid": "s0207",
+   "section": "Discussion",
+   "text": "Transcranial magnetic stimulation is a non-invasive means to evaluate the structure and function of the central nervous system, such as MEP amplitude and latency, and central motor conduction time (CMCT), provides insight into the corticospinal excitability status after stroke (31, 32)."
+  },
+  {
+   "sid": "s0208",
+   "section": "Discussion",
+   "text": "In this study, ten studies measured the MEP-CL of the affected side, and eight studies measured CMCT."
+  },
+  {
+   "sid": "s0209",
+   "section": "Discussion",
+   "text": "Compared with the single intervention, MEP-CL and CMCT were significantly shortened after combined intervention."
+  },
+  {
+   "sid": "s0210",
+   "section": "Discussion",
+   "text": "The excitability of cerebral cortex was improved."
+  },
+  {
+   "sid": "s0211",
+   "section": "Discussion",
+   "text": "Only two studies evaluated the amplitude of the motor evoked potential."
+  },
+  {
+   "sid": "s0212",
+   "section": "Discussion",
+   "text": "NIBS combined with MT was not effective to improve the MEP amplitude."
+  },
+  {
+   "sid": "s0213",
+   "section": "Discussion",
+   "text": "This is inconsistent with other results that reflect the excitability of the cerebral cortex."
+  },
+  {
+   "sid": "s0214",
+   "section": "Discussion",
+   "text": "A small sample size may be one of the reasons for this result, and further in-depth research is needed to expand the sample size."
+  },
+  {
+   "sid": "s0215",
+   "section": "Discussion",
+   "text": "In addition, the heterogeneity of these three indicators was high (33–94%)."
+  },
+  {
+   "sid": "s0216",
+   "section": "Discussion",
+   "text": "The heterogeneity of MEP measurement may result from two reasons (33): internal heterogeneity, which is the internal fluctuation of excitability of cortical and spinal cord neurons between repeated stimulation processes in the same patient, and inter-individual heterogeneity, which is the heterogeneity between different subjects due to coil position, age, and drug intake."
+  },
+  {
+   "sid": "s0217",
+   "section": "Discussion",
+   "text": "Although transcranial magnetic stimulation is considered a potential evaluation method, its reliability remains to be further investigated."
+  },
+  {
+   "sid": "s0218",
+   "section": "Discussion",
+   "text": "Future studies should avoid controllable differences as much as possible and reduce heterogeneity in meta-analysis."
+  },
+  {
+   "sid": "s0219",
+   "section": "Discussion",
+   "text": "By providing normal visual stimulation of bilateral movement, MT has been proven to be effective in enhancing upper limb motor function in stroke patients by many clinical studies (8, 34, 35)."
+  },
+  {
+   "sid": "s0220",
+   "section": "Discussion",
+   "text": "Among the non-invasive brain stimulation techniques, the most widely studied are rTMS and tDCS. rTMS as a neuro-stimulator and tDCS as a neuro-modulator can promote motor recovery by activating or inhibiting activity in cortical areas, particularly when combined with appropriate behavioral interventions (36, 37)."
+  },
+  {
+   "sid": "s0221",
+   "section": "Discussion",
+   "text": "An emerging area of clinical research is the development of NIBS and MT combination, with the expectation that this approach will maximize the efficacy of single therapies."
+  },
+  {
+   "sid": "s0222",
+   "section": "Discussion",
+   "text": "As shown in our results, the combined treatment of MT with NIBS significantly improved body structure/function and activity levels, and significantly shortened MEP-CL and CMCT relative to the single treatments, despite of the higher heterogeneity in MEPs."
+  },
+  {
+   "sid": "s0223",
+   "section": "Discussion",
+   "text": "In a subgroup analysis, we also observed that the combination treatment was superior to the known levels of NIBS alone or MT alone."
+  },
+  {
+   "sid": "s0224",
+   "section": "Discussion",
+   "text": "We infer that the combination of NIBS and MT might enhance synaptic plasticity and induce neurogenesis in order to improve motor performance."
+  },
+  {
+   "sid": "s0225",
+   "section": "Discussion",
+   "text": "NIBS can directly regulate the excitability of stroke damaged cortex and restore the balance between bilateral cerebral hemispheres."
+  },
+  {
+   "sid": "s0226",
+   "section": "Discussion",
+   "text": "For example, high-frequency rTMS and anodal tDCS increased motor cortex excitability in the affected brain while low-frequency rTMS and cathodal tDCS inhibited the contralateral cortex and indirectly activated the affected cortex."
+  },
+  {
+   "sid": "s0227",
+   "section": "Discussion",
+   "text": "Based on the “ -peripheral-central” closed-loop model proposed by Jia Jie's research group, MT organically combines central and peripheral intervention to form a “closed-loop” information feedback, thereby activating the mirror neuron system and the main motor cortex and promoting central remodeling and peripheral control, and ultimately improving the motor function of the upper extremity in post-stroke patients (38)."
+  },
+  {
+   "sid": "s0228",
+   "section": "Discussion",
+   "text": "The remodeling of brain function by MT needs to go through additional nerve conduction pathways, which can be activated by NIBS, resulting in a shortening of MT-mediated mobilization of mirror neurons and an improvement in the efficiency of MT-mediated mirror neuron activation and neural network remodeling (11)."
+  },
+  {
+   "sid": "s0229",
+   "section": "Discussion",
+   "text": "In light of the results of this meta-analysis, we propose that NIBS, as an exogenous neuromodulation, and MT, an endogenous neuronal activation, combine to produce a more stable and potent enhancement of cortical excitability."
+  },
+  {
+   "sid": "s0230",
+   "section": "Discussion",
+   "text": "This hypothesis warrants further clinical and experimental validation."
+  },
+  {
+   "sid": "s0231",
+   "section": "Discussion",
+   "text": "In a previous study, Di Lazzaro et al. (39) combined tDCS or sham stimulation with Constraint-Induced Movement Therapy and found that the two groups performed similarly on behavioral measures."
+  },
+  {
+   "sid": "s0232",
+   "section": "Discussion",
+   "text": "They also measured MEP in each group by TMS and found that the intervention group significantly increased cortical excitability relative to the control group."
+  },
+  {
+   "sid": "s0233",
+   "section": "Discussion",
+   "text": "However, this alteration was insufficient to induce behavioral changes."
+  },
+  {
+   "sid": "s0234",
+   "section": "Discussion",
+   "text": "Unlike conventional rehabilitation therapies, MT allows patients to have less motor output."
+  },
+  {
+   "sid": "s0235",
+   "section": "Discussion",
+   "text": "In NIBS, patients even have no motor output."
+  },
+  {
+   "sid": "s0236",
+   "section": "Discussion",
+   "text": "However, the results here showed that even without high-intensity and long-term peripheral intervention, the combined intervention of MT and NIBS not only improved the excitability of the patient's cerebral cortex but also performed significantly better than the single intervention groups in various functional indexes (MBI, ARAT, etc.)."
+  },
+  {
+   "sid": "s0237",
+   "section": "Discussion",
+   "text": "With regard to the effects of combination therapy, there are key factors to consider, such as the type of NIBS, the timing of stimulation of combination therapy, and the poststroke phase."
+  },
+  {
+   "sid": "s0238",
+   "section": "Discussion",
+   "text": "The most ideal treatment for stroke patients is to directly stimulate the central nervous system (40). rTMS has a mechanism similar to tDCS, which can promote the recovery of upper limb motor function by regulating the abnormal excitability of bilateral brains after stroke."
+  },
+  {
+   "sid": "s0239",
+   "section": "Discussion",
+   "text": "Most studies and clinical applications have proved that rTMS has a certain effect (41, 42)."
+  },
+  {
+   "sid": "s0240",
+   "section": "Discussion",
+   "text": "We found that MT, whether combined with tDCS or rTMS, significantly improved FMA-UE score, activity levels (e.g., ADL/BBT/ARAT), and cortical excitability (e.g., MEP-CL, CMCT)."
+  },
+  {
+   "sid": "s0241",
+   "section": "Discussion",
+   "text": "This finding is consistent with a previous observation on the effect of tDCS combined with physical training on cortical excitability (37)."
+  },
+  {
+   "sid": "s0242",
+   "section": "Discussion",
+   "text": "Moreover, we also found statistically significant differences between rTMS and tDCS subgroups on the forest plot of body structure/function."
+  },
+  {
+   "sid": "s0243",
+   "section": "Discussion",
+   "text": "Therefore, the types of NIBS showed a significant interaction with the effects of combination therapy (P = 0.006)."
+  },
+  {
+   "sid": "s0244",
+   "section": "Discussion",
+   "text": "Contrary to our results, the meta-analysis by Ahmed et al. (28) showed that in comparison to tDCS sham stimulation, tDCS combined with other treatments had a positive effect on FMA-UE scores."
+  },
+  {
+   "sid": "s0245",
+   "section": "Discussion",
+   "text": "However, rTMS combined with other treatments showed no significant improvement in comparison to single therapies."
+  },
+  {
+   "sid": "s0246",
+   "section": "Discussion",
+   "text": "TMS can induce neurons to generate action potentials, and by stimulating the complete motor cortex of the efferent pathway, the corresponding muscle contractions produce corresponding actions, but tDCS cannot produce this effect."
+  },
+  {
+   "sid": "s0247",
+   "section": "Discussion",
+   "text": "Ka et al. (43) demonstrated that there was no statistically significant difference between rTMS and tDCS in motor performance."
+  },
+  {
+   "sid": "s0248",
+   "section": "Discussion",
+   "text": "Larger studies are required to elucidate the superiority of both approaches."
+  },
+  {
+   "sid": "s0249",
+   "section": "Discussion",
+   "text": "In fact, in clinical applications, it can be selected according to its specific conditions and the differences between the two NIBS."
+  },
+  {
+   "sid": "s0250",
+   "section": "Discussion",
+   "text": "Another key factor to consider in the evaluation of the effectiveness of the combined therapy is the stimulation time of NIBS intervention relative to MT."
+  },
+  {
+   "sid": "s0251",
+   "section": "Discussion",
+   "text": "Jin et al. (19) and Liao et al. (22) obtained opposite conclusions when they observed the intervention effects of tDCS before MT or at the same time on upper limb motor function in chronic stroke patients."
+  },
+  {
+   "sid": "s0252",
+   "section": "Discussion",
+   "text": "In our subgroup analysis, we found that in comparison to single treatments, NIBS before and during MT showed significant improvement in FMA-UE scores and activity levels, and there was no significant difference between subgroups."
+  },
+  {
+   "sid": "s0253",
+   "section": "Discussion",
+   "text": "Kang et al. (44) also obtained similar conclusions, which could be explained by the widely recognized priming stimulation mechanism."
+  },
+  {
+   "sid": "s0254",
+   "section": "Discussion",
+   "text": "This theory suggests that “the brain that has been primed by prior activation is generally more responsive to the accompanying or subsequent training” and assumes that enhanced neural activity before or during training can promote the activation of long-term enhancement (LTP) or long-term inhibition (LTD) (45)."
+  },
+  {
+   "sid": "s0255",
+   "section": "Discussion",
+   "text": "Therefore, this theory suggests that NIBS before or during MT can improve the upper limb motor function of stroke patients."
+  },
+  {
+   "sid": "s0256",
+   "section": "Discussion",
+   "text": "In the studies included in this meta-analysis, rTMS and MT were not performed simultaneously because the patient's head needed to be kept in a fixed position during this period, and was therefore used before or after mirror therapy."
+  },
+  {
+   "sid": "s0257",
+   "section": "Discussion",
+   "text": "Further analysis revealed that in FMA-UE and activity levels, the effect size of tDCS before MT was slightly higher than that of the simultaneous application of both."
+  },
+  {
+   "sid": "s0258",
+   "section": "Discussion",
+   "text": "A previous study suggested that the simultaneous application of NIBS and MT may produce motor/cognitive interference during MT training in order to inhibit motor relearning and limit the generalization of motor skills (22)."
+  },
+  {
+   "sid": "s0259",
+   "section": "Discussion",
+   "text": "We speculate that the combination of NIBS and MT do not simply additive effects and its outcomes may depend on the stimulation sequence."
+  },
+  {
+   "sid": "s0260",
+   "section": "Discussion",
+   "text": "In the future, it is necessary to discuss this issue in conjunction with the excitatory or inhibitory mechanisms of NIBS to further clarify the optimal stimulation sequence and its underlying mechanisms."
+  },
+  {
+   "sid": "s0261",
+   "section": "Discussion",
+   "text": "On the other hand, the analysis showed that NIBS before MT significantly improved FMA-UE scores and also shortened the cortical latency and central motor conduction time of motor evoked potential, which was not observed NIBS after MT."
+  },
+  {
+   "sid": "s0262",
+   "section": "Discussion",
+   "text": "NIBS is a stimulation-based priming while bilateral mirror symmetric motion is a movement-based priming (45)."
+  },
+  {
+   "sid": "s0263",
+   "section": "Discussion",
+   "text": "These techniques can be used as the primary interventions or as a priming method for follow-up exercise training (45)."
+  },
+  {
+   "sid": "s0264",
+   "section": "Discussion",
+   "text": "In this study, we observed that stimulus-based priming seemed to be more effective."
+  },
+  {
+   "sid": "s0265",
+   "section": "Discussion",
+   "text": "As mentioned before, we analyzed that MT is a repetitive bilateral symmetrical movement, which requires the patient's movement initiative and needs to go through additional nerve conduction pathways."
+  },
+  {
+   "sid": "s0266",
+   "section": "Discussion",
+   "text": "Therefore, NIBS, as an exogenous neuromodulation, provides a precondition for MT."
+  },
+  {
+   "sid": "s0267",
+   "section": "Discussion",
+   "text": "Similarly, rTMS priming of subsequent physical therapy was found to be optimal by Avenanti et al. (46)."
+  },
+  {
+   "sid": "s0268",
+   "section": "Discussion",
+   "text": "Additional clinical and experimental studies are necessary to support this theory in the future."
+  },
+  {
+   "sid": "s0269",
+   "section": "Discussion",
+   "text": "We define priming as a session of neural conditioning that modifies the aftereffects of a subsequent conditioning session, with the effect often described in terms of metaplasticity (47)."
+  },
+  {
+   "sid": "s0270",
+   "section": "Discussion",
+   "text": "Over a period, neural network regulation caused by two consecutive events may change brain plasticity in unexpected ways-either facilitation or inhibition (48)."
+  },
+  {
+   "sid": "s0271",
+   "section": "Discussion",
+   "text": "Such changeable plasticity (i.e., the plasticity of synaptic plasticity) is known as metaplasticity."
+  },
+  {
+   "sid": "s0272",
+   "section": "Discussion",
+   "text": "According to a recent review, facilitatory training after facilitation priming may lower synaptic activity in the subsequent regulatory process, diminishing the aftereffects of the latter, which diminished learning while preserving the synapse (metaplasticity) (48)."
+  },
+  {
+   "sid": "s0273",
+   "section": "Discussion",
+   "text": "On the other hand, training after inhibitory priming strengthens the effects of motor learning (49)."
+  },
+  {
+   "sid": "s0274",
+   "section": "Discussion",
+   "text": "How different priming regimens influence the induction effect of a test regimen on corticospinal excitability in healthy individuals was investigated in a meta-analysis by Hassanzahraee et al. (50)."
+  },
+  {
+   "sid": "s0275",
+   "section": "Discussion",
+   "text": "The results suggest that, especially if synaptic activity is high or low enough to change the threshold, a history of high synaptic activity favors inhibition or a history of low synaptic activity favors facilitation."
+  },
+  {
+   "sid": "s0276",
+   "section": "Discussion",
+   "text": "Only two of the studies in this meta-analysis used inhibitory priming stimulation, and accepted thinking advises against using subgroup analyses to make firm conclusions when covariate distribution is unequal."
+  },
+  {
+   "sid": "s0277",
+   "section": "Discussion",
+   "text": "This is a limitation of the research, and the following research should focus on the effects of different priming stimulations on the treatment of stroke patients."
+  },
+  {
+   "sid": "s0278",
+   "section": "Discussion",
+   "text": "Future treatment plans will be based on the combination of brain stimulation techniques and physical therapy."
+  },
+  {
+   "sid": "s0279",
+   "section": "Discussion",
+   "text": "In order to choose the most effective combination therapy, more clinical trials are needed to determine the time-dependent effects of the therapy."
+  },
+  {
+   "sid": "s0280",
+   "section": "Discussion",
+   "text": "In this meta-analysis, patients in the subacute or chronic stages were included."
+  },
+  {
+   "sid": "s0281",
+   "section": "Discussion",
+   "text": "As a result, subgroup analyses were carried out according to poststroke phase."
+  },
+  {
+   "sid": "s0282",
+   "section": "Discussion",
+   "text": "At both stages, there were significant improvements in activity levels, MEP-CL, and body structure or function, with no significant between-group differences."
+  },
+  {
+   "sid": "s0283",
+   "section": "Discussion",
+   "text": "The CMCT of patients in the chronic phase was shown to have not significantly improved (P > 0.05)."
+  },
+  {
+   "sid": "s0284",
+   "section": "Discussion",
+   "text": "The two subgroups' amplitudes did not significantly improve."
+  },
+  {
+   "sid": "s0285",
+   "section": "Discussion",
+   "text": "According to recent studies, rTMS, tDCS, and MT have some therapeutic effects in the subacute and chronic stages of stroke, although their results from simple application are poor (42, 51)."
+  },
+  {
+   "sid": "s0286",
+   "section": "Discussion",
+   "text": "Additionally, the early stages of recovery seem to be quite promising for this combined therapy."
+  },
+  {
+   "sid": "s0287",
+   "section": "Discussion",
+   "text": "NIBS and MT are now rarely used in the acute phase of stroke."
+  },
+  {
+   "sid": "s0288",
+   "section": "Discussion",
+   "text": "Rehabilitation as soon as possible when patients can tolerate it is the concept that experts in the field of rehabilitation have always advocated for (2)."
+  },
+  {
+   "sid": "s0289",
+   "section": "Discussion",
+   "text": "Since the early post-stroke period is an effective window for neuroplasticity enhancement, rehabilitation may be particularly effective during this period."
+  },
+  {
+   "sid": "s0290",
+   "section": "Discussion",
+   "text": "Both MT and NIBS do not depend on the patient's residual ability."
+  },
+  {
+   "sid": "s0291",
+   "section": "Discussion",
+   "text": "These approaches can also be utilized early, providing a full-course, simple and integrated intervention program for clinical rehabilitation."
+  },
+  {
+   "sid": "s0292",
+   "section": "Discussion",
+   "text": "There are some limitations in this systematic review."
+  },
+  {
+   "sid": "s0293",
+   "section": "Discussion",
+   "text": "First, the number of studies was small, including five articles in English and seven articles in Chinese."
+  },
+  {
+   "sid": "s0294",
+   "section": "Discussion",
+   "text": "Second, there is a high heterogeneity in neuroelectrophysiological indexes, which limits the generalizability of the findings."
+  },
+  {
+   "sid": "s0295",
+   "section": "Discussion",
+   "text": "Third, the NIBS protocol has inconsistencies, such as stimulation frequency or target spot, current intensity, treatment time, etc. In the future, researchers need to analyze the effectiveness of combined treatment according to these parameters."
+  },
+  {
+   "sid": "s0296",
+   "section": "Discussion",
+   "text": "In addition, it is necessary to carry out medium-term and long-term follow-up to further evaluate the effectiveness of combination therapy."
+  },
+  {
+   "sid": "s0297",
+   "section": "Conclusion",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0298",
+   "section": "Conclusion",
+   "text": "The current review explored the therapeutic effects of the combination of MT and NIBS."
+  },
+  {
+   "sid": "s0299",
+   "section": "Conclusion",
+   "text": "The results suggest that MT combined with NIBS could promote the recovery of upper limb motor function in stroke in three aspects: body structure and function, activity levels, and cortical excitability."
+  },
+  {
+   "sid": "s0300",
+   "section": "Conclusion",
+   "text": "In addition, this review also discussed several issues: (1) the comparison of combination therapy with NIBS or MT alone to evaluate potential synergy; (2) the comparison of the effects of MT in combination with rTMS or tDCS; (3) the optimal stimulation timing of NIBS (before, during, or after MT); and (4) the comparison of the effects of combined therapy in different courses of disease (subacute or chronic)."
+  },
+  {
+   "sid": "s0301",
+   "section": "Conclusion",
+   "text": "Although there are some limitations, we believe that the findings and the recommendations provided in this review may help to select the most appropriate combination protocol to maximize the recovery of upper limb motor function in stroke patients."
+  },
+  {
+   "sid": "s0302",
+   "section": "Data availability statement",
+   "text": "Data availability statement"
+  },
+  {
+   "sid": "s0303",
+   "section": "Data availability statement",
+   "text": "The original contributions presented in the study are included in the article/Supplementary Material, further inquiries can be directed to the corresponding author."
+  },
+  {
+   "sid": "s0304",
+   "section": "Author contributions",
+   "text": "Author contributions"
+  },
+  {
+   "sid": "s0305",
+   "section": "Author contributions",
+   "text": "QZ and HL: literature search, data extraction, and manuscript drafting."
+  },
+  {
+   "sid": "s0306",
+   "section": "Author contributions",
+   "text": "YL and HM: statistical analysis."
+  },
+  {
+   "sid": "s0307",
+   "section": "Author contributions",
+   "text": "QZ and XT: quality evaluation."
+  },
+  {
+   "sid": "s0308",
+   "section": "Author contributions",
+   "text": "XL and LG: typographical logic of the article."
+  },
+  {
+   "sid": "s0309",
+   "section": "Author contributions",
+   "text": "JM and HL: design of the study and commentary on important intellectual content."
+  },
+  {
+   "sid": "s0310",
+   "section": "Author contributions",
+   "text": "All authors contributed to the article and approved the submitted version."
+  },
+  {
+   "sid": "s0311",
+   "section": "Funding",
+   "text": "Funding"
+  },
+  {
+   "sid": "s0312",
+   "section": "Funding",
+   "text": "This study was funded by the S&T Program of Hebei (2037727D)."
+  },
+  {
+   "sid": "s0313",
+   "section": "Conflict of interest",
+   "text": "Conflict of interest"
+  },
+  {
+   "sid": "s0314",
+   "section": "Conflict of interest",
+   "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+  },
+  {
+   "sid": "s0315",
+   "section": "Publisher's note",
+   "text": "Publisher's note"
+  },
+  {
+   "sid": "s0316",
+   "section": "Publisher's note",
+   "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers."
+  },
+  {
+   "sid": "s0317",
+   "section": "Publisher's note",
+   "text": "Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher."
+  },
+  {
+   "sid": "s0318",
+   "section": "Acknowledgements",
+   "text": "We would like to thank Xinhe Li, Yongjie Li, and Lina Cao for all their help on our research."
+  },
+  {
+   "sid": "s0319",
+   "section": "Supplementary material",
+   "text": "The Supplementary Material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fneur.2022.918956/full#supplementary-material"
+  },
+  {
+   "sid": "s0320",
+   "section": "Supplementary material",
+   "text": "Click here for additional data file."
+  }
+ ]
+}

@@ -1,0 +1,3317 @@
+{
+ "doc_id": "scctm-prot-0007",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC6311046",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 7,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0007",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/007_PMC6311046.txt",
+  "text_sha256": "946d9d6544bdf7dda9dd4fc12d1028c13258e01d93fe4d8661ffda1227f82bf4"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Multi-centre randomised controlled trial of a smart phone-based event recorder alongside standard care versus standard care for patients presenting to the Emergency Department with palpitations and pre-syncope - the IPED (Investigation of Palpitations in the ED) study: study protocol for a randomised controlled trial",
+   "is_header": false,
+   "start": 0,
+   "end": 318
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 320,
+   "end": 331
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 333,
+   "end": 347
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Palpitations and pre-syncope are together responsible for 300,000 annual Emergency Department (ED) attendances in the United Kingdom (UK).",
+   "is_header": false,
+   "start": 349,
+   "end": 487
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Diagnosis of the underlying rhythm is difficult as many patients are fully recovered on ED arrival; and examination and presenting electrocardiogram (ECG) are commonly normal.",
+   "is_header": false,
+   "start": 488,
+   "end": 663
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The only way to establish the underlying heart rhythm is to capture an ECG during symptoms.",
+   "is_header": false,
+   "start": 664,
+   "end": 755
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Recent technology advances have led to several novel ECG monitoring devices appearing on the market.",
+   "is_header": false,
+   "start": 756,
+   "end": 856
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "This trial aims to compare the symptomatic rhythm detection rate at 90 days of one such smart phone-based event recorder (AliveCor Heart Monitor and AliveECG) with standard care for participants presenting to the ED with palpitations and pre-syncope and no obvious cause in the ED.",
+   "is_header": false,
+   "start": 857,
+   "end": 1138
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Methods/Design",
+   "is_header": true,
+   "start": 1140,
+   "end": 1158
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "This is a multi-centre hospital ED / Acute Medical Unit (AMU) open label, randomised controlled trial.",
+   "is_header": false,
+   "start": 1160,
+   "end": 1262
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Participants will be recruited in 10 tertiary and district general hospitals in the UK.",
+   "is_header": false,
+   "start": 1263,
+   "end": 1350
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Participants aged ≥ 16 years presenting with an episode of palpitations or pre-syncope with no obvious cause and whose underlying ECG rhythm during these episodes remains undiagnosed after clinical assessment will be included.",
+   "is_header": false,
+   "start": 1351,
+   "end": 1577
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Participants will be randomised to either: (1) the intervention arm, standard care plus the use of a smart phone-based event recorder; or (2) the control arm, standard care.",
+   "is_header": false,
+   "start": 1578,
+   "end": 1751
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Primary endpoint will be symptomatic rhythm detection rate at 90 days.",
+   "is_header": false,
+   "start": 1752,
+   "end": 1822
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "A number of secondary clinical, process and cost-effectiveness endpoints will be collected and analysed.",
+   "is_header": false,
+   "start": 1823,
+   "end": 1927
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Analysis will be on an intention-to-treat basis.",
+   "is_header": false,
+   "start": 1928,
+   "end": 1976
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 1978,
+   "end": 1992
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "The Investigation of Palpitations in the ED (IPED) study aims to recruit 242 participants across 10 hospital sites.",
+   "is_header": false,
+   "start": 1994,
+   "end": 2109
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "It will be the first study to investigate the ability of a smart phone-based event recorder to detect symptomatic cardiac rhythms compared to standard care for ED patients with palpitations and pre-syncope with no obvious cause in the ED.",
+   "is_header": false,
+   "start": 2110,
+   "end": 2348
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "This smart phone event recorder will allow ED patients who have presented with palpitations or pre-syncope to record their ECG tracing if they have a further episode and may increase the rate of underlying rhythm diagnosis.",
+   "is_header": false,
+   "start": 2349,
+   "end": 2572
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2574,
+   "end": 2596
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "ClinicalTrials.gov,  NCT02783898.",
+   "is_header": false,
+   "start": 2598,
+   "end": 2631
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Registered on 26 May 2016.",
+   "is_header": false,
+   "start": 2632,
+   "end": 2658
+  },
+  {
+   "sid": "s0023",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Keywords: Ambulatory electrocardiography monitoring, Cardiac arrhythmias, Palpitations, Pre-syncope",
+   "is_header": false,
+   "start": 2660,
+   "end": 2759
+  },
+  {
+   "sid": "s0024",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2761,
+   "end": 2774
+  },
+  {
+   "sid": "s0025",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Palpitations (the noticeable pounding, fluttering or irregular beating of the heart) and pre-syncope (the sudden onset of a sense of impending loss of consciousness) are together responsible for 1.0% of Emergency Department (ED) visits (300,000 annual ED attendances in the UK) [1, 2].",
+   "is_header": false,
+   "start": 2776,
+   "end": 3061
+  },
+  {
+   "sid": "s0026",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "They are less likely to be due to serious arrhythmia than syncope (sudden onset of brief loss of consciousness) and are more likely due to conditions such as atrial fibrillation (AF) and supraventricular tachycardia (SVT).",
+   "is_header": false,
+   "start": 3062,
+   "end": 3284
+  },
+  {
+   "sid": "s0027",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Patients suffering syncope lose consciousness during the episode, meaning patient-activated ECG recorders are not suitable for this population.",
+   "is_header": false,
+   "start": 3285,
+   "end": 3428
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Diagnosis of the underlying rhythm is difficult as many patients are fully recovered on ED arrival and examination and presenting electrocardiogram (ECG) are commonly normal.",
+   "is_header": false,
+   "start": 3430,
+   "end": 3604
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Once captured, the symptomatic rhythm underlying many episodes (about 9/10) is found to be due to benign causes such normal sinus rhythm, sinus tachycardia or frequent ectopics (extra or skipped heart beats) [3].",
+   "is_header": false,
+   "start": 3605,
+   "end": 3817
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "However, around 1/10 patients do have a cardiac arrhythmia as their symptomatic rhythm [3].",
+   "is_header": false,
+   "start": 3818,
+   "end": 3909
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The only way to establish the underlying heart rhythm is to capture an ECG during symptoms.",
+   "is_header": false,
+   "start": 3911,
+   "end": 4002
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Many patients go for years without diagnosis due to the difficulty in capturing the underlying heart rhythm.",
+   "is_header": false,
+   "start": 4003,
+   "end": 4111
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Recommended first line investigation of 12-lead ECG [4] and conventional ambulatory monitoring (Holter or event monitoring) [5, 6] are of limited efficacy due to the infrequency of symptoms in many patients [5, 7–10].",
+   "is_header": false,
+   "start": 4112,
+   "end": 4329
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Most patients are discharged from the ED and asked to represent or call an ambulance should they get further symptoms in the hope of increasing the chances of capturing the episode on a standard 12-lead ECG.",
+   "is_header": false,
+   "start": 4330,
+   "end": 4537
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In one US study, the admission rate for this patient group was 24.6% [2].",
+   "is_header": false,
+   "start": 4538,
+   "end": 4611
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "If patients are referred to cardiology services for assessment, investigation usually starts with a Holter monitor but non-compliance and lack of extended monitoring reduces diagnostic yield to < 20% [11].",
+   "is_header": false,
+   "start": 4613,
+   "end": 4818
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Traditional event recorders, external continuous loop recorders and implantable loop recorders are expensive and not recommended for a patient group who rarely have malignant arrhythmias and may have prolonged periods between episodes.",
+   "is_header": false,
+   "start": 4819,
+   "end": 5054
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Recent technology advances have led to several novel ECG monitoring devices appearing on the market.",
+   "is_header": false,
+   "start": 5056,
+   "end": 5156
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The pocket sized AliveCor Heart Monitor and AliveECG phone/tablet app is a monitoring device that requires the patient to trigger the ECG recording.",
+   "is_header": false,
+   "start": 5157,
+   "end": 5305
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "It is available for both Apple and Android mobile and tablet operating systems and was CE marked in January 2015 [12].",
+   "is_header": false,
+   "start": 5306,
+   "end": 5424
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "With minimal training, two fingers from each hand are placed on the monitor (which can be connected to the back of a smart phone) for 30 s to take an ECG recording, which is transmitted wirelessly to the app, analysed and synchronised to an encrypted server.",
+   "is_header": false,
+   "start": 5425,
+   "end": 5683
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The patient can then alert their healthcare professional to allow their ECG to be viewed securely [12].",
+   "is_header": false,
+   "start": 5684,
+   "end": 5787
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The device is supported for clinical use by a National Institute for Health and Care Excellence (NICE) technology appraisal [12] and was initially developed for detecting AF, for which the automatic diagnostic algorithm has excellent sensitivity (96.6%) and specificity (94%) for correctly interpreting AF versus normal sinus rhythm [13].",
+   "is_header": false,
+   "start": 5789,
+   "end": 6127
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The Arrhythmia Alliance [12] distributed AliveCor Heart Monitors to 1500 people of all ages.",
+   "is_header": false,
+   "start": 6128,
+   "end": 6220
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Only one returned their monitor because it caused them to worry and check their heart rate too often.",
+   "is_header": false,
+   "start": 6221,
+   "end": 6322
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Of recordings, 26% showed a previously undetected arrhythmia and 5% were advised to see their doctor urgently.",
+   "is_header": false,
+   "start": 6323,
+   "end": 6433
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "They reported that the AliveCor Monitor was ‘easy for people of all ages to use, and could save money for the NHS when compared with the cost of standard NHS ECG recordings.’ Older people were also noted to be regular users of mobile technology and gave positive feedback about the system [12].",
+   "is_header": false,
+   "start": 6434,
+   "end": 6728
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "This is supported by previous work from our group [14].",
+   "is_header": false,
+   "start": 6729,
+   "end": 6784
+  },
+  {
+   "sid": "s0049",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "There have been several studies investigating the use of smart phone-based event recorders including AliveCor for population screening for AF in various settings [15–19] and feasibility for other rhythm disorders [3, 20].",
+   "is_header": false,
+   "start": 6786,
+   "end": 7007
+  },
+  {
+   "sid": "s0050",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "While AliveCor has now undergone assessment against conventional care for AF detection [21], it has yet to be assessed against standard care for the broader investigation of palpitations and arrhythmia assessment.",
+   "is_header": false,
+   "start": 7008,
+   "end": 7221
+  },
+  {
+   "sid": "s0051",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "There have been no studies in an acute or ED population, where large numbers of patients present [2].",
+   "is_header": false,
+   "start": 7222,
+   "end": 7323
+  },
+  {
+   "sid": "s0052",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "We believe this smart phone event recorder will allow ED patients who have presented with palpitations or pre-syncope to record their ECG tracings if they have further episodes, increasing the rate of underlying rhythm diagnosis.",
+   "is_header": false,
+   "start": 7325,
+   "end": 7554
+  },
+  {
+   "sid": "s0053",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "If the patient only records benign symptomatic rhythms then they can be reassured, given advice about managing the episodes when they occur and can be discharged from further investigation.",
+   "is_header": false,
+   "start": 7555,
+   "end": 7744
+  },
+  {
+   "sid": "s0054",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Patients with cardiac arrhythmia can referred to specialist care.",
+   "is_header": false,
+   "start": 7745,
+   "end": 7810
+  },
+  {
+   "sid": "s0055",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims"
+   ],
+   "text": "Study aims",
+   "is_header": true,
+   "start": 7812,
+   "end": 7826
+  },
+  {
+   "sid": "s0056",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Primary aim"
+   ],
+   "text": "Primary aim",
+   "is_header": true,
+   "start": 7828,
+   "end": 7844
+  },
+  {
+   "sid": "s0057",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Primary aim"
+   ],
+   "text": "1. To compare the symptomatic rhythm detection rate at 90 days of a smart phone-based event recorder (AliveCor Monitor) compared to standard care for participants presenting to the ED with palpitations and pre-syncope with no obvious cause in the ED.",
+   "is_header": false,
+   "start": 7848,
+   "end": 8098
+  },
+  {
+   "sid": "s0058",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Primary aim"
+   ],
+   "text": "A ‘symptomatic rhythm’ will be any ECG rhythm recorded during an episode of palpitations or pre-syncope.",
+   "is_header": false,
+   "start": 8100,
+   "end": 8204
+  },
+  {
+   "sid": "s0059",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Primary aim"
+   ],
+   "text": "This can be either via the AliveCor Heart Monitor ECG or through standard care.",
+   "is_header": false,
+   "start": 8205,
+   "end": 8284
+  },
+  {
+   "sid": "s0060",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Primary aim"
+   ],
+   "text": "Any ECG recorded through the AliveCor Heart Monitor ECG and sent to the study team by the participant will be defined as symptomatic.",
+   "is_header": false,
+   "start": 8285,
+   "end": 8418
+  },
+  {
+   "sid": "s0061",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Secondary aims"
+   ],
+   "text": "Secondary aims",
+   "is_header": true,
+   "start": 8420,
+   "end": 8439
+  },
+  {
+   "sid": "s0062",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Secondary aims"
+   ],
+   "text": "1. To investigate the symptomatic rhythm detection rate for cardiac arrhythmia detection at 90 days of a smart phone-based event recorder compared to standard care for participants presenting to the ED with palpitations and pre-syncope.",
+   "is_header": false,
+   "start": 8443,
+   "end": 8679
+  },
+  {
+   "sid": "s0063",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Secondary aims"
+   ],
+   "text": "2. To compare the time to detection of symptomatic rhythm versus standard care.",
+   "is_header": false,
+   "start": 8683,
+   "end": 8762
+  },
+  {
+   "sid": "s0064",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Secondary aims"
+   ],
+   "text": "3. To compare the time to detection of cardiac arrhythmia (rhythm that is not sinus rhythm/sinus tachycardia/ectopic beats) versus standard care.",
+   "is_header": false,
+   "start": 8766,
+   "end": 8911
+  },
+  {
+   "sid": "s0065",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Secondary aims"
+   ],
+   "text": "4. To compare the number of participants treated or (planned for treatment) for cardiac arrhythmia versus standard care.",
+   "is_header": false,
+   "start": 8915,
+   "end": 9035
+  },
+  {
+   "sid": "s0066",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Secondary aims"
+   ],
+   "text": "5. To investigate participant satisfaction and monitor compliance.",
+   "is_header": false,
+   "start": 9039,
+   "end": 9105
+  },
+  {
+   "sid": "s0067",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Secondary aims"
+   ],
+   "text": "6. To compare the cost of symptomatic rhythm detection at 90 days of a smart phone-based event recorder compared to standard care for participants presenting to the ED with palpitations and pre-syncope.",
+   "is_header": false,
+   "start": 9109,
+   "end": 9311
+  },
+  {
+   "sid": "s0068",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study aims",
+    "Secondary aims"
+   ],
+   "text": "7. To compare serious outcomes at 90 days (all cause death and major adverse cardiac events [MACE] = myocardial infarction, life-threatening arrhythmia, insertion of a pacemaker or internal cardiac defibrillator, insertion of pacing wire) in participants using a smart phone-based event recorder compared to standard care.",
+   "is_header": false,
+   "start": 9315,
+   "end": 9637
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 9639,
+   "end": 9649
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Design",
+   "is_header": true,
+   "start": 9651,
+   "end": 9661
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "This is a multi-centre hospital ED / AMU open label, randomised controlled trial of participants aged ≥ 16 years presenting with an episode of palpitations or pre-syncope and whose underlying ECG rhythm during these episodes remains undiagnosed after ED assessment.",
+   "is_header": false,
+   "start": 9663,
+   "end": 9928
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Participants will be followed up at 90 days using hospital records, contacting participant GP and also by contacting the participants themselves.",
+   "is_header": false,
+   "start": 9929,
+   "end": 10074
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "This study is expected to take around 18 months to complete from first participant recruited to last participants’ 90-day follow-up.",
+   "is_header": false,
+   "start": 10075,
+   "end": 10207
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting"
+   ],
+   "text": "Setting",
+   "is_header": true,
+   "start": 10209,
+   "end": 10220
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting"
+   ],
+   "text": "EDs and AMUs of 10 tertiary and district general hospitals in the UK.",
+   "is_header": false,
+   "start": 10222,
+   "end": 10291
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary endpoint"
+   ],
+   "text": "Primary endpoint",
+   "is_header": true,
+   "start": 10293,
+   "end": 10313
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Primary endpoint"
+   ],
+   "text": "1. Symptomatic rhythm detection rate of a smart phone-based event recorder for symptomatic rhythm detection at 90 days versus standard care.",
+   "is_header": false,
+   "start": 10317,
+   "end": 10457
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary endpoints"
+   ],
+   "text": "Secondary endpoints",
+   "is_header": true,
+   "start": 10459,
+   "end": 10482
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary endpoints"
+   ],
+   "text": "1. Symptomatic rhythm detection rate of a smart phone-based event recorder for cardiac arrhythmia detection at 90 days versus standard care.",
+   "is_header": false,
+   "start": 10486,
+   "end": 10626
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary endpoints"
+   ],
+   "text": "2. Time to detection of symptomatic rhythm using a smart phone-based event recorder versus standard care.",
+   "is_header": false,
+   "start": 10630,
+   "end": 10735
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary endpoints"
+   ],
+   "text": "3. Time to detection of symptomatic cardiac arrhythmia (rhythm that is not sinus rhythm/sinus tachycardia/ectopic beats) using a smart phone-based event recorder versus standard care.",
+   "is_header": false,
+   "start": 10739,
+   "end": 10922
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary endpoints"
+   ],
+   "text": "4. Number of participants treated or (planned for treatment) for cardiac arrhythmia in participants using a smart phone-based event recorder versus standard care.",
+   "is_header": false,
+   "start": 10926,
+   "end": 11088
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary endpoints"
+   ],
+   "text": "5. Participant satisfaction and monitor compliance.",
+   "is_header": false,
+   "start": 11092,
+   "end": 11143
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary endpoints"
+   ],
+   "text": "6. Cost-effectiveness analysis.",
+   "is_header": false,
+   "start": 11147,
+   "end": 11178
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Secondary endpoints"
+   ],
+   "text": "7. Serious outcomes at 90 days: all cause death and MACE (myocardial infarction, life-threatening arrhythmia, insertion of a pacemaker or internal cardiac defibrillator, insertion of pacing wire).",
+   "is_header": false,
+   "start": 11182,
+   "end": 11378
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Population"
+   ],
+   "text": "Population",
+   "is_header": true,
+   "start": 11380,
+   "end": 11394
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Population"
+   ],
+   "text": "A total of 242 consecutive participants aged ≥ 16 years presenting with an episode of palpitations or pre-syncope and whose underlying ECG rhythm during these episodes remains undiagnosed after ED assessment shall be recruited into the study.",
+   "is_header": false,
+   "start": 11396,
+   "end": 11638
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Population"
+   ],
+   "text": "Recruitment will last around 15 months.",
+   "is_header": false,
+   "start": 11639,
+   "end": 11678
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Inclusion criteria"
+   ],
+   "text": "Inclusion criteria",
+   "is_header": true,
+   "start": 11680,
+   "end": 11702
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Inclusion criteria"
+   ],
+   "text": "1. Participant aged ≥ 16 years;",
+   "is_header": false,
+   "start": 11706,
+   "end": 11737
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Inclusion criteria"
+   ],
+   "text": "2. Participant presenting with an episode of palpitations or pre-syncope with no obvious cause;",
+   "is_header": false,
+   "start": 11741,
+   "end": 11836
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Inclusion criteria"
+   ],
+   "text": "3. Participant’s underlying ECG rhythm during these episodes remains undiagnosed after clinical assessment.",
+   "is_header": false,
+   "start": 11840,
+   "end": 11947
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "Exclusion criteria",
+   "is_header": true,
+   "start": 11949,
+   "end": 11971
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "1. Prior diagnostic ECG;",
+   "is_header": false,
+   "start": 11975,
+   "end": 11999
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "2. Palpitations or pre-syncope present during an admission ECG;",
+   "is_header": false,
+   "start": 12003,
+   "end": 12066
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "3. Frequent episodes (i.e. at least once a day);",
+   "is_header": false,
+   "start": 12070,
+   "end": 12118
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "4. Participants aged < 16 years;",
+   "is_header": false,
+   "start": 12122,
+   "end": 12154
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "5. Previous participation in the study;",
+   "is_header": false,
+   "start": 12158,
+   "end": 12197
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "6. Alcohol / illicit drugs / seizure / stroke / transient ischemic attack / head trauma / hypoglycaemia as presumptive cause;",
+   "is_header": false,
+   "start": 12201,
+   "end": 12326
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "7. Inability or unwilling to give informed consent;",
+   "is_header": false,
+   "start": 12330,
+   "end": 12381
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "8. Participants with recent (i.e. within three months) myocardial infarction, severe heart failure (NYHA class 4) or unstable angina;",
+   "is_header": false,
+   "start": 12385,
+   "end": 12518
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "9. Participants unwilling or unable to use the AliveCor Heart Monitor and AliveECG app;",
+   "is_header": false,
+   "start": 12522,
+   "end": 12609
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "10. Participants without a compatible smart phone or tablet;",
+   "is_header": false,
+   "start": 12613,
+   "end": 12673
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "11. Participants with cardiac pacemakers or other implanted electronic devices;",
+   "is_header": false,
+   "start": 12677,
+   "end": 12756
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "12. No telephone number for follow-up;",
+   "is_header": false,
+   "start": 12760,
+   "end": 12798
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Exclusion criteria"
+   ],
+   "text": "13. Participant in custody.",
+   "is_header": false,
+   "start": 12802,
+   "end": 12829
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "Participant selection and enrolment",
+   "is_header": true,
+   "start": 12831,
+   "end": 12870
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "The research team, where it is locally agreed that they are part of the clinical care team, will screen and identify potential participants using triage information and clinical or electronic records in the ED or the AMU.",
+   "is_header": false,
+   "start": 12872,
+   "end": 13093
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "In this case, it is anticipated they would identify potential participants and make the first approach.",
+   "is_header": false,
+   "start": 13094,
+   "end": 13197
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "Any member of the clinical team who has received general and trial specific training and is on the delegation log may also identify participants in this way.",
+   "is_header": false,
+   "start": 13198,
+   "end": 13355
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "If the research team are not considered to be part of the direct care team locally, activities carried out before consent (including identification) will be carried out by a member of the direct care team.",
+   "is_header": false,
+   "start": 13356,
+   "end": 13561
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "Where the researcher is not considered to be part of the care team, the researcher should ask a member of the direct care team to identify suitable participants and ask permission from the participant to be approached by the researcher to discuss participation.",
+   "is_header": false,
+   "start": 13562,
+   "end": 13823
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "If the potentially eligible participant fulfils the study eligibility criteria, a member of the study research team (or direct care clinician if suitably trained) will take written consent.",
+   "is_header": false,
+   "start": 13825,
+   "end": 14014
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "The participant is assessed by the direct care team to establish if he/she is competent and has capacity to consent.",
+   "is_header": false,
+   "start": 14015,
+   "end": 14131
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "This assessment will be documented in the medical notes, i.e. this participant is eligible and capable of providing written informed consent.",
+   "is_header": false,
+   "start": 14132,
+   "end": 14273
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "Participants lacking capacity who are unable to provide consent will not be approached to take part in the study.",
+   "is_header": false,
+   "start": 14274,
+   "end": 14387
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "The participant (and, if present and appropriate, their accompanying relative) will be given a Participant Information Sheet, which will explain the aims of the study and the potential risks and benefits of the study procedures/tests.",
+   "is_header": false,
+   "start": 14388,
+   "end": 14622
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "The participant will be given enough time to consider the study and ask questions regarding their participation in the study.",
+   "is_header": false,
+   "start": 14623,
+   "end": 14748
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "For some participants this could be as much as 1 h but for others may only be 10–15 min.",
+   "is_header": false,
+   "start": 14749,
+   "end": 14837
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "If the participant agrees, informed consent will be confirmed with a signature on the study consent form.",
+   "is_header": false,
+   "start": 14838,
+   "end": 14943
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "The original consent form will be filed in the Investigator Site File (ISF), the participant will receive a copy of this document and a copy will be filed in the participant’s medical notes.",
+   "is_header": false,
+   "start": 14944,
+   "end": 15134
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "Potential, eligible participants who are able to express their consent and able to complete the consent form will be asked to provide written consent.",
+   "is_header": false,
+   "start": 15135,
+   "end": 15285
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "The recruiting direct care clinician or member of the research team will do this.",
+   "is_header": false,
+   "start": 15286,
+   "end": 15367
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant selection and enrolment"
+   ],
+   "text": "A witness will sign to confirm that all the study information was given and the participant consented to taking part in the study for participants who are able to express their consent but unable to sign.",
+   "is_header": false,
+   "start": 15368,
+   "end": 15572
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Screening for eligibility"
+   ],
+   "text": "Screening for eligibility",
+   "is_header": true,
+   "start": 15574,
+   "end": 15603
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Screening for eligibility"
+   ],
+   "text": "There is a requirement to ensure Good Clinical Practice for published studies and to include a Consort diagram [22] of numbers of participants with the study condition during the study period who for one reason or another were not enrolled in the study.",
+   "is_header": false,
+   "start": 15605,
+   "end": 15858
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Screening for eligibility"
+   ],
+   "text": "In order to determine the number of eligible but not recruited participants during the study period, the ED patient record of all potentially eligible participants will be interrogated by a member of the study research team (if part of the participant’s direct care team).",
+   "is_header": false,
+   "start": 15859,
+   "end": 16131
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Screening for eligibility"
+   ],
+   "text": "An anonymised log will be kept for patients who were screened for the study and those who were subsequently found to be ineligible or who were not recruited.",
+   "is_header": false,
+   "start": 16132,
+   "end": 16289
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Screening for eligibility"
+   ],
+   "text": "Non-recruited but potentially eligible participants will be identified by a daily search of all acute patient admissions records to assess for potential selection/recruitment bias.",
+   "is_header": false,
+   "start": 16290,
+   "end": 16470
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Screening for eligibility"
+   ],
+   "text": "Ineligible patients will not be recorded.",
+   "is_header": false,
+   "start": 16471,
+   "end": 16512
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "text": "Randomisation",
+   "is_header": true,
+   "start": 16514,
+   "end": 16531
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "text": "Participants will be equally distributed between the two study arms with 121 participants in each arm.",
+   "is_header": false,
+   "start": 16533,
+   "end": 16635
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "text": "In order that participants are randomly allocated to a treatment group, while maintaining a balance across the treatment groups, randomisation will be by permuted block randomisation.",
+   "is_header": false,
+   "start": 16636,
+   "end": 16819
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "text": "Randomisation codes will be generated; blinded envelopes will be prepared and labelled in accordance with the randomisation list for each participating site.",
+   "is_header": false,
+   "start": 16820,
+   "end": 16977
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "text": "Permuted random block sizes of 30 will be used.",
+   "is_header": false,
+   "start": 16978,
+   "end": 17025
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "text": "Randomisation codes will be held by each recruiting research team in an accessible area.",
+   "is_header": false,
+   "start": 17026,
+   "end": 17114
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomisation"
+   ],
+   "text": "Participants eligible for inclusion should be randomised by taking the next lowest consecutively numbered envelope.",
+   "is_header": false,
+   "start": 17115,
+   "end": 17230
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Treatment allocation"
+   ],
+   "text": "Treatment allocation",
+   "is_header": true,
+   "start": 17232,
+   "end": 17256
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Treatment allocation"
+   ],
+   "text": "Participants will be allocated either to: (1) the intervention arm, consisting of standard care plus the use of a smart phone-based event recorder; or (2) the control arm, consisting of standard care, depending on the group allocated in the study envelope.",
+   "is_header": false,
+   "start": 17258,
+   "end": 17514
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Treatment allocation"
+   ],
+   "text": "If a participant wishes to withdraw from the study, they will be removed.",
+   "is_header": false,
+   "start": 17515,
+   "end": 17588
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Treatment allocation"
+   ],
+   "text": "We will establish whether they consent to allow the use of all data collected up to the date of removal.",
+   "is_header": false,
+   "start": 17589,
+   "end": 17693
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Study interventions",
+   "is_header": true,
+   "start": 17695,
+   "end": 17718
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Figure 1 details the Trial Assessment Schedule.",
+   "is_header": false,
+   "start": 17720,
+   "end": 17767
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Potentially eligible ED and AMU participants will be identified and assessed for study inclusion by the attending clinician.",
+   "is_header": false,
+   "start": 17768,
+   "end": 17892
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Written consent will be taken and participants will have a case report form (CRF) completed and a 12-lead ECG taken if not already performed by the clinical team.",
+   "is_header": false,
+   "start": 17893,
+   "end": 18055
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "All intervention arm participants will be given an AliveCor Heart Monitor and trained in the use of the device and app in the ED or AMU by the research team.",
+   "is_header": false,
+   "start": 18056,
+   "end": 18213
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Control arm participants will receive no other research intervention.",
+   "is_header": false,
+   "start": 18214,
+   "end": 18283
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Participants in both groups will be admitted, referred or discharged by the treating clinician according to current local hospital protocols.",
+   "is_header": false,
+   "start": 18284,
+   "end": 18425
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Ongoing treatment and investigation in both groups will be according to current local hospital protocols.",
+   "is_header": false,
+   "start": 18426,
+   "end": 18531
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Participants in both groups will be followed up at 90 days through hospital record systems (paper or electronic depending on local policy), GP records and by telephone by the local study team.",
+   "is_header": false,
+   "start": 18532,
+   "end": 18724
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Participants will also be asked to complete a standardised written questionnaire and will receive a follow-up telephone call from the local study team enquiring about symptoms and contact with medical services.",
+   "is_header": false,
+   "start": 18725,
+   "end": 18935
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Participants will also be asked about satisfaction and compliance with the heart monitor.",
+   "is_header": false,
+   "start": 18936,
+   "end": 19025
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Fig. 1 Trial assessment schedule",
+   "is_header": false,
+   "start": 19028,
+   "end": 19060
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Participants allocated to the intervention arm may be contacted by telephone by the local research team shortly after randomisation in the event of them requiring further training or setting up of the device.",
+   "is_header": false,
+   "start": 19062,
+   "end": 19270
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "For example, this may be necessary if a participant does not have their app store password with them in the ED or AMU.",
+   "is_header": false,
+   "start": 19271,
+   "end": 19389
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "If a local electronic patient record system is available, then a research alert will be placed on this stating that the participant has consented to be part of the IPED study to avoid inadvertent unauthorised co- enrolment with other research studies.",
+   "is_header": false,
+   "start": 19390,
+   "end": 19641
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "If a participant allocated to the intervention arm gets an episode of palpitations or pre-syncope and is able to record an AliveCor Heart Monitor ECG during the episode, the participant will email the ECG recorded by the AliveCor app directly to the coordinating Edinburgh research team at a convenient time to the participant and to a secure nhs.net email address.",
+   "is_header": false,
+   "start": 19643,
+   "end": 20008
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "This email includes a PDF attachment of the ECG tracing along with the participant’s AliveCor app login (which will be their IPED study number - no identifiable participant data will leave the local site, only the participants email address and IPED study number will appear), time and date of recording, and ECG recording.",
+   "is_header": false,
+   "start": 20009,
+   "end": 20332
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "AliveCor collects non-sensitive usage data through a third- party service called Mixpanel.",
+   "is_header": false,
+   "start": 20333,
+   "end": 20423
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "Participants will not be asked to send their ECGs to AliveCor directly for analysis.",
+   "is_header": false,
+   "start": 20424,
+   "end": 20508
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "The AliveCor app rhythm analysis algorithm will automatically report any ECG recorded by the AliveCor app as Normal, Atrial Fibrillation or Unclassified.",
+   "is_header": false,
+   "start": 20509,
+   "end": 20662
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "The duty Consultant Emergency Physician at the coordinating Edinburgh centre along with a trial team Emergency Physician will review the ECG and will contact the local study team to arrange follow-up if required.",
+   "is_header": false,
+   "start": 20664,
+   "end": 20876
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "In cases of disagreement, the central cardiology team were contacted for further opinion.",
+   "is_header": false,
+   "start": 20877,
+   "end": 20966
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "If specialist follow-up of the ECG tracing is not required then the local study team will write to the participant informing them of this (Patient ECG follow-up letter normal v2.0 24,082,016 and Patient ECG follow-up letter abnormal v2.0 24,082,016) and asking them to arrange follow-up with their general practitioner who will be contacted with the report (GP Follow up Letter v2.0 24,082,016).",
+   "is_header": false,
+   "start": 20967,
+   "end": 21362
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "The participant and GP will not be contacted further should participants record other similar ECGs that similarly do not require specialist follow-up.",
+   "is_header": false,
+   "start": 21363,
+   "end": 21513
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "The local study team will alert the participant immediately by telephone and refer them urgently to their local ED or cardiac electrophysiology service (as per local protocol) if the participant records a serious cardiac arrhythmia during the study period, i.e.:",
+   "is_header": false,
+   "start": 21515,
+   "end": 21777
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "* ventricular fibrillation (VF);",
+   "is_header": false,
+   "start": 21781,
+   "end": 21813
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "* ventricular tachycardia (VT) (it will be assumed that this is symptomatic given the participant has chosen to record an ECG during the episode);",
+   "is_header": false,
+   "start": 21817,
+   "end": 21963
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "* complete or third-degree heart block;",
+   "is_header": false,
+   "start": 21967,
+   "end": 22006
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "* second-degree heart block type II (it will be assumed that this is symptomatic given the participant has chosen to record an ECG during the episode);",
+   "is_header": false,
+   "start": 22010,
+   "end": 22161
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "* pause > 6 s;",
+   "is_header": false,
+   "start": 22165,
+   "end": 22179
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study interventions"
+   ],
+   "text": "* symptomatic bradycardia < 40 beats per minute.",
+   "is_header": false,
+   "start": 22183,
+   "end": 22231
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant follow-up"
+   ],
+   "text": "Participant follow-up",
+   "is_header": true,
+   "start": 22233,
+   "end": 22258
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant follow-up"
+   ],
+   "text": "Participants will be asked to log any symptoms along with the time and date, type of symptom and whether they were able to record an ECG during the symptoms, in a participant symptom diary.",
+   "is_header": false,
+   "start": 22260,
+   "end": 22449
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant follow-up"
+   ],
+   "text": "They will return this diary to the local research team along with the participant satisfaction and compliance questionnaire, and smart phone-based event recorder at the end of the 90 days in a pre-paid, stamped, addressed envelope.",
+   "is_header": false,
+   "start": 22450,
+   "end": 22681
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant follow-up"
+   ],
+   "text": "Participants will be phoned at 90 days by the local study team to remind them to complete the participant satisfaction and compliance questionnaire and to return this to the local study team with the symptom diary and smart phone-based event recorder.",
+   "is_header": false,
+   "start": 22682,
+   "end": 22933
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant follow-up"
+   ],
+   "text": "The compliance questionnaire is designed to capture whether participants had the device with them and were able to record a heart tracing during symptoms.",
+   "is_header": false,
+   "start": 22934,
+   "end": 23088
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant follow-up"
+   ],
+   "text": "This will be entered onto the study database by the local study team.",
+   "is_header": false,
+   "start": 23089,
+   "end": 23158
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Data collection",
+   "is_header": true,
+   "start": 23160,
+   "end": 23179
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Participants will have a CRF completed during index hospitalisation, comprising demographic, historical and examination characteristics.",
+   "is_header": false,
+   "start": 23181,
+   "end": 23317
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "An ECG will also be taken and stored.",
+   "is_header": false,
+   "start": 23318,
+   "end": 23355
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Participant contact details will also be confirmed including a telephone number and email address.",
+   "is_header": false,
+   "start": 23356,
+   "end": 23454
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Once a participant has been randomised, the baseline CRF will be sent to the local study team office.",
+   "is_header": false,
+   "start": 23455,
+   "end": 23556
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "The information on the CRF will be entered into a specially designed password protected online accessed secure database (REDCAP; http://www.project-redcap.org), the server of which is held within the University of Edinburgh.",
+   "is_header": false,
+   "start": 23557,
+   "end": 23781
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "No participant identifiable information will leave the recruiting NHS hospital or be entered onto REDCAP.",
+   "is_header": false,
+   "start": 23782,
+   "end": 23887
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Participants will be identified on REDCAP by study number alone.",
+   "is_header": false,
+   "start": 23888,
+   "end": 23952
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistics and sample size calculation"
+   ],
+   "text": "Statistics and sample size calculation",
+   "is_header": true,
+   "start": 23954,
+   "end": 23996
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistics and sample size calculation"
+   ],
+   "text": "Using a symptomatic rhythm detection rate at 90 days of 25% [12] versus standard care (10%), we estimate 110 participants in each group would have 80% power to determine a 15% improvement in symptomatic rhythm detection.",
+   "is_header": false,
+   "start": 23998,
+   "end": 24218
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistics and sample size calculation"
+   ],
+   "text": "We will recruit an extra 10% in each arm to allow for drop-out (i.e. 121 participants in each arm).",
+   "is_header": false,
+   "start": 24219,
+   "end": 24318
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistics and sample size calculation"
+   ],
+   "text": "Our ED sees around 500 eligible participants a year.",
+   "is_header": false,
+   "start": 24319,
+   "end": 24371
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistics and sample size calculation"
+   ],
+   "text": "Assuming a 50% recruitment rate, we estimate we will need to recruit for 15 months.",
+   "is_header": false,
+   "start": 24372,
+   "end": 24455
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Proposed analysis"
+   ],
+   "text": "Proposed analysis",
+   "is_header": true,
+   "start": 24457,
+   "end": 24478
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Proposed analysis"
+   ],
+   "text": "Descriptive analysis of participant characteristics shall be presented split by study arm.",
+   "is_header": false,
+   "start": 24480,
+   "end": 24570
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Proposed analysis"
+   ],
+   "text": "Baseline to 90 day change in diagnostic yield between the two study arms will be analysed using two sample t-tests or non-parametric equivalent as appropriate.",
+   "is_header": false,
+   "start": 24571,
+   "end": 24730
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Proposed analysis"
+   ],
+   "text": "Log-rank tests and Kaplan–Meier curves shall be used to examine if the smartphone recorder has an effect on detecting symptomatic rhythm and cardiac arrhythmia separately up to 90 days versus standard care.",
+   "is_header": false,
+   "start": 24731,
+   "end": 24937
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Proposed analysis"
+   ],
+   "text": "Categorical variables will be compared using a χ2 test (and χ2 test for trend if appropriate).",
+   "is_header": false,
+   "start": 24938,
+   "end": 25032
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Proposed analysis"
+   ],
+   "text": "All participants will be analysed on an intention to treat basis.",
+   "is_header": false,
+   "start": 25033,
+   "end": 25098
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study conduct; protocol amendments"
+   ],
+   "text": "Study conduct; protocol amendments",
+   "is_header": true,
+   "start": 25100,
+   "end": 25138
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study conduct; protocol amendments"
+   ],
+   "text": "Any changes in research activity, except those necessary to remove an apparent, immediate hazard to the participant in the case of an urgent safety measure, must be reviewed and approved by the Chief Investigator.",
+   "is_header": false,
+   "start": 25140,
+   "end": 25353
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study conduct; protocol amendments"
+   ],
+   "text": "Amendments to the protocol must be submitted in writing to the appropriate REC and local R&D for approval before participants being enrolled into an amended protocol.",
+   "is_header": false,
+   "start": 25354,
+   "end": 25520
+  },
+  {
+   "sid": "s0201",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study conduct; protocol amendments"
+   ],
+   "text": "A Data Monitoring Committee has not been established.",
+   "is_header": false,
+   "start": 25521,
+   "end": 25574
+  },
+  {
+   "sid": "s0202",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Protocol violations and deviations"
+   ],
+   "text": "Protocol violations and deviations",
+   "is_header": true,
+   "start": 25576,
+   "end": 25614
+  },
+  {
+   "sid": "s0203",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Protocol violations and deviations"
+   ],
+   "text": "Prospective protocol deviations, i.e. protocol waivers, will not be approved by the sponsor and therefore will not be implemented, except where necessary to eliminate an immediate hazard to study participants.",
+   "is_header": false,
+   "start": 25616,
+   "end": 25825
+  },
+  {
+   "sid": "s0204",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Protocol violations and deviations"
+   ],
+   "text": "If this necessitates a subsequent protocol amendment, this should be submitted to the REC and local R&D for review and approval if appropriate.",
+   "is_header": false,
+   "start": 25826,
+   "end": 25969
+  },
+  {
+   "sid": "s0205",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Protocol violations and deviations"
+   ],
+   "text": "Protocol deviations will be recorded in a protocol deviation log and logs will be submitted to the sponsors every three months.",
+   "is_header": false,
+   "start": 25970,
+   "end": 26097
+  },
+  {
+   "sid": "s0206",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Protocol violations and deviations"
+   ],
+   "text": "Each protocol violation will be reported to the sponsor within 24 h of becoming aware of the violation.",
+   "is_header": false,
+   "start": 26098,
+   "end": 26201
+  },
+  {
+   "sid": "s0207",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "Reporting, publication and notification of results",
+   "is_header": true,
+   "start": 26203,
+   "end": 26257
+  },
+  {
+   "sid": "s0208",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "Ownership of the data arising from this study resides with the study team.",
+   "is_header": false,
+   "start": 26259,
+   "end": 26333
+  },
+  {
+   "sid": "s0209",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "On completion of the study, the study data will be analysed and tabulated, and a clinical study report will be prepared in accordance with ICH guidelines.",
+   "is_header": false,
+   "start": 26334,
+   "end": 26488
+  },
+  {
+   "sid": "s0210",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "The results of our research will be disseminated in the following ways:",
+   "is_header": false,
+   "start": 26490,
+   "end": 26561
+  },
+  {
+   "sid": "s0211",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "1. Summary disseminated to NHS Lothian communication systems including EMERGE intra- and Internet sites and all participating sites;",
+   "is_header": false,
+   "start": 26565,
+   "end": 26697
+  },
+  {
+   "sid": "s0212",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "2. A media summary;",
+   "is_header": false,
+   "start": 26701,
+   "end": 26720
+  },
+  {
+   "sid": "s0213",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "3. Presentation at local and national educational, clinical and research meetings and international research meetings;",
+   "is_header": false,
+   "start": 26724,
+   "end": 26842
+  },
+  {
+   "sid": "s0214",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "4. Publication in peer-reviewed journals;",
+   "is_header": false,
+   "start": 26846,
+   "end": 26887
+  },
+  {
+   "sid": "s0215",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "5. Research report disseminated to NHS Lothian R&D, NHS Research Scotland, and CHSS.",
+   "is_header": false,
+   "start": 26891,
+   "end": 26975
+  },
+  {
+   "sid": "s0216",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "The clinical study report will be used for publication and presentation at scientific meetings.",
+   "is_header": false,
+   "start": 26977,
+   "end": 27072
+  },
+  {
+   "sid": "s0217",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting, publication and notification of results"
+   ],
+   "text": "Investigators have the right to publish orally or in writing the results of the study.",
+   "is_header": false,
+   "start": 27073,
+   "end": 27159
+  },
+  {
+   "sid": "s0218",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 27161,
+   "end": 27174
+  },
+  {
+   "sid": "s0219",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The IPED study will recruit 242 participants across 10 hospital sites.",
+   "is_header": false,
+   "start": 27176,
+   "end": 27246
+  },
+  {
+   "sid": "s0220",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "It will be the first study to investigate the ability of a smart phone-based event recorder to detect symptomatic cardiac rhythms compared to standard care for ED patients with palpitations and pre-syncope with no obvious cause in the ED.",
+   "is_header": false,
+   "start": 27247,
+   "end": 27485
+  },
+  {
+   "sid": "s0221",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This smart phone event recorder will allow ED patients who have presented with palpitations or pre-syncope to record their ECG tracing if they have a further episode and may increase the rate of underlying rhythm diagnosis.",
+   "is_header": false,
+   "start": 27486,
+   "end": 27709
+  },
+  {
+   "sid": "s0222",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "Trial status",
+   "is_header": true,
+   "start": 27711,
+   "end": 27726
+  },
+  {
+   "sid": "s0223",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "The trial opened to recruitment in July 2016 in Edinburgh and by early 2017 there were 10 UK sites participating.",
+   "is_header": false,
+   "start": 27728,
+   "end": 27841
+  },
+  {
+   "sid": "s0224",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "Recruitment is anticipated to run until December 2017 with trial completion by mid 2018.",
+   "is_header": false,
+   "start": 27842,
+   "end": 27930
+  },
+  {
+   "sid": "s0225",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "As of November 2017, 88% of the study population was recruited.",
+   "is_header": false,
+   "start": 27931,
+   "end": 27994
+  },
+  {
+   "sid": "s0226",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "This is protocol version number 3.0, dated 09 October 2016.",
+   "is_header": false,
+   "start": 27995,
+   "end": 28054
+  },
+  {
+   "sid": "s0227",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 28056,
+   "end": 28075
+  },
+  {
+   "sid": "s0228",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "None.",
+   "is_header": false,
+   "start": 28077,
+   "end": 28082
+  },
+  {
+   "sid": "s0229",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Trial sponsor"
+   ],
+   "text": "Trial sponsor",
+   "is_header": true,
+   "start": 28084,
+   "end": 28101
+  },
+  {
+   "sid": "s0230",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Trial sponsor"
+   ],
+   "text": "Lothian NHS Health Board, ACCORD, The Queen’s Medical Research Institute, 47 Little France Crescent, Edinburgh EH16 4TJ, UK.",
+   "is_header": false,
+   "start": 28103,
+   "end": 28227
+  },
+  {
+   "sid": "s0231",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 28229,
+   "end": 28240
+  },
+  {
+   "sid": "s0232",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "This study was funded by research awards from Chest, Heart and Stroke Scotland and British Heart Foundation.",
+   "is_header": false,
+   "start": 28242,
+   "end": 28350
+  },
+  {
+   "sid": "s0233",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "MR was supported by an NHS Research Scotland Career Researcher Clinician award.",
+   "is_header": false,
+   "start": 28351,
+   "end": 28430
+  },
+  {
+   "sid": "s0234",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "The funders had no involvement in the design of the study, collection, analysis, and interpretation of data, or reporting of the study.",
+   "is_header": false,
+   "start": 28431,
+   "end": 28566
+  },
+  {
+   "sid": "s0235",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "Availability of data and materials",
+   "is_header": true,
+   "start": 28568,
+   "end": 28606
+  },
+  {
+   "sid": "s0236",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "The datasets generated and/or analysed during the current study are available from the corresponding author on reasonable request.",
+   "is_header": false,
+   "start": 28608,
+   "end": 28738
+  },
+  {
+   "sid": "s0237",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 28740,
+   "end": 28756
+  },
+  {
+   "sid": "s0238",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "AF| Atrial fibrillation",
+   "is_header": false,
+   "start": 28757,
+   "end": 28780
+  },
+  {
+   "sid": "s0239",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 28781,
+   "end": 28788
+  },
+  {
+   "sid": "s0240",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "AMU| Acute Medical Unit (or equivalent)",
+   "is_header": false,
+   "start": 28789,
+   "end": 28828
+  },
+  {
+   "sid": "s0241",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CHSS| Chest, Heart & Stroke, Scotland",
+   "is_header": false,
+   "start": 28829,
+   "end": 28866
+  },
+  {
+   "sid": "s0242",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CRF| Case report form",
+   "is_header": false,
+   "start": 28867,
+   "end": 28888
+  },
+  {
+   "sid": "s0243",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ECG| Electrocardiogram",
+   "is_header": false,
+   "start": 28889,
+   "end": 28911
+  },
+  {
+   "sid": "s0244",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ED| Emergency Department",
+   "is_header": false,
+   "start": 28912,
+   "end": 28936
+  },
+  {
+   "sid": "s0245",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "EMERGE| Emergency Medicine Research Group of Edinburgh",
+   "is_header": false,
+   "start": 28937,
+   "end": 28991
+  },
+  {
+   "sid": "s0246",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "EPR| Electronic patient record",
+   "is_header": false,
+   "start": 28992,
+   "end": 29022
+  },
+  {
+   "sid": "s0247",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ICH| International Conference on Harmonisation",
+   "is_header": false,
+   "start": 29023,
+   "end": 29069
+  },
+  {
+   "sid": "s0248",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MACE| Major adverse cardiac event",
+   "is_header": false,
+   "start": 29070,
+   "end": 29103
+  },
+  {
+   "sid": "s0249",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "NYHA| New York Heart Association",
+   "is_header": false,
+   "start": 29104,
+   "end": 29136
+  },
+  {
+   "sid": "s0250",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PDF| Portable document format",
+   "is_header": false,
+   "start": 29137,
+   "end": 29166
+  },
+  {
+   "sid": "s0251",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "REC| Research Ethics Committee",
+   "is_header": false,
+   "start": 29167,
+   "end": 29197
+  },
+  {
+   "sid": "s0252",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SVT| Supraventricular tachycardia",
+   "is_header": false,
+   "start": 29198,
+   "end": 29231
+  },
+  {
+   "sid": "s0253",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "VF| Ventricular fibrillation",
+   "is_header": false,
+   "start": 29232,
+   "end": 29260
+  },
+  {
+   "sid": "s0254",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "VT| Ventricular tachycardia",
+   "is_header": false,
+   "start": 29261,
+   "end": 29288
+  },
+  {
+   "sid": "s0255",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 29290,
+   "end": 29315
+  },
+  {
+   "sid": "s0256",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "MR was responsible for the conception of the study.",
+   "is_header": false,
+   "start": 29317,
+   "end": 29368
+  },
+  {
+   "sid": "s0257",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "MR, NG, CL, ROB, KS and ST were responsible for the design of the study, ROB, MP and AG were responsible for acquisition of data, MR, NG, CL and ST will be involved in data analysis and all authors were involved in drafting the article and revising it critically for important intellectual content.",
+   "is_header": false,
+   "start": 29369,
+   "end": 29667
+  },
+  {
+   "sid": "s0258",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors read and approved the final manuscript.",
+   "is_header": false,
+   "start": 29668,
+   "end": 29719
+  },
+  {
+   "sid": "s0259",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "text": "Notes",
+   "is_header": true,
+   "start": 29721,
+   "end": 29729
+  },
+  {
+   "sid": "s0260",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval and consent to participate",
+   "is_header": true,
+   "start": 29731,
+   "end": 29776
+  },
+  {
+   "sid": "s0261",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "A favourable ethical opinion was obtained from South East Scotland Research Ethics Committee 02 (REC reference: 16/SS/0074) on 5 May 2016 for the Edinburgh site and from HRA on 29 December 2016 for all other sites.",
+   "is_header": false,
+   "start": 29778,
+   "end": 29992
+  },
+  {
+   "sid": "s0262",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Written consent was obtained from all participants.",
+   "is_header": false,
+   "start": 29993,
+   "end": 30044
+  },
+  {
+   "sid": "s0263",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Consent for publication",
+   "is_header": true,
+   "start": 30046,
+   "end": 30072
+  },
+  {
+   "sid": "s0264",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 30074,
+   "end": 30089
+  },
+  {
+   "sid": "s0265",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 30091,
+   "end": 30113
+  },
+  {
+   "sid": "s0266",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 30115,
+   "end": 30173
+  },
+  {
+   "sid": "s0267",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Publisher’s Note",
+   "is_header": true,
+   "start": 30175,
+   "end": 30194
+  },
+  {
+   "sid": "s0268",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 30196,
+   "end": 30314
+  },
+  {
+   "sid": "s0269",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 30316,
+   "end": 30342
+  },
+  {
+   "sid": "s0270",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Matthew J.",
+   "is_header": false,
+   "start": 30344,
+   "end": 30354
+  },
+  {
+   "sid": "s0271",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Reed, Phone: 0131 242 1448, Email: ku.shn.tocs.naihtolshn@deer.wehttam.",
+   "is_header": false,
+   "start": 30355,
+   "end": 30426
+  },
+  {
+   "sid": "s0272",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Neil R.",
+   "is_header": false,
+   "start": 30428,
+   "end": 30435
+  },
+  {
+   "sid": "s0273",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Grubb, Email: ku.shn.tocs.naihtolshn@bburG.lieN.",
+   "is_header": false,
+   "start": 30436,
+   "end": 30484
+  },
+  {
+   "sid": "s0274",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Christopher C.",
+   "is_header": false,
+   "start": 30486,
+   "end": 30500
+  },
+  {
+   "sid": "s0275",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Lang, Email: ku.shn.tocs.naihtolshn@gnaL.sirhC.",
+   "is_header": false,
+   "start": 30501,
+   "end": 30548
+  },
+  {
+   "sid": "s0276",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Rachel O’Brien, Email: ku.shn.tocs.naihtolshn@neirB'O.lehcaR.",
+   "is_header": false,
+   "start": 30550,
+   "end": 30611
+  },
+  {
+   "sid": "s0277",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Kirsty Simpson, Email: ku.shn.tocs.naihtolshn@nospmiS.ytsriK.",
+   "is_header": false,
+   "start": 30613,
+   "end": 30674
+  },
+  {
+   "sid": "s0278",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Mia Padarenga, Email: ku.shn.tocs.naihtolshn@agneradaP.aiM.",
+   "is_header": false,
+   "start": 30676,
+   "end": 30735
+  },
+  {
+   "sid": "s0279",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Alison Grant, Email: ku.shn.tocs.naihtolshn@tnarG.nosilA.",
+   "is_header": false,
+   "start": 30737,
+   "end": 30794
+  },
+  {
+   "sid": "s0280",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Sharon Tuck, Email: ku.ca.de@kcut.norahs.",
+   "is_header": false,
+   "start": 30796,
+   "end": 30837
+  }
+ ],
+ "title": "Multi-centre randomised controlled trial of a smart phone-based event recorder alongside standard care versus standard care for patients presenting to the Emergency Department with palpitations and pre-syncope - the IPED (Investigation of Palpitations in the ED) study: study protocol for a randomise"
+}

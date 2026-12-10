@@ -1,0 +1,973 @@
+{
+ "doc_id": "prisma-suda2025-121",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Laparoscopic Intervention to Pancreatic Pseudocyst Confers Short-Term Benefits: A Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Suda2025_121",
+  "cohort": "suda2025",
+  "pmcid": "PMC8612789",
+  "doi": "10.1155/2021/7586338",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "1dd87d1b045f063397772006f8cd0c408a20eb9aedd255d0caf90dbd31c72ed1",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/suda2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Suda et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "unclear",
+  "prisma_era_basis": "cites neither; published 2021 or later"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Laparoscopic Intervention to Pancreatic Pseudocyst Confers Short-Term Benefits: A Meta-Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Background"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Surgical interventions for pancreatic pseudocyst (PP) are traditionally managed by an open surgical approach."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "With the development of minimally invasive surgical techniques, a laparoscopic surgical approach for PPs has been conducted increasingly with comparable outcomes."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "The present study was conducted to compare the efficacy and safety of surgical intervention for PPs between the laparoscopic approach and the open approach."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Databases including Cochrane Library, PubMed, and EMBASE were searched to identify studies that compared the safety and efficacy of surgical intervention for PPs between the laparoscopic approach and the open approach (until Aug 1st 2020)."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Results"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "A total of 6 studies were eligible in qualitative synthesis."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "The laparoscopic approach was associated with less intraoperative blood loss (MD = −69.97; 95% CI: −95.14 to −44.70, P < 0.00001; P=0.86 for heterogeneity) and shorter operating time (MD = −33.12; 95% CI: −62.24 to −4.00, P=0.03; P < 0.00001 for heterogeneity)."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "There was no significant difference found between the two approaches regarding the success rate and the recurrence rate."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "The postoperative complications and mortality rates were comparable between the two approaches."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Conclusions"
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "The laparoscopic approach for the surgical intervention of PPs is safe and efficacious with shorter-term benefits."
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "Pancreatic pseudocyst (PP) is a localized collection of intrapancreatic and peripancreatic fluid surrounded by a well-defined wall of fibrous or granulation tissue, which results from acute pancreatitis, trauma, chronic pancreatitis, or pancreatic ductal obstruction [1, 2]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "PP is not a true cyst which is sealed with an epithelial wall."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "PP contains fluid originated from pancreatic tissue due to the inflammation and pancreatic secretions leaked from the pancreatic ductal system."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "PP accounts for about 80% of all pancreatic cysts."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "PP should initially be under conservative treatment because up to 85% could be spontaneously resolved within 4 to 6 weeks by its natural history."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "For those PPs that are symptomatic, larger than 6 cm, and/or last for more than 6 weeks, aggressive intervention should be taken to prevent infection, rupture, haemorrhage, and obstruction of the adjacent stomach, bowels, or bile ducts [3, 4]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "Aggressive surgical interventions such as cystgastrostomy, cystduodenostomy, and Roux-en-Y cystjejunostomy could be performed for PPs according to their locations."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "Surgical interventions for PPs are traditionally managed by an open surgical approach with good long-term outcomes but noted complication rate [5]."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "As with the development and wide application of minimally invasive surgical techniques, the laparoscopic approach to PPs has been found to be associated with low morbidity and comparable outcomes compared to the standard open approach [6, 7]."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "However, there are few comparative studies that have compared the efficacy of the laparoscopic approach against the open approach until now."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "Also, this issue still needs to be well defined."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "The present study was conducted to compare the efficacy and safety of the surgical intervention for PPs between the laparoscopic approach and the open approach."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "The present study was organized and reported according to the PRISMA Checklist (Table S1)."
+  },
+  {
+   "sid": "s0029",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0030",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0031",
+   "section": "2. Materials and Methods",
+   "text": "Search Strategy for Studies"
+  },
+  {
+   "sid": "s0032",
+   "section": "2. Materials and Methods",
+   "text": "A comprehensive search was performed in PubMed, Cochrane Library, and EMBASE databases for eligible articles comparing laparoscopic surgical interventions with the open procedure for PPs regarding the safety and efficacy (until Aug 1, 2020)."
+  },
+  {
+   "sid": "s0033",
+   "section": "2. Materials and Methods",
+   "text": "The search terms were as follows: (pancreatic or pancreas), pseudocyst, open, and (laparoscopic or laparoscopy)."
+  },
+  {
+   "sid": "s0034",
+   "section": "2. Materials and Methods",
+   "text": "The comprehensive search was conducted with the combination of the abovementioned terms."
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Materials and Methods",
+   "text": "While performing the study searching, referenced articles and related articles were manually and carefully screened to determine their potentiality."
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Materials and Methods",
+   "text": "Inclusion and Exclusion Criteria"
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Materials and Methods",
+   "text": "The studies included should meet the following inclusion criteria: (1) Patients diagnosed with PPs."
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Materials and Methods",
+   "text": "(2) Patients in one group had undergone the laparoscopic intervention for PPS, and patients in another group had undergone an open procedure."
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Materials and Methods",
+   "text": "(3) For studies involving an overlapped population, the one with better quality was included."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Materials and Methods",
+   "text": "(4) The study should report no less than one of the outcomes of interest about the perioperative outcomes and mortality."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Materials and Methods",
+   "text": "The studies excluded involved the followings aspects: (1) Unpublished studies and studies presented as abstracts with unavailable full text."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Materials and Methods",
+   "text": "(2) Case series and case reports."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Materials and Methods",
+   "text": "(3) Letters, conferences, and reviews."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Materials and Methods",
+   "text": "We followed the methods of Guo et al. [8] in the process of study selection according to the inclusion and exclusion criteria."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Materials and Methods",
+   "text": "Two authors evaluate the retrieved studies through reviewing the titles and abstracts to seek potential studies in an independent manner."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Materials and Methods",
+   "text": "Then, they carefully read the full texts of these studies referring to the abovementioned criteria."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Materials and Methods",
+   "text": "During this selection process, EndNote X6 software was used."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Materials and Methods",
+   "text": "Whenever there comes an inconsistency, a discussion would be held."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Materials and Methods",
+   "text": "Data Extraction and Methodology Quality Assessment"
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Materials and Methods",
+   "text": "We followed the methods of Guo et al. [8] in data extraction and methodology quality assessment."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Materials and Methods",
+   "text": "Data of interest were extracted by two authors in an independent manner."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Materials and Methods",
+   "text": "Data extracted contained the followings: name of the first author and year of publication, the number of patients, baseline characteristics, and study design."
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Materials and Methods",
+   "text": "Perioperative results, postoperative morbidity, and mortality were the outcomes that we showed interest in."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "The Newcastle–Ottawa Scale (NOS) was applied to examine the quality of cohort studies."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "Based on the NOS, the following items were scored: patient selection, comparability, and assessment of outcome."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "A study with a total score more than six was defined as moderate to high quality."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "Whenever there comes an inconsistency during this process, a discussion would be held."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "Statistical Analysis and Calculation"
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "All the data were statistically analyzed with Review Manager (Version 5.3, Cochrane Collaboration, Oxford, UK)."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "Mean differences (MDs) with a 95% confidence interval (CI) were used for analyzing continuous data, while odds ratios (ORs) with a 95% CI were used for dichotomous data."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Materials and Methods",
+   "text": "When data were shown as median with range, the method reported by Hozo et al. [9] was adopted to calculate the mean and standard deviation."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Materials and Methods",
+   "text": "Heterogeneity across studies was assessed with I2."
+  },
+  {
+   "sid": "s0066",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0067",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0068",
+   "section": "3. Results",
+   "text": "Search Results and Study Characteristics"
+  },
+  {
+   "sid": "s0069",
+   "section": "3. Results",
+   "text": "A total of 599 studies were acquired after a systemic search."
+  },
+  {
+   "sid": "s0070",
+   "section": "3. Results",
+   "text": "10 duplicates were deleted."
+  },
+  {
+   "sid": "s0071",
+   "section": "3. Results",
+   "text": "Then, through scanning titles and abstracts, 539 irrelevant studies, 2 letters, 28 case reports and case series, and 12 reviews were deleted."
+  },
+  {
+   "sid": "s0072",
+   "section": "3. Results",
+   "text": "Among the remaining 8 studies, full text of every study was carefully read by referring to the inclusion and exclusion criteria."
+  },
+  {
+   "sid": "s0073",
+   "section": "3. Results",
+   "text": "At last, 6 studies were eligible for qualitative synthesis (Table 1) [10–15]."
+  },
+  {
+   "sid": "s0074",
+   "section": "3. Results",
+   "text": "The flow diagram of study selection is shown in Figure 1."
+  },
+  {
+   "sid": "s0075",
+   "section": "3. Results",
+   "text": "A total of 513 patients were involved, with 318 patients in the laparoscopic group and 195 patients in the open group."
+  },
+  {
+   "sid": "s0076",
+   "section": "3. Results",
+   "text": "Table 1 shows the basal characteristics of patients and general information of each included study."
+  },
+  {
+   "sid": "s0077",
+   "section": "3. Results",
+   "text": "In the study conducted by Melman et al. [11], the sizes of pseudocysts and age of patients were different between the laparoscopic and the open groups."
+  },
+  {
+   "sid": "s0078",
+   "section": "3. Results",
+   "text": "In the study conducted by Redwan et al. [14], the age of patients was also different between the two groups."
+  },
+  {
+   "sid": "s0079",
+   "section": "3. Results",
+   "text": "Baseline characteristics and demographics of patients included."
+  },
+  {
+   "sid": "s0080",
+   "section": "3. Results",
+   "text": "Flow diagram of the study."
+  },
+  {
+   "sid": "s0081",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0082",
+   "section": "3. Results",
+   "text": "Quality Judgments of Studies"
+  },
+  {
+   "sid": "s0083",
+   "section": "3. Results",
+   "text": "The Newcastle–Ottawa Scale (NOS) was used to evaluating the quality of included studies."
+  },
+  {
+   "sid": "s0084",
+   "section": "3. Results",
+   "text": "For these cohort studies, one that acquires a score of more than six stars is considered as moderate to high quality."
+  },
+  {
+   "sid": "s0085",
+   "section": "3. Results",
+   "text": "Table 1 shows all the included studies scored no less than six stars."
+  },
+  {
+   "sid": "s0086",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0087",
+   "section": "3. Results",
+   "text": "The Pooled Results"
+  },
+  {
+   "sid": "s0088",
+   "section": "3. Results",
+   "text": "The intraoperative blood loss was reported by three studies, but the continuous data presented as median with range or the mean with standard deviation were only available from two of studies [12, 14]."
+  },
+  {
+   "sid": "s0089",
+   "section": "3. Results",
+   "text": "Thus, regarding the two studies reporting the intraoperative blood loss, there were 64 patients involved."
+  },
+  {
+   "sid": "s0090",
+   "section": "3. Results",
+   "text": "The intraoperative blood loss in the laparoscopic group was significantly lower than that of the open group (MD = −69.97; 95% CI: −95.14 to −44.70, P < 0.00001; P=0.86 for heterogeneity) (Table 2)."
+  },
+  {
+   "sid": "s0091",
+   "section": "3. Results",
+   "text": "Operating time was reported by five studies, with 64 patients in the laparoscopic group and 72 patients in the open group [10–14]."
+  },
+  {
+   "sid": "s0092",
+   "section": "3. Results",
+   "text": "The operating time in the laparoscopic group was significantly shorter than that of the open group (MD = −33.12; 95% CI: −62.24 to −4.00, P=0.03; P < 0.00001 for heterogeneity) (Table 2)."
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Results",
+   "text": "Summary of pooled results."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "The success rate for each surgical approach was reported by five studies, including 70 patients in the laparoscopic group and 88 patients in the open group [10–14]."
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "There was no significant difference found between the two groups (OR = 1.25; 95% CI: 0.33 to 4.81, P=0.74; P=0.97 for heterogeneity) (Table 2)."
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "Data on recurrence rate was reported by four studies, with 60 patients in the laparoscopic group and 82 patients in the open group [11–14]."
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Results",
+   "text": "The recurrence rate of the laparoscopic group was comparable to that of the open group (OR = 1.13; 95% CI: 0.23 to 5.45, P=0.88; P=0.94 for heterogeneity) (Table 2)."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "As for the safety comparison between the two groups, data on postoperative complications and mortality were collected."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "The overall complications were reported by five studies, with 70 patients in the laparoscopic group and 88 patients in the open group [10–14]."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "No significant difference was found between the groups (OR = 0.43; 95% CI: 0.11 to 1.77, P=0.25; P=0.07 for heterogeneity) (Table 2)."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "Specific complications were further analyzed, including gastrointestinal bleeding, intra-abdominal abscess, internal hernia, pneumonia, and ARDS."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "As is shown in Table 2, no significant difference was found in these items between the two groups (all P > 0.05)."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "As for mortality, there were 411 patients involved, with 288 patients in the laparoscopic group and 123 patients in the open group [10, 13, 15]."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Results",
+   "text": "There was no significant difference found between the two groups regarding the mortality rate (OR = 0.56; 95% CI: 0.15 to 2.12, P=0.40; P=0.45 for heterogeneity) (Table 2)."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Results",
+   "text": "Sensitivity Analysis"
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Results",
+   "text": "As significant heterogeneity existed, sensitivity analysis was conducted in the following items: operating time, overall complications, and gastrointestinal bleeding."
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Results",
+   "text": "As for operating time, heterogeneity remained high while carrying out the sensitivity analysis."
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Results",
+   "text": "The pooled results changed into no significant difference between the two groups after the removal of Redwan et al.'s study (OR = −18.31; 95% CI: −39.33 to 2.72, P=0.09; P==0.0003, I2 = 84% for heterogeneity) [14], Oida et al.'s study (OR = −37.57; 95% CI: −82.60 to 7.46, P=0.10; P < 0.00001, I2 = 94% for heterogeneity) [12], and Khaled et al.'s study (OR = −29.64; 95% CI: −61.18 to 1.89, P=0.07; P < 0.00001, I2 = 94% for heterogeneity) [13]."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Results",
+   "text": "As for overall complications, the pooled result remained unchanged while carrying out the sensitivity analysis."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Results",
+   "text": "After removal of Khaled et al.'s study [13], the heterogeneity disappeared (OR = 0.88; 95% CI: 0.32 to 2.41, P=0.80; P=0.89, I2 = 0% for heterogeneity)."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Results",
+   "text": "As for gastrointestinal bleeding, the pooled results remained unchanged while carrying out the sensitivity analysis."
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Results",
+   "text": "However, the heterogeneity disappeared when Khaled et al.'s study (OR = 6.58; 95% CI: 0.97 to 44.54, P=0.05; P=0.56, I2 = 0% for heterogeneity) [13] or Redwan et al.'s study (OR = 1.34; 95% CI: 0.30 to 5.97, P=0.70; P=0.16, I2 = 45% for heterogeneity) [14] was deleted."
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Results",
+   "text": "3.5."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Results",
+   "text": "Publication Bias"
+  },
+  {
+   "sid": "s0116",
+   "section": "3. Results",
+   "text": "The funnel plots on success rate and mortality showed all the included studies lay inside the limits of the 95% CI, indicating that there was no serious publication bias (Figures 2(b) and 2(d))."
+  },
+  {
+   "sid": "s0117",
+   "section": "3. Results",
+   "text": "As the pooled results of operating time and overall complications were not stable during the sensitivity analysis, both Begg's and Egger's tests, as well as the funnel plot, were applied to assessing the publication bias."
+  },
+  {
+   "sid": "s0118",
+   "section": "3. Results",
+   "text": "The funnel plot on operating time showed three studies analyzed lied in the significant areas, showing an existence of publication bias (Figure 2(a)) [10, 13, 14]."
+  },
+  {
+   "sid": "s0119",
+   "section": "3. Results",
+   "text": "Begg's tests showed a P value of 0.806, but Egger's tests showed a significant publication bias (P=0.046)."
+  },
+  {
+   "sid": "s0120",
+   "section": "3. Results",
+   "text": "The funnel plot on overall complications showed one study analyzed was in the significant areas and four studies were in the nonsignificant areas, indicating an existence of publication bias (Figure 2(c)) [13]."
+  },
+  {
+   "sid": "s0121",
+   "section": "3. Results",
+   "text": "But, no publication bias was indicated by Begg's and Egger's tests (P=1.000 and P=0.463, for Begg's and Egger's tests, respectively)."
+  },
+  {
+   "sid": "s0122",
+   "section": "3. Results",
+   "text": "Even though both Begg's and Egger's tests on overall complications showed no publication bias, these results may be limited by the small number of the studies included."
+  },
+  {
+   "sid": "s0123",
+   "section": "3. Results",
+   "text": "Funnel plot for results from included studies comparing the safety and efficacy of the surgical intervention for pancreatic pseudocyst between the laparoscopic approach and the open approach. (a) Funnel plot of operating time. (b) Funnel plot of successful rate. (c)."
+  },
+  {
+   "sid": "s0124",
+   "section": "3. Results",
+   "text": "Funnel plot of overall complications. (d) Funnel plot of mortality."
+  },
+  {
+   "sid": "s0125",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0126",
+   "section": "4. Discussion",
+   "text": "For complicated PPs or PPs with symptoms, aggressive surgical interventions should be performed."
+  },
+  {
+   "sid": "s0127",
+   "section": "4. Discussion",
+   "text": "Apart from the traditional open surgical approach, minimally invasive surgical approaches have become increasingly preferred [16]."
+  },
+  {
+   "sid": "s0128",
+   "section": "4. Discussion",
+   "text": "As few prospective studies have been conducted to compare the laparoscopic approach and the open approach interventions until today, these surgical interventions were performed mainly based on the experience of surgeons."
+  },
+  {
+   "sid": "s0129",
+   "section": "4. Discussion",
+   "text": "The present study was the first systemic review to distinguish the potential differences between the two approaches."
+  },
+  {
+   "sid": "s0130",
+   "section": "4. Discussion",
+   "text": "Under the laparoscopic approach, the pseudocyst is drained to the stomach, duodenum, or the jejunum wall."
+  },
+  {
+   "sid": "s0131",
+   "section": "4. Discussion",
+   "text": "The present study confirmed that the success rate of the laparoscopic approach was not inferior to that of the open approach."
+  },
+  {
+   "sid": "s0132",
+   "section": "4. Discussion",
+   "text": "This result was in line with the previous studies which reported a satisfied cure rate under the laparoscopic approach [17, 18]."
+  },
+  {
+   "sid": "s0133",
+   "section": "4. Discussion",
+   "text": "Moreover, the present study indicated a comparable recurrence rate between the two approaches."
+  },
+  {
+   "sid": "s0134",
+   "section": "4. Discussion",
+   "text": "In the study conducted by Palanivelu et al. [19], the recurrence rate was reported as low as 1% under the laparoscopic approach, which also confirmed that the laparoscopic approach was associated with a low recurrence rate for PPs."
+  },
+  {
+   "sid": "s0135",
+   "section": "4. Discussion",
+   "text": "Considering the safety issues, the present study did not find a significant difference regarding the complications after surgical interventions between the two approaches."
+  },
+  {
+   "sid": "s0136",
+   "section": "4. Discussion",
+   "text": "In the study conducted by Palanivelu et al. [19], all the surgical interventions were successfully performed, and the perioperative complications were also similar between the laparoscopic approach and the open approach."
+  },
+  {
+   "sid": "s0137",
+   "section": "4. Discussion",
+   "text": "Moreover, the present study found the laparoscopic approach was not associated with increased perioperative mortality rate."
+  },
+  {
+   "sid": "s0138",
+   "section": "4. Discussion",
+   "text": "In a previously published review, the mortality rate of open cystogastrostomy was reported to be 5% in contrast to 0% for the laparoscopic cystogastrostomy [20]."
+  },
+  {
+   "sid": "s0139",
+   "section": "4. Discussion",
+   "text": "Other than the abovementioned items, the present study found a laparoscopic approach was associated with less intraoperative blood loss, which was similar with the result of the study conducted by Palanivelu et al. [19] The present study also showed a significant shorter operating time for the laparoscopic approach compared with the open approach."
+  },
+  {
+   "sid": "s0140",
+   "section": "4. Discussion",
+   "text": "The longer operating time for the open approach may be due to the added time of opening and closing the abdomen during the surgery operation."
+  },
+  {
+   "sid": "s0141",
+   "section": "4. Discussion",
+   "text": "Because there existed some inherent limitations, consideration should be taken when interpreting the results in the present study."
+  },
+  {
+   "sid": "s0142",
+   "section": "4. Discussion",
+   "text": "Firstly, the number of included studies is relatively small and none is RCT."
+  },
+  {
+   "sid": "s0143",
+   "section": "4. Discussion",
+   "text": "Due to the design nature, selective bias could not be avoided."
+  },
+  {
+   "sid": "s0144",
+   "section": "4. Discussion",
+   "text": "Secondly, as the included studies were conducted in different clinical centers, variations exist across the studies involving samples, surgical experiences, and clinical procedures."
+  },
+  {
+   "sid": "s0145",
+   "section": "4. Discussion",
+   "text": "For example, the sizes of pseudocysts and ages were different between the laparoscopic and the open groups in the study by Melman et al. [11]."
+  },
+  {
+   "sid": "s0146",
+   "section": "4. Discussion",
+   "text": "These variations might contribute to the high heterogeneity in some synthesized results."
+  },
+  {
+   "sid": "s0147",
+   "section": "4. Discussion",
+   "text": "Even though the random-effects model was adopted to alleviate the heterogeneity, overcoming all the potential bias was impossible."
+  },
+  {
+   "sid": "s0148",
+   "section": "4. Discussion",
+   "text": "Thirdly, during the process of data collection, an indirect data acquisition method was used."
+  },
+  {
+   "sid": "s0149",
+   "section": "4. Discussion",
+   "text": "Finally, although the funnel plots in the present study indicated minimal publication bias for overall complications, the risk of publication bias always existed."
+  },
+  {
+   "sid": "s0150",
+   "section": "4. Discussion",
+   "text": "With the advanced imaging systems and excellent hemostatic techniques, and better suturing skills, most PPs can be treated with the laparoscopic approach."
+  },
+  {
+   "sid": "s0151",
+   "section": "4. Discussion",
+   "text": "The present study confirmed the laparoscopy approach plays an important role in managing the PPs, with comparable cure rate and long-term outcomes."
+  },
+  {
+   "sid": "s0152",
+   "section": "4. Discussion",
+   "text": "It is a safe and effective surgical modality for PPs, benefiting patients with a shorter operating time and less intraoperative blood loss."
+  },
+  {
+   "sid": "s0153",
+   "section": "4. Discussion",
+   "text": "Thus, the laparoscopic approach is a promising surgical option for PPs."
+  },
+  {
+   "sid": "s0154",
+   "section": "4. Discussion",
+   "text": "However, better-designed comparative studies are still needed."
+  },
+  {
+   "sid": "s0155",
+   "section": "Acknowledgments",
+   "text": "Acknowledgments"
+  },
+  {
+   "sid": "s0156",
+   "section": "Acknowledgments",
+   "text": "In the process of performing this study, the authors received the valuable advice and help of Professor Zhang Taiping, from the basic surgery department of Beijing Union Medical College."
+  },
+  {
+   "sid": "s0157",
+   "section": "Acknowledgments",
+   "text": "The authors also received supports from the Construction Project of Clinical Advanced subjects of Capital Medical University and the Beijing Postdoctoral Funding for Scientific Research."
+  },
+  {
+   "sid": "s0158",
+   "section": "Acknowledgments",
+   "text": "The authors would like to thank them."
+  },
+  {
+   "sid": "s0159",
+   "section": "Acknowledgments",
+   "text": "This study was supported by the Construction Project of Clinical Advanced subjects of Capital Medical University (Grant no. 1192070312), Beijing Municipal Science & Technology Commission (Grant no. Z171100001017077; Grant no. Z191100006619038), and Beijing Postdoctoral Funding for Scientific Research (Grant no. ZZ2019-18)."
+  },
+  {
+   "sid": "s0160",
+   "section": "Contributor Information",
+   "text": "Contributor Information"
+  },
+  {
+   "sid": "s0161",
+   "section": "Contributor Information",
+   "text": "Feng Cao, Email: caofeng1221@163.com."
+  },
+  {
+   "sid": "s0162",
+   "section": "Contributor Information",
+   "text": "Fei Li, Email: feili36@ccmu.edu.cn."
+  },
+  {
+   "sid": "s0163",
+   "section": "Data Availability",
+   "text": "Data Availability"
+  },
+  {
+   "sid": "s0164",
+   "section": "Data Availability",
+   "text": "The data supporting this meta-analysis are from previously reported studies and datasets, which have been cited."
+  },
+  {
+   "sid": "s0165",
+   "section": "Data Availability",
+   "text": "All data generated or analyzed during this study are included in this published article."
+  },
+  {
+   "sid": "s0166",
+   "section": "Data Availability",
+   "text": "The processed data are available from the corresponding author upon reasonable request."
+  },
+  {
+   "sid": "s0167",
+   "section": "Conflicts of Interest",
+   "text": "Conflicts of Interest"
+  },
+  {
+   "sid": "s0168",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflicts of interest."
+  },
+  {
+   "sid": "s0169",
+   "section": "Authors' Contributions",
+   "text": "Authors' Contributions"
+  },
+  {
+   "sid": "s0170",
+   "section": "Authors' Contributions",
+   "text": "Yulin Guo and Shun Hu contributed equally to the present work and are considered as first authors."
+  },
+  {
+   "sid": "s0171",
+   "section": "Authors' Contributions",
+   "text": "Yulin Guo planned and designed the study, analysed and interpreted data, prepared the manuscript, and collected funds."
+  },
+  {
+   "sid": "s0172",
+   "section": "Authors' Contributions",
+   "text": "Shun Hu designed the study, analysed and interpreted data, and prepared the manuscript."
+  },
+  {
+   "sid": "s0173",
+   "section": "Authors' Contributions",
+   "text": "Shuo Wang collected and entered data, searched the literature, and prepared the manuscript."
+  },
+  {
+   "sid": "s0174",
+   "section": "Authors' Contributions",
+   "text": "Ang Li collected and entered data and analysed the literature."
+  },
+  {
+   "sid": "s0175",
+   "section": "Authors' Contributions",
+   "text": "Feng Cao planned and designed the study and analysed and searched the literature."
+  },
+  {
+   "sid": "s0176",
+   "section": "Authors' Contributions",
+   "text": "Fei Li planned and designed the study, interpreted data, collected funds."
+  },
+  {
+   "sid": "s0177",
+   "section": "Supplementary Materials",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0178",
+   "section": "Supplementary Materials",
+   "text": "Supplementary Table 1: the PRISMA Checklist of the present study. ."
+  },
+  {
+   "sid": "s0179",
+   "section": "Supplementary Materials",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0180",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0181",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0182",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0183",
+   "section": "Associated Data",
+   "text": "Supplementary Table 1: the PRISMA Checklist of the present study. ."
+  },
+  {
+   "sid": "s0184",
+   "section": "Associated Data",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0185",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0186",
+   "section": "Associated Data",
+   "text": "The data supporting this meta-analysis are from previously reported studies and datasets, which have been cited."
+  },
+  {
+   "sid": "s0187",
+   "section": "Associated Data",
+   "text": "All data generated or analyzed during this study are included in this published article."
+  },
+  {
+   "sid": "s0188",
+   "section": "Associated Data",
+   "text": "The processed data are available from the corresponding author upon reasonable request."
+  }
+ ]
+}

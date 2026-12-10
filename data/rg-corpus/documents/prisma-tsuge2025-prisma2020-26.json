@@ -1,0 +1,1478 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-26",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Do Patients with Prostate Cancer Benefit from Exercise Interventions? A Systematic Review and Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_26",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC8776086",
+  "doi": "10.3390/ijerph19020972",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "785e38a4ae12743f04d9a7caa582a8ebdefd2888effab7b1969f123c70506903",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Do Patients with Prostate Cancer Benefit from Exercise Interventions?"
+  },
+  {
+   "sid": "s0001",
+   "section": "Title",
+   "text": "A Systematic Review and Meta-Analysis"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Men diagnosed and treated for prostate cancer experience severe adverse effects on quality of life (QoL) and metabolic health, some of which may be preventable or reversible with exercise, the benefits of which healthcare providers and patients increasingly acknowledge, though existing evidence on its effects varies in significance and magnitude."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "We aimed to review the effect of exercise on QoL and metabolic health in a broad prostate cancer population."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "A systematic search was conducted in nine databases and eligible trials were included in the meta-analytic procedure."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "All outcomes were stratified into aerobic exercise, resistance exercise, and a combination of both."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "The review identified 33 randomised controlled trials (2567 participants) eligible for inclusion."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Exercise had a borderline small positive effect on cancer-specific QoL (standardised mean difference (SMD) = 0.10, 95% confidence interval (CI) −0.01–0.22), and a moderate to large effect on cardiovascular fitness (SMD = 0.46, 95% CI 0.34–0.59) with aerobic exercise being the superior modality (SMD = 0.60, 95% CI 0.29–0.90)."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "A positive significant effect was seen in lower body strength, whole-body fat mass, general mental health, and blood pressure."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "No significant effect was seen in fatigue, lean body mass, and general physical health."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "We thereby conclude that exercise is effective in improving metabolic health in men diagnosed with prostate cancer, with aerobic exercise as the superior modality."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "The effect of exercise on QoL was small and not mediated by choice of exercise modality."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Keywords: quality of life, metabolic health, prostate cancer, exercise, frailty, older adults, health"
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "According to the Global Cancer Observatory’s GLOBOCAN 2018 database [1], prostate cancer is the most frequent cancer type affecting men in Western nations, with an estimated 1.2 million incident cases annually worldwide."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "Progress in screening and treatment has resulted in increased survival rates, though not without severe adverse effects on patients’ physical and mental health, such as the increased risk of metabolic disease and reduced quality of life (QoL) [2,3]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "Many of these adverse effects are treatment related."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "The disease stage and its risk of metastasis, combined with the patient’s overall condition, determine treatment options."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "When the disease is localised, patients are offered curative treatment, including surgery or radiotherapy."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "However, when the disease is metastatic at the time of diagnosis, patients are offered androgen-deprivation therapy (ADT), androgen receptor signalling inhibitors (ARSI) and chemotherapy, with palliative intent."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "It is estimated that almost 50% of patients will receive ADT or ARSI at one point during their treatment [4]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "These men, especially those treated with ARSI, are more likely to develop metabolic conditions, such as type 2 diabetes, cardiovascular disease, abdominal obesity, or bone loss, potentially leading to osteopenia, osteoporosis, and bone fractures [5]."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "Furthermore, ADT is associated with a decline in QoL and sexual function, as well as the aggravation of fatigue [2]."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "Lastly, patients receiving ADT have a higher risk of other-cause mortality [6]."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "Some of these adverse effects may be preventable or reversible with exercise [7,8], which is increasingly recognised by healthcare providers and patients."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "Moreover, exercise has been found to improve patient-reported outcomes (PRO) such as QoL and fatigue [7,9,10] but also physiological outcomes such as cardiovascular fitness, muscle strength, and endurance [7,8,11,12] in men diagnosed with prostate cancer."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "Additionally, general physical activity has been associated with reduced overall and prostate cancer-specific mortality [13]."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "While various reviews investigating the effect of exercise on patients diagnosed with prostate cancer [7,8,9,10,11,12] have been published previously, these have focused exclusively on either PROs [10], cardiovascular health for patients on ADT [11], or the effect of resistance exercise specifically [12]."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "Only one comprehensive systematic review with a meta-analysis addressing the effect of exercise in men diagnosed with prostate cancer has been published previously."
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "However, this was conducted in 2015 [7] and since then, the number of trials evaluating exercise interventions for prostate cancer patients has doubled."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "Therefore, we aimed to offer an updated systematic review examining the potential differential effect of specific exercise modalities in the broad population of prostate cancer patients, to support clinicians’ decision making when prescribing exercise."
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "text": "The objective was to review and synthesise the effects of exercise interventions on QoL and metabolic health in men diagnosed with prostate cancer, and to examine possible differential effects across specific exercise modalities."
+  },
+  {
+   "sid": "s0033",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0034",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Materials and Methods",
+   "text": "Protocol and Registration"
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Materials and Methods",
+   "text": "This systematic review was conducted according to the Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) (Supplementary Material File S6)."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Materials and Methods",
+   "text": "A protocol was registered on the International Prospective Register of Systematic Reviews, number CRD42020153851."
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Materials and Methods",
+   "text": "Eligibility Criteria"
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Materials and Methods",
+   "text": "We included all randomised controlled trials (RCTs), allowing randomisation on both the individual and cluster level and feasibility trials."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Materials and Methods",
+   "text": "The following three criteria had to be met: (1) Participants with a history of clinically diagnosed prostate cancer regardless of tumour histology or tumour stage, and that had received cancer treatment."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Materials and Methods",
+   "text": "We did not include studies with a mixed cancer population (breast, lung etc); (2) Exercise, defined as “… a subset of physical activity that is planned, structured, and repetitive and has as a final or an intermediate objective the improvement or maintenance of physical fitness” [14], lasting at least eight weeks with components of aerobic and/or resistance exercise and reported details in relation to frequency, intensity, and duration."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Materials and Methods",
+   "text": "We defined aerobic exercise as any form of physical activity that produces an increased heart rate and respiratory volume to meet the oxygen requirements of the activated muscles [15]."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Materials and Methods",
+   "text": "Resistance exercise was defined as exercise that intends to improve or maintain the ability to create the most significant amount of power at a specific or prescheduled speed and type of muscle contraction [16]."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Materials and Methods",
+   "text": "Studies were included regardless of whether interventions were supervised or home-based and regardless of delivery method (individual, group, or mixed)."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Materials and Methods",
+   "text": "Combinations with other types of interventions (dietary, psycho/social) were allowed; (3) Comparison groups receiving usual care or waiting-list protocols were included."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Materials and Methods",
+   "text": "We allowed comparisons with attention control groups, such as stretching protocols, but only objective outcomes were examined in these cases."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Materials and Methods",
+   "text": "Search Strategy"
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Materials and Methods",
+   "text": "A systematic search was conducted in June 2021."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Materials and Methods",
+   "text": "We identified literature from the following electronic databases: MEDLINE, EMBASE, Cochrane Central Register of Controlled Trials (CENTRAL), CINAHL, PsycINFO, SPORTDiscus, PEDroand Scopus®."
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Materials and Methods",
+   "text": "Supplementary Material File S1 contains the complete MEDLINE search strategy."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Materials and Methods",
+   "text": "We also expanded the database search by scanning reference lists of included studies or relevant reviews identified through the systematic search."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Materials and Methods",
+   "text": "Possible relevant unpublished studies were searched for in the grey literature via the OpenGrey database."
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Materials and Methods",
+   "text": "Lastly, we screened ClinicalTrials.gov (https://clinicaltrials.gov/, accessed on 11 August 2020) for ongoing trials."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "Study Selection"
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "Two authors (M.F.A. and E.D.B.) independently applied a three-step process to screen for eligibility: (1) screening of titles and abstracts to remove irrelevant studies; (2) full-text screening of potentially relevant studies to assess compliance with eligibility criteria; and (3) linking of multiple publications from the same trial by comparing author names, location, specific details, number of participants, date, and duration."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "A lack of consensus at all stages was resolved by discussion with a third author (J.M.)."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "Data Collection Process"
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "Data were extracted on the following outcomes: cancer-specific QoL, cardiovascular fitness, cancer-related fatigue, general physical and mental health, lower body strength, lean body mass, whole-body fat mass, and blood pressure."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "M.F.A. extracted and entered data on an Excel (Microsoft Corporation, Redmond, WA, USA) spreadsheet that E.D.B. then independently checked for accuracy."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Materials and Methods",
+   "text": "If more than one publication was identified for each trial, we selected the first published publication as the primary reference."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Materials and Methods",
+   "text": "2.6."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Materials and Methods",
+   "text": "Data Items"
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Materials and Methods",
+   "text": "For all outcomes, if more than two time points (i.e., baseline and post-intervention) were reported, we selected what was closest to the end of the intervention for extraction."
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Materials and Methods",
+   "text": "2.7."
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Materials and Methods",
+   "text": "Risk of Bias in Individual Studies"
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Materials and Methods",
+   "text": "Risk of bias in individual studies was assessed using Cochrane’s risk of bias tool [17]."
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Materials and Methods",
+   "text": "We excluded two domains, “blinding of the participants and healthcare providers” and “blinding of the outcome assessor of subjective outcomes” (self-reported), which were not relevant due to the nature of the intervention and because the participants were the assessors."
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Materials and Methods",
+   "text": "2.8."
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Materials and Methods",
+   "text": "Summary of Measurements"
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Materials and Methods",
+   "text": "Outcomes were presented as continuous values and effect estimates of individual trials calculated as either weighted mean difference (WMD) or standardised mean difference (SMD) with a 95% confidence interval (CI)."
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Materials and Methods",
+   "text": "WMD was used when an outcome was assessed with an identical instrument in all included trials, while SMD was used in cases with different assessment instruments measuring the same outcome between trials [18]."
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Materials and Methods",
+   "text": "For trials presenting multiple intervention arms, all relevant interventions contributed to the meta-analysis."
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Materials and Methods",
+   "text": "Each arm had a control group allocated by dividing the number of participants in the original control group into two equal groups, creating single pair-wise comparisons [18]."
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Materials and Methods",
+   "text": "Post-intervention measurement and post-intervention standard deviation (SD) were used in the meta-analysis."
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Materials and Methods",
+   "text": "If post-intervention SD was not reported, either baseline SD or a calculated SD from reported standard error (SE) was used."
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Materials and Methods",
+   "text": "2.9."
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Materials and Methods",
+   "text": "Synthesis of Results"
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Materials and Methods",
+   "text": "The meta-analytic procedure was conducted following a two-stage process."
+  },
+  {
+   "sid": "s0083",
+   "section": "2. Materials and Methods",
+   "text": "First, a summary statistic was calculated to describe the observed effect of the intervention in each trial."
+  },
+  {
+   "sid": "s0084",
+   "section": "2. Materials and Methods",
+   "text": "Second, a pooled effect estimate was calculated for each outcome using a random effect model which involves an assumption that the effect being estimated in different trials are not identical but follows a distribution."
+  },
+  {
+   "sid": "s0085",
+   "section": "2. Materials and Methods",
+   "text": "Heterogeneity was tested using the chi-squared test, placing the significance level at 0.10 [18]."
+  },
+  {
+   "sid": "s0086",
+   "section": "2. Materials and Methods",
+   "text": "The quantity of heterogeneity was tested using the I-squared test [18]."
+  },
+  {
+   "sid": "s0087",
+   "section": "2. Materials and Methods",
+   "text": "Interpretation of the I-squared values was: 25% indicating low heterogeneity, 50% moderate heterogeneity, and 75% considerable heterogeneity [19]."
+  },
+  {
+   "sid": "s0088",
+   "section": "2. Materials and Methods",
+   "text": "2.10."
+  },
+  {
+   "sid": "s0089",
+   "section": "2. Materials and Methods",
+   "text": "Risk of Bias across Studies"
+  },
+  {
+   "sid": "s0090",
+   "section": "2. Materials and Methods",
+   "text": "To account for the possibility of publication bias a funnel plot was conducted for visual examination of asymmetry and statistically tested using Egger’s test [20], but these were only performed if a sufficient number of studies (>10) were available [21]."
+  },
+  {
+   "sid": "s0091",
+   "section": "2. Materials and Methods",
+   "text": "2.11."
+  },
+  {
+   "sid": "s0092",
+   "section": "2. Materials and Methods",
+   "text": "Additional Analyses"
+  },
+  {
+   "sid": "s0093",
+   "section": "2. Materials and Methods",
+   "text": "To explore potential heterogeneity, prespecified subgroup analyses were conducted, which involves stratifying the studies according to intervention modality, i.e., all outcomes were stratified into aerobic exercise, resistance exercise and a combination of the two."
+  },
+  {
+   "sid": "s0094",
+   "section": "2. Materials and Methods",
+   "text": "Furthermore, outcomes were stratified according to type of assessment instrument."
+  },
+  {
+   "sid": "s0095",
+   "section": "2. Materials and Methods",
+   "text": "The subsequent sensitivity analyses were conducted to test the robustness of the results: change score values, random versus fixed effect, excluding cluster-randomised studies, excluding pilot/feasibility studies and excluding outliers."
+  },
+  {
+   "sid": "s0096",
+   "section": "2. Materials and Methods",
+   "text": "All analyses were performed using STATA version 15.1."
+  },
+  {
+   "sid": "s0097",
+   "section": "2. Materials and Methods",
+   "text": "(StataCorp LLC, College Station, TX, USA)"
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "Study Selection"
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "A systematic literature search was conducted in August 2020."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "Of the 6693 identified records, 33 trials (2567 participants) were found to be eligible for inclusion in this systematic review [22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54]."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "We identified 24 linked publications with follow-up measurements or secondary analyses [55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77]."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Results",
+   "text": "Figure 1 illustrates the study selection process."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Results",
+   "text": "Flow diagram of literature and study selection process according to the 2009 Preferred Reporting Items of Systematic reviews and Meta-Analyses (PRISMA) with modification."
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Results",
+   "text": "Follow-up trials or secondary analyses represent reports involving the same study population for the same intervention trial."
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Results",
+   "text": "Study Characteristics"
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Results",
+   "text": "Table 1 provides an alphabetical list of detailed within-study characteristics."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Results",
+   "text": "While only RCTs were included in this systematic review, there was one cluster-randomised trial [39] and six randomised feasibility trials or pilot studies [24,25,27,29,30,35]."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Results",
+   "text": "Patients included received different treatment modalities across and within the 33 included trials."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Results",
+   "text": "Fifteen trials reported primarily patients on ADT treatment [20,22,23,24,25,27,30,38,40,42,44,45,46,48,49], six trials reported a combination of ADT and radiotherapy [28,29,32,33,39,43] and one trial reported radiotherapy alone [37]."
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Results",
+   "text": "Others reported previous prostatectomy [35,41], and previous surgery, radiotherapy or a combination of those [31]."
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Results",
+   "text": "Two trials reported patients undergoing active surveillance [26,34]."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Results",
+   "text": "Three trials reported patients receiving various treatments such as radiotherapy, surgery, hormone therapy [51]; surgery, radiotherapy, ADT or a combination [36]; and watchful waiting, ADT or castration [19]."
+  },
+  {
+   "sid": "s0116",
+   "section": "3. Results",
+   "text": "One trial did not report information on treatment [21]."
+  },
+  {
+   "sid": "s0117",
+   "section": "3. Results",
+   "text": "Study characteristics in alphabetic order."
+  },
+  {
+   "sid": "s0118",
+   "section": "3. Results",
+   "text": "Two trials compared two exercise intervention groups that met the eligibility criteria [31,47]."
+  },
+  {
+   "sid": "s0119",
+   "section": "3. Results",
+   "text": "The patients with prostate cancer in the included trials varied both within and across trials regarding treatment modalities, tumour stage and aggressiveness."
+  },
+  {
+   "sid": "s0120",
+   "section": "3. Results",
+   "text": "Likewise, the exercise interventions (e.g., frequency, duration, exercise modalities and combinations with other therapeutic components) varied across the trials: Bourke et al. [23] combined aerobic exercise and resistance exercise with dietary and behavioural therapy: Bourke et al. [24] combined aerobic exercise with behavioural therapy; Dieperink et al. [28] combined resistance exercise with pelvic floor exercises and nurse consulting; Eriksen et al. [29] and O’Neill et al. [43] combined aerobic exercise with dietary advice; Focht et al. [30] combined aerobic exercise and resistance exercise with dietary and cognitive therapy; and Hebert et al. [34] combined aerobic exercise with dietary and stress reduction therapy."
+  },
+  {
+   "sid": "s0121",
+   "section": "3. Results",
+   "text": "One exercise arm in Taaffe et al. [47,48] and in Winters-Stone et al. [52] had a combination of resistance exercise and impact training, such as landing, jumping and skipping."
+  },
+  {
+   "sid": "s0122",
+   "section": "3. Results",
+   "text": "Park et al. [44] combined resistance exercise with pelvic floor exercises."
+  },
+  {
+   "sid": "s0123",
+   "section": "3. Results",
+   "text": "Mardani et al. [54] combined aerobic and resistance exercise with flexibility and pelvic floor exercise."
+  },
+  {
+   "sid": "s0124",
+   "section": "3. Results",
+   "text": "Two studies, Uth et al. [49] and Bjerre et al. [22], investigated football interventions."
+  },
+  {
+   "sid": "s0125",
+   "section": "3. Results",
+   "text": "Most trials used usual care or waiting-list comparator, while four trials used an attention control group."
+  },
+  {
+   "sid": "s0126",
+   "section": "3. Results",
+   "text": "Assessment instruments for measuring outcome of interest varied across trials."
+  },
+  {
+   "sid": "s0127",
+   "section": "3. Results",
+   "text": "For the outcome cancer-specific QoL, trials used either a prostate cancer-specific patient-reported outcome measure (PROM) (e.g., Functional Assessment of Cancer Therapy—Prostate) [22,23,27,38,40,41,43,45,46] or general cancer PROM (e.g., European Organization for Research and Treatment of Cancer Quality of Life Questionnaire-C30) [24,31,35,36,39,42,54]."
+  },
+  {
+   "sid": "s0128",
+   "section": "3. Results",
+   "text": "For the outcome cardiovascular fitness, trials used either a maximum testing procedure (i.e., VO2peak/max) [23,24,29,37,38,40,41,46,49,51] or a submaximal walking test (i.e., 400 m walk test or 6 min walk test) [25,26,27,30,31,32,33,35,36,39,42,43,47,50]."
+  },
+  {
+   "sid": "s0129",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0130",
+   "section": "3. Results",
+   "text": "Risk of Bias within Studies"
+  },
+  {
+   "sid": "s0131",
+   "section": "3. Results",
+   "text": "Supplementary Material File S2 contains the risk of bias summary table, while the risk of bias with reason is available in Supplementary Material File S3."
+  },
+  {
+   "sid": "s0132",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0133",
+   "section": "3. Results",
+   "text": "Synthesis of Results"
+  },
+  {
+   "sid": "s0134",
+   "section": "3. Results",
+   "text": "Seventeen trials involving 1361 participants measured cancer-specific QoL [22,23,24,27,31,35,36,38,39,40,41,42,43,45,46,54]."
+  },
+  {
+   "sid": "s0135",
+   "section": "3. Results",
+   "text": "Segal et al. [46] presented two intervention arms for comparison, providing a total of 16 comparisons eligible for meta-analysis."
+  },
+  {
+   "sid": "s0136",
+   "section": "3. Results",
+   "text": "The meta-analysis showed a borderline significant pooled small effect estimate (SMD = 0.10, 95% CI −0.01–0.22) (Figure 2) in favour of exercise interventions and with no statistical heterogeneity (I-squared = 0.0%, p = 0.718)."
+  },
+  {
+   "sid": "s0137",
+   "section": "3. Results",
+   "text": "No significant difference was seen between exercise modalities, and no modality alone yielded significant effect estimates (Supplementary Material File S4, Figure S1)."
+  },
+  {
+   "sid": "s0138",
+   "section": "3. Results",
+   "text": "Likewise, we found no difference between the assessment instruments (Supplementary Material File S4, Figure S2)."
+  },
+  {
+   "sid": "s0139",
+   "section": "3. Results",
+   "text": "There was no indication of publication bias detected in the funnel plot or in the Egger’s test (Supplementary Material File S4, Figure S3)."
+  },
+  {
+   "sid": "s0140",
+   "section": "3. Results",
+   "text": "Pooled standard mean difference (SMD) on cancer-specific quality of life comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0141",
+   "section": "3. Results",
+   "text": "A random effects model of DerSimonian and Laird, with estimate of heterogeneity from the Mantel–Haenszel model was used."
+  },
+  {
+   "sid": "s0142",
+   "section": "3. Results",
+   "text": "Twenty-four trials involving 1618 participants measured cardiovascular fitness [23,24,25,26,27,29,30,31,32,33,35,36,37,38,39,40,41,42,43,46,47,49,50,51]."
+  },
+  {
+   "sid": "s0143",
+   "section": "3. Results",
+   "text": "Segal et al. [46] and Taaffe et al. [47] each presented two intervention arms for comparison."
+  },
+  {
+   "sid": "s0144",
+   "section": "3. Results",
+   "text": "Meta-analysis was feasible for 22 trials, yielding 24 comparisons."
+  },
+  {
+   "sid": "s0145",
+   "section": "3. Results",
+   "text": "Windsor et al. [50] only reported results on cardiovascular fitness after four weeks of intervention (not eight weeks, which was the end of the intervention)."
+  },
+  {
+   "sid": "s0146",
+   "section": "3. Results",
+   "text": "Focht et al. [30] reported only change scores, and post-intervention measurement could not be calculated as baseline measurements were not reported."
+  },
+  {
+   "sid": "s0147",
+   "section": "3. Results",
+   "text": "Consequently, data from these studies were excluded from the meta-analysis."
+  },
+  {
+   "sid": "s0148",
+   "section": "3. Results",
+   "text": "Meta-analysis demonstrated an overall significant, moderate to large effect estimate in favour of exercise (SMD = 0.46, 95% CI 0.34–0.56) (Figure 3) and moderate heterogeneity (I-squared = 26,8%, p = 0.108)."
+  },
+  {
+   "sid": "s0149",
+   "section": "3. Results",
+   "text": "When comparing exercise modalities, all yielded a significant effect with aerobic exercise as the superior modality, corresponding to a large effect size (SMD = 0.60, 95% CI 0.29–0.90) (Supplementary Material File S4, Figure S5)."
+  },
+  {
+   "sid": "s0150",
+   "section": "3. Results",
+   "text": "There was no difference between using direct measures of cardiovascular fitness (VO2 peak) or a submaximal measure (e.g., 400 m walk) (Supplementary Material File S4, Figure S6)."
+  },
+  {
+   "sid": "s0151",
+   "section": "3. Results",
+   "text": "There was no indication for publication bias detected in the funnel plot or the Egger’s test (Supplementary Material File S4, Figure S7)."
+  },
+  {
+   "sid": "s0152",
+   "section": "3. Results",
+   "text": "Pooled standard mean difference (SMD) on cardiovascular fitness comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0153",
+   "section": "3. Results",
+   "text": "A random effects model of DerSimonian and Laird, with estimate of heterogeneity from the Mantel–Haenszel model, was used."
+  },
+  {
+   "sid": "s0154",
+   "section": "3. Results",
+   "text": "Supplementary Material File S5 provides the forest plots for the remaining outcomes."
+  },
+  {
+   "sid": "s0155",
+   "section": "3. Results",
+   "text": "Meta-analysis demonstrated a small significant overall effect of exercise on fatigue (SMD = 0.27 95% CI 0.13–0.40) (Supplementary Material File S5, Figure S10)."
+  },
+  {
+   "sid": "s0156",
+   "section": "3. Results",
+   "text": "Two Hojan et al. [35,36] trials were excluded from the meta-analysis in relation to fatigue as they reported extreme effect estimates and the corresponding author did not respond when contacted about this."
+  },
+  {
+   "sid": "s0157",
+   "section": "3. Results",
+   "text": "For the outcome lower body strength, a small to moderate overall effect was seen (SMD = 0.44, 95% CI 0.26–0.62) (Supplementary Material File S5, Figure S12), while resistance exercise had a moderate to large effect (SMD = 0.66 95% CI 0.27–1.04) (Supplementary Material File S5, Figure S13)."
+  },
+  {
+   "sid": "s0158",
+   "section": "3. Results",
+   "text": "Exercise showed no significant overall effect on lean body mass (WMD = 0.23 kg, 95% CI −0.51–0.97) (Supplementary Material File S5, Figure S14); however, resistance exercise did yield a significant effect (WMD = 2.03 kg, 95% CI 0.30–3.75) (Supplementary Material File S5, Figure S15)."
+  },
+  {
+   "sid": "s0159",
+   "section": "3. Results",
+   "text": "For the outcome whole-body fat mass, exercise demonstrated an overall significant reduction (WMD = −1.13 kg, 95% CI −1.92–−0.33) (Supplementary Material File S5, Figure S16), with no difference between modalities (Supplementary Material File S5, Figure S17)."
+  },
+  {
+   "sid": "s0160",
+   "section": "3. Results",
+   "text": "No effect was seen for exercise overall concerning general physical health (WMD = 1.40, 95% CI −0.58–3.38) (Supplementary Material File S5, Figure S19); however, resistance exercise alone showed a significant effect (WMD = 2.61, 95% CI 0.44–4.79) (Supplementary Material File S5, Figure S20)."
+  },
+  {
+   "sid": "s0161",
+   "section": "3. Results",
+   "text": "For general mental health, an overall effect was seen (WMD = 2.58, 95% CI 1.33–3.84) (Supplementary Material File S5, Figure S22), with combined aerobic and resistance training as the superior modality (WMD = 3.64, 95% CI 1.33–5.94) (Supplementary Material File S5, Figure S23)."
+  },
+  {
+   "sid": "s0162",
+   "section": "3. Results",
+   "text": "Lastly, a small reduction in both systolic and diastolic blood pressure was observed equal to −2.84 mmHg (95% CI: −6.34–0.67) (Supplementary Material File S5, Figures S24 and S25) and −1.80 mmHg (95% CI −3.82–0.23) (Supplementary Material File S5, Figures S26 and S27), respectively."
+  },
+  {
+   "sid": "s0163",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0164",
+   "section": "4. Discussion",
+   "text": "4.1."
+  },
+  {
+   "sid": "s0165",
+   "section": "4. Discussion",
+   "text": "Summary of Evidence"
+  },
+  {
+   "sid": "s0166",
+   "section": "4. Discussion",
+   "text": "In this systematic review of RCTs reporting on the effect of exercise for men with prostate cancer, a borderline small positive effect was found on cancer-specific QoL, and a moderate to large positive effect was found on cardiovascular fitness."
+  },
+  {
+   "sid": "s0167",
+   "section": "4. Discussion",
+   "text": "Furthermore, beneficial effects of exercise were found in the outcomes: lower body strength, whole-body fat mass, general mental health, systolic and diastolic blood pressure, and fatigue."
+  },
+  {
+   "sid": "s0168",
+   "section": "4. Discussion",
+   "text": "However, no significant beneficial effects were identified on lean body mass and general physical health."
+  },
+  {
+   "sid": "s0169",
+   "section": "4. Discussion",
+   "text": "The beneficial effects of exercise on cancer-specific QoL are in line with a previous systematic review by Bourke et al. [7]; however, the magnitude of previous reported results was larger compared with this review."
+  },
+  {
+   "sid": "s0170",
+   "section": "4. Discussion",
+   "text": "One possible explanation is that Bourke et al. based their conclusion on a sensitivity analysis that only included three studies assessed as high-quality studies."
+  },
+  {
+   "sid": "s0171",
+   "section": "4. Discussion",
+   "text": "Our results do not provide evidence that one specific exercise modality is superior in improving cancer-specific QoL."
+  },
+  {
+   "sid": "s0172",
+   "section": "4. Discussion",
+   "text": "This is supported by existing head-to-head evidence in two trials."
+  },
+  {
+   "sid": "s0173",
+   "section": "4. Discussion",
+   "text": "Specifically, Santa Mina et al. [78], who compared aerobic exercise and resistance exercise, found no significant difference in health-related QoL in men with prostate cancer."
+  },
+  {
+   "sid": "s0174",
+   "section": "4. Discussion",
+   "text": "Additionally, Segal et al. [46] found no significant effect of group assignment (aerobic exercise versus resistance exercise) on either prostate-specific QoL or cancer-specific QoL."
+  },
+  {
+   "sid": "s0175",
+   "section": "4. Discussion",
+   "text": "Most of the trials in this systematic review reported no effects or small effects on cancer-specific QoL."
+  },
+  {
+   "sid": "s0176",
+   "section": "4. Discussion",
+   "text": "Only one trial, by Bourke et al. [23], found significant and clinically relevant changes in favour of exercise when combining exercise with nutrition and behavioural support, suggesting that exercise alone may not be sufficient to improve cancer-specific QoL."
+  },
+  {
+   "sid": "s0177",
+   "section": "4. Discussion",
+   "text": "Accordingly, researchers intending to improve QoL among men diagnosed with prostate cancer might investigate the potential mediating effect of combining exercise with other therapeutic interventions."
+  },
+  {
+   "sid": "s0178",
+   "section": "4. Discussion",
+   "text": "We found a small significant effect of exercise on fatigue, which is in line with findings from a recent review by Lopez et al. [10]."
+  },
+  {
+   "sid": "s0179",
+   "section": "4. Discussion",
+   "text": "In contrast, a large systematic review with results that lacked statistical significance suggested that caution is warranted in terms of making any definitive, all-encompassing conclusions on the benefits of exercise on cancer-related fatigue [79]."
+  },
+  {
+   "sid": "s0180",
+   "section": "4. Discussion",
+   "text": "Our results do not provide evidence that one specific exercise modality is superior in improving fatigue, which is supported by Taaffe et al. [47] who examined different exercise modalities on fatigue in men diagnosed with prostate cancer."
+  },
+  {
+   "sid": "s0181",
+   "section": "4. Discussion",
+   "text": "Fatigue is believed to be the most frequent and influential debilitating symptom of prostate cancer and its treatment [80], and is a prevalent indicator of the QoL of cancer patients [81]."
+  },
+  {
+   "sid": "s0182",
+   "section": "4. Discussion",
+   "text": "Thus, the lack of effect on fatigue may partially explain the modest effects documented in cancer-specific QoL in the current review."
+  },
+  {
+   "sid": "s0183",
+   "section": "4. Discussion",
+   "text": "In addition, the modest changes in cancer-specific QoL and fatigue may also be due to floor and ceiling effects, as most studies did not aim to recruit participants with clinical levels of fatigue and/or suboptimal QoL."
+  },
+  {
+   "sid": "s0184",
+   "section": "4. Discussion",
+   "text": "In this regard, a comprehensive individual patient data meta-analysis including 4519 cancer patients investigated the moderator effects of baseline values on various exercise outcomes [82] and found that the effect of exercise interventions post-cancer treatment on health-related QoL and fatigue appeared to be greater in patients with worse baseline values."
+  },
+  {
+   "sid": "s0185",
+   "section": "4. Discussion",
+   "text": "Because no or marginal room for improvement exists in the case of high QoL and/or low fatigue at baseline, the beneficial effects of exercise may therefore be underestimated."
+  },
+  {
+   "sid": "s0186",
+   "section": "4. Discussion",
+   "text": "Further research to investigate the effect of exercise in a target prostate cancer population reporting high fatigue and low QoL at baseline appears warranted."
+  },
+  {
+   "sid": "s0187",
+   "section": "4. Discussion",
+   "text": "The current meta-analysis found exercise to be useful in improving cardiovascular fitness and in lowering whole-body fat mass and blood pressure, which is in line with recent evidence on metabolic health in a prostate cancer population on ADT [11]."
+  },
+  {
+   "sid": "s0188",
+   "section": "4. Discussion",
+   "text": "All exercise modalities were found to be effective in improving cardiovascular fitness with aerobic exercise as yielding large effect estimates."
+  },
+  {
+   "sid": "s0189",
+   "section": "4. Discussion",
+   "text": "This is important in the light of evidence of a significantly increased risk of men with prostate cancer developing metabolic diseases, mostly due to ADT treatment [2]."
+  },
+  {
+   "sid": "s0190",
+   "section": "4. Discussion",
+   "text": "In a recent study, cardiovascular fitness was inversely associated with the overall metabolic syndrome score [83]; hence, together with the improvements seen in the current study on isolated metabolic risk factors (i.e., blood pressure and body distribution), the benefits of exercise on cardiovascular fitness could be seen as highly clinically relevant for improving metabolic health in men with prostate cancer."
+  },
+  {
+   "sid": "s0191",
+   "section": "4. Discussion",
+   "text": "It is worth noting that the included studies assessed cardiovascular fitness by means of either a direct measure of maximum/peak oxygen uptake (most frequently the incremental cycling test while analysing gas exchange) or a sub-maximal performance test (most frequently the 400 m walk test or 6 min walk test)."
+  },
+  {
+   "sid": "s0192",
+   "section": "4. Discussion",
+   "text": "Most studies investigating aerobic exercise used a direct measure of maximum oxygen uptake [29,37,38,46,49], while studies investigating resistance exercise or a combination of resistance and aerobic exercise used a submaximal performance test."
+  },
+  {
+   "sid": "s0193",
+   "section": "4. Discussion",
+   "text": "Such an increase in muscle strength in the lower body may have a positive effect on walking endurance without increasing oxygen uptake."
+  },
+  {
+   "sid": "s0194",
+   "section": "4. Discussion",
+   "text": "However, submaximal walking tests (such as 6 min walk) have been found valid and reliable for evaluating cardiorespiratory fitness in patients with cancer [84]."
+  },
+  {
+   "sid": "s0195",
+   "section": "4. Discussion",
+   "text": "Lastly, it must be acknowledged that improvements in metabolic health cannot be sustained without continuous adherence to exercise or physical activity, which is why it is imperative to conduct more studies examining and promoting the longer-term effects of exercise adoption in men diagnosed with prostate cancer."
+  },
+  {
+   "sid": "s0196",
+   "section": "4. Discussion",
+   "text": "The aim of the current systematic review was to examine possible differential effects across specific exercise modalities."
+  },
+  {
+   "sid": "s0197",
+   "section": "4. Discussion",
+   "text": "We chose to stratify exercise interventions into aerobic exercise, resistance exercise, or a combination of the two."
+  },
+  {
+   "sid": "s0198",
+   "section": "4. Discussion",
+   "text": "Our findings indicate that the choice of modality may be important when targeting physiological outcomes."
+  },
+  {
+   "sid": "s0199",
+   "section": "4. Discussion",
+   "text": "Thus, not surprisingly, whereas aerobic exercise was superior in improving cardiovascular fitness (Supplementary Material File S4, Figure S5), resistance exercise appeared superior in improving lower body strength (Supplementary Material File S5, Figure S13) and lean body mass (Supplementary Material File S5, Figure S15)."
+  },
+  {
+   "sid": "s0200",
+   "section": "4. Discussion",
+   "text": "However, exercise modalities did not show a mediating effect on PROMs such as cancer-specific QoL (Supplementary Material File S4, Figure S1) and fatigue (Supplementary Material File S5, Figure S11)."
+  },
+  {
+   "sid": "s0201",
+   "section": "4. Discussion",
+   "text": "This observation is supported by a position statement from the Exercise and Sports Science in Australia association, which concludes that the appropriate exercise prescription should be targeted and individualised according to patient- and cancer-specific considerations [85]."
+  },
+  {
+   "sid": "s0202",
+   "section": "4. Discussion",
+   "text": "However, this is often a challenge in exercise RCTs because they follow a strict intervention protocol to ensure internal validity and to reduce the potential risk of bias."
+  },
+  {
+   "sid": "s0203",
+   "section": "4. Discussion",
+   "text": "We encourage future research to allow a more flexible intervention protocol to investigate the effectiveness of individually tailored exercise according to physical needs and patient preferences."
+  },
+  {
+   "sid": "s0204",
+   "section": "4. Discussion",
+   "text": "4.2."
+  },
+  {
+   "sid": "s0205",
+   "section": "4. Discussion",
+   "text": "Limitations"
+  },
+  {
+   "sid": "s0206",
+   "section": "4. Discussion",
+   "text": "Some caution is warranted when interpreting the results of the current review."
+  },
+  {
+   "sid": "s0207",
+   "section": "4. Discussion",
+   "text": "First, there was considerable within-study heterogeneity in the trial populations regarding cancer stage and treatment, which meant that conducting relevant subgroup analyses were not possible."
+  },
+  {
+   "sid": "s0208",
+   "section": "4. Discussion",
+   "text": "Furthermore, the generalisability may be limited to patients treated with ADT, and likely those most motivated in terms of adherence to exercise, which may not be representative of the background population of men with prostate cancer."
+  },
+  {
+   "sid": "s0209",
+   "section": "4. Discussion",
+   "text": "Caution is needed when transferring the results to men diagnosed with non-aggressive prostate cancer who are under active surveillance or with advanced prostate cancer with metastatic disease, as these groups are underrepresented in the current review."
+  },
+  {
+   "sid": "s0210",
+   "section": "4. Discussion",
+   "text": "We encourage researchers to share raw data on patient characteristics (tumour histology, prior treatment, treatment response, and metastatic spread) to allow relevant subgroup analysis on individual patient’s data in future meta-analytic procedures."
+  },
+  {
+   "sid": "s0211",
+   "section": "4. Discussion",
+   "text": "Second, even though exercise interventions were categorised into aerobic, resistance or combined exercise, the content varied across studies in relation to frequency, duration and intensity."
+  },
+  {
+   "sid": "s0212",
+   "section": "4. Discussion",
+   "text": "We did not aim to investigate the moderating effects of these factors."
+  },
+  {
+   "sid": "s0213",
+   "section": "4. Discussion",
+   "text": "However, most included trials used an exercise protocol lasting between 12 and 24 months with a frequency of two to three sessions per week [86]."
+  },
+  {
+   "sid": "s0214",
+   "section": "4. Discussion",
+   "text": "This correlates with existing guidelines, which recommend a minimum of 12 weeks of combined aerobic and resistance exercise twice a week to meet the health challenges faced by prostate cancer treated with ADT."
+  },
+  {
+   "sid": "s0215",
+   "section": "4. Discussion",
+   "text": "Future research may focus on the optimal frequency and intensity of exercise and how to best promote and support the long-term adoption of exercise behaviour in this population."
+  },
+  {
+   "sid": "s0216",
+   "section": "4. Discussion",
+   "text": "Furthermore, some studies combined exercise with other behavioural interventions such as dietary and cognitive behavioural therapy."
+  },
+  {
+   "sid": "s0217",
+   "section": "4. Discussion",
+   "text": "The current review did not include trials investigating low-intensity exercise (e.g., qigong, tai chi [87] and yoga [88]), which may be a beneficial modality in improving QoL and fatigue."
+  },
+  {
+   "sid": "s0218",
+   "section": "4. Discussion",
+   "text": "Furthermore, several trials reported no or insufficient information on adherence and fidelity, making it uncertain to what degree patients followed prescribed exercise."
+  },
+  {
+   "sid": "s0219",
+   "section": "4. Discussion",
+   "text": "A recent systematic review stated that most studies investigating exercise interventions for prostate cancer survivors report adherence information on the frequency of exercise sessions completed but fail to report fidelity information on exercise intensity and duration [89]."
+  },
+  {
+   "sid": "s0220",
+   "section": "4. Discussion",
+   "text": "The strengths of this systematic review and meta-analysis include a comprehensive search strategy, systematic risk of bias evaluation and a prespecified, systematic data synthesis."
+  },
+  {
+   "sid": "s0221",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0222",
+   "section": "5. Conclusions",
+   "text": "In summary, the results of this comprehensive systematic review and meta-analysis suggest that men with prostate cancer can benefit from exercise."
+  },
+  {
+   "sid": "s0223",
+   "section": "5. Conclusions",
+   "text": "We found positive effects on metabolic health, specifically increased cardiovascular fitness, and reduced whole-body fat mass and blood pressure."
+  },
+  {
+   "sid": "s0224",
+   "section": "5. Conclusions",
+   "text": "Furthermore, exercise appeared to have a small positive effect on cancer-specific QoL and fatigue."
+  },
+  {
+   "sid": "s0225",
+   "section": "5. Conclusions",
+   "text": "These findings indicate that using exercise complementarily to prostate cancer treatment may mitigate the development of metabolic disease."
+  },
+  {
+   "sid": "s0226",
+   "section": "5. Conclusions",
+   "text": "Future research should focus on combining exercise with other behavioural interventions and/or should target patients with suboptimal baseline values who are deemed to be most likely to benefit from exercise."
+  },
+  {
+   "sid": "s0227",
+   "section": "5. Conclusions",
+   "text": "The choice of exercise modality may be important when targeting physiological outcomes; however, no modality appears to be superior when addressing PROMs."
+  },
+  {
+   "sid": "s0228",
+   "section": "Acknowledgments",
+   "text": "Acknowledgments"
+  },
+  {
+   "sid": "s0229",
+   "section": "Acknowledgments",
+   "text": "We thanks Anders Larsen, information specialist, for help developing search strategies."
+  },
+  {
+   "sid": "s0230",
+   "section": "Supplementary Materials",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0231",
+   "section": "Supplementary Materials",
+   "text": "The following supporting information can be downloaded at: https://www.mdpi.com/article/10.3390/ijerph19020972/s1, File S1: Search Strategy PubMed, File S2: Risk of Bias summary table, File S3: Risk of Bias with reason, File S4: Forest plots of additional analyses to QoL and cardiovascular fitness, File S5: Forest plots of remaining outcomes, File S6: PRISMA 2020 Checklist."
+  },
+  {
+   "sid": "s0232",
+   "section": "Supplementary Materials",
+   "text": "Figure S1: Pooled standard mean difference (SMD) on Cancer-specific quality of life comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0233",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used."
+  },
+  {
+   "sid": "s0234",
+   "section": "Supplementary Materials",
+   "text": "AE: aerobic exercise, RE: resistance exercise."
+  },
+  {
+   "sid": "s0235",
+   "section": "Supplementary Materials",
+   "text": "Figure S2: Pooled standard mean difference (SMD) on Cancer-specific quality of life comparing exercise interventions with usual care or control in men with prostate cancer stratified after assessment instrument."
+  },
+  {
+   "sid": "s0236",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used."
+  },
+  {
+   "sid": "s0237",
+   "section": "Supplementary Materials",
+   "text": "Figure S3: Funnel plot with pseudo 95% confidence limit onCancer-specific quality of life in men with prostate cancer."
+  },
+  {
+   "sid": "s0238",
+   "section": "Supplementary Materials",
+   "text": "Egger’s test showed no small-study effects (P=0.729), Figure S4: Pooled standard mean difference (SMD) for change score values on Cancer-specific quality of life comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0239",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S5: Pooled standard mean difference (SMD) on Cardiovascular fitness comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0240",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S6: Pooled standard mean difference (SMD) on Cardiovascular fitness comparing exercise interventions with usual care or control in men with prostate cancer stratified after assessment instrument."
+  },
+  {
+   "sid": "s0241",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S7: Funnel plot with pseudo 95% confidence limit on Cardiovascular function in men with prostate cancer."
+  },
+  {
+   "sid": "s0242",
+   "section": "Supplementary Materials",
+   "text": "Egger’s test showed no small-study effects (P=0.647), Figure S8: Pooled standard mean difference (SMD) for change score values on Cardiovascular fitness comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0243",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S9: Pooled standard mean difference (SMD) on Fatigue comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0244",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S10: Pooled standard mean difference (SMD) on Fatigue comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0245",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used."
+  },
+  {
+   "sid": "s0246",
+   "section": "Supplementary Materials",
+   "text": "NOTE: Hojan et al. 2016 and 2017 was excluded from this meta-analysis, Figure S11: Pooled standard mean difference (SMD) on Fatigue comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0247",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used."
+  },
+  {
+   "sid": "s0248",
+   "section": "Supplementary Materials",
+   "text": "NOTE: Hojan et al. 2016 and 2017 was excluded from this meta-analysis, Figure S12: Pooled standard mean difference (SMD) on Lower body strength comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0249",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S13: Pooled standard mean difference (SMD) on Lower body strength comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0250",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S14: Pooled standard mean difference (SMD) on Lean body mass comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0251",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S15: Pooled standard mean difference (SMD) on Lean body mass comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0252",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S16: Pooled standard mean difference (SMD) on Whole body fat comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0253",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S17: Pooled standard mean difference (SMD) on Whole body fat comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0254",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S18: Pooled standard mean difference (SMD) on General physical health comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0255",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S19: Pooled standard mean difference (SMD) on General physical health comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0256",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used."
+  },
+  {
+   "sid": "s0257",
+   "section": "Supplementary Materials",
+   "text": "NOTE: Park et al. 2012 was excluded from the meta-analysis, Figure S20: Pooled standard mean difference (SMD) on General physical health comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0258",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S21: Pooled standard mean difference (SMD) on General mental health comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0259",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S22: Pooled standard mean difference (SMD) on General mental health comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0260",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used."
+  },
+  {
+   "sid": "s0261",
+   "section": "Supplementary Materials",
+   "text": "NOTE: Park et al. 2012 was excluded from the meta-analysis, Figure S23: Pooled standard mean difference (SMD) on General mental health comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0262",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S24: Pooled standard mean difference (SMD) on Systolic blood pressure comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0263",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S25: Pooled standard mean difference (SMD) on Systolic blood pressure comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0264",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S26: Pooled standard mean difference (SMD) on Diastolic blood pressure comparing exercise interventions with usual care or control in men with prostate cancer."
+  },
+  {
+   "sid": "s0265",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used, Figure S27: Pooled standard mean difference (SMD) on Diastolic blood pressure comparing exercise interventions with usual care or control in men with prostate cancer stratified after exercise modality."
+  },
+  {
+   "sid": "s0266",
+   "section": "Supplementary Materials",
+   "text": "A random effects model of DerSimonian & Laird, with estimate of heterogeneity from the Mantel-Haenszel model was used."
+  },
+  {
+   "sid": "s0267",
+   "section": "Supplementary Materials",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0268",
+   "section": "Author Contributions",
+   "text": "Author Contributions"
+  },
+  {
+   "sid": "s0269",
+   "section": "Author Contributions",
+   "text": "M.F.A. and E.D.B. initiated and planned the study and conducted the data collection and analyses."
+  },
+  {
+   "sid": "s0270",
+   "section": "Author Contributions",
+   "text": "M.F.A. wrote the first draft of the manuscript, which was critically reviewed and revised by E.D.B. and J.M."
+  },
+  {
+   "sid": "s0271",
+   "section": "Author Contributions",
+   "text": "All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0272",
+   "section": "Funding",
+   "text": "Funding"
+  },
+  {
+   "sid": "s0273",
+   "section": "Funding",
+   "text": "This research received no external funding."
+  },
+  {
+   "sid": "s0274",
+   "section": "Institutional Review Board Statement",
+   "text": "Institutional Review Board Statement"
+  },
+  {
+   "sid": "s0275",
+   "section": "Institutional Review Board Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0276",
+   "section": "Informed Consent Statement",
+   "text": "Informed Consent Statement"
+  },
+  {
+   "sid": "s0277",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0278",
+   "section": "Data Availability Statement",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0279",
+   "section": "Data Availability Statement",
+   "text": "Please contact the corresponding author to request data."
+  },
+  {
+   "sid": "s0280",
+   "section": "Conflicts of Interest",
+   "text": "Conflicts of Interest"
+  },
+  {
+   "sid": "s0281",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflict of interest."
+  },
+  {
+   "sid": "s0282",
+   "section": "Footnotes",
+   "text": "Footnotes"
+  },
+  {
+   "sid": "s0283",
+   "section": "Footnotes",
+   "text": "Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+  },
+  {
+   "sid": "s0284",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0285",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0286",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0287",
+   "section": "Associated Data",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0288",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0289",
+   "section": "Associated Data",
+   "text": "Please contact the corresponding author to request data."
+  }
+ ]
+}

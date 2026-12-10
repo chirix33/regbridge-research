@@ -1,0 +1,1318 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-71",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Telerehabilitation Approaches for People with Chronic Heart Failure: A Systematic Review and Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_71",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9820837",
+  "doi": "10.3390/jcm12010064",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "ed0101020b3cbb4bfcfc17af81c76093169d295f155aaef3421aa7e529dd0091",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Telerehabilitation Approaches for People with Chronic Heart Failure: A Systematic Review and Meta-Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Introduction: Telerehabilitation (TR) for chronic heart failure (CHF) allows for overcoming distance barriers and reducing exacerbations."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "However, little is known about TR descriptors, components, and efficacy in CHF."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Methods: This work systematically reviewed the TR strategies of randomized controlled trials in people with CHF."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "A meta-analysis was run to test its effect on exercise capacity and quality of life compared to no rehabilitation (NI) and conventional intervention (CI)."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Results: Out of 6168 studies, 11 were eligible for the systematic review, and 8 for the meta-analysis."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "TR intervention was individual and multidimensional, with a frequency varying from 2 to 5 times per 8–12 weeks."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "The TR components mainly included an asynchronous model, monitoring/assessment, decision, and offline feedback."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "A few studies provided a comprehensive technological kit."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "Minimal adverse events and high adherence were reported."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "A large effect of TR compared to NI and a non-inferiority effect compared to CI was registered on exercise capacity, but no effects of TR compared to NI and CI on quality of life were observed."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "Conclusions: TR for people with CHF adopted established effective strategies."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Future interventions may identify the precise TR dose for CHF, technological requirements, and engagement components affecting the patient’s quality of life."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "Keywords: telerehabilitation, chronic heart failure, continuity of care, digital medicine, cardiology, rehabilitation"
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "Heart failure (HF) is an age-related global epidemic with a prevalence of over 37 million individuals worldwide [1]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "Although significant steps forward have been gained by pharmacological therapies, people with HF may experience frailty and disability, and face a high risk of exacerbation and re-hospitalization after the acute condition."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "Especially the typical chronicity of HF, chronic heart failure (CHF), needs a comprehensive approach to prevent exacerbations, including a structured physical activity program to increase exercise tolerance and quality of life and reduce the probability of hospitalization [2,3]."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "In fact, center-based cardiovascular rehabilitation is recommended for CHF, generally consisting of weekly 60–90 min over 12–36 weeks of in-person sessions, which has been demonstrated to be effective in reducing hospital readmission rate and mortality [4,5]."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "Unfortunately, a standard center-based rehabilitation program may not be easily accessible to a consistent group of patients due to distance barriers and related costs, work, family commitments, and heavy pharmaceutical interventions [6]."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "To overcome this issue, home-based physical activity interventions have been proposed to manage CHF after discharge from the clinic with a non-inferiority efficacy than center-based treatments [7]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "However, these treatments lack clinicians’ supervision and monitoring, which may be critical to the intervention’s adherence and effectiveness."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "Moreover, after hospital-based recovery, often HF patients are not prepared to be independent in autonomously managing prescribed cardiovascular rehabilitation at home, and the positive effects of the rehabilitation reduce over time [3,8]."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "Technological breakthroughs have prompted innovative telerehabilitation (TR) solutions by offering the possibility to deliver interventions at a distance, allowing clinic-home communication [9,10]."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "This approach introduces a new model of intervention in which both the clinicians and the patient are engaged in the care: the clinicians prescribe, adapt, and manage the treatment at a distance through healthcare platforms, and the patient attends and is empowered in the rehabilitation program by using the technological kit (e.g., platform, devices, digital contents) in his/her everyday living context."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "In detail, the clinician can communicate with the patient at home in a synchronous modality, adopting a TR synchronous model and using a videoconference system allowing him to mimic the face-to-face practice in the clinical setting, or in an asynchronous modality, according to the TR asynchronous model by using complex platforms allowing the decoupling of the communication flow and overcoming the 1:1 (1 clinician:1 patient) perspective [11]."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "Besides the TR model, the presence of monitoring/assessment of the treatment, decision, and feedback types are additional TR strategies."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "The intervention’s adaptability over time requires the therapist to monitor and assess the patient’s TR activity to make decisions and set the dose and intensity of the sessions."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "Also, the feedback provided by the therapist to the patients to report the progression of the rehabilitation program can be online during the course of the intervention, or offline at the end of the program."
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "Without these actions, the rehabilitation program is not personalized and adapted over time and may not be considered comparable to a hospital-based treatment [12]."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "A recent meta-analysis revealed the TR effectiveness on functional capacity, peak oxygen uptake, and quality of life in people with HF."
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "text": "However, this contribution included heterogeneous studies, not detailing the care model adopted and comparing the effect of TR only with usual care, without distinguishing between no intervention versus conventional intervention in the hospital [13]."
+  },
+  {
+   "sid": "s0033",
+   "section": "1. Introduction",
+   "text": "Therefore, evidence of the TR intervention effect specifically on CHF is still sparse, and little is known about the TR model adopted (synchronous/asynchronous model, assessment/monitoring, decision, online/offline feedback)."
+  },
+  {
+   "sid": "s0034",
+   "section": "1. Introduction",
+   "text": "To fill this gap, the present study aims (i) to profile the TR for CHF in terms of descriptors of intervention (FITT: Frequency, Intensity, Type, Time), TR approach (model, assessment/monitoring, decision, and feedback), and adopted technologies (platforms, devices, digital contents), safety and adherence (systematic review), and (ii) to test the TR effect on two main cardiovascular primary outcomes in literature (functional capacity and quality of life) compared to no intervention (NI) and hospital-based treatments (CI) (meta-analysis)."
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Materials and Methods",
+   "text": "A systematic review and meta-analysis were performed following the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines [14]."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Materials and Methods",
+   "text": "This work has been registered and published in PROSPERO (CRD42022316822)."
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Materials and Methods",
+   "text": "Eligibility Criteria"
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Materials and Methods",
+   "text": "Studies were judged eligible to be included in the systematic review according to the following criteria: (i) primary study; (ii) with an RCT design; (iii) testing the effect of TR; (iv) in people with CHF."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Materials and Methods",
+   "text": "In addition, the pilot study design, delivery of TR out of the patient’s home, and the absence of physical activity in the TR program were considered exclusion criteria."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Materials and Methods",
+   "text": "The studies’ eligibility was screened in three steps: title, abstract, and full-text reading (see the Flow Diagram, Figure 1)."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Materials and Methods",
+   "text": "CONSORT Flow Diagram."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Materials and Methods",
+   "text": "Interventions"
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Materials and Methods",
+   "text": "Telerehabilitation: we referred to the TR as home-based treatments in which the rehabilitation was delivered at a distance by maintaining the communication between the clinician and the patient through technological facilities (platform, devices, etc.)."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Materials and Methods",
+   "text": "This communication may provide feedback on the rehabilitation activity to the patient and the adaptability of the treatment along the TR period based on the progress gained by the patient."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Materials and Methods",
+   "text": "The presence of communication between the clinician and the patient’s home was considered fundamental since in the lack of clinic-patient interaction, the treatment lacks a fundamental rehabilitative component [12]."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Materials and Methods",
+   "text": "We considered telerehabilitation including physical activities and eventually combined educational, psychosocial, nutritional, and motivational intervention."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Materials and Methods",
+   "text": "Comparators: two comparators were separately considered: no intervention, such as a condition without specific rehabilitation prescription but with a stable medication regiment and regular follow-ups (NI); and the conventional intervention (CI) condition, a rehabilitation program in the clinic combined with a stable medication regiment and regular follow-ups (hospital-based)."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Materials and Methods",
+   "text": "Information Sources and Study Selection"
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Materials and Methods",
+   "text": "For the systematic review, the data bench utilized for the literature search were MEDLINE, Scopus, and Web of Science."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Materials and Methods",
+   "text": "The search was performed on 27 October 2022 using the following string: (((((((((Tele * OR virtual reality *) OR computerized treatment *) OR computerized training *) OR computer-assisted rehab *) OR serious game *) OR videogame *) OR home-based treatment *) OR home-based training *) AND chronic heart failure *)."
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Materials and Methods",
+   "text": "All studies published from 2010 to March 2022 were included in the literature search."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "No limitation concerning the language of publication was applied."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "Selection and Data Collection Process"
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "The eligibility screening was conducted blindly and independently by two researchers with an automatized software to speed and enhance the accuracy and reliability of the systematic review process (Rayyan platform [15])."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "Inter-reviewer discrepancies were solved by discussion to reach a consensus or by a third reviewer when an agreement was not reached."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "After the study screening and selection, data collection was conducted independently and blindly by the two researchers following a standardized form."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "Data collection focused on demographics and clinical characteristics of the sample (sex, age, inclusion and exclusion criteria), treatment FITT (frequency, intensity, time, type), TR actions (model, assessment/monitoring, decision, feedback), and technology used (TR platform, devices, digital contents)."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "Finally, the studies’ patient-relevant and medical benefit outcome measures were collected."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Materials and Methods",
+   "text": "Also, for data collection, the inter-reviewer disagreements were solved either by consensus or by the third reviewer when an agreement could not be reached."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Materials and Methods",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Materials and Methods",
+   "text": "Study Risk of Bias Assessment"
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Materials and Methods",
+   "text": "The “Tool for the assessment of study quality and reporting in the exercise” scale (TESTEX; [16]) was blindly utilized by the two reviewers to evaluate the quality of RCT studies."
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Materials and Methods",
+   "text": "Eventual inter-reviewer disagreements were solved either by consensus or by the third reviewer."
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Materials and Methods",
+   "text": "Each study selected for the systematic review was assessed based on 12 external and internal validity criteria, for a total score ranging from 0 to 15 (score equal to/lower than 7 = low-quality study; score comprised between 7–11 = good quality study; score higher than 11 = high-quality study)."
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Materials and Methods",
+   "text": "2.6."
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Materials and Methods",
+   "text": "Statistical Analysis"
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Materials and Methods",
+   "text": "Statistical analyses were computed using RStudio, version 3, adopting the metafor R package."
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Materials and Methods",
+   "text": "Exercise capacity and quality of life were considered fundamental outcome measures for CHF and included in the meta-analyses."
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Materials and Methods",
+   "text": "First, the overall effect of TR on exercise capacity (both VO2 peak and 6 meter walk distance) and quality of life was computed."
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Materials and Methods",
+   "text": "The unit of analysis considered was the standardized mean difference (SMD) of change from pre-treatment to post-treatment between TR and the control group."
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Materials and Methods",
+   "text": "SMD as Hedges’ g and 95% confidence intervals (95% CI) were computed for outcomes of each study selected for the meta-analysis."
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Materials and Methods",
+   "text": "The overall effect of TR on the specific outcome was pooled using a random-effect model."
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Materials and Methods",
+   "text": "Corrections for inter-correlation among outcomes were assumed at 0 and 0.5."
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Materials and Methods",
+   "text": "A g value ≤ 0.30, >0.30, ≥0.60 was interpreted as a small, moderate, and high effect size, respectively, according to Higgins et al. [17]."
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Materials and Methods",
+   "text": "The proportion of true variance from total observed variance was reported by I2 statistic with 95% CI (an I2 value of 25%, 50%, and 75% suggested a low, moderate, and a high proportion of variance, respectively)."
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Materials and Methods",
+   "text": "Potential publication bias was investigated by reporting the funnel plot to detect eventual asymmetry and small study effect, and the estimated number of missing studies was checked using the trim-and-fill procedure."
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Materials and Methods",
+   "text": "Cochrane’s recommendations were strictly followed to overcome limitations related to missing values."
+  },
+  {
+   "sid": "s0083",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0084",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0085",
+   "section": "3. Results",
+   "text": "Study Selection"
+  },
+  {
+   "sid": "s0086",
+   "section": "3. Results",
+   "text": "In total, 6168 studies were initially identified."
+  },
+  {
+   "sid": "s0087",
+   "section": "3. Results",
+   "text": "Among these, 11 works were eligible for the systematic review, and 8 were included in the meta-analyses."
+  },
+  {
+   "sid": "s0088",
+   "section": "3. Results",
+   "text": "The third reviewer was consulted twice to solve disagreements."
+  },
+  {
+   "sid": "s0089",
+   "section": "3. Results",
+   "text": "Figure 1 reports the PRISMA flow diagram."
+  },
+  {
+   "sid": "s0090",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0091",
+   "section": "3. Results",
+   "text": "Risk of Bias in Studies"
+  },
+  {
+   "sid": "s0092",
+   "section": "3. Results",
+   "text": "Three trials presented a high level of quality, six a good level, and two a low level of quality based on the TESTEX score (Table 1)."
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Results",
+   "text": "TESTEX score."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "Participants"
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "Table 2 reports the demographic and clinical characteristics of TR, NI, and CI of the trials selected for the systematic review."
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Results",
+   "text": "This review comprised a total of 1500 people with CHF."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "Among these, 782 patients underwent TR at home (650 males, mean age = 60.20 ± 5.38), 598 were administered an active comparator (CI; 505 males, mean age = 60.59 ± 3.81), and 120 followed no intervention (NI; 97 males, mean age = 66.60 ± 4.46)."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "All the studies included a mixed etiology, both ischemic and non-ischemic."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "The left ejection fraction was reduced in most cases."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "The inclusion and exclusion criteria of each study included in the review are reported in Supplementary Material (Table S1)."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "Demographics and clinical characteristics of experimental and control groups of trials included in the systematic review."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "TR = Telerehabilitation; CI = conventional intervention; NI = no intervention."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Results",
+   "text": "Telerehabilitation Intervention Descriptors"
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Results",
+   "text": "Nine trials adopted individual rehabilitation sessions type [18,20,22,23,24,25,26,27,28], one study provided group sessions [19], and one study adopted a mixed approach [21]."
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Results",
+   "text": "Seven trials provided a multidimensional program including educational, pulmonary, and psychological interventions together with motor activity [18,19,20,21,24,25,28], while the rest of the studies provided a unidimensional motor treatment [22,23,26,27]."
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Results",
+   "text": "The treatment dose was heterogeneous among studies."
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Results",
+   "text": "The frequency of the program varied 2 to 5 times per week, with a median frequency of 5 times per week."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Results",
+   "text": "The intensity was set based on the heart reserve in seven studies (about 40–80%; [18,21,22,23,24,25,27], but also in the Borg scale (score 9–13) in 4 cases [20,22,23,25]."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Results",
+   "text": "One trial [19] used the perceived exertion scale, while another study [26] considered the VO2 peak."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Results",
+   "text": "The treatment duration ranged from a minimum of 8 to a maximum of 12 weeks, with a median of 8 weeks."
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Results",
+   "text": "The time of each session lasted about 45 min (median), ranging from 30 to 60 min. Details on the FITT descriptors of TR intervention are reported in Table 3."
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Results",
+   "text": "Characteristics of TR program."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Results",
+   "text": "HR = heart rate; I = individual; G = group; W = week; A = asynchronous; S = synchronous; VO2 = max oxygen consumption; EHO = event Holter."
+  },
+  {
+   "sid": "s0116",
+   "section": "3. Results",
+   "text": "3.5."
+  },
+  {
+   "sid": "s0117",
+   "section": "3. Results",
+   "text": "Telerehabilitation Actions"
+  },
+  {
+   "sid": "s0118",
+   "section": "3. Results",
+   "text": "Model: Nine trials (82%) adopted an asynchronous TR model [18,20,22,23,24,25,26,27,28]."
+  },
+  {
+   "sid": "s0119",
+   "section": "3. Results",
+   "text": "Two studies utilized synchronous monitoring [19,21]."
+  },
+  {
+   "sid": "s0120",
+   "section": "3. Results",
+   "text": "Assessment and Monitoring: all trials assessed and monitored the patient’s rehabilitation performance during the intervention program by using videoconference software [19,21], wearable devices [18,19,20,26,27], an ECG device [22,23,24,25,28], or pedometer [26]."
+  },
+  {
+   "sid": "s0121",
+   "section": "3. Results",
+   "text": "Decision: all the studies provided decisions during the intervention and modified the dose of the treatment during the program period."
+  },
+  {
+   "sid": "s0122",
+   "section": "3. Results",
+   "text": "Feedback: eight trials adopting the asynchronous TR model (89%; [18,22,23,24,25,26,27,28]) provided offline feedback, while one study [20] adopted a mixed approach."
+  },
+  {
+   "sid": "s0123",
+   "section": "3. Results",
+   "text": "Table 3 summarizes the TR approach of the studies included in the review."
+  },
+  {
+   "sid": "s0124",
+   "section": "3. Results",
+   "text": "3.6."
+  },
+  {
+   "sid": "s0125",
+   "section": "3. Results",
+   "text": "Telerehabilitation Technology"
+  },
+  {
+   "sid": "s0126",
+   "section": "3. Results",
+   "text": "Of the 11 trials selected in the review, only one study [19] (9%) presented a comprehensive technological kit fitted with a TR platform system, devices, and digital contents."
+  },
+  {
+   "sid": "s0127",
+   "section": "3. Results",
+   "text": "Five studies [22,23,24,25,28] (45%) provided a technological kit including devices and a platform system."
+  },
+  {
+   "sid": "s0128",
+   "section": "3. Results",
+   "text": "Two works [18,20] (18%) used monitoring devices and digital contents, two works [26,27] provided only monitoring devices, and one work [21] used only the platform system."
+  },
+  {
+   "sid": "s0129",
+   "section": "3. Results",
+   "text": "3.7."
+  },
+  {
+   "sid": "s0130",
+   "section": "3. Results",
+   "text": "Telerehabilitation Adherence and Safety"
+  },
+  {
+   "sid": "s0131",
+   "section": "3. Results",
+   "text": "Six studies [19,20,22,24,25,26] evaluated adherence to the TR treatment."
+  },
+  {
+   "sid": "s0132",
+   "section": "3. Results",
+   "text": "Overall, the studies reported the participation rate in terms of the number of participants who adhered to the TR program."
+  },
+  {
+   "sid": "s0133",
+   "section": "3. Results",
+   "text": "The average adherence rate was 86.07%."
+  },
+  {
+   "sid": "s0134",
+   "section": "3. Results",
+   "text": "Similarly, four contributions [19,20,24,25] registered adverse events during the training period."
+  },
+  {
+   "sid": "s0135",
+   "section": "3. Results",
+   "text": "Overall, the studies reported minimal adverse events."
+  },
+  {
+   "sid": "s0136",
+   "section": "3. Results",
+   "text": "In one study [19], the adverse events were 1.56% during exercise training and 1.04% immediately after the training."
+  },
+  {
+   "sid": "s0137",
+   "section": "3. Results",
+   "text": "One trial [25] reported three episodes of paroxysmal atrial fibrillation; one trial [19] highlighted an equal rate of adverse events in the TR and the NI group (three anginas, three diaphoreses, and two palpitation episodes)."
+  },
+  {
+   "sid": "s0138",
+   "section": "3. Results",
+   "text": "Nagatomi et al. [20] reported no serious adverse events (in the CI, one pyelonephritis, one gastrointestinal bleed, one pacemaker battery change, one wamble, one musculoskeletal pain, one emesis, one numbness; in the TR group, one heart failure, one anemia, one driveline infection, two chest symptoms, three musculoskeletal pain) and three readmissions in the TR and the CI group, not causally related to the intervention."
+  },
+  {
+   "sid": "s0139",
+   "section": "3. Results",
+   "text": "3.8."
+  },
+  {
+   "sid": "s0140",
+   "section": "3. Results",
+   "text": "Efficacy of Telerehabilitation"
+  },
+  {
+   "sid": "s0141",
+   "section": "3. Results",
+   "text": "Outcome measures evaluated in each trial are described in Table 4."
+  },
+  {
+   "sid": "s0142",
+   "section": "3. Results",
+   "text": "Description of the outcome measures of the included studies (n = 11)."
+  },
+  {
+   "sid": "s0143",
+   "section": "3. Results",
+   "text": "VO2 = max oxygen consumption; NYHA = New York Heart Association; PER-BASED = performance-based; PR-BASED = patient-reported based."
+  },
+  {
+   "sid": "s0144",
+   "section": "3. Results",
+   "text": "3.8.1."
+  },
+  {
+   "sid": "s0145",
+   "section": "3. Results",
+   "text": "Functional Capacity"
+  },
+  {
+   "sid": "s0146",
+   "section": "3. Results",
+   "text": "VO2 peak: Five studies [22,24,26,27,28] compared the effect of TR on VO2 peak to NI."
+  },
+  {
+   "sid": "s0147",
+   "section": "3. Results",
+   "text": "The overall effect of TR on the VO2 peak was large and significant (g = 0.87; 95% CI = 0.11 to 1.64; p = 0.01; Figure 2)."
+  },
+  {
+   "sid": "s0148",
+   "section": "3. Results",
+   "text": "True heterogeneity across studies was large (I2 = 84.52%; Q = 19.45; df = 4; p < 0.01), and the funnel plot showed symmetry (SE = 1.43) (Supplementary Materials, Figure S1)."
+  },
+  {
+   "sid": "s0149",
+   "section": "3. Results",
+   "text": "Effect of TR on VO2 peak compared to NI [22,24,26,27,28]."
+  },
+  {
+   "sid": "s0150",
+   "section": "3. Results",
+   "text": "Only one trial provided raw data to test the effect of TR on VO2 compared to CI [25], with a small effect size (g = 0.21; 95% CI = −0.32 to 0.74)."
+  },
+  {
+   "sid": "s0151",
+   "section": "3. Results",
+   "text": "6-minute walk distance: Four studies [21,22,24,28] verified the effect of TR on the 6-minute walk distance (6MWD) performance compared to NI."
+  },
+  {
+   "sid": "s0152",
+   "section": "3. Results",
+   "text": "The overall effect was small and non-significant (g = 0.29; 95% CI = −0.09 to 0.66; p = 0.13; Figure 3)."
+  },
+  {
+   "sid": "s0153",
+   "section": "3. Results",
+   "text": "True heterogeneity across the studies was moderate (I2 = 52.53%; Q = 6.25; df = 3; p = 0.10), and the funnel plot was symmetrical (SE = 1.38; Supplementary Materials, Figure S1)."
+  },
+  {
+   "sid": "s0154",
+   "section": "3. Results",
+   "text": "Effect of TR on the 6MWD compared to NI [21,22,24,28]."
+  },
+  {
+   "sid": "s0155",
+   "section": "3. Results",
+   "text": "Two studies tested the effect of TR on the 6-minute walk distance performance compared to CI [19,25]."
+  },
+  {
+   "sid": "s0156",
+   "section": "3. Results",
+   "text": "The overall effect was low and non-significant (g = −0.13; 95% CI = −0.56 to 0.30; p = 0.58; Figure 4)."
+  },
+  {
+   "sid": "s0157",
+   "section": "3. Results",
+   "text": "True heterogeneity across the studies was null (I2 = 0.00%; Q = 0.31; df = 1; p = 0.58), and the funnel plot was symmetrical (Supplementary Materials, Figure S1)."
+  },
+  {
+   "sid": "s0158",
+   "section": "3. Results",
+   "text": "Effect of TR on the 6MWD compared to CI [19,25]."
+  },
+  {
+   "sid": "s0159",
+   "section": "3. Results",
+   "text": "3.8.2."
+  },
+  {
+   "sid": "s0160",
+   "section": "3. Results",
+   "text": "Quality of Life"
+  },
+  {
+   "sid": "s0161",
+   "section": "3. Results",
+   "text": "Five trials [21,22,24,27,28] investigated the effect of TR on quality of life compared to NI."
+  },
+  {
+   "sid": "s0162",
+   "section": "3. Results",
+   "text": "The overall effect was low and non-significant (g = 0.23; 95% CI = −0.15 to 0.61; p = 0.23; Figure 5)."
+  },
+  {
+   "sid": "s0163",
+   "section": "3. Results",
+   "text": "True heterogeneity across the studies was medium (I2 = 55.71%; Q = 9.61; df = 4; p = 0.05), the funnel plot was asymmetrical, and estimated 3 missing studies on the left side (SE = 1.48; Supplementary Materials, Figure S1)."
+  },
+  {
+   "sid": "s0164",
+   "section": "3. Results",
+   "text": "Effect of TR on QoL compared to NI [21,22,24,27,28]."
+  },
+  {
+   "sid": "s0165",
+   "section": "3. Results",
+   "text": "Four studies tested the effect of TR on quality of life compared to CI [19,21,25,27]."
+  },
+  {
+   "sid": "s0166",
+   "section": "3. Results",
+   "text": "The overall effect was low and non-significant (g = 0.17; 95% CI = −0.21 to 0.55; p = 0.39; Figure 6)."
+  },
+  {
+   "sid": "s0167",
+   "section": "3. Results",
+   "text": "True heterogeneity across the studies was small (I2 = 18.73%; Q = 3.08; df = 3; p = 0.38), the funnel plot was symmetrical (SE = 1.56; Supplementary Materials, Figure S1)."
+  },
+  {
+   "sid": "s0168",
+   "section": "3. Results",
+   "text": "Effect of TR on QoL compared to CI [19,21,25,27]."
+  },
+  {
+   "sid": "s0169",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0170",
+   "section": "4. Discussion",
+   "text": "The present systematic review aimed to profile the TR intervention approach for CHF and to test its effect on exercise capacity and quality of life compared to the NI and CI with a meta-analysis."
+  },
+  {
+   "sid": "s0171",
+   "section": "4. Discussion",
+   "text": "Among the 11 RCTs included in the review, the majority (81%) presented good-to-high internal and external validity based on the TESTEX criteria."
+  },
+  {
+   "sid": "s0172",
+   "section": "4. Discussion",
+   "text": "People with CHF participating in the trials were mainly old adult males with reduced left ejection fraction and heterogeneous etiology, and prevalently ischemic."
+  },
+  {
+   "sid": "s0173",
+   "section": "4. Discussion",
+   "text": "4.1."
+  },
+  {
+   "sid": "s0174",
+   "section": "4. Discussion",
+   "text": "Telerehabilitation Intervention Descriptors"
+  },
+  {
+   "sid": "s0175",
+   "section": "4. Discussion",
+   "text": "Both center- and home-based rehabilitation statements highlighted the value of a multidisciplinary approach to reducing the risk of cardiovascular exacerbations by acting together on the increment of physical activity, healthy eating, medication adherence, stress management, and smoking cessation [3,29]."
+  },
+  {
+   "sid": "s0176",
+   "section": "4. Discussion",
+   "text": "Of the studies included in the review, little less than half of the studies proposed a unidimensional treatment focused solely on physical activity without a comprehensive approach."
+  },
+  {
+   "sid": "s0177",
+   "section": "4. Discussion",
+   "text": "Considering the TR programs for CHF reported in the literature, a multidimensional approach’s significance has not always been considered."
+  },
+  {
+   "sid": "s0178",
+   "section": "4. Discussion",
+   "text": "The duration of the TR intervention varied among studies, with a minimum of 8 to a maximum of 12 weeks, in line with the recommendations for home-based interventions [3]."
+  },
+  {
+   "sid": "s0179",
+   "section": "4. Discussion",
+   "text": "Also the treatment intensity was set according to the HF home-based rehabilitation statement [3], based on a heart rate reserve ranging from 40 to 80%."
+  },
+  {
+   "sid": "s0180",
+   "section": "4. Discussion",
+   "text": "Concerning the type of intervention, the trials were homogenous in providing mostly individual sessions (81%)."
+  },
+  {
+   "sid": "s0181",
+   "section": "4. Discussion",
+   "text": "Instead, the trials included presented a heterogeneous treatment dose in terms of frequency, ranging from 2 to 5 weekly sessions, with a range span similar to the recommended home-based span of 3–5 weekly sessions, and the regular center-based program of 1–3 weekly sessions [3]."
+  },
+  {
+   "sid": "s0182",
+   "section": "4. Discussion",
+   "text": "4.2."
+  },
+  {
+   "sid": "s0183",
+   "section": "4. Discussion",
+   "text": "Telerehabilitation Technology and Actions"
+  },
+  {
+   "sid": "s0184",
+   "section": "4. Discussion",
+   "text": "Regarding the technology used to perform the TR, the use of healthcare platforms and monitoring devices were frequent, while only 27% of works included digital contents."
+  },
+  {
+   "sid": "s0185",
+   "section": "4. Discussion",
+   "text": "Based on the maturity of the TR model, a complex and comprehensive kit would be necessary to handle the bidirectional communication between patients and clinicians in an asynchronous modality."
+  },
+  {
+   "sid": "s0186",
+   "section": "4. Discussion",
+   "text": "Globally, technology adopted allowed a TR approach presenting asynchronous models, monitoring and assessment, decision, and offline feedback during the treatment period."
+  },
+  {
+   "sid": "s0187",
+   "section": "4. Discussion",
+   "text": "This scenario revealed an established approach favoring the supervision, adaptability, and personalization of rehabilitation at a distance for the period of the treatment [11,12]."
+  },
+  {
+   "sid": "s0188",
+   "section": "4. Discussion",
+   "text": "The flexibility of asynchronous TR may be supported by a mature and complex facility able to integrate all technological functionalities (such as data storage from different monitoring devices and rehabilitation performance recording) in a structured platform system."
+  },
+  {
+   "sid": "s0189",
+   "section": "4. Discussion",
+   "text": "However, the utilization of digital contents for rehabilitation activities has been reported with beneficial effects on patient engagement with a critical role when the treatment is performed at a distance [30], and their role in cardiovascular rehabilitation may be relevant."
+  },
+  {
+   "sid": "s0190",
+   "section": "4. Discussion",
+   "text": "4.3."
+  },
+  {
+   "sid": "s0191",
+   "section": "4. Discussion",
+   "text": "Telerehabilitation Safety and Adherence"
+  },
+  {
+   "sid": "s0192",
+   "section": "4. Discussion",
+   "text": "Safety is a critical issue for CHF, especially for higher-risk patients who may benefit from home-based and TR treatment."
+  },
+  {
+   "sid": "s0193",
+   "section": "4. Discussion",
+   "text": "Both safety and adherence were under-investigated in the studies."
+  },
+  {
+   "sid": "s0194",
+   "section": "4. Discussion",
+   "text": "However, the results favored the TR approach by reporting minimal adverse events and high adherence (86%) to the treatment."
+  },
+  {
+   "sid": "s0195",
+   "section": "4. Discussion",
+   "text": "These results suggest TR for CHF patients, mostly presenting an asynchronous model, as a suitable and safe approach."
+  },
+  {
+   "sid": "s0196",
+   "section": "4. Discussion",
+   "text": "The safety of the TR asynchronous approach is an important issue."
+  },
+  {
+   "sid": "s0197",
+   "section": "4. Discussion",
+   "text": "In fact, carrying the TR in an asynchronous way may impact care process sustainability, with positive effects on patients’ care delivered at home in the individual’s social context, caregivers’ time burdening with reduced distance barriers, and clinicians’ activities, which are efficient and capable to manage more patients at a distance."
+  },
+  {
+   "sid": "s0198",
+   "section": "4. Discussion",
+   "text": "More studies focused on the safety of TR are needed for a more accurate and powered analysis."
+  },
+  {
+   "sid": "s0199",
+   "section": "4. Discussion",
+   "text": "Concerning treatment adherence, the flexibility of asynchronous TR would have impacted the program’s attendance rate with positive effects on the patient’s everyday routine."
+  },
+  {
+   "sid": "s0200",
+   "section": "4. Discussion",
+   "text": "The feeling of being actively engaged in the care process within the context of an asynchronous TR may have affected the participation of patients."
+  },
+  {
+   "sid": "s0201",
+   "section": "4. Discussion",
+   "text": "4.4."
+  },
+  {
+   "sid": "s0202",
+   "section": "4. Discussion",
+   "text": "Telerehabilitation Effect"
+  },
+  {
+   "sid": "s0203",
+   "section": "4. Discussion",
+   "text": "The eight studies included in the meta-analyses showed no accord in terms of outcome measures tested, with only a few of the works testing the effect of TR on mortality, anxiety and depression, cognition, sleep, cardiovascular risk, balance, walking speed, strength, and physical activity."
+  },
+  {
+   "sid": "s0204",
+   "section": "4. Discussion",
+   "text": "The most frequent outcomes were functional capacity and quality of life."
+  },
+  {
+   "sid": "s0205",
+   "section": "4. Discussion",
+   "text": "Concerning the functional capacity, the meta-analysis results supported a superiority effect of TR on NI and a non-inferiority effect of TR on CI in VO2 peak intake."
+  },
+  {
+   "sid": "s0206",
+   "section": "4. Discussion",
+   "text": "Moreover, a non-inferiority effect of TR on NI and CI was observed in the 6MWD."
+  },
+  {
+   "sid": "s0207",
+   "section": "4. Discussion",
+   "text": "In particular, the effect of TR on NI intervention on VO2 peak intake was large, in line with the results of a recent meta-analysis on TR for people with HF [13]."
+  },
+  {
+   "sid": "s0208",
+   "section": "4. Discussion",
+   "text": "Therefore, TR benefits oxygen intake capacity also in the chronic phases of HF."
+  },
+  {
+   "sid": "s0209",
+   "section": "4. Discussion",
+   "text": "Instead, contrary to the results of Cavalheiro et al. [13], the effect of TR on NI was not significant on the 6MWD."
+  },
+  {
+   "sid": "s0210",
+   "section": "4. Discussion",
+   "text": "Also, the TR effect on the quality of life was comparable in all three conditions, TR, NI, and CI, in people with CHF."
+  },
+  {
+   "sid": "s0211",
+   "section": "4. Discussion",
+   "text": "This result is in contrast with the previous meta-analysis with HF [13], registering a consistent improvement in quality of life after TR at home."
+  },
+  {
+   "sid": "s0212",
+   "section": "4. Discussion",
+   "text": "However, the studies selected for the present review included only patients in chronic conditions."
+  },
+  {
+   "sid": "s0213",
+   "section": "4. Discussion",
+   "text": "It is well known that working on quality of life in chronic disability is a critical issue."
+  },
+  {
+   "sid": "s0214",
+   "section": "4. Discussion",
+   "text": "Also, the lack of TR effect on quality of life may be linked with two aspects."
+  },
+  {
+   "sid": "s0215",
+   "section": "4. Discussion",
+   "text": "First, the type of TR intervention was mainly motor, and only just over half of the studies provided a comprehensive and multidimensional treatment focused on other components in addition to physical activity, aiming to assure a broad-spectrum benefit in the everyday life of the person."
+  },
+  {
+   "sid": "s0216",
+   "section": "4. Discussion",
+   "text": "Second, it would be plausible to assume that TR for CHF, as currently conceived, does not contribute to the increment in quality of life."
+  },
+  {
+   "sid": "s0217",
+   "section": "4. Discussion",
+   "text": "Especially an engagement and educational component should be integrated into the care program at a distance as a nodal core of the treatment allowing a patient’s sense-making experience for people with chronic conditions."
+  },
+  {
+   "sid": "s0218",
+   "section": "4. Discussion",
+   "text": "In particular, the multidisciplinary, patient-centered management of CHF patients with an educational approach aligns with the Chronic Care Models for the continuity of care [31,32]."
+  },
+  {
+   "sid": "s0219",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0220",
+   "section": "5. Conclusions",
+   "text": "In conclusion, TR is an additional health strategy for people in need of rehabilitation, such as people with CHF."
+  },
+  {
+   "sid": "s0221",
+   "section": "5. Conclusions",
+   "text": "Current evidence suggests TR is a safe treatment, with minimal adverse events, promotes adherence, and improves functional capacity compared to NI."
+  },
+  {
+   "sid": "s0222",
+   "section": "5. Conclusions",
+   "text": "However, TR for people with CHF shows a heterogeneous scenario in terms of treatment type and dose."
+  },
+  {
+   "sid": "s0223",
+   "section": "5. Conclusions",
+   "text": "Future works may focus on the standardization of TR protocols for CHF, especially in terms of the type and dose of the intervention."
+  },
+  {
+   "sid": "s0224",
+   "section": "5. Conclusions",
+   "text": "The enhanced maturity of the TR system will allow the strengthening of the communication modality and the information of the recorded data."
+  },
+  {
+   "sid": "s0225",
+   "section": "5. Conclusions",
+   "text": "Finally, the integration of an engagement component into the TR model for HF remains a critical issue that needs to be addressed in future works."
+  },
+  {
+   "sid": "s0226",
+   "section": "Acknowledgments",
+   "text": "Acknowledgments"
+  },
+  {
+   "sid": "s0227",
+   "section": "Acknowledgments",
+   "text": "The CardioPulmonary TeleMedicine group (CPTM group) of the Fondazione don Carlo Gnocchi, Cardiopulmonary Department, consists of (alphabetical order): Cardullo Simona, Fagetti Laura, Frenzel Angelica, Koffi Edem, Lanini Barbara, Moraschi Andrea, Luca Nicola Cesare Bianchi, Perpetuini Michele, Riccioni Roberto, Rodriguez Gabriela Carola, Strata Elisabetta."
+  },
+  {
+   "sid": "s0228",
+   "section": "Acknowledgments",
+   "text": "Fondazione Don Carlo Gnocchi ONLUS."
+  },
+  {
+   "sid": "s0229",
+   "section": "Supplementary Materials",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0230",
+   "section": "Supplementary Materials",
+   "text": "The following supporting information can be downloaded at: https://www.mdpi.com/article/10.3390/jcm12010064/s1, Table S1: Inclusion and exclusion criteria of the selected papers; Figure S1: Meta-analysis funnel plots."
+  },
+  {
+   "sid": "s0231",
+   "section": "Supplementary Materials",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0232",
+   "section": "Author Contributions",
+   "text": "Author Contributions"
+  },
+  {
+   "sid": "s0233",
+   "section": "Author Contributions",
+   "text": "Conceptualization, F.B."
+  },
+  {
+   "sid": "s0234",
+   "section": "Author Contributions",
+   "text": "(Francesca Baglio), L.B.; S.I. and C.P.; methodology, F.B."
+  },
+  {
+   "sid": "s0235",
+   "section": "Author Contributions",
+   "text": "(Francesca Baglio), S.I. and C.P.; formal analysis, S.I. and C.P.; data curation, F.R. and F.B."
+  },
+  {
+   "sid": "s0236",
+   "section": "Author Contributions",
+   "text": "(Francesca Borgnis); writing—original draft preparation, S.I. and C.P.; writing—review and editing, S.I., C.P., N.M., A.T., M.T., L.B. and P.I.B.; supervision, F.B."
+  },
+  {
+   "sid": "s0237",
+   "section": "Author Contributions",
+   "text": "(Francesca Baglio)."
+  },
+  {
+   "sid": "s0238",
+   "section": "Author Contributions",
+   "text": "All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0239",
+   "section": "Institutional Review Board Statement",
+   "text": "Institutional Review Board Statement"
+  },
+  {
+   "sid": "s0240",
+   "section": "Institutional Review Board Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0241",
+   "section": "Informed Consent Statement",
+   "text": "Informed Consent Statement"
+  },
+  {
+   "sid": "s0242",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0243",
+   "section": "Data Availability Statement",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0244",
+   "section": "Data Availability Statement",
+   "text": "The protocol was registered in the International Prospective Register of Systematic Reviews (PROSPERO): registration ID CRD42022316822."
+  },
+  {
+   "sid": "s0245",
+   "section": "Conflicts of Interest",
+   "text": "Conflicts of Interest"
+  },
+  {
+   "sid": "s0246",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflict of interest."
+  },
+  {
+   "sid": "s0247",
+   "section": "Funding Statement",
+   "text": "Funding Statement"
+  },
+  {
+   "sid": "s0248",
+   "section": "Funding Statement",
+   "text": "The authors disclosed receipt of the following financial support for the research, authorship, and publication of this article: Lombardy Region (Announcement POR-FESR 2014–2020-Azione I.1.B.1.3) within the project named Smart & TouchID."
+  },
+  {
+   "sid": "s0249",
+   "section": "Footnotes",
+   "text": "Footnotes"
+  },
+  {
+   "sid": "s0250",
+   "section": "Footnotes",
+   "text": "Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s)."
+  },
+  {
+   "sid": "s0251",
+   "section": "Footnotes",
+   "text": "MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content."
+  },
+  {
+   "sid": "s0252",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0253",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0254",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0255",
+   "section": "Associated Data",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0256",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0257",
+   "section": "Associated Data",
+   "text": "The protocol was registered in the International Prospective Register of Systematic Reviews (PROSPERO): registration ID CRD42022316822."
+  }
+ ]
+}

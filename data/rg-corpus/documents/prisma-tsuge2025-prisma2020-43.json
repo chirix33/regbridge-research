@@ -1,0 +1,893 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-43",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Effects of Non-Invasive Brain Stimulation on Post-Stroke Spasticity: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_43",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9312973",
+  "doi": "10.3390/brainsci12070836",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "722c4e95ad06434ce820fe1328913231a01275009452cf9161b8deab5c94a6f7",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Effects of Non-Invasive Brain Stimulation on Post-Stroke Spasticity: A Systematic Review and Meta-Analysis of Randomized Controlled Trials"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "In recent years, the potential of non-invasive brain stimulation (NIBS) for the therapeutic effect of post-stroke spasticity has been explored."
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "There are various NIBS methods depending on the stimulation modality, site and parameters."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "The purpose of this study is to evaluate the efficacy of NIBS on spasticity in patients after stroke."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "This systematic review and meta-analysis was conducted according to Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) guidelines."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "PUBMED (MEDLINE), Web of Science, Cochrane Library and Excerpta Medica Database (EMBASE) were searched for all randomized controlled trials (RCTs) published before December 2021."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Two independent researchers screened relevant articles and extracted data."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "This meta-analysis included 14 articles, and all included articles included 18 RCT datasets."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "The results showed that repetitive transcranial magnetic stimulation (rTMS) (MD = −0.40, [95% CI]: −0.56 to −0.25, p < 0.01) had a significant effect on improving spasticity, in which low-frequency rTMS (LF-rTMS) (MD = −0.51, [95% CI]: −0.78 to −0.24, p < 0.01) and stimulation of the unaffected hemisphere (MD = −0.58, [95% CI]: −0.80 to −0.36, p < 0.01) were beneficial on Modified Ashworth Scale (MAS) in patients with post-stroke spasticity."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "Transcranial direct current stimulation (tDCS) (MD = −0.65, [95% CI]: −1.07 to −0.22, p < 0.01) also had a significant impact on post-stroke rehabilitation, with anodal stimulation (MD = −0.74, [95% CI]: −1.35 to −0.13, p < 0.05) being more effective in improving spasticity in patients."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "This meta-analysis revealed moderate evidence that NIBS reduces spasticity after stroke and may promote recovery in stroke survivors."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Future studies investigating the mechanisms of NIBS in addressing spasticity are warranted to further support the clinical application of NIBS in post-stroke spasticity."
+  },
+  {
+   "sid": "s0012",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0013",
+   "section": "1. Introduction",
+   "text": "Post-stroke spasticity, as a neurological manifestation with a typical syndrome of increased muscle tone, was reported to have a prevalence rate of up to 25% in stroke survivors [1]."
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction",
+   "text": "Spasticity leads to complications such as pain, muscle spasticity, abnormal joint positions and anchylosis, which further decrease the motor function of patients after stroke and bring great challenges to their daily activities [2]."
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "Therefore, effective interventions for post-stroke spasticity are very important."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "Current management regimens for post-stroke spasticity include electrical stimulation of muscles, botulinum toxin injections, oral anti-spasticity drugs and wearable exoskeletons devices, etc. [3,4]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "However, common side effects of drugs and the invasiveness of local treatment are undesirable, which limits their effectiveness."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "In recent years, non-invasive brain stimulation (NIBS) has been actively explored in various diseases of the nervous system."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "Among various NIBS techniques, transcranial magnetic stimulation (TMS) and transcranial direct current stimulation (tDCS) are most often used to treat patients with post-stroke spasticity [5,6]."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "Spasticity usually occurs within one to six weeks after stroke and is caused by abnormal or hyperexcitable spinal reflexes [7,8]."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "NIBS induces excitatory changes in the underlying cerebral cortex in a non-invasive manner and lasting changes in neuroplasticity [9]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "NIBS works by altering the excitability of the cerebral motor cortex and indirectly reducing the excitability of motor neurons in the spinal cord through the H-reflex [10]."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "Currently, the effects of NIBS on post-stroke spasticity are contradictory."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "Although some studies have reported a beneficial effect of NIBS in the treatment of post-stroke spasticity [11,12,13], other studies have shown no significant benefit of NIBS in reducing muscle spasticity."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "A meta-analysis published in 2020 showed no significant effect of rTMS in spasticity management."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "However, it included only five RCTs [14]."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "Results from two published meta-analyses of tDCS for post-stroke spasticity also showed some variability without uniform criteria [15,16]."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "Therefore, the aim of this study is to conduct a systematic review and meta-analysis of the effectiveness of NIBS in the management of spasticity in patients after stroke."
+  },
+  {
+   "sid": "s0029",
+   "section": "2. Methods",
+   "text": "2. Methods"
+  },
+  {
+   "sid": "s0030",
+   "section": "2. Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0031",
+   "section": "2. Methods",
+   "text": "Literature Search Strategy"
+  },
+  {
+   "sid": "s0032",
+   "section": "2. Methods",
+   "text": "This meta-analysis was performed in accordance with the PRISMA guidelines for systematic reviews and meta-analysis [17]."
+  },
+  {
+   "sid": "s0033",
+   "section": "2. Methods",
+   "text": "The PICO principles consist of four parts: population, interventions, control and outcome and all articles included in systematic reviews and meta-analyses are retrieved according to the PICO principles [18]."
+  },
+  {
+   "sid": "s0034",
+   "section": "2. Methods",
+   "text": "The inclusion criteria for articles are (1) Population: patients who have been diagnosed as stroke patients by clinical examinations and have post-stroke spasticity; (2) Interventions: NIBS; (3) Control: sham stimulation; (4) Outcome: MAS; and (5) Research type: RCT."
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Methods",
+   "text": "The research language is limited to English."
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Methods",
+   "text": "Two authors independently searched electronic databases, including PUBMED (MEDLINE), Web of Science, Cochrane Library and EMBASE."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Methods",
+   "text": "We searched the database for related articles published as of December 2021 by using MeSH terms including “Stroke”, “Non-invasive Brain Stimulation” and “spasticity”."
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Methods",
+   "text": "If there is a disagreement in the article inclusion process, it will be discussed with the third author to determine the eligibility for inclusion."
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Methods",
+   "text": "Study Selection"
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Methods",
+   "text": "The article search strategy is shown in Figure 1."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Methods",
+   "text": "We retrieved a total of 2482 publications in our first search."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Methods",
+   "text": "The two authors screened titles and abstracts to determine relevant research articles and then further reviewed the full text to finally determine the research articles included in the meta-analysis."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Methods",
+   "text": "Any disagreements during the inclusion process were discussed and resolved by the third author."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Methods",
+   "text": "Quality Assessment"
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Methods",
+   "text": "All included RCTs were independently evaluated by two authors using the Cochrane risk of bias assessment tool [19]."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Methods",
+   "text": "It included six items: selection bias: random sequence generation and allocation concealment; performance bias: blinding of participants and personnel; detection bias: blinding of outcome assessment; attrition bias: incomplete outcome data; reporting bias: selective reporting; and other biases [20]."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Methods",
+   "text": "If there was a disagreement in the evaluation, it would be resolved through a discussion with the third author."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Methods",
+   "text": "Data Extraction"
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Methods",
+   "text": "For each study that met the inclusion criteria, relevant information about experimental design and result analysis was extracted."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Methods",
+   "text": "All extracted information included research characteristics (author, publication year and sample size), treatment parameters (stimulation method, stimulation parameters, stimulation time and control group) and main measurement results (MAS)."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Methods",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Methods",
+   "text": "Statistical Analysis"
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Methods",
+   "text": "A meta-analysis of the extracted studies was performed."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Methods",
+   "text": "Meta-analyses are useful for assessing the strength of evidence for treatment from multiple studies."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Methods",
+   "text": "The aim is to determine whether there is an effect, either positive or negative, and to obtain a single pooled estimate of effect rather than a single estimate of individual studies."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Methods",
+   "text": "In this meta-analysis, for each outcome related to continuous data, we calculated a pooled estimate and 95% confidence interval (CI) of the mean difference (MD) between the experimental and control groups after the intervention."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Methods",
+   "text": "This meta-analysis used RevMan 5.4 (The Nordic Cochrane Centre, The Cochrane Collaboration, Copenhagen, Denmark) for statistical analysis."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Methods",
+   "text": "This was performed by entering the mean and standard deviation of all continuous data in each study into the software and calculating the mean difference (MD) of the 95% confidence interval (CI) to analyze the results."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Methods",
+   "text": "Cochran’s Q test and the I2 index were used to assess the heterogeneity of all studies included in the meta-analysis."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Methods",
+   "text": "Statistical heterogeneity between these studies was calculated using Cochran’s Q test and the I2 index."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Methods",
+   "text": "An I2 index > 50% and p < 0.10 of the Cochran’s Q test indicated high heterogeneity, and the random-effects model was used; otherwise, the fixed-effects model was used."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Methods",
+   "text": "The results of all data analyses in this meta-analysis were shown by forest plots."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Methods",
+   "text": "Funnel plots and Egger’s test to assess potential publication bias were applied."
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Methods",
+   "text": "Still, because the number of studies included in each meta-analysis was less than 10, the funnel plot and Egger’s test could produce misleading results in this case [21]."
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Methods",
+   "text": "Therefore, the funnel plot and Egger’s test were not used in this meta-analysis to assess publication bias."
+  },
+  {
+   "sid": "s0069",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0070",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0071",
+   "section": "3. Results",
+   "text": "Study Identification and Selection"
+  },
+  {
+   "sid": "s0072",
+   "section": "3. Results",
+   "text": "A total of 2482 publications were retrieved from two authors independently by searching the database."
+  },
+  {
+   "sid": "s0073",
+   "section": "3. Results",
+   "text": "The search results are shown in Figure 1."
+  },
+  {
+   "sid": "s0074",
+   "section": "3. Results",
+   "text": "Of these, 1673 duplicate publications were firstly deleted, then 489 publications were screened based on titles, and then 287 publications were based on abstracts, and finally, 33 full-text articles were retrieved."
+  },
+  {
+   "sid": "s0075",
+   "section": "3. Results",
+   "text": "Through the final full-text review, 14 articles were ultimately included for this review."
+  },
+  {
+   "sid": "s0076",
+   "section": "3. Results",
+   "text": "This study included eight research articles [22,23,24,25,26,27,28,29] on rTMS, one of which included three data sets, one article included two data sets and the other articles each had one data set."
+  },
+  {
+   "sid": "s0077",
+   "section": "3. Results",
+   "text": "A total of 128 patients received rTMS in all studies, and 104 patients served as the control group."
+  },
+  {
+   "sid": "s0078",
+   "section": "3. Results",
+   "text": "At the same time, this study included six research articles [13,30,31,32,33,34] on tDCS."
+  },
+  {
+   "sid": "s0079",
+   "section": "3. Results",
+   "text": "One article included two data sets, and the other articles had one data set."
+  },
+  {
+   "sid": "s0080",
+   "section": "3. Results",
+   "text": "A total of 199 patients in all studies received tDCS, and 146 patients served as the control group."
+  },
+  {
+   "sid": "s0081",
+   "section": "3. Results",
+   "text": "The information extracted from all research related to rTMS is shown in Table 1, and the information extracted from all studies related to tDCS is shown in Table 2."
+  },
+  {
+   "sid": "s0082",
+   "section": "3. Results",
+   "text": "Details of each study are provided in Table 1 and Table 2."
+  },
+  {
+   "sid": "s0083",
+   "section": "3. Results",
+   "text": "In rTMS, the pooled sample size was 135 individuals receiving rTMS, with sample sizes ranging from 7 to 22 participants per group."
+  },
+  {
+   "sid": "s0084",
+   "section": "3. Results",
+   "text": "In terms of study design, all articles in this review were RCTs."
+  },
+  {
+   "sid": "s0085",
+   "section": "3. Results",
+   "text": "In tDCS, the pooled sample size was 196 individuals receiving tDCS, with sample sizes ranging from 10 to 45 participants per group."
+  },
+  {
+   "sid": "s0086",
+   "section": "3. Results",
+   "text": "In terms of study design, all articles in this review were RCTs."
+  },
+  {
+   "sid": "s0087",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0088",
+   "section": "3. Results",
+   "text": "Effects of rTMS"
+  },
+  {
+   "sid": "s0089",
+   "section": "3. Results",
+   "text": "A total of 11 RCTs on the effect of rTMS on post-stroke spasticity were included in the study, and the outcome measure of all the studies was MAS."
+  },
+  {
+   "sid": "s0090",
+   "section": "3. Results",
+   "text": "The meta-analysis showed that compared with the control group, rTMS had significant benefits for patients with post-stroke spasticity, and the MAS was significantly reduced (MD: −0.40, 95% CI: −0.56 to −0.25, p < 0.01)."
+  },
+  {
+   "sid": "s0091",
+   "section": "3. Results",
+   "text": "The meta-analysis showed that there was no significant heterogeneity between the various studies (p = 0.42, I2 = 3%) (Figure 2A)."
+  },
+  {
+   "sid": "s0092",
+   "section": "3. Results",
+   "text": "The different stimulation methods of rTMS were divided into different subgroups."
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Results",
+   "text": "Six of all studies used LF-rTMS, two studies used intermittent theta-burst rTMS (iTBS), and high-frequency rTMS (HF-rTMS), LF-rTMS combined with HF-rTMS and continuous theta-burst rTMS (cTBS) each had one study."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "The meta-analysis showed that compared with the control group, LF-rTMS had significant benefits for post-stroke spasticity, and the MAS was significantly reduced (MD: −0.51, 95% CI: −0.78 to −0.24, p < 0.01)."
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "However, although other studies had shown certain benefits, they did not reach statistical differences (Figure 2B)."
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "The different stimulation sites of rTMS were divided into different subgroups."
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Results",
+   "text": "Six of the studies included the unaffected hemispheres of patients with post-stroke spasticity, and the other four studies included the affected hemispheres of patients."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "The meta-analysis showed that compared with the control group, rTMS applied to stimulate the unaffected hemispheres of patients with post-stroke spasticity had significant benefits, and the MAS was significantly reduced (MD: −0.58, 95% CI: −0.80 to −0.36, p < 0.01)."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "However, stimulation of the affected hemispheres also had certain benefits but did not reach statistical differences (Figure 2C)."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "Effects of tDCS"
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "A total of seven RCTs on the effects of tDCS on post-stroke spasticity were included in the study, and the measurement outcome for all studies was the MAS."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "The meta-analysis showed that compared with the control group, tDCS had significant benefits for patients with post-stroke spasticity, and the MAS was significantly reduced (MD: −0.65, 95% CI: −1.07 to −0.22, p < 0.01)."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Results",
+   "text": "This meta-analysis showed that there was heterogeneity between different studies (p < 0.01, I2 = 78%) (Figure 3A)."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Results",
+   "text": "The stimulation types of tDCS were divided into different subgroups."
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Results",
+   "text": "Four studies used anodal stimulation, and three studies used cathodal stimulation."
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Results",
+   "text": "The meta-analysis showed that compared with the control group, anodal stimulation had significant benefits for patients with post-stroke spasticity (MD: −0.74, 95% CI: −1.35 to −0.13, p < 0.05); however, although cathode stimulation also had certain benefits, it did not reach a statistical difference (MD: −0.51, 95% CI: −1.31 to 0.29, p = 0.22) (Figure 3B)."
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Results",
+   "text": "The stimulation intensities of tDCS were divided into different subgroups."
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Results",
+   "text": "There were five studies with a stimulation intensity of 2.0 mA and the other two studies with a stimulation intensity of 0.7 mA and 1.2 mA, respectively."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Results",
+   "text": "The meta-analysis showed that compared with the control group, the stimulation intensity of tDCS of 0.7 mA (MD: −1.20, 95% CI: −1.40 to −1.00, p < 0.01) and 1.2 mA (MD: −1.00, 95% CI: −1.26 to −0.74, p < 0.01) had significant effect on patients with post-stroke spasticity."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Results",
+   "text": "However, the measurement results of other studies had changed but did not reach statistical differences (Figure 3C)."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Results",
+   "text": "Risk of Bias and Sensitivity Analysis"
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Results",
+   "text": "In this meta-analysis, three of the included articles [26,28,31] designed different experimental groups based on the stimulation method."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Results",
+   "text": "There was no mutual interference between the different experimental groups, so each study was treated as an RCT."
+  },
+  {
+   "sid": "s0116",
+   "section": "3. Results",
+   "text": "Finally, a total of 18 studies were obtained from 14 articles in the meta-analysis."
+  },
+  {
+   "sid": "s0117",
+   "section": "3. Results",
+   "text": "Two authors independently assessed the risk of bias assessment of 18 included studies."
+  },
+  {
+   "sid": "s0118",
+   "section": "3. Results",
+   "text": "The results of the risk of bias for all studies are shown in Figure 4."
+  },
+  {
+   "sid": "s0119",
+   "section": "3. Results",
+   "text": "The risk of bias was assessed using the Cochrane Collaboration recommendations, and the sensitivity results indicated that the results of our meta-analysis appeared to be stable [20]."
+  },
+  {
+   "sid": "s0120",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0121",
+   "section": "4. Discussion",
+   "text": "In this current study, a meta-analysis of the effect of NIBS on spasticity for post-stroke populations was performed."
+  },
+  {
+   "sid": "s0122",
+   "section": "4. Discussion",
+   "text": "It included 18 RCTs, with the most relevant RCTs to date based on stringent inclusion and exclusion criteria."
+  },
+  {
+   "sid": "s0123",
+   "section": "4. Discussion",
+   "text": "The results of the meta-analysis proved that NIBS has a positive effect on post-stroke spasticity."
+  },
+  {
+   "sid": "s0124",
+   "section": "4. Discussion",
+   "text": "In addition, the sub-group analysis of NIBS (i.e., tDCS and TMS) on post-stroke spasticity was also conducted."
+  },
+  {
+   "sid": "s0125",
+   "section": "4. Discussion",
+   "text": "In terms of rTMS, the results of different subgroup analyses showed that LF-rTMS had a significant benefit in the unaffected hemispheres of patients with post-stroke spasticity (Figure 2B,C)."
+  },
+  {
+   "sid": "s0126",
+   "section": "4. Discussion",
+   "text": "This finding is in line with clinical evidence-based guidelines, which have shown that LF-rTMS acts on the unaffected hemisphere to promote post-stroke motor function recovery [35]. rTMS uses magnetic signals of different frequencies to stimulate the central nervous system in the corresponding parts and relieve limb spasticity in patients after stroke, and induce brain plasticity and brain network reorganization, promote the rehabilitation of the primary and secondary motor cortex [36]."
+  },
+  {
+   "sid": "s0127",
+   "section": "4. Discussion",
+   "text": "Studies have shown that joint application of LF-rTMS acting on the unaffected hemisphere and HF-rTMS acting on the affected hemisphere can achieve better therapeutic effects by regulating the excitability of bilateral hemispheres [37]."
+  },
+  {
+   "sid": "s0128",
+   "section": "4. Discussion",
+   "text": "However, there is no consistent standard for different stimulation methods."
+  },
+  {
+   "sid": "s0129",
+   "section": "4. Discussion",
+   "text": "The possible mechanism of LF-rTMS for addressing spasticity may be related to the changes in the excitability of the cerebral motor cortex, thereby reducing the excitability of spinal motor neurons [13]."
+  },
+  {
+   "sid": "s0130",
+   "section": "4. Discussion",
+   "text": "For the stimulation types of tDCS, anodal stimulation has significant benefits for spasticity treatment in post-stroke patients (Figure 3B)."
+  },
+  {
+   "sid": "s0131",
+   "section": "4. Discussion",
+   "text": "In terms of the stimulation strength, tDCS at current strengths of 0.7 mA or 1.2 mA significantly reduced spasticity, but the current strength of 2.0 mA showed no significant effect on post-stroke spasticity (Figure 3C). tDCS uses a low-intensity current to act on the target brain area to change the charge distribution of neuron membrane potential, resulting in depolarization or hyperpolarization, thereby changing the excitability of the cerebral cortex [38]."
+  },
+  {
+   "sid": "s0132",
+   "section": "4. Discussion",
+   "text": "The anodal of tDCS is placed on the affected side to increase the excitability of the target brain area, and the cathodic is placed on the unaffected side to suppress the excitability of the target brain area."
+  },
+  {
+   "sid": "s0133",
+   "section": "4. Discussion",
+   "text": "Studies have shown that anodal stimulation on the affected side can reduce limb spasticity symptoms in stroke survivors more than cathodal stimulation on the unaffected side [39]."
+  },
+  {
+   "sid": "s0134",
+   "section": "4. Discussion",
+   "text": "The results of this meta-analysis are consistent with previous studies, which also showed a better effect of anodal tDCS on post-stroke spasticity."
+  },
+  {
+   "sid": "s0135",
+   "section": "4. Discussion",
+   "text": "However, the mechanism of action of tDCS on post-stroke rehabilitation remains to be further investigated."
+  },
+  {
+   "sid": "s0136",
+   "section": "4. Discussion",
+   "text": "In the studies included in this meta-analysis, most of the brain regions stimulated by NIBS were the primary motor cortex [22,27,28,30], and a few studies were stimulated in the premotor cortex [23,30] and cerebellum [40]."
+  },
+  {
+   "sid": "s0137",
+   "section": "4. Discussion",
+   "text": "The premotor cortex plays an important role in motor control and is another stimulation target besides the primary motor cortex [41,42]."
+  },
+  {
+   "sid": "s0138",
+   "section": "4. Discussion",
+   "text": "The cerebellum works in concert with the cerebral cortex, is involved in motor control and has a role in the regulation of muscle tone [43]."
+  },
+  {
+   "sid": "s0139",
+   "section": "4. Discussion",
+   "text": "The cerebellum may become a new target for NIBS in future studies."
+  },
+  {
+   "sid": "s0140",
+   "section": "4. Discussion",
+   "text": "Although NIBS on different brain regions has rehabilitation effects on post-stroke spasticity, the interaction mechanism between different targets is still unclear."
+  },
+  {
+   "sid": "s0141",
+   "section": "4. Discussion",
+   "text": "The mechanism of action between different targets needs to be further investigated in future studies."
+  },
+  {
+   "sid": "s0142",
+   "section": "4. Discussion",
+   "text": "There are several different scales for assessing spasticity in post-stroke patients in rehabilitation studies."
+  },
+  {
+   "sid": "s0143",
+   "section": "4. Discussion",
+   "text": "Currently, the MAS is used in most studies, and its main purpose is to evaluate abnormal muscle tone, while a small number of studies use the Modified Tardieu Scale (MTS) as a spasticity assessment tool [44]."
+  },
+  {
+   "sid": "s0144",
+   "section": "4. Discussion",
+   "text": "As the number of other scale studies (i.e., MTS) was too small, all studies included in this meta-analysis used MAS."
+  },
+  {
+   "sid": "s0145",
+   "section": "4. Discussion",
+   "text": "However, both the MAS and MTS are subject to a certain degree of subjectivity, and more objective assessment methods need to be used in future research [45]."
+  },
+  {
+   "sid": "s0146",
+   "section": "4. Discussion",
+   "text": "In patients after stroke, the balance between the two hemispheres of the brain is disrupted, resulting in hyperexcitability of the unaffected hemisphere and increased inhibition of the affected hemisphere [46]."
+  },
+  {
+   "sid": "s0147",
+   "section": "4. Discussion",
+   "text": "Most of the reported findings showed that LF-rTMS had a positive effect on post-stroke spasticity [47,48,49]."
+  },
+  {
+   "sid": "s0148",
+   "section": "4. Discussion",
+   "text": "Li et al. [50] showed that cTBS of the cerebellum reduced symptoms in patients with post-stroke spasticity."
+  },
+  {
+   "sid": "s0149",
+   "section": "4. Discussion",
+   "text": "In addition, concomitant use of LF-rTMS and cTBS in post-stroke spastic patients resulted in better outcomes in rehabilitation."
+  },
+  {
+   "sid": "s0150",
+   "section": "4. Discussion",
+   "text": "Different research results showed that different stimulation types of tDCS had certain therapeutic effects on patients with post-stroke spasticity [51,52,53,54]."
+  },
+  {
+   "sid": "s0151",
+   "section": "4. Discussion",
+   "text": "The results of this meta-analysis are consistent with those of previous studies."
+  },
+  {
+   "sid": "s0152",
+   "section": "4. Discussion",
+   "text": "Overall, NIBS for post-stroke spasticity is still mainly focused on the research of rTMS and tDCS, and the causal mechanisms underlying NIBS remain elusive."
+  },
+  {
+   "sid": "s0153",
+   "section": "4. Discussion",
+   "text": "More comprehensive research is needed in the future."
+  },
+  {
+   "sid": "s0154",
+   "section": "4. Discussion",
+   "text": "Based on this meta-analysis, the results of non-randomized controlled trials of NIBS for post-stroke spasticity were also discussed."
+  },
+  {
+   "sid": "s0155",
+   "section": "4. Discussion",
+   "text": "At this stage, no other NIBS have been found in RCTs of patients with post-stroke spasticity, and new techniques still need to be explored in future studies."
+  },
+  {
+   "sid": "s0156",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0157",
+   "section": "5. Conclusions",
+   "text": "The results of the current meta-analysis are encouraging as they suggest that NIBS can promote rehabilitation in patients with post-stroke spasticity."
+  },
+  {
+   "sid": "s0158",
+   "section": "5. Conclusions",
+   "text": "At present, the NIBS applied to the field of post-stroke spasticity rehabilitation are mainly rTMS and tDCS."
+  },
+  {
+   "sid": "s0159",
+   "section": "5. Conclusions",
+   "text": "Other techniques, including transcranial alternating current stimulation (tACS) and transcranial ultrasound stimulation (TUS), still have limited evidence of significant variability in stimulation targets and stimulation parameters."
+  },
+  {
+   "sid": "s0160",
+   "section": "5. Conclusions",
+   "text": "Therefore, further in-depth study on the mechanism of action in the rehabilitation of post-stroke spastic patients is required."
+  },
+  {
+   "sid": "s0161",
+   "section": "5. Conclusions",
+   "text": "We hope that in the future, NIBS can be optimized and applied safely and efficiently to the rehabilitation of post-stroke spasticity."
+  },
+  {
+   "sid": "s0162",
+   "section": "Back matter",
+   "text": "Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+  },
+  {
+   "sid": "s0163",
+   "section": "Author Contributions",
+   "text": "Conceptualization: X.W., L.G. and L.L."
+  },
+  {
+   "sid": "s0164",
+   "section": "Author Contributions",
+   "text": "Data collection, analysis and interpretation: X.W., L.G., H.H., L.Y. and L.L."
+  },
+  {
+   "sid": "s0165",
+   "section": "Author Contributions",
+   "text": "Drafting of manuscript: X.W., L.G. and L.L."
+  },
+  {
+   "sid": "s0166",
+   "section": "Author Contributions",
+   "text": "Critical revision: X.W., L.G., L.Y. and L.L."
+  },
+  {
+   "sid": "s0167",
+   "section": "Author Contributions",
+   "text": "Project Administration: L.L."
+  },
+  {
+   "sid": "s0168",
+   "section": "Author Contributions",
+   "text": "All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0169",
+   "section": "Institutional Review Board Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0170",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0171",
+   "section": "Data Availability Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0172",
+   "section": "Conflicts of Interest",
+   "text": "The authors have declared that no competing interest exist."
+  }
+ ]
+}

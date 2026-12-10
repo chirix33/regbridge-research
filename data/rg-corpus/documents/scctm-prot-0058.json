@@ -1,0 +1,3740 @@
+{
+ "doc_id": "scctm-prot-0058",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC6327461",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 58,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0058",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/058_PMC6327461.txt",
+  "text_sha256": "05dc9436d671447c611a1f8f1250c74d3a7c0904979e15d1026a6aa5a35b275b"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "The value of Eye Movement Desensitization Reprocessing in the treatment of tinnitus: study protocol for a randomized controlled trial",
+   "is_header": false,
+   "start": 0,
+   "end": 133
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 135,
+   "end": 146
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 148,
+   "end": 162
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Patients suffering from chronic, subjective tinnitus are on a quest to find a cure or any form of alleviation for their persistent complaint.",
+   "is_header": false,
+   "start": 164,
+   "end": 305
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Current recommended therapy forms provide psychotherapeutic interventions that are intended to train the patient how to deal with the tinnitus sound.",
+   "is_header": false,
+   "start": 306,
+   "end": 455
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Pharmaceutical managements are used to reduce secondary effects of the tinnitus sound such as sleep deprivation, emotional and concentration difficulties, but these treatments do not cure the tinnitus.",
+   "is_header": false,
+   "start": 456,
+   "end": 657
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Recent studies have shown that Tinnitus Retraining Therapy (TRT) significantly improves the quality of life for tinnitus patients.",
+   "is_header": false,
+   "start": 658,
+   "end": 788
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Furthermore, several studies have reported that cognitive behavioral therapy (CBT) relieves a substantial amount of distress by changing dysfunctional cognitions.",
+   "is_header": false,
+   "start": 789,
+   "end": 951
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "However, when the tinnitus causes great interference with daily functioning, these treatment methods are not always sufficiently effective.",
+   "is_header": false,
+   "start": 952,
+   "end": 1091
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Recent insights show that Eye Movement Desensitization Reprocessing (EMDR) is a highly effective therapy for medically unexplained symptoms such as chronic pain and phantom pain.",
+   "is_header": false,
+   "start": 1092,
+   "end": 1270
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "In scientific research, tinnitus is compared to phantom limb pain.",
+   "is_header": false,
+   "start": 1271,
+   "end": 1337
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Starting from tinnitus as a phantom percept we therefore aim to demonstrate that the operating mechanisms of EMDR may also be an effective treatment method for patients with subjective tinnitus.",
+   "is_header": false,
+   "start": 1338,
+   "end": 1532
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The aim of this randomized controlled study with blind evaluator is to examine the effect of EMDR compared to CBT in chronic tinnitus patients.",
+   "is_header": false,
+   "start": 1533,
+   "end": 1676
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "To our knowledge, there are no other studies that evaluate both methods simultaneously.",
+   "is_header": false,
+   "start": 1678,
+   "end": 1765
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Methods/design",
+   "is_header": true,
+   "start": 1767,
+   "end": 1785
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "A total of 166 patients with subjective, chronic, non-pulsatile tinnitus will be randomized in two treatment groups: TRT + CBT versus TRT + EMDR.",
+   "is_header": false,
+   "start": 1787,
+   "end": 1932
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The experimental group will receive the bimodal therapy TRT/EMDR and the active control group will receive the bimodal therapy TRT/CBT.",
+   "is_header": false,
+   "start": 1933,
+   "end": 2068
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Evaluations will take place at baseline before therapy, at the end of the treatment and 3 months after therapy.",
+   "is_header": false,
+   "start": 2069,
+   "end": 2180
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The score on the Tinnitus Functional Index (TFI) will be used as the primary outcome measurement.",
+   "is_header": false,
+   "start": 2181,
+   "end": 2278
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Secondary outcome measurements are the Visual Analogue Scale of Loudness (VAS), Tinnitus Questionnaire (TQ), Hospital Anxiety and Depression Scale (HADS), Hyperacusis Questionnaire (HQ), psychoacoustic measurements and event-related potentials (ERP).",
+   "is_header": false,
+   "start": 2279,
+   "end": 2529
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 2531,
+   "end": 2545
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "The objective is to evaluate whether the bimodal therapy TRT and EMDR can provide faster and/or more relief from the annoyance experienced in chronic tinnitus patients’ daily lives compared to the bimodal therapy TRT and CBT.",
+   "is_header": false,
+   "start": 2547,
+   "end": 2772
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "So far there has been no prospective, randomized controlled, clinical trial with blind evaluator that compares CBT and EMDR as a treatment for tinnitus.",
+   "is_header": false,
+   "start": 2774,
+   "end": 2926
+  },
+  {
+   "sid": "s0023",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2928,
+   "end": 2950
+  },
+  {
+   "sid": "s0024",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "ClinicalTrials.gov, ID:  NCT03114878.",
+   "is_header": false,
+   "start": 2952,
+   "end": 2989
+  },
+  {
+   "sid": "s0025",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "April 14, 2017.",
+   "is_header": false,
+   "start": 2990,
+   "end": 3005
+  },
+  {
+   "sid": "s0026",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Electronic supplementary material",
+   "is_header": true,
+   "start": 3007,
+   "end": 3044
+  },
+  {
+   "sid": "s0027",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "The online version of this article (10.1186/s13063-018-3121-6) contains supplementary material, which is available to authorized users.",
+   "is_header": false,
+   "start": 3046,
+   "end": 3181
+  },
+  {
+   "sid": "s0028",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Keywords: Tinnitus retraining therapy, Cognitive behavioral therapy, Eye movement desensitization reprocessing, Chronic tinnitus, Event-related potentials",
+   "is_header": false,
+   "start": 3183,
+   "end": 3337
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 3339,
+   "end": 3352
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Tinnitus is defined as the perception of sound without the presence of an external auditory input and, therefore, it is also referred to as a phantom percept [1].",
+   "is_header": false,
+   "start": 3354,
+   "end": 3516
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Usually tinnitus is transient but 8 to 20% of the population suffers from chronic tinnitus.",
+   "is_header": false,
+   "start": 3517,
+   "end": 3608
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "About 1–3% of this population experiences so much distress that they seek medical help [2].",
+   "is_header": false,
+   "start": 3609,
+   "end": 3700
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Tinnitus sounds reported by patients are squeaking, buzzing or hissing sounds which can lead to a critical degree of psychological discomfort and can have a serious impact on one’s quality of life.",
+   "is_header": false,
+   "start": 3701,
+   "end": 3898
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "There is a high co-morbidity found in patients suffering from more severe forms of tinnitus, such as depression, insomnia and anxiety [3].",
+   "is_header": false,
+   "start": 3899,
+   "end": 4037
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The diagnosis and treatment, therefore, require great expertise to detect the existing etiology and co-morbidities.",
+   "is_header": false,
+   "start": 4038,
+   "end": 4153
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "For the treatment of complex tinnitus cases, a multidisciplinary approach by ENT physicians, specialized audiologists and psychologists is required [4, 5].",
+   "is_header": false,
+   "start": 4154,
+   "end": 4309
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Currently there is no pharmaco- or psychotherapeutic treatment that can alleviate chronic, subjective tinnitus.",
+   "is_header": false,
+   "start": 4310,
+   "end": 4421
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Effective forms of therapy such as Tinnitus Retraining Therapy (TRT) and cognitive behavioral therapy (CBT) are intended to teach patients how to deal with the tinnitus sound either through sound enrichment and psycho-education or through the alteration of cognitions.",
+   "is_header": false,
+   "start": 4422,
+   "end": 4690
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The clinical management for tinnitus over recent years consists of audiologic interventions and CBT [3, 6].",
+   "is_header": false,
+   "start": 4691,
+   "end": 4798
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A stepped-care approach is recommended by guidelines that start with education as first step and end with specialized multidisciplinary CBT as the last step [7].",
+   "is_header": false,
+   "start": 4799,
+   "end": 4960
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "For a proportion of patients with tinnitus symptoms these treatment forms lead to a significant reduction of distress.",
+   "is_header": false,
+   "start": 4961,
+   "end": 5079
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "When the tinnitus, however, causes a great interference with daily functioning, these treatment methods may not be sufficiently effective [7].",
+   "is_header": false,
+   "start": 5080,
+   "end": 5222
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Recent research has shown that EMDR could be an effective therapy for medically unexplained symptoms such as chronic pain and phantom pain [8–12].",
+   "is_header": false,
+   "start": 5223,
+   "end": 5369
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Francine Shapiro stated in 2001 that phantom pain can be perceived as a manifestation of the stored somatic memory [13].",
+   "is_header": false,
+   "start": 5370,
+   "end": 5490
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The experiencing of pain while the limb is absent is an example of dysfunctional memory storage.",
+   "is_header": false,
+   "start": 5491,
+   "end": 5587
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Through EMDR treatment these somatic memory and pain sensations can be targeted and restored.",
+   "is_header": false,
+   "start": 5588,
+   "end": 5681
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Therefore, we hypothesize that EMDR may also be an effective treatment method for patients with subjective tinnitus.",
+   "is_header": false,
+   "start": 5682,
+   "end": 5798
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Tinnitus is known as phantom sound and previous research has shown overlapping brain networks between tinnitus and phantom pain [1].",
+   "is_header": false,
+   "start": 5799,
+   "end": 5931
+  },
+  {
+   "sid": "s0049",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Multiple dynamic brain networks such as the perception network, salience network, distress and memory network play a major role in eliciting and maintaining this phantom perception [1, 14, 15].",
+   "is_header": false,
+   "start": 5932,
+   "end": 6125
+  },
+  {
+   "sid": "s0050",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Previous research has shown that changes (i.e., neural plasticity) in the auditory system elicited by a sound trauma could cause tinnitus.",
+   "is_header": false,
+   "start": 6126,
+   "end": 6264
+  },
+  {
+   "sid": "s0051",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "This neural plasticity is a reaction of the nervous system when there is a reorganization and hyperactivity in the auditory cortex causing a tinnitus sensation [16, 17].",
+   "is_header": false,
+   "start": 6265,
+   "end": 6434
+  },
+  {
+   "sid": "s0052",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Magnetoencephalography (MEG) and electroencephalography (qEEG) earlier showed that different neural networks are at the basis of tinnitus loudness and tinnitus-related distress.",
+   "is_header": false,
+   "start": 6435,
+   "end": 6612
+  },
+  {
+   "sid": "s0053",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Certain types of tinnitus are related to the reorganization and hyperactivity of the auditory central nervous system [18, 19].",
+   "is_header": false,
+   "start": 6613,
+   "end": 6739
+  },
+  {
+   "sid": "s0054",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Changes in neural activity were also observed in non-auditory brain areas [14].",
+   "is_header": false,
+   "start": 6740,
+   "end": 6819
+  },
+  {
+   "sid": "s0055",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The stress and emotional reactions associated with tinnitus probably find their neuronal correlate in networks at the level of the amygdala, the hippocampus and anterior cingulate cortex, the parahippocampus and the insula.",
+   "is_header": false,
+   "start": 6820,
+   "end": 7043
+  },
+  {
+   "sid": "s0056",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Research shows that memory mechanisms play an important role in the persistence of the awareness of the phantom percept.",
+   "is_header": false,
+   "start": 7044,
+   "end": 7164
+  },
+  {
+   "sid": "s0057",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Therefore, these mechanisms are inextricably linked to the reinforcement of the associated distress [1].",
+   "is_header": false,
+   "start": 7165,
+   "end": 7269
+  },
+  {
+   "sid": "s0058",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In these regions neuronal changes occur.",
+   "is_header": false,
+   "start": 7270,
+   "end": 7310
+  },
+  {
+   "sid": "s0059",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "We know that tinnitus is a phenomenon in which networks of auditory and non-auditory brain areas influence each other [1, 15, 20–22].",
+   "is_header": false,
+   "start": 7311,
+   "end": 7444
+  },
+  {
+   "sid": "s0060",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Hence, tinnitus viewed from the perspective of a trauma, more specifically in the auditory and limbic regions, leads to the need for effective information processing.",
+   "is_header": false,
+   "start": 7445,
+   "end": 7611
+  },
+  {
+   "sid": "s0061",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The development of new neural networks could be generated through EMDR: bilateral stimulation promotes the plasticity of the brain causing neural networks to be adjusted.",
+   "is_header": false,
+   "start": 7612,
+   "end": 7782
+  },
+  {
+   "sid": "s0062",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Recent studies demonstrate increase in limbic processing along with decreased frontal activation as a consequence of bilateral stimulation.",
+   "is_header": false,
+   "start": 7783,
+   "end": 7922
+  },
+  {
+   "sid": "s0063",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These patterns of neural activity could facilitate the integration and reintegration of information [23, 24].",
+   "is_header": false,
+   "start": 7923,
+   "end": 8032
+  },
+  {
+   "sid": "s0064",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The use of bilateral stimuli to treat tinnitus is an innovative treatment method.",
+   "is_header": false,
+   "start": 8034,
+   "end": 8115
+  },
+  {
+   "sid": "s0065",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In the literature, only limited data can be found in a few case studies where EMDR treatment is performed on tinnitus patients [25, 26].",
+   "is_header": false,
+   "start": 8116,
+   "end": 8252
+  },
+  {
+   "sid": "s0066",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These scarce data, however, provide insufficient insights concerning the EMDR treatment method and the mechanisms.",
+   "is_header": false,
+   "start": 8253,
+   "end": 8367
+  },
+  {
+   "sid": "s0067",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Therefore, a randomized controlled study trial is necessary to examine the effectiveness of EMDR in persons suffering from tinnitus.",
+   "is_header": false,
+   "start": 8368,
+   "end": 8500
+  },
+  {
+   "sid": "s0068",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study objectives"
+   ],
+   "text": "Study objectives",
+   "is_header": true,
+   "start": 8502,
+   "end": 8522
+  },
+  {
+   "sid": "s0069",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study objectives"
+   ],
+   "text": "The present study is a prospective, randomized controlled, clinical trial with blind evaluator in order to assess whether EMDR adds value to the treatment in chronic tinnitus patients.",
+   "is_header": false,
+   "start": 8524,
+   "end": 8708
+  },
+  {
+   "sid": "s0070",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study objectives"
+   ],
+   "text": "The general purpose of the current study is to examine a bimodal therapy for chronic, subjective tinnitus consisting of the combination of the TRT and EMDR.",
+   "is_header": false,
+   "start": 8709,
+   "end": 8865
+  },
+  {
+   "sid": "s0071",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Study objectives"
+   ],
+   "text": "The goal of this treatment is reducing the subjective discomfort of tinnitus and thereby improving the quality of life of the patient.",
+   "is_header": false,
+   "start": 8866,
+   "end": 9000
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "Methods/design",
+   "is_header": true,
+   "start": 9002,
+   "end": 9019
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "There will be three test moments during the trial: before the start of therapy (T0), after the treatment sessions (T1) and 3 months after the last therapy session (T2).",
+   "is_header": false,
+   "start": 9021,
+   "end": 9189
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "The primary and secondary outcome measurements will be assessed at every test moment.",
+   "is_header": false,
+   "start": 9190,
+   "end": 9275
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "The difference between bimodal therapy 1 (TRT + CBT) and bimodal therapy 2 (TRT + EMDR) will be assessed.",
+   "is_header": false,
+   "start": 9276,
+   "end": 9381
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "The experimental intervention, namely TRT + EMDR, will be compared to the active control group, namely TRT + CBT, as shown in the Consolidated Standards of Reporting Trials (CONSORT) flow diagram in Fig. 1.",
+   "is_header": false,
+   "start": 9382,
+   "end": 9588
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "The Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) Checklist was utilized as guideline for this study (Additional file 1).",
+   "is_header": false,
+   "start": 9589,
+   "end": 9740
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "Fig. 1 Consolidated Standards of Reporting Trials (CONSORT) study flow diagram.",
+   "is_header": false,
+   "start": 9742,
+   "end": 9821
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "TRT Tinnitus Retraining Therapy, CBT Cognitive Behavioural Therapy, EMDR Eye Movement Desensitization Reprocessing",
+   "is_header": false,
+   "start": 9822,
+   "end": 9936
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study population"
+   ],
+   "text": "Study population",
+   "is_header": true,
+   "start": 9938,
+   "end": 9958
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study population"
+   ],
+   "text": "Patients will be referred by the Ear, Nose and Throat (ENT) Department of the Antwerp University Hospital and will be randomized into group 1 (TRT + CBT) or group 2 (TRT + EMDR).",
+   "is_header": false,
+   "start": 9960,
+   "end": 10138
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study population"
+   ],
+   "text": "The allocation sequence will be determined by the date the patients are referred to the study.",
+   "is_header": false,
+   "start": 10139,
+   "end": 10233
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "Inclusion and exclusion criteria",
+   "is_header": true,
+   "start": 10235,
+   "end": 10271
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "The appropriate ENT and audiological examinations will be performed in order to assess whether a patient meets the inclusion criteria.",
+   "is_header": false,
+   "start": 10273,
+   "end": 10407
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "During the study, the patient has the right to cease the study at any time.",
+   "is_header": false,
+   "start": 10408,
+   "end": 10483
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "The occurrence of severe adverse events can also lead to discontinuation of the study.",
+   "is_header": false,
+   "start": 10484,
+   "end": 10570
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "The inclusion criteria are as follows:",
+   "is_header": false,
+   "start": 10572,
+   "end": 10610
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Tinnitus type: chronic, subjective, non-pulsatile tinnitus",
+   "is_header": false,
+   "start": 10614,
+   "end": 10674
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Duration of tinnitus = more than 3 months",
+   "is_header": false,
+   "start": 10678,
+   "end": 10721
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Minimum age of the patient is 18 years old – maximum age is 75 years old",
+   "is_header": false,
+   "start": 10725,
+   "end": 10799
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Tinnitus Functional Index (TFI) score ≥ 25 to < 90",
+   "is_header": false,
+   "start": 10803,
+   "end": 10855
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Stable use of medication during therapy",
+   "is_header": false,
+   "start": 10859,
+   "end": 10900
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "A patient is excluded from the study for the following reasons:",
+   "is_header": false,
+   "start": 10902,
+   "end": 10965
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* HADS – score: anxiety and depression subscores > 15",
+   "is_header": false,
+   "start": 10969,
+   "end": 11022
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* HQ – score > 40",
+   "is_header": false,
+   "start": 11026,
+   "end": 11043
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Objective, pulsatile tinnitus",
+   "is_header": false,
+   "start": 11047,
+   "end": 11078
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Active middle-ear pathology",
+   "is_header": false,
+   "start": 11082,
+   "end": 11111
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Neurological and psychiatric co-morbidity for which acute psychotherapy is ongoing",
+   "is_header": false,
+   "start": 11115,
+   "end": 11199
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Psychosis, schizophrenia, epilepsy",
+   "is_header": false,
+   "start": 11203,
+   "end": 11239
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "* Pregnancy",
+   "is_header": false,
+   "start": 11243,
+   "end": 11254
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol"
+   ],
+   "text": "Study protocol",
+   "is_header": true,
+   "start": 11256,
+   "end": 11274
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol"
+   ],
+   "text": "A number of 166 patients with subjective, chronic, non-pulsatile tinnitus will be randomized in two treatment groups: TRT + CBT versus TRT + EMDR.",
+   "is_header": false,
+   "start": 11276,
+   "end": 11422
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol"
+   ],
+   "text": "Licensed therapists will provide all treatments.",
+   "is_header": false,
+   "start": 11423,
+   "end": 11471
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Tinnitus Retraining Therapy"
+   ],
+   "text": "Tinnitus Retraining Therapy",
+   "is_header": true,
+   "start": 11473,
+   "end": 11505
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Tinnitus Retraining Therapy"
+   ],
+   "text": "TRT is a therapy originally developed by Prof. Pawel Jastrebroff and Dr. Jonathan Hazell [27].",
+   "is_header": false,
+   "start": 11507,
+   "end": 11601
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Tinnitus Retraining Therapy"
+   ],
+   "text": "During the counseling, the patient is educated about the working mechanism of tinnitus and how to deal with the emotional and physical responses.",
+   "is_header": false,
+   "start": 11602,
+   "end": 11747
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Tinnitus Retraining Therapy"
+   ],
+   "text": "The main goal is to habituate to the sound of the ringing in the ears.",
+   "is_header": false,
+   "start": 11748,
+   "end": 11818
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Tinnitus Retraining Therapy"
+   ],
+   "text": "Every patient will receive five 60-min sessions of TRT.",
+   "is_header": false,
+   "start": 11819,
+   "end": 11874
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Tinnitus Retraining Therapy"
+   ],
+   "text": "The TRT will consist of counseling, sound enrichment and adjustment of a noise masker.",
+   "is_header": false,
+   "start": 11875,
+   "end": 11961
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Tinnitus Retraining Therapy"
+   ],
+   "text": "A licensed tinnitus therapist will perform the TRT sessions using the patient counseling guideline of Henry et al. [28].",
+   "is_header": false,
+   "start": 11962,
+   "end": 12082
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "Cognitive behavioral therapy",
+   "is_header": true,
+   "start": 12084,
+   "end": 12117
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "CBT is the combination of behavioral therapy with interventions that have been developed from cognitive psychology.",
+   "is_header": false,
+   "start": 12119,
+   "end": 12234
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "The founders of CBT are Aaron Beck and Albert Ellis [29].",
+   "is_header": false,
+   "start": 12235,
+   "end": 12292
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "The core idea is the assumption that so-called negative cognitions are responsible for dysfunctional behavior.",
+   "is_header": false,
+   "start": 12293,
+   "end": 12403
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "The techniques used in CBT focus on changing the content of these irrational cognitions.",
+   "is_header": false,
+   "start": 12404,
+   "end": 12492
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "The way tinnitus influences our daily functioning is largely dependent on the meaning we give to this sound and the thoughts we have associated with tinnitus determine which emotional reactions are triggered.",
+   "is_header": false,
+   "start": 12493,
+   "end": 12701
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "CBT helps the patient to change the thoughts associated with tinnitus and as a consequence, alter the emotional response.",
+   "is_header": false,
+   "start": 12702,
+   "end": 12823
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "Mindfulness and a number of relaxation techniques were also developed within CBT.",
+   "is_header": false,
+   "start": 12824,
+   "end": 12905
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "The interventions are based on a 4-year postgraduate training in CBT and a tinnitus master class by Dr.Aazh in 2013.",
+   "is_header": false,
+   "start": 12906,
+   "end": 13022
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "Dr. Hashir Aazh BSc, MSc, PhD focuses on researching and providing specialist therapy for patients experiencing tinnitus [30].",
+   "is_header": false,
+   "start": 13023,
+   "end": 13149
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "Following treatment outline will be the guideline for the CBT sessions Table 1.",
+   "is_header": false,
+   "start": 13151,
+   "end": 13230
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "Table 1 Intervention based on the cognitive behavioral therapy (CBT) treatment outline",
+   "is_header": false,
+   "start": 13232,
+   "end": 13322
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Cognitive behavioral therapy"
+   ],
+   "text": "Every patient who is randomized into the TRT + CBT – group will receive five 60-min sessions of CBT performed by a licensed clinical psychologist and psychotherapist specialized in CBT.",
+   "is_header": false,
+   "start": 13324,
+   "end": 13509
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "Eye Movement Desensitization and Reprocessing",
+   "is_header": true,
+   "start": 13511,
+   "end": 13561
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "A licensed clinical psychologist will conduct the EMDR sessions according to the original protocol developed by Shapiro in 1987 [31].",
+   "is_header": false,
+   "start": 13563,
+   "end": 13696
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "This is a scientifically grounded, psychotherapeutic approach that represents a specific method within a wider theoretical model called “Adaptive Information Processing (AIP)” [31].",
+   "is_header": false,
+   "start": 13697,
+   "end": 13878
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "This term refers to the innate capacity of the brain to process life experiences and incentives to achieve an adaptive solution.",
+   "is_header": false,
+   "start": 13879,
+   "end": 14007
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The AIP model states that the information processing system of the brain can become obstructed as a result of psychological trauma and that specific methods, such as EMDR, are a catalyst for effective information processing that leads to a rapid and adaptive processing of the trauma [32].",
+   "is_header": false,
+   "start": 14008,
+   "end": 14297
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "Tinnitus can be interpreted as trauma at the level of the auditory regions of the brain.",
+   "is_header": false,
+   "start": 14298,
+   "end": 14386
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The development of new neural networks where the tinnitus sound is processed as neutral and non-threatening could be generated through EMDR.",
+   "is_header": false,
+   "start": 14387,
+   "end": 14527
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "Eye movements, tactile stimulation (buzzers) and auditory stimuli (headphone) can be used to facilitate the activation of the left and right side of the brain.",
+   "is_header": false,
+   "start": 14528,
+   "end": 14687
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "Within the treatment this is called bilateral stimulation [10, 31–33].",
+   "is_header": false,
+   "start": 14688,
+   "end": 14758
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The trauma-network is stimulated through a combination of standardized procedures that include these repetitive eye movements, auditory signals and tactile vibrations.",
+   "is_header": false,
+   "start": 14760,
+   "end": 14927
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "To induce the stimuli, a validated EMDR tool is used to help the clinician.",
+   "is_header": false,
+   "start": 14928,
+   "end": 15003
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The EyeScan 4000 will be used in this study to guarantee continuity in the visual, auditory and tactile stimuli that are used to stimulate bilateral activation.",
+   "is_header": false,
+   "start": 15004,
+   "end": 15164
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The original EMDR protocol developed by Shapiro will be followed in order to guarantee validity and test-retest reliability [34] Table 2.",
+   "is_header": false,
+   "start": 15165,
+   "end": 15302
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "Table 2 Summary of the intervention based on the standard treatment Eye Movement Desensitization Reprocessing (EMDR) protocol by Shapiro (2001) [13]",
+   "is_header": false,
+   "start": 15304,
+   "end": 15456
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The protocol contains eight phases.",
+   "is_header": false,
+   "start": 15458,
+   "end": 15493
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The first phase is the Client History in which the focus lies on the tinnitus complaints.",
+   "is_header": false,
+   "start": 15494,
+   "end": 15583
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "In this phase the negative thoughts and experiences will be identified.",
+   "is_header": false,
+   "start": 15584,
+   "end": 15655
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "In the second phase, the Preparation phase, stabilization techniques such as inducing a “safe place” will be addressed.",
+   "is_header": false,
+   "start": 15656,
+   "end": 15775
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "In the Assessment phase the clinician identifies the components of the target being the tinnitus complaints.",
+   "is_header": false,
+   "start": 15776,
+   "end": 15884
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The negative belief, emotional and physical sensations about the tinnitus will be made concrete.",
+   "is_header": false,
+   "start": 15885,
+   "end": 15981
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "The patient will rate the amount of distress using the 0–10 (0 = neutral to 10 = the worst disturbance imaginable) Subjective Units of Disturbance Scale (SUDS) and the strength of the desired belief by using the Validity of Cognition scale (VOC) with a range of 1–7 (1 = completely false to 7 = completely true).",
+   "is_header": false,
+   "start": 15982,
+   "end": 16294
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "In the reprocessing phases, consisting of the Desensitization and Installation phase and Body Scan, the bilateral stimulation will be used to activate the traumatic network.",
+   "is_header": false,
+   "start": 16296,
+   "end": 16469
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "During these phases the clinician will monitor how the patient is processing information associated with the tinnitus.",
+   "is_header": false,
+   "start": 16470,
+   "end": 16588
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "In the last phases, the Closure and Reevaluation phases, the patient is brought to equilibrium, and the distress level and positive treatment effects will be evaluated.",
+   "is_header": false,
+   "start": 16589,
+   "end": 16757
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study protocol",
+    "Eye Movement Desensitization and Reprocessing"
+   ],
+   "text": "Every patient who is randomized in the TRT + EMDR group will receive five 60-min sessions of EMDR over five consecutive weeks.",
+   "is_header": false,
+   "start": 16758,
+   "end": 16884
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Side effects"
+   ],
+   "text": "Side effects",
+   "is_header": true,
+   "start": 16886,
+   "end": 16902
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Side effects"
+   ],
+   "text": "There are no known side effects of TRT, CBT or EMDR.",
+   "is_header": false,
+   "start": 16904,
+   "end": 16956
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Side effects"
+   ],
+   "text": "It is possible that some emotions are triggered and temporarily elevated due to the processing of certain experiences.",
+   "is_header": false,
+   "start": 16957,
+   "end": 17075
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethics"
+   ],
+   "text": "Ethics",
+   "is_header": true,
+   "start": 17077,
+   "end": 17087
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethics"
+   ],
+   "text": "Written consent will be obtained from every patient.",
+   "is_header": false,
+   "start": 17089,
+   "end": 17141
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethics"
+   ],
+   "text": "The Ethical Committee of the Antwerp University Hospital approved the study protocol on 17 October 2016 with protocol number EC UZA 16/35/360.",
+   "is_header": false,
+   "start": 17142,
+   "end": 17284
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Assessment measures"
+   ],
+   "text": "Assessment measures",
+   "is_header": true,
+   "start": 17286,
+   "end": 17309
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Assessment measures"
+   ],
+   "text": "Subjective and objective assessment measures will be used to assess the effectivity of both interventions.",
+   "is_header": false,
+   "start": 17311,
+   "end": 17417
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Assessment measures"
+   ],
+   "text": "Self-reported assessment measures and questionnaires provide us with important subjective information.",
+   "is_header": false,
+   "start": 17418,
+   "end": 17520
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Assessment measures"
+   ],
+   "text": "To date, tinnitus research is being challenged to provide objective measures as well.",
+   "is_header": false,
+   "start": 17521,
+   "end": 17606
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Assessment measures"
+   ],
+   "text": "By performing ERP assessment we are able to collect objective data.",
+   "is_header": false,
+   "start": 17607,
+   "end": 17674
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Assessment measures"
+   ],
+   "text": "In Fig. 2 we give an oversight of the enrollment, interventions and assessment for the two bimodal therapies.",
+   "is_header": false,
+   "start": 17675,
+   "end": 17784
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Assessment measures"
+   ],
+   "text": "Fig. 2 Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) guideline schedule of enrollment, interventions and assessments for both intervention groups",
+   "is_header": false,
+   "start": 17786,
+   "end": 17961
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement"
+   ],
+   "text": "Primary outcome measurement",
+   "is_header": true,
+   "start": 17963,
+   "end": 17994
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "Tinnitus Functional Index (TFI)",
+   "is_header": true,
+   "start": 17996,
+   "end": 18032
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "The TFI is a self-reported questionnaire, consisting of 25 questions, which assesses the impact of tinnitus on patients’ daily lives [35, 36].",
+   "is_header": false,
+   "start": 18034,
+   "end": 18176
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "The patient answers each question on a Likert scale ranging from 0 to 10.",
+   "is_header": false,
+   "start": 18177,
+   "end": 18250
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "Questions 1 and 3 are expressed in percentages, and the Likert scale ranges from 0 to 100%.",
+   "is_header": false,
+   "start": 18251,
+   "end": 18342
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "The total score is calculated with the mean of all questions.",
+   "is_header": false,
+   "start": 18343,
+   "end": 18404
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "The answers are converted and the total score is expressed as a number between 0 and 100.",
+   "is_header": false,
+   "start": 18405,
+   "end": 18494
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "In addition to the total score, the score of eight subscales can be determined.",
+   "is_header": false,
+   "start": 18495,
+   "end": 18574
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "The subscales are the following: intrusiveness, reduced sense of control, cognitive interference, sleep disturbance, auditory difficulties attributed to tinnitus, interference with relaxation, reduced quality of life and emotional distress.",
+   "is_header": false,
+   "start": 18575,
+   "end": 18815
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Primary outcome measurement",
+    "Tinnitus Functional Index (TFI)"
+   ],
+   "text": "A decrease in the score on the TFI in the TRT-CBT treatment group versus a decrease in the TFI score in the TRT- EMDR-treatment group is the primary focus of attention in this study.",
+   "is_header": false,
+   "start": 18817,
+   "end": 18999
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements"
+   ],
+   "text": "Secondary outcome measurements",
+   "is_header": true,
+   "start": 19001,
+   "end": 19035
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Visual Analogue Scale (VAS) of loudness"
+   ],
+   "text": "Visual Analogue Scale (VAS) of loudness",
+   "is_header": true,
+   "start": 19037,
+   "end": 19081
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Visual Analogue Scale (VAS) of loudness"
+   ],
+   "text": "The patient scores the mean and maximum loudness of their tinnitus on a scale of 0 (absence of tinnitus) to 100 (as loud as possible, cannot be any louder).",
+   "is_header": false,
+   "start": 19083,
+   "end": 19239
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Tinnitus questionnaire (TQ)"
+   ],
+   "text": "Tinnitus questionnaire (TQ)",
+   "is_header": true,
+   "start": 19241,
+   "end": 19273
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Tinnitus questionnaire (TQ)"
+   ],
+   "text": "The TQ is a 52-item, self-rating scale, which differentiates between dimensions of emotional and cognitive distress, intrusiveness, auditory perceptual difficulties, sleep disturbances and somatic complaints.",
+   "is_header": false,
+   "start": 19275,
+   "end": 19483
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Tinnitus questionnaire (TQ)"
+   ],
+   "text": "The patient rates the items on a 3-point scale [37].",
+   "is_header": false,
+   "start": 19484,
+   "end": 19536
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Hospital Anxiety and Depression Scale (HADS)"
+   ],
+   "text": "Hospital Anxiety and Depression Scale (HADS)",
+   "is_header": true,
+   "start": 19538,
+   "end": 19587
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Hospital Anxiety and Depression Scale (HADS)"
+   ],
+   "text": "The HADS consists of 14 questions that assess anxiety and depression [38, 39].",
+   "is_header": false,
+   "start": 19589,
+   "end": 19667
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Hospital Anxiety and Depression Scale (HADS)"
+   ],
+   "text": "The patient can choose between four answer options for each question.",
+   "is_header": false,
+   "start": 19668,
+   "end": 19737
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Hospital Anxiety and Depression Scale (HADS)"
+   ],
+   "text": "The score for both components is a summation of the scores of all the questions belonging to the subscale.",
+   "is_header": false,
+   "start": 19738,
+   "end": 19844
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Hospital Anxiety and Depression Scale (HADS)"
+   ],
+   "text": "A result greater than 8 suggests the presence of a depression and/or anxiety disorder.",
+   "is_header": false,
+   "start": 19845,
+   "end": 19931
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Hyperacusis Questionnaire (HQ)"
+   ],
+   "text": "Hyperacusis Questionnaire (HQ)",
+   "is_header": true,
+   "start": 19933,
+   "end": 19968
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Hyperacusis Questionnaire (HQ)"
+   ],
+   "text": "The HQ is a 14-item questionnaire that surveys a patient’s hypersensitivity to sound [40].",
+   "is_header": false,
+   "start": 19970,
+   "end": 20060
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Hyperacusis Questionnaire (HQ)"
+   ],
+   "text": "There are four answer options for every question: “no,”, “yes a little,” “yes quite a lot” and “yes a lot” A score of 28 is the cut-off for auditory hypersensitivity.",
+   "is_header": false,
+   "start": 20061,
+   "end": 20227
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "Psychoacoustic measurements",
+   "is_header": true,
+   "start": 20229,
+   "end": 20261
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "Psychoacoustic characteristics, such as frequency of tinnitus, loudness of tinnitus, and residual inhibition will be determined.",
+   "is_header": false,
+   "start": 20263,
+   "end": 20391
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "The frequency of tinnitus will be determined by means of frequency matching for which a forced-choice technique is applied.",
+   "is_header": false,
+   "start": 20393,
+   "end": 20516
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "The patient must choose between two presented tones or noises until a tone or noise is found that is similar to the patient’s tinnitus.",
+   "is_header": false,
+   "start": 20517,
+   "end": 20652
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "In case of unilateral tinnitus, the contralateral ear is used as the test ear for frequency matching.",
+   "is_header": false,
+   "start": 20653,
+   "end": 20754
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "In case of bilateral tinnitus, the test ear can be chosen arbitrary.",
+   "is_header": false,
+   "start": 20755,
+   "end": 20823
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "The loudness matching will be performed by comparison of the tinnitus to a pure tone or noise in the ipsilateral ear.",
+   "is_header": false,
+   "start": 20824,
+   "end": 20941
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "Finally, the residual inhibition is the suppression of the patient’s tinnitus, measured by presenting a narrowband noise, 15 dBHL louder compared to the tinnitus loudness, in the ipsilateral ear.",
+   "is_header": false,
+   "start": 20942,
+   "end": 21137
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "This procedure can (partially) mask the tinnitus, which is called a (partial) positive result.",
+   "is_header": false,
+   "start": 21138,
+   "end": 21232
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "When the tinnitus becomes louder, it is called rebound.",
+   "is_header": false,
+   "start": 21233,
+   "end": 21288
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Psychoacoustic measurements"
+   ],
+   "text": "However, some patients do not notice any change.",
+   "is_header": false,
+   "start": 21289,
+   "end": 21337
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "Audiologic measurements",
+   "is_header": true,
+   "start": 21339,
+   "end": 21367
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "Impedance measurements will be performed in order to exclude active middle-ear pathology, which is an exclusion criterion of the current study.",
+   "is_header": false,
+   "start": 21369,
+   "end": 21512
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "In order to categorize our patient group, all subjects will undergo an audiometric hearing test according to current clinical standards (International Organization for Standardization (ISO) 8253–1:2010) with a two- channel Interacoustics AC 40 (Interacoustics A/S, Middelfart, Denmark) in a soundproof audiometric booth.",
+   "is_header": false,
+   "start": 21514,
+   "end": 21834
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "A TDH-39 headphone is used as transducer to measure air conduction thresholds of frequencies ranging from 125 Hz to 16 kHz.",
+   "is_header": false,
+   "start": 21835,
+   "end": 21958
+  },
+  {
+   "sid": "s0201",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "Bone conduction thresholds will be determined within a range of 250 Hz to 4 kHz.",
+   "is_header": false,
+   "start": 21959,
+   "end": 22039
+  },
+  {
+   "sid": "s0202",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "In addition, Distortion Product Otoacoustic Emissions (DPOAEs) will be measured at baseline using a pair of two pure-tone frequencies (f1 and f2) closely spaced and presented simultaneously at a level of 65 dB Sound Pressure Level (SPL) for f1 and 55 dB SPL for f2 (frequency ratio f2/f1 = 1.22).",
+   "is_header": false,
+   "start": 22041,
+   "end": 22337
+  },
+  {
+   "sid": "s0203",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "The largest and most robust distortion product is 2f1-f2 and can be detected in almost all normal ears.",
+   "is_header": false,
+   "start": 22338,
+   "end": 22441
+  },
+  {
+   "sid": "s0204",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "The last conducted test is the speech-in-noise (SPIN) test.",
+   "is_header": false,
+   "start": 22443,
+   "end": 22502
+  },
+  {
+   "sid": "s0205",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "The Leuven Intelligibility Sentence Test (LIST) [41] will be performed.",
+   "is_header": false,
+   "start": 22503,
+   "end": 22574
+  },
+  {
+   "sid": "s0206",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "An adaptive procedure is used with the noise at a fixed level of 65 dB SPL.",
+   "is_header": false,
+   "start": 22575,
+   "end": 22650
+  },
+  {
+   "sid": "s0207",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "Initially, the speech-to-noise ratio is equal to 0 dB Signal to Noise Ratio (SNR), which implies that the noise and the speech are presented equally loud.",
+   "is_header": false,
+   "start": 22651,
+   "end": 22805
+  },
+  {
+   "sid": "s0208",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "Subsequently, the intensity of the speech is varied in steps of 2 dB adaptively in a 1-down (when the keywords in the sentence are repeated correctly), 1-up (when the keywords in the sentence are repeated incorrectly) procedure to determine the 50% correct identification point.",
+   "is_header": false,
+   "start": 22806,
+   "end": 23084
+  },
+  {
+   "sid": "s0209",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "This point is called the speech reception threshold (SRT), expressed in dB SNR, and will be determined for each ear.",
+   "is_header": false,
+   "start": 23085,
+   "end": 23201
+  },
+  {
+   "sid": "s0210",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "Audiologic measurements"
+   ],
+   "text": "A training list for each ear will be conducted before starting the test.",
+   "is_header": false,
+   "start": 23202,
+   "end": 23274
+  },
+  {
+   "sid": "s0211",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "ERP"
+   ],
+   "text": "ERP",
+   "is_header": true,
+   "start": 23276,
+   "end": 23284
+  },
+  {
+   "sid": "s0212",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "ERP"
+   ],
+   "text": "In this study, the emphasis is on the late auditory evoked potentials, which will be induced by use of a classical oddball paradigm.",
+   "is_header": false,
+   "start": 23286,
+   "end": 23418
+  },
+  {
+   "sid": "s0213",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "ERP"
+   ],
+   "text": "As such, a standard tone of 1 kHz is repeated with a probability of 80% randomly interrupted by an oddball (or infrequent) tone of 2 kHz with a probability of 20%.",
+   "is_header": false,
+   "start": 23419,
+   "end": 23582
+  },
+  {
+   "sid": "s0214",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "ERP"
+   ],
+   "text": "This paradigm elicits late auditory evoked potentials comprising of P1-N1-P2 and P300 of which the first complex is mostly generated by bottom-up processes in the brain.",
+   "is_header": false,
+   "start": 23583,
+   "end": 23752
+  },
+  {
+   "sid": "s0215",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "ERP"
+   ],
+   "text": "The later P300 potential requires more top-down cognitive brain processes and can be seen as an expression of higher cognitive sound processing in tinnitus patients.",
+   "is_header": false,
+   "start": 23753,
+   "end": 23918
+  },
+  {
+   "sid": "s0216",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "ERP"
+   ],
+   "text": "The hypothesis is that, given the continuous auditory processing of the tinnitus signal, the brain may have less capacity left to align to other incoming stimuli, which may be altered by therapy.",
+   "is_header": false,
+   "start": 23919,
+   "end": 24114
+  },
+  {
+   "sid": "s0217",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Secondary outcome measurements",
+    "ERP"
+   ],
+   "text": "The late auditory potentials will be measured prior to the therapy, after the therapy and 3 months later.",
+   "is_header": false,
+   "start": 24116,
+   "end": 24221
+  },
+  {
+   "sid": "s0218",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "Statistical methods",
+   "is_header": true,
+   "start": 24223,
+   "end": 24246
+  },
+  {
+   "sid": "s0219",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "Data will be analyzed with SPSS statistical software version 20 (SPSS Inc., Chicago, IL, USA).",
+   "is_header": false,
+   "start": 24248,
+   "end": 24342
+  },
+  {
+   "sid": "s0220",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "Descriptive analyses as means and standard deviations (SDs) will be used to describe the characteristics of the participants.",
+   "is_header": false,
+   "start": 24343,
+   "end": 24468
+  },
+  {
+   "sid": "s0221",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "Results of both intervention arms will be compared using linear mixed models, accounting for the non-independence of observations within the same individual by including random effect terms into the model.",
+   "is_header": false,
+   "start": 24469,
+   "end": 24674
+  },
+  {
+   "sid": "s0222",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "The outcome measurements will be entered as dependent variables.",
+   "is_header": false,
+   "start": 24675,
+   "end": 24739
+  },
+  {
+   "sid": "s0223",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "In case this outcome variable shows a non- normal distribution, the data will first be logarithmically transformed.",
+   "is_header": false,
+   "start": 24740,
+   "end": 24855
+  },
+  {
+   "sid": "s0224",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "Intervention group (TRT + CBT versus TRT + EMDR) and test moment (T0, T1, T2) are entered as fixed effects.",
+   "is_header": false,
+   "start": 24856,
+   "end": 24963
+  },
+  {
+   "sid": "s0225",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "The significance level will be set at p < 0.05.",
+   "is_header": false,
+   "start": 24964,
+   "end": 25011
+  },
+  {
+   "sid": "s0226",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical methods"
+   ],
+   "text": "The effect of bimodal therapy 1 (TRT + CBT) versus bimodal therapy 2 (TRT + EMDR) will be verified.",
+   "is_header": false,
+   "start": 25012,
+   "end": 25111
+  },
+  {
+   "sid": "s0227",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "Sample size calculation",
+   "is_header": true,
+   "start": 25113,
+   "end": 25140
+  },
+  {
+   "sid": "s0228",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "A sample size calculation was carried out to determine the sample size required to obtain a power of 80% with α = 0.05 in a two-sided, two-sample t test.",
+   "is_header": false,
+   "start": 25142,
+   "end": 25295
+  },
+  {
+   "sid": "s0229",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "Assuming an average difference of 0.7 SD between both treatment groups – simplifying the calculation by considering the change in outcome between the first and the last point – a power of 80% is reached with minimal sample size of 65 patients per treatment group.",
+   "is_header": false,
+   "start": 25296,
+   "end": 25559
+  },
+  {
+   "sid": "s0230",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "To cover possible drop out, 166 patients will be randomized between therapy group TRT + CBT and therapy group TRT + EMDR.",
+   "is_header": false,
+   "start": 25560,
+   "end": 25681
+  },
+  {
+   "sid": "s0231",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "The CONSORT guidelines will be followed and the enrollment data will be transferred into the flow diagram.",
+   "is_header": false,
+   "start": 25682,
+   "end": 25788
+  },
+  {
+   "sid": "s0232",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination protocol"
+   ],
+   "text": "Dissemination protocol",
+   "is_header": true,
+   "start": 25790,
+   "end": 25816
+  },
+  {
+   "sid": "s0233",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination protocol"
+   ],
+   "text": "According to the Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) guidelines, the authors declare that data that break the blind will not be presented prior to release of mainline results.",
+   "is_header": false,
+   "start": 25818,
+   "end": 26033
+  },
+  {
+   "sid": "s0234",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination protocol"
+   ],
+   "text": "Breaking of the blind will occur at the end of the study.",
+   "is_header": false,
+   "start": 26034,
+   "end": 26091
+  },
+  {
+   "sid": "s0235",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination protocol"
+   ],
+   "text": "A clinical article will be written on the primary and secondary outcomes of the study and will be disseminated regardless of the magnitude or direction of effect.",
+   "is_header": false,
+   "start": 26092,
+   "end": 26254
+  },
+  {
+   "sid": "s0236",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination protocol"
+   ],
+   "text": "The present trial is not industry initiated; therefore, there is no publication restriction imposed by sponsors.",
+   "is_header": false,
+   "start": 26255,
+   "end": 26367
+  },
+  {
+   "sid": "s0237",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination protocol"
+   ],
+   "text": "In addition, a full study report with an anonymized participant- level dataset and statistical code for generating the results will be made publicly available no later than 3 years after termination of the study for sharing purposes.",
+   "is_header": false,
+   "start": 26368,
+   "end": 26601
+  },
+  {
+   "sid": "s0238",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 26603,
+   "end": 26616
+  },
+  {
+   "sid": "s0239",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Currently there is no medical or psychotherapeutic treatment that can alleviate chronic, subjective tinnitus.",
+   "is_header": false,
+   "start": 26618,
+   "end": 26727
+  },
+  {
+   "sid": "s0240",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Tinnitus sufferers often hear that they will have to learn to live with this condition.",
+   "is_header": false,
+   "start": 26728,
+   "end": 26815
+  },
+  {
+   "sid": "s0241",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "However, for a significant amount of the population the tinnitus causes severe interference with daily functioning and present treatment methods may not provide sufficient relief for these specific patients.",
+   "is_header": false,
+   "start": 26816,
+   "end": 27023
+  },
+  {
+   "sid": "s0242",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "For patients experiencing great decrease in their quality of life, EMDR could be an important therapy since it has shown to be effective in the treatment of medically unexplained symptoms such as chronic pain and phantom pain.",
+   "is_header": false,
+   "start": 27024,
+   "end": 27250
+  },
+  {
+   "sid": "s0243",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Seeing the fact that tinnitus is described as a phantom percept, we suggest that EMDR may be of significant value in treating patients with subjective, chronic tinnitus.",
+   "is_header": false,
+   "start": 27251,
+   "end": 27420
+  },
+  {
+   "sid": "s0244",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The main objective is to evaluate whether the bimodal therapy TRT and EMDR can provide faster and/or more relief from the annoyance caused by the tinnitus sound compared to the bimodal therapy TRT and CBT.",
+   "is_header": false,
+   "start": 27422,
+   "end": 27627
+  },
+  {
+   "sid": "s0245",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "So far there is no clinical trial that uses this combination of methods as a treatment for tinnitus.",
+   "is_header": false,
+   "start": 27629,
+   "end": 27729
+  },
+  {
+   "sid": "s0246",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Furthermore, we believe this is the first research project that will analyze subjective and objective parameters as outcome measurements in bimodal therapy in the treatment of tinnitus.",
+   "is_header": false,
+   "start": 27731,
+   "end": 27916
+  },
+  {
+   "sid": "s0247",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "Trial status",
+   "is_header": true,
+   "start": 27918,
+   "end": 27934
+  },
+  {
+   "sid": "s0248",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "To date, patient recruiting is in the final phase.",
+   "is_header": false,
+   "start": 27936,
+   "end": 27986
+  },
+  {
+   "sid": "s0249",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "More than 100 patients have been randomized and have ended treatment or are being treated.",
+   "is_header": false,
+   "start": 27987,
+   "end": 28077
+  },
+  {
+   "sid": "s0250",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "The end date of study will be June 2019.",
+   "is_header": false,
+   "start": 28078,
+   "end": 28118
+  },
+  {
+   "sid": "s0251",
+   "section": "Additional file",
+   "section_path": [
+    "Additional file"
+   ],
+   "text": "Additional file",
+   "is_header": true,
+   "start": 28120,
+   "end": 28138
+  },
+  {
+   "sid": "s0252",
+   "section": "Additional file",
+   "section_path": [
+    "Additional file"
+   ],
+   "text": "Additional file 1:(124K, doc)",
+   "is_header": false,
+   "start": 28140,
+   "end": 28169
+  },
+  {
+   "sid": "s0253",
+   "section": "Additional file",
+   "section_path": [
+    "Additional file"
+   ],
+   "text": "Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) 2013 Checklist: recommended items to address in a clinical trial protocol and related documents.",
+   "is_header": false,
+   "start": 28171,
+   "end": 28343
+  },
+  {
+   "sid": "s0254",
+   "section": "Additional file",
+   "section_path": [
+    "Additional file"
+   ],
+   "text": "(DOC 123 kb)",
+   "is_header": false,
+   "start": 28344,
+   "end": 28356
+  },
+  {
+   "sid": "s0255",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 28358,
+   "end": 28377
+  },
+  {
+   "sid": "s0256",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "We would like to thank VLAIO for the financial support.",
+   "is_header": false,
+   "start": 28379,
+   "end": 28434
+  },
+  {
+   "sid": "s0257",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 28436,
+   "end": 28447
+  },
+  {
+   "sid": "s0258",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "The present research is financially supported by VLAIO (Vlaams Agentschap Innoveren en Ondernemen).",
+   "is_header": false,
+   "start": 28449,
+   "end": 28548
+  },
+  {
+   "sid": "s0259",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Received: 10 August 2016.",
+   "is_header": false,
+   "start": 28550,
+   "end": 28575
+  },
+  {
+   "sid": "s0260",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Accepted: 1 June 2016.",
+   "is_header": false,
+   "start": 28576,
+   "end": 28598
+  },
+  {
+   "sid": "s0261",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "Availability of data and materials",
+   "is_header": true,
+   "start": 28600,
+   "end": 28638
+  },
+  {
+   "sid": "s0262",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 28640,
+   "end": 28655
+  },
+  {
+   "sid": "s0263",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 28657,
+   "end": 28673
+  },
+  {
+   "sid": "s0264",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "AIP| Adaptive Information Processing",
+   "is_header": false,
+   "start": 28674,
+   "end": 28710
+  },
+  {
+   "sid": "s0265",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 28711,
+   "end": 28718
+  },
+  {
+   "sid": "s0266",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CBT| Cognitive behavioral therapy",
+   "is_header": false,
+   "start": 28719,
+   "end": 28752
+  },
+  {
+   "sid": "s0267",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "dBHL| Decibels hearing level",
+   "is_header": false,
+   "start": 28753,
+   "end": 28781
+  },
+  {
+   "sid": "s0268",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "qEEG| Electroencephalography",
+   "is_header": false,
+   "start": 28782,
+   "end": 28810
+  },
+  {
+   "sid": "s0269",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "EMDR| Eye Movement Desensitization Reprocessing",
+   "is_header": false,
+   "start": 28811,
+   "end": 28858
+  },
+  {
+   "sid": "s0270",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ENT| Ear, Nose and Throat",
+   "is_header": false,
+   "start": 28859,
+   "end": 28884
+  },
+  {
+   "sid": "s0271",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ERP| Event-related potential",
+   "is_header": false,
+   "start": 28885,
+   "end": 28913
+  },
+  {
+   "sid": "s0272",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "HADS| Hospital Anxiety and Depression Scale",
+   "is_header": false,
+   "start": 28914,
+   "end": 28957
+  },
+  {
+   "sid": "s0273",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "HQ| Hyperacusis Questionnaire",
+   "is_header": false,
+   "start": 28958,
+   "end": 28987
+  },
+  {
+   "sid": "s0274",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ISO| International Organization for Standardization",
+   "is_header": false,
+   "start": 28988,
+   "end": 29039
+  },
+  {
+   "sid": "s0275",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MEG| Magnetoencephalography",
+   "is_header": false,
+   "start": 29040,
+   "end": 29067
+  },
+  {
+   "sid": "s0276",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MML| Minimal masking level",
+   "is_header": false,
+   "start": 29068,
+   "end": 29094
+  },
+  {
+   "sid": "s0277",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SPIRIT| Standard Protocol Items: Recommendations for Interventional Trials",
+   "is_header": false,
+   "start": 29095,
+   "end": 29169
+  },
+  {
+   "sid": "s0278",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "TFI| Tinnitus Functional Index",
+   "is_header": false,
+   "start": 29170,
+   "end": 29200
+  },
+  {
+   "sid": "s0279",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "TQ| Tinnitus Questionnaire",
+   "is_header": false,
+   "start": 29201,
+   "end": 29227
+  },
+  {
+   "sid": "s0280",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "TRT| Tinnitus Retraining Therapy",
+   "is_header": false,
+   "start": 29228,
+   "end": 29260
+  },
+  {
+   "sid": "s0281",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "VAS| Visual Analogue Scale",
+   "is_header": false,
+   "start": 29261,
+   "end": 29287
+  },
+  {
+   "sid": "s0282",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 29289,
+   "end": 29314
+  },
+  {
+   "sid": "s0283",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions TL, PvdH, FD, EF, NVL, LJ and AG conceived and designed the study.",
+   "is_header": false,
+   "start": 29316,
+   "end": 29405
+  },
+  {
+   "sid": "s0284",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "TL drafted the manuscript.",
+   "is_header": false,
+   "start": 29406,
+   "end": 29432
+  },
+  {
+   "sid": "s0285",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "PvdH, FD, EF, NVL, LJ and AG critically reviewed the manuscript.",
+   "is_header": false,
+   "start": 29433,
+   "end": 29497
+  },
+  {
+   "sid": "s0286",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors read and approved the final manuscript.",
+   "is_header": false,
+   "start": 29498,
+   "end": 29549
+  },
+  {
+   "sid": "s0287",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "text": "Notes",
+   "is_header": true,
+   "start": 29551,
+   "end": 29559
+  },
+  {
+   "sid": "s0288",
+   "section": "Authors’ information",
+   "section_path": [
+    "Authors’ information"
+   ],
+   "text": "Authors’ information",
+   "is_header": true,
+   "start": 29561,
+   "end": 29584
+  },
+  {
+   "sid": "s0289",
+   "section": "Authors’ information",
+   "section_path": [
+    "Authors’ information"
+   ],
+   "text": "Tine Luyten is a clinical psychologist specialized in tinnitus and hyperacusis.",
+   "is_header": false,
+   "start": 29586,
+   "end": 29665
+  },
+  {
+   "sid": "s0290",
+   "section": "Authors’ information",
+   "section_path": [
+    "Authors’ information"
+   ],
+   "text": "She is a licensed psychotherapist in cognitive and behavioural therapy and client-centered, experiential therapy.",
+   "is_header": false,
+   "start": 29666,
+   "end": 29779
+  },
+  {
+   "sid": "s0291",
+   "section": "Authors’ information",
+   "section_path": [
+    "Authors’ information"
+   ],
+   "text": "Currently she is combining therapeutic work in her private practice with a PhD at the Faculty of Medicine and Health Sciences of the University of Antwerp and University Department of Otorhinolaryngology and Head and Neck Surgery in the Antwerp University Hospital in Belgium.",
+   "is_header": false,
+   "start": 29780,
+   "end": 30056
+  },
+  {
+   "sid": "s0292",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval and consent to participate",
+   "is_header": true,
+   "start": 30058,
+   "end": 30103
+  },
+  {
+   "sid": "s0293",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Written consent will be obtained from every patient.",
+   "is_header": false,
+   "start": 30105,
+   "end": 30157
+  },
+  {
+   "sid": "s0294",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "The Ethical Committee of the Antwerp University Hospital approved the study protocol on 17 October 2016 with protocol number EC UZA 16/35/360.",
+   "is_header": false,
+   "start": 30158,
+   "end": 30300
+  },
+  {
+   "sid": "s0295",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Consent for publication",
+   "is_header": true,
+   "start": 30302,
+   "end": 30328
+  },
+  {
+   "sid": "s0296",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 30330,
+   "end": 30345
+  },
+  {
+   "sid": "s0297",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 30347,
+   "end": 30369
+  },
+  {
+   "sid": "s0298",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "None of the authors has any financial or other competing interest.",
+   "is_header": false,
+   "start": 30371,
+   "end": 30437
+  },
+  {
+   "sid": "s0299",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The EyeScan 4000 was financed by VLAIO through an applied research grant.",
+   "is_header": false,
+   "start": 30438,
+   "end": 30511
+  },
+  {
+   "sid": "s0300",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "There are no competing interests between the funding organization and the manufacturer of the device.",
+   "is_header": false,
+   "start": 30512,
+   "end": 30613
+  },
+  {
+   "sid": "s0301",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Publisher’s Note",
+   "is_header": true,
+   "start": 30615,
+   "end": 30634
+  },
+  {
+   "sid": "s0302",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 30636,
+   "end": 30754
+  },
+  {
+   "sid": "s0303",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 30756,
+   "end": 30782
+  },
+  {
+   "sid": "s0304",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Tine Luyten, Email: gro.nerevoolnavgrozrooh@enit, Email: eb.neprewtnau.tneduts@netyuL.eniT.",
+   "is_header": false,
+   "start": 30784,
+   "end": 30875
+  },
+  {
+   "sid": "s0305",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Paul Van de Heyning, Email: eb.azu@gninyehednav.luap.",
+   "is_header": false,
+   "start": 30877,
+   "end": 30930
+  },
+  {
+   "sid": "s0306",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Laure Jacquemin, Email: eb.azu@nimeuqcaj.erual.",
+   "is_header": false,
+   "start": 30932,
+   "end": 30979
+  },
+  {
+   "sid": "s0307",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Nancy Van Looveren, Email: gro.nerevoolnavgrozrooh@ycnan.",
+   "is_header": false,
+   "start": 30981,
+   "end": 31038
+  },
+  {
+   "sid": "s0308",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Frank Declau, Email: eb.neprewtnau@ualced.knarf.",
+   "is_header": false,
+   "start": 31040,
+   "end": 31088
+  },
+  {
+   "sid": "s0309",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Erik Fransen, Email: eb.neprewtnau@nesnarf.kire.",
+   "is_header": false,
+   "start": 31090,
+   "end": 31138
+  },
+  {
+   "sid": "s0310",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Annick Gilles, Email: eb.azu@sellig.kcinna.",
+   "is_header": false,
+   "start": 31140,
+   "end": 31183
+  }
+ ],
+ "title": "The value of Eye Movement Desensitization Reprocessing in the treatment of tinnitus: study protocol for a randomized controlled trial"
+}

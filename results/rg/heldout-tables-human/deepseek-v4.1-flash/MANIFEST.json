@@ -1,0 +1,224 @@
+{
+  "created_at": "2026-12-10T13:12:21+00:00",
+  "purpose": "held-out runs scored against SPIRIT & CONSORT human judgements; no model calls",
+  "gold": {
+    "path": "data/rg-corpus/gold/tier_h.jsonl",
+    "sha256": "57de5ba7dd4c2ef47870be4ce75c72b7ad1309fd2684281e9615ec0d912b9612",
+    "rows": 288,
+    "documents": 24,
+    "double_labelled_documents": [
+      "scctm-prot-0010",
+      "scctm-prot-0034",
+      "scctm-prot-0050",
+      "scctm-prot-0062",
+      "scctm-prot-0071",
+      "scctm-prot-0079",
+      "scctm-res-0006",
+      "scctm-res-0039",
+      "scctm-res-0042",
+      "scctm-res-0085",
+      "scctm-res-0091",
+      "scctm-res-0098"
+    ],
+    "report": "data/rg-corpus/gold/tier_h_report.json",
+    "report_sha256": "1ec4fd6e33b0b5c8bed223a3a6e6bdba6dfd333ccb5c8c4dc9dc84635a7ee7fb",
+    "review_status": "candidate",
+    "expert_validated": false
+  },
+  "freeze": {
+    "path": "results/rg/FREEZE.json",
+    "sha256": "37a672cbfddbb833bd650d7ed66d3bb83596eae61b7e33a5b4fbac61534fb72e"
+  },
+  "scoring": "frozen app.rg_eval.metrics/reports, unchanged; script copied alongside",
+  "script_sha256": "27acbd788d0022926b5ed427c66ff5c4c45a8c1cee314852ea561d329626985c",
+  "profiles": {
+    "deepseek-v4.1-flash": {
+      "runs": {
+        "b-agent": {
+          "run_dir": "results\\rg\\heldout-headline-b-agent-deepseek-v4.1-flash",
+          "run_id": "heldout-headline-b-agent-deepseek-v4.1-flash",
+          "config_digest": "d88a9d667e79808304d22d24d408ae4d6a62c61e58cba6bc2a85143190456cef",
+          "predictions_sha256": "961925ada27f0eda64aa51d3024bb4272fe4ede3afd5925c82bec1cf07fbc969",
+          "reportable": true
+        },
+        "b-lc": {
+          "run_dir": "results\\rg\\heldout-headline-b-lc-deepseek-v4.1-flash",
+          "run_id": "heldout-headline-b-lc-deepseek-v4.1-flash",
+          "config_digest": "4c675a702d03be425c1eacc24648b94a8f0d2e87d08c6d500f12501c4ca6285a",
+          "predictions_sha256": "d91bb07434cb55cf3d953a84ed0b6fad488fefe73b49a646436ad02939674b4f",
+          "reportable": true
+        },
+        "b-rag": {
+          "run_dir": "results\\rg\\heldout-headline-b-rag-deepseek-v4.1-flash",
+          "run_id": "heldout-headline-b-rag-deepseek-v4.1-flash",
+          "config_digest": "570dbcd3663827d4812805f936b591498f942c7d04c2d45f222c40d999183089",
+          "predictions_sha256": "b6ae22856c0c536a7f126c24b3b57c2fe407aed378e02b724a5f8427ca4f8f2f",
+          "reportable": true
+        },
+        "b-rules": {
+          "run_dir": "results\\rg\\heldout-headline-b-rules-deepseek-v4.1-flash",
+          "run_id": "heldout-headline-b-rules-deepseek-v4.1-flash",
+          "config_digest": "9d661800ccaa2fd6caefa1e190da57f6e685f485c906fbccff93ac6f02dcdbd2",
+          "predictions_sha256": "a377d2bc70b0d9440ddd18bd9396fff5549e6bc45669b6efeb71760a78c50f15",
+          "reportable": true
+        },
+        "regbridge": {
+          "run_dir": "results\\rg\\heldout-headline-regbridge-deepseek-v4.1-flash",
+          "run_id": "heldout-headline-regbridge-deepseek-v4.1-flash",
+          "config_digest": "899ce5357d86311d3e11bdaf725fbe5c1a5a9323e926534831fc728b7ff3b779",
+          "predictions_sha256": "0dace4a520439e999d50b3eb9b389300ca1546698c933d0800289d312fb1c216",
+          "reportable": true
+        },
+        "b-itemwise": {
+          "run_dir": "results\\rg\\heldout-itemwise-b-itemwise-deepseek-v4.1-flash",
+          "run_id": "heldout-itemwise-b-itemwise-deepseek-v4.1-flash",
+          "config_digest": "75ef15ed819b24ec698530bbfe5d2bf960b2fe6b56ad3cc809d6880f915d7c6e",
+          "predictions_sha256": "56512a0fb3b20f8edc630fa0e9af1bef41740777cc2c3e6efd9049df59c467cc",
+          "reportable": true
+        }
+      },
+      "scopes": {
+        "all24": {
+          "docs": [
+            "scctm-prot-0010",
+            "scctm-prot-0027",
+            "scctm-prot-0030",
+            "scctm-prot-0034",
+            "scctm-prot-0039",
+            "scctm-prot-0050",
+            "scctm-prot-0062",
+            "scctm-prot-0066",
+            "scctm-prot-0071",
+            "scctm-prot-0079",
+            "scctm-prot-0085",
+            "scctm-prot-0098",
+            "scctm-res-0006",
+            "scctm-res-0027",
+            "scctm-res-0030",
+            "scctm-res-0034",
+            "scctm-res-0039",
+            "scctm-res-0042",
+            "scctm-res-0066",
+            "scctm-res-0071",
+            "scctm-res-0079",
+            "scctm-res-0085",
+            "scctm-res-0091",
+            "scctm-res-0098"
+          ],
+          "rows": {
+            "b-lc": 288,
+            "b-itemwise": 288,
+            "b-rag": 288,
+            "b-agent": 288,
+            "b-rules": 288,
+            "regbridge": 288
+          },
+          "tables": [
+            "heldout_deepseek-v4.1-flash_human_all24_change_types_tierH.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_change_types_tierH.md",
+            "heldout_deepseek-v4.1-flash_human_all24_change_types_tierH.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-agent.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-agent.md",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-agent.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-itemwise.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-itemwise.md",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-itemwise.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-lc.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-lc.md",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-lc.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-rag.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-rag.md",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-rag.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-rules.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-rules.md",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_b-rules.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_regbridge.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_regbridge.md",
+            "heldout_deepseek-v4.1-flash_human_all24_confusion_tierH_regbridge.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_format_compliance.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_format_compliance.md",
+            "heldout_deepseek-v4.1-flash_human_all24_format_compliance.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_main_tierH.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_main_tierH.md",
+            "heldout_deepseek-v4.1-flash_human_all24_main_tierH.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_paired_tierH.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_paired_tierH.json",
+            "heldout_deepseek-v4.1-flash_human_all24_paired_tierH.md",
+            "heldout_deepseek-v4.1-flash_human_all24_paired_tierH.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_sources.json",
+            "heldout_deepseek-v4.1-flash_human_all24_summary.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_summary.md",
+            "heldout_deepseek-v4.1-flash_human_all24_summary.tex",
+            "heldout_deepseek-v4.1-flash_human_all24_tagging.csv",
+            "heldout_deepseek-v4.1-flash_human_all24_tagging.md",
+            "heldout_deepseek-v4.1-flash_human_all24_tagging.tex"
+          ]
+        },
+        "double12": {
+          "docs": [
+            "scctm-prot-0010",
+            "scctm-prot-0034",
+            "scctm-prot-0050",
+            "scctm-prot-0062",
+            "scctm-prot-0071",
+            "scctm-prot-0079",
+            "scctm-res-0006",
+            "scctm-res-0039",
+            "scctm-res-0042",
+            "scctm-res-0085",
+            "scctm-res-0091",
+            "scctm-res-0098"
+          ],
+          "rows": {
+            "b-lc": 144,
+            "b-itemwise": 144,
+            "b-rag": 144,
+            "b-agent": 144,
+            "b-rules": 144,
+            "regbridge": 144
+          },
+          "tables": [
+            "heldout_deepseek-v4.1-flash_human_double12_change_types_tierH.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_change_types_tierH.md",
+            "heldout_deepseek-v4.1-flash_human_double12_change_types_tierH.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-agent.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-agent.md",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-agent.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-itemwise.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-itemwise.md",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-itemwise.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-lc.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-lc.md",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-lc.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-rag.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-rag.md",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-rag.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-rules.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-rules.md",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_b-rules.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_regbridge.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_regbridge.md",
+            "heldout_deepseek-v4.1-flash_human_double12_confusion_tierH_regbridge.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_format_compliance.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_format_compliance.md",
+            "heldout_deepseek-v4.1-flash_human_double12_format_compliance.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_main_tierH.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_main_tierH.md",
+            "heldout_deepseek-v4.1-flash_human_double12_main_tierH.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_paired_tierH.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_paired_tierH.json",
+            "heldout_deepseek-v4.1-flash_human_double12_paired_tierH.md",
+            "heldout_deepseek-v4.1-flash_human_double12_paired_tierH.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_sources.json",
+            "heldout_deepseek-v4.1-flash_human_double12_summary.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_summary.md",
+            "heldout_deepseek-v4.1-flash_human_double12_summary.tex",
+            "heldout_deepseek-v4.1-flash_human_double12_tagging.csv",
+            "heldout_deepseek-v4.1-flash_human_double12_tagging.md",
+            "heldout_deepseek-v4.1-flash_human_double12_tagging.tex"
+          ]
+        }
+      }
+    }
+  }
+}

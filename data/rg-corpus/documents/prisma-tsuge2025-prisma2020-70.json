@@ -1,0 +1,1943 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-70",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Implementation of Online Behavior Modification Techniques in the Management of Chronic Musculoskeletal Pain: A Systematic Review and Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_70",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC8999801",
+  "doi": "10.3390/jcm11071806",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "4d96f2605f2b4286f6de639e1cc07d69f91f8e4fc38869feb25f5de764d4a1db",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Implementation of Online Behavior Modification Techniques in the Management of Chronic Musculoskeletal Pain: A Systematic Review and Meta-Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Purpose: The main aim of this systematic review and meta-analysis (MA) was to assess the effectiveness of online behavior modification techniques (e-BMT) in the management of chronic musculoskeletal pain."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Methods: We conducted a search of Medline (PubMed), Cumulative Index to Nursing and Allied Health Literature (CINAHL), Web of Science, APA PsychInfo, and Psychological and Behavioral Collections, from inception to the 30 August 2021."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "The main outcome measures were pain intensity, pain interference, kinesiophobia, pain catastrophizing and self-efficacy."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "The statistical analysis was conducted using RStudio software."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "To compare the outcomes reported by the studies, we calculated the standardized mean difference (SMD) over time and the corresponding 95% confidence interval (CI) for the continuous variables."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Results: Regarding pain intensity (vs. usual care/waiting list), we found a statistically significant trivial effect size in favor of e-BMT (n = 5337; SMD = −0.17; 95% CI −0.26, −0.09)."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "With regard to pain intensity (vs. in-person BMT) we found a statistically significant small effect size in favor of in-person BMT (n = 486; SMD = 0.21; 95%CI 0.15, 0.27)."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "With respect to pain interference (vs. usual care/waiting list) a statistically significant small effect size of e-BMT was found (n = 1642; SMD = −0.24; 95%CI −0.44, −0.05)."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "Finally, the same results were found in kinesiophobia, catastrophizing, and self-efficacy (vs. usual care/waiting list) where we found a statistically significant small effect size in favor of e-BMT."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Conclusions: e-BMT seems to be an effective option for the management of patients with musculoskeletal conditions although it does not appear superior to in-person BMT in terms of improving pain intensity."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "Keywords: telerehabilitation, behavioral modification techniques, pain intensity, chronic pain"
+  },
+  {
+   "sid": "s0013",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction",
+   "text": "The serious health crisis the world is currently experiencing as a result of coronavirus disease 2019 (COVID-19) is affecting virtually all social and professional spheres [1]."
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "At the clinical level, conventional rehabilitation consultations have had to be suspended, and many patients have had to interrupt their standard or conventional therapy (face to face)."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "A small percentage of patients have begun undergoing therapy through telematic channels [1]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "Although is still too early to determine the actual percentage of clinicians who have incorporated telerehabilitation (TR) into their portfolio of services, we suspect that there have been few."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "TR is defined as the implementation of a virtual, technology-based clinical-healthcare intervention in order to deliver care at a distance [2]."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "The person-centered model of care encompasses a number of dimensions in which the therapist–patient alliance, behavioral analysis, the patient as a whole, patient empowerment and finally the therapist’s perspective are included [3]."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "It involves a range of tools in the rehabilitation of patients, with behavior change or modification techniques (BMT) being one of them [3]."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "According to Pear and Martin [4], BMT are techniques where learning principles are systematically applied to assess, change and/or improve people’s covert and overt behaviors to enhance the solution of practical problems."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "BMT includes a variety of psychological techniques, such as: goal and target setting, self-monitoring, cognitive restructuring, motivational interviewing, dissociation, self-reinforcement, problem solving, coping skills training, behavior contract, establishment of reinforcement contingencies, or general instruction on how to perform behaviors [5,6,7,8,9,10]."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "The fundamental difference between BMT and e-BMT is that the latter is carried out through TR, i.e., via telecommunication in order to be able to intervene remotely."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "It should be noted that implementing e-BMT is not just the same intervention as conventional BMT but has a number of considerations that need to be taken into account."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "In the scientific literature, barriers to be considered have been raised and are of great interest: the lack of legal regulations, technical limitations such as the bandwidth required for the transmission of data, images and sound, training in the use of new technologies, issues associated with the payment of insurers and significant changes in the management and redesign of existing care models [11,12]."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "Patients with chronic musculoskeletal pain have been one of the subsets of patients most affected by COVID-19 due to lack of access to treatment for their clinical conditions [13]."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "Failure to treat these patients can have very serious socio-health consequences [14]."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "Strategies need to be put in place to curb the impact of the COVID-19 pandemic on patients with persistent musculoskeletal pain."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "TR could be an effective way to counteract the burden of the COVID-19 pandemic in patients with chronic musculoskeletal pain [15,16]."
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "Pain management has been extensively studied in the current state of the art."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "We can find different clinical interventions for the management of pain patients."
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "text": "For example, treatments based on therapeutic exercise [17], manual therapy [18], pharmacology [19], combined [20], among many others."
+  },
+  {
+   "sid": "s0033",
+   "section": "1. Introduction",
+   "text": "Educational interventions aim to change maladaptive behaviors, dysfunctional thoughts, beliefs, ideas, cognitions in general, as well as to improve moods and increase motivation levels in order to improve problem solving in the lives of pain patients [21]."
+  },
+  {
+   "sid": "s0034",
+   "section": "1. Introduction",
+   "text": "Educational interventions can improve levels of self-efficacy as well as modify behaviors by increasing levels of therapeutic exercise as well as levels of adherence to have an impact on the neurophysiology of pain [22], because we know the full implications of exercise on pain processing [23]."
+  },
+  {
+   "sid": "s0035",
+   "section": "1. Introduction",
+   "text": "Interventions based on TR offer us the option of being able to improve indirect aspects in a delocalized manner, which is why we believe it is important to study and clinically evaluate them."
+  },
+  {
+   "sid": "s0036",
+   "section": "1. Introduction",
+   "text": "Some previous systematic reviews have assessed the effect of telerehabilitation based on BMT on variables such as pain intensity, disability, disease impact, physical function, pain-related fear of movement, and psychological distress [24,25,26,27] showing promising results."
+  },
+  {
+   "sid": "s0037",
+   "section": "1. Introduction",
+   "text": "It is therefore that the main aim of this systematic and meta-analysis was to assess the effectiveness of online BMT (e-BMT) in the management of patients with chronic musculoskeletal pain."
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Materials and Methods",
+   "text": "This systematic review and meta-analysis was performed according to the Preferred Reporting Items for Systematic Reviews and Meta-analysis (PRISMA) 2020 statement actualized by Page et al. [28] (Appendix A)."
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Materials and Methods",
+   "text": "This systematic review was registered prospectively in an international database PROSPERO where it can be accessed (CRD42021276104)."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Materials and Methods",
+   "text": "Inclusion Criteria"
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Materials and Methods",
+   "text": "The selection criteria used in this systematic review and meta-analysis were based on methodological and clinical factors, such as the Population, Intervention, Control, Outcomes, and Study design (PICOS) described by Stone [29]."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Materials and Methods",
+   "text": "2.1.1."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Materials and Methods",
+   "text": "Population"
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Materials and Methods",
+   "text": "The participants selected for the studies were patients older than 18 years with any kind of chronic musculoskeletal disorder."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Materials and Methods",
+   "text": "The participants’ gender was irrelevant."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Materials and Methods",
+   "text": "We excluded patients with musculoskeletal pain due to oncologic or traumatic process."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Materials and Methods",
+   "text": "2.1.2."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Materials and Methods",
+   "text": "Intervention and Control"
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Materials and Methods",
+   "text": "The intervention was e-BMT applied through a technology device (Website, online, telephone or mobile application)."
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Materials and Methods",
+   "text": "The intervention could be applied alone or embedded with another treatment, only if the control group contains only the additional treatment."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Materials and Methods",
+   "text": "Control group could be usual care, waiting list, no intervention or in-person equivalent BMT."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Materials and Methods",
+   "text": "2.1.3."
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Materials and Methods",
+   "text": "Outcomes"
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "The measures used to assess the results were pain intensity, pain interference, kinesiophobia, pain catastrophizing and self-efficacy."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "Time of measurement was restrained to post-treatment results."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "2.1.4."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "Study Design"
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "We only included randomized studies (randomized controlled trials (RCTs) or randomized parallel design-controlled trials) given the amount of literature available in this area."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "Search Strategy"
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "The search for studies was performed using Medline (PubMed), Cumulative Index to Nursing and Allied Health Literature (CINAHL), Web of Science, APA PsychInfo, and Psychological and Behavioral Collections, from inception to the 30 August 2021."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Materials and Methods",
+   "text": "The search strategy used in Medline (PubMed) combined medical subject headings (MeSH) and non-MeSH terms, adding a Boolean operator (OR and/or AND) to combine them."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Materials and Methods",
+   "text": "Several terms we used were as follows: “ehealth”, “mhealth”, “remote treatment”, “digital treatment”, “Mobile Applications”, “Web”, “Software”, “Online”, “Telephone”, “Cell phone”, “eTherapy”, “Internet”; “Telerehabilitation”, “Interned-Based Intervention”, “Telemedicine”, “Behavioral Modification Techniques”, “Chronic Pain”, “Pain”, “RCT” or “Randomized controlled trial”."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Materials and Methods",
+   "text": "The search strategy was adapted to other electronic databases."
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Materials and Methods",
+   "text": "In addition, we manually checked the reference of the studies included in the review and we checked the studies included on systematic review related to this topic."
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Materials and Methods",
+   "text": "The search was also adapted and performed in Google Scholar due to its capacity to search for relevant articles and grey literature [30,31]."
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Materials and Methods",
+   "text": "No restrictions were applied to any specific language as recommended by the international criteria [32]."
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Materials and Methods",
+   "text": "The different search strategies used are detailed in Appendix B."
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Materials and Methods",
+   "text": "Two independent reviewers conducted the search using the same methodology, and the differences were resolved by consensus moderated by a third reviewer."
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Materials and Methods",
+   "text": "We used Rayyan software to organize studies, assess studies for eligibility and remove duplicates [33]."
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Materials and Methods",
+   "text": "Selection Criteria and Data Extraction"
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Materials and Methods",
+   "text": "The two phases of studies selection (title/abstract screening and full-text evaluation) were realized by two independent reviewers."
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Materials and Methods",
+   "text": "First, they assessed the relevance of the studies regarding the study questions and aims, based on information from the title, abstract and keywords of each study."
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Materials and Methods",
+   "text": "If there was no consensus or the abstracts did not contain sufficient information, the full text was reviewed."
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Materials and Methods",
+   "text": "In the second phase of the analysis, the full text was used to assess whether the studies met all the inclusion criteria."
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Materials and Methods",
+   "text": "Differences between the two independent reviewers were resolved by a consensus process moderated by a third reviewer [34]."
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Materials and Methods",
+   "text": "Data described in the results were extracted by means of a structured protocol that ensured that the most relevant information was obtained from each study [35]."
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Materials and Methods",
+   "text": "Risk of Bias and Methodological Quality Assessment"
+  },
+  {
+   "sid": "s0083",
+   "section": "2. Materials and Methods",
+   "text": "The Risk Of Bias 2 (RoB 2) tool was used to assess randomized trials [36]."
+  },
+  {
+   "sid": "s0084",
+   "section": "2. Materials and Methods",
+   "text": "It covers a total of five domains: (1) Bias arising from the randomization process, (2) Bias due to deviations from the intended interventions, (3) Bias due to missing outcome data, (4) Bias in measurement of the outcome, (5) Bias in selection of the reported result."
+  },
+  {
+   "sid": "s0085",
+   "section": "2. Materials and Methods",
+   "text": "The study will be categorized has having (a) low risk of bias if all domains shown low risk of bias, (b) some concerns if one domain is rated with some concerns without any with high risk of bias, and (c) high risk of bias, if one domain is rated as having high risk of bias or multiple with some concerns."
+  },
+  {
+   "sid": "s0086",
+   "section": "2. Materials and Methods",
+   "text": "The studies’ methodological quality was assessed using the PEDro scale [37], which assesses the internal and external validity of a study and consists of 11 criteria: (1) specified study eligibility criteria, (2) random allocation of patients, (3) concealed allocation, (4) measure of similarity between groups at baseline, (5) patient blinding, (6) therapist blinding, (7) assessor blinding, (8) fewer than 15% dropouts, (9) intention-to-treat analysis, (10) intergroup statistical comparisons, and (11) point measures and variability data."
+  },
+  {
+   "sid": "s0087",
+   "section": "2. Materials and Methods",
+   "text": "The methodological criteria were scored as follows: yes (1 point), no (0 points), or do not know (0 points)."
+  },
+  {
+   "sid": "s0088",
+   "section": "2. Materials and Methods",
+   "text": "The PEDro score for each selected study provided an indicator of the methodological quality (9–10 = excellent; 6–8 = good; 4–5 = fair; 3–0 = poor) [38]."
+  },
+  {
+   "sid": "s0089",
+   "section": "2. Materials and Methods",
+   "text": "We used the data obtained from the PEDro scale to map the results of the quantitative analyses."
+  },
+  {
+   "sid": "s0090",
+   "section": "2. Materials and Methods",
+   "text": "Two independent reviewers examined the quality and the risk of bias of all the selected studies using the same methodology."
+  },
+  {
+   "sid": "s0091",
+   "section": "2. Materials and Methods",
+   "text": "Disagreements between the reviewers were resolved by consensus with a third reviewer."
+  },
+  {
+   "sid": "s0092",
+   "section": "2. Materials and Methods",
+   "text": "The concordance between the results (inter-rater reliability) was measured using Cohen’s kappa coefficient (κ) as follows: (1) κ > 0.7 indicated a high level of agreement between assessors; (2) κ = 0.5–0.7 indicated a moderate level of agreement; and (3) κ < 0.5 indicated a low level of agreement) [39]."
+  },
+  {
+   "sid": "s0093",
+   "section": "2. Materials and Methods",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0094",
+   "section": "2. Materials and Methods",
+   "text": "Certainty of Evidence"
+  },
+  {
+   "sid": "s0095",
+   "section": "2. Materials and Methods",
+   "text": "The certainty of evidence analysis was based on classifying the results into levels of evidence according to the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) framework, which is based on five domains: study design, imprecision, indirectness, inconsistency and publication bias [40]."
+  },
+  {
+   "sid": "s0096",
+   "section": "2. Materials and Methods",
+   "text": "The assessment of the five domains was conducted according to GRADE criteria [41,42]."
+  },
+  {
+   "sid": "s0097",
+   "section": "2. Materials and Methods",
+   "text": "Evidence was categorized into the following four levels accordingly: (a) High quality."
+  },
+  {
+   "sid": "s0098",
+   "section": "2. Materials and Methods",
+   "text": "Further research is very unlikely to change our confidence in the effect estimate."
+  },
+  {
+   "sid": "s0099",
+   "section": "2. Materials and Methods",
+   "text": "All five domains are also met; (b) Moderate quality."
+  },
+  {
+   "sid": "s0100",
+   "section": "2. Materials and Methods",
+   "text": "Further research is likely to have an important impact on our confidence in the effect estimate and might change the effect estimate."
+  },
+  {
+   "sid": "s0101",
+   "section": "2. Materials and Methods",
+   "text": "One of the five domains is not met; (c) Low quality."
+  },
+  {
+   "sid": "s0102",
+   "section": "2. Materials and Methods",
+   "text": "Further research is very likely to have a significant impact on our confidence in the effect estimate and is likely to change the estimate."
+  },
+  {
+   "sid": "s0103",
+   "section": "2. Materials and Methods",
+   "text": "Two of the five domains are not met; and (d) Very low quality."
+  },
+  {
+   "sid": "s0104",
+   "section": "2. Materials and Methods",
+   "text": "Any effect estimates highly uncertain."
+  },
+  {
+   "sid": "s0105",
+   "section": "2. Materials and Methods",
+   "text": "Three of the five domains are not met [41,42]."
+  },
+  {
+   "sid": "s0106",
+   "section": "2. Materials and Methods",
+   "text": "For the risk of bias domain, the recommendations were downgraded one level in the event there was an uncertain or high risk of bias and serious limitations in the effect estimate (more that 25% of the participants were from studies with high risk of bias, as measured by the RoB2 scale)."
+  },
+  {
+   "sid": "s0107",
+   "section": "2. Materials and Methods",
+   "text": "In terms of inconsistency, the recommendations were downgraded one level when the point estimates varied widely among studies, the confidence intervals showed minimal overlap or when the I2 was substantial or large (greater than 50%)."
+  },
+  {
+   "sid": "s0108",
+   "section": "2. Materials and Methods",
+   "text": "In regard to indirectness, domain recommendations were downgraded when severe differences in interventions, study populations or outcomes were found (the recommendations were downgraded in the absence of direct comparisons between the interventions of interest or when there are no key outcomes, and the recommendation is based only on intermediate outcomes or if more than 50% of the participants were outside the target group)."
+  },
+  {
+   "sid": "s0109",
+   "section": "2. Materials and Methods",
+   "text": "For the imprecision domain, the recommendations were downgraded one level if there were fewer than 300 participants for the continuous data [43]."
+  },
+  {
+   "sid": "s0110",
+   "section": "2. Materials and Methods",
+   "text": "Finally, the recommendations were downgraded due to the strong influence of publication bias if the results changed significantly after adjusting for publication bias."
+  },
+  {
+   "sid": "s0111",
+   "section": "2. Materials and Methods",
+   "text": "2.6."
+  },
+  {
+   "sid": "s0112",
+   "section": "2. Materials and Methods",
+   "text": "Data Synthesis and Analysis"
+  },
+  {
+   "sid": "s0113",
+   "section": "2. Materials and Methods",
+   "text": "The statistical analysis was conducted using RStudio software (RStudio, PBC, Boston, MA) according to the guide from Harrer et al. [44]."
+  },
+  {
+   "sid": "s0114",
+   "section": "2. Materials and Methods",
+   "text": "To compare the outcomes reported by the studies, we calculated the standardized mean difference (SMD) over time and the corresponding 95% confidence interval (CI) for the continuous variables."
+  },
+  {
+   "sid": "s0115",
+   "section": "2. Materials and Methods",
+   "text": "The statistical significance of the pooled SMD was examined as Hedges’ g to account for a possible overestimation of the true population effect size in the small studies [45]."
+  },
+  {
+   "sid": "s0116",
+   "section": "2. Materials and Methods",
+   "text": "The estimated SMDs were interpreted as described by Hopkins et al. [46], that is, we considered that an SMD of 4.0 represented an extremely large clinical effect, 2.0–4.0 represented a very large effect, 1.2–2.0 represented a large effect, 0.6–1.2 represented a moderate effect, 0.2–0.6 represented a small effect and 0.0–0.2 represented a trivial effect."
+  },
+  {
+   "sid": "s0117",
+   "section": "2. Materials and Methods",
+   "text": "If necessary, CI and standard error (SE) where converted in standard deviation (SD) using the formulas recommended by the Cochrane Handbook for Systematic Reviews of Interventions version 6.2: SD = √(N) ∗ (upper limit − lower limit)/3.92 and SD = √(N) ∗ SE, respectively [47]."
+  },
+  {
+   "sid": "s0118",
+   "section": "2. Materials and Methods",
+   "text": "We used the same inclusion criteria for the systematic review and the meta-analysis and included three additional criteria: (1) In the results, there was detailed information regarding the comparative statistical data of the exposure factors, therapeutic interventions, and treatment responses; (2) the intervention was compared with a similar control group; and (3) data on the analyzed variables were represented in at least three studies."
+  },
+  {
+   "sid": "s0119",
+   "section": "2. Materials and Methods",
+   "text": "Since we pooled different treatments, we could not assume that there was a unique true effect."
+  },
+  {
+   "sid": "s0120",
+   "section": "2. Materials and Methods",
+   "text": "So, we anticipated between-study heterogeneity and used a random-effects model to pool effect sizes."
+  },
+  {
+   "sid": "s0121",
+   "section": "2. Materials and Methods",
+   "text": "In order the calculate the heterogeneity variance τ2, we used the Restricted Maximum Likelihood Estimator as recommended for continuous outcomes [48,49]."
+  },
+  {
+   "sid": "s0122",
+   "section": "2. Materials and Methods",
+   "text": "To calculate the confidence interval around the pooled effect, we used Knapp-Hartung adjustments [50,51]."
+  },
+  {
+   "sid": "s0123",
+   "section": "2. Materials and Methods",
+   "text": "In order to pool the catastrophizing variable and the different subscales of the Pain Catastrophizing scale [52], we ran a subgroup analysis using fixed-effects (plural) model [53]."
+  },
+  {
+   "sid": "s0124",
+   "section": "2. Materials and Methods",
+   "text": "First, we pooled effect sizes in each subgroup (Pain catastrophizing or other catastrophizing overall score, Helplessness, Magnification and Rumination) using a random-effects model."
+  },
+  {
+   "sid": "s0125",
+   "section": "2. Materials and Methods",
+   "text": "Finally, we used a fixed-effect model to pool the pooled effects from the different subgroups."
+  },
+  {
+   "sid": "s0126",
+   "section": "2. Materials and Methods",
+   "text": "We estimated the degree of heterogeneity among the studies using Cochran’s Q statistic test (a p-value < 0.05 was considered significant), the inconsistency index (I2) and the prediction interval (PI) based on the between-study variance τ2 [46]."
+  },
+  {
+   "sid": "s0127",
+   "section": "2. Materials and Methods",
+   "text": "The Cochran’s Q test allows us to assess the presence of between-study heterogeneity [54]."
+  },
+  {
+   "sid": "s0128",
+   "section": "2. Materials and Methods",
+   "text": "Despite its common use to assess heterogeneity, the I2 index only represent the percentage of variability in the effect sizes not caused by sampling error [55]."
+  },
+  {
+   "sid": "s0129",
+   "section": "2. Materials and Methods",
+   "text": "Therefore, as recommended, we additionally report PIs."
+  },
+  {
+   "sid": "s0130",
+   "section": "2. Materials and Methods",
+   "text": "The PIs are an equivalent of standard deviation and represent a range within which the effects of future studies are expected to fall based on current data [55,56]."
+  },
+  {
+   "sid": "s0131",
+   "section": "2. Materials and Methods",
+   "text": "To detect the presence of outliers that could potentially influence the estimated pooled effect and assess the robustness of our results, we applied an influence analysis based on the leave-one-out method [57]."
+  },
+  {
+   "sid": "s0132",
+   "section": "2. Materials and Methods",
+   "text": "If a study’s results had an important influence on the pooled effect, we conducted a sensitivity analysis, removing it or them."
+  },
+  {
+   "sid": "s0133",
+   "section": "2. Materials and Methods",
+   "text": "We additionally ran a drapery plot which is based on p-value functions and give us the p-value curve for the pooled estimate for all possible alpha levels [58]."
+  },
+  {
+   "sid": "s0134",
+   "section": "2. Materials and Methods",
+   "text": "To detect publication bias, we performed a visual evaluation of the Doi plot and the funnel plot [59], seeking asymmetry."
+  },
+  {
+   "sid": "s0135",
+   "section": "2. Materials and Methods",
+   "text": "We also performed a quantitative measure of the Luis Furuya-Kanamori (LFK) index, which has been shown to be more sensitive than the Egger test in detecting publication bias in a meta-analysis of a low number of studies [60]."
+  },
+  {
+   "sid": "s0136",
+   "section": "2. Materials and Methods",
+   "text": "An LFK index within ±1 represents no asymmetry, exceeding ±1 but within ±2 represents minor asymmetry, and exceeding ±2 involves major asymmetry."
+  },
+  {
+   "sid": "s0137",
+   "section": "2. Materials and Methods",
+   "text": "If there was significant asymmetry, we applied a small-study effect method to correct for publication bias using the Duval and Tweedie Trim and Fill Method [61]."
+  },
+  {
+   "sid": "s0138",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0139",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0140",
+   "section": "3. Results",
+   "text": "Characteristics of the Included Studies"
+  },
+  {
+   "sid": "s0141",
+   "section": "3. Results",
+   "text": "A total of 58 RCTs were included [62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117]."
+  },
+  {
+   "sid": "s0142",
+   "section": "3. Results",
+   "text": "We included a total of 8199 participants with a mean age ranging from 33.7 to 65.8 years."
+  },
+  {
+   "sid": "s0143",
+   "section": "3. Results",
+   "text": "The patients were mostly women (N = 5764, 70.3%) diagnosed with chronic back pain [64,75,82,85,86,95,96], chronic low back pain [80,91,97,109,116,117], unspecific chronic pain [63,65,66,67,70,73,76,81,92,93,94,99,102,106,108,114,115,118,119], fibromyalgia [69,77,83,98,104,110,111,113], headache [79,100,101,107], rheumatic disorders [68,74,84,88,89,104,112], or others [71,72,78,87,90,105]."
+  },
+  {
+   "sid": "s0144",
+   "section": "3. Results",
+   "text": "Details of the participant’s characteristics and studies are shown in Table 1."
+  },
+  {
+   "sid": "s0145",
+   "section": "3. Results",
+   "text": "Details of the studies included in the systematic review."
+  },
+  {
+   "sid": "s0146",
+   "section": "3. Results",
+   "text": "The studies compared online cognitive–behavioral therapy [64,65,66,67,68,69,73,75,85,90,91,94,95,96,99,104,116], acceptance and commitment therapy [76,81,92,98,102,119], self-management [83,93,99,103,106,108,109,111,113], mindfulness therapy [70,76,81,95,101,102,105], or other online behavioral techniques [62,63,71,72,74,77,78,79,80,82,84,86,87,88,89,97,100,107,110,112,114,115,117,118] against most frequently waiting list [65,66,69,70,74,79,81,85,90,92,95,96,100,102,103,108,110,112,113,116,118], usual care [68,73,75,77,82,83,84,86,91,93,94,98,99,101,104,106,107,109,111,117,119], or in-person intervention [67,70,76,78,88,89,104,109]."
+  },
+  {
+   "sid": "s0147",
+   "section": "3. Results",
+   "text": "The intervention duration ranged between a single day [105] and 9 months [84]."
+  },
+  {
+   "sid": "s0148",
+   "section": "3. Results",
+   "text": "The details of the interventions were described in Appendix C using the Behavior Change Technique Taxonomy (v1) [120]."
+  },
+  {
+   "sid": "s0149",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0150",
+   "section": "3. Results",
+   "text": "Methodological Quality and Risk of Bias Results"
+  },
+  {
+   "sid": "s0151",
+   "section": "3. Results",
+   "text": "The methodological quality of the studies was evaluated with the PEDro scale."
+  },
+  {
+   "sid": "s0152",
+   "section": "3. Results",
+   "text": "The PEDro scores for each study are shown in Appendix D. In total, 36 were evaluated as having good quality [62,64,66,68,69,72,74,75,76,77,78,79,80,81,82,84,87,91,92,94,95,96,98,99,102,103,104,105,107,109,110,111,113,115,117,119] and 22 as having fair methodological quality [63,65,67,70,71,73,83,85,86,88,89,90,93,97,100,101,106,108,112,114,116,118]."
+  },
+  {
+   "sid": "s0153",
+   "section": "3. Results",
+   "text": "The inter-rater reliability of the methodological quality assessment between assessors was high (κ = 0.901)."
+  },
+  {
+   "sid": "s0154",
+   "section": "3. Results",
+   "text": "The risk of bias of randomized trials was evaluated with the RoB2 tool."
+  },
+  {
+   "sid": "s0155",
+   "section": "3. Results",
+   "text": "All the studies were rated as having a high risk of bias (100%)."
+  },
+  {
+   "sid": "s0156",
+   "section": "3. Results",
+   "text": "The risk of bias summary is shown in Appendix E. The inter-rater reliability of the risk of bias assessment between assessors was high (κ = 0.792)."
+  },
+  {
+   "sid": "s0157",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0158",
+   "section": "3. Results",
+   "text": "Meta-Analysis Results"
+  },
+  {
+   "sid": "s0159",
+   "section": "3. Results",
+   "text": "The overall strength of evidence for each variable and the reason it was downgraded is detailed in Table 2."
+  },
+  {
+   "sid": "s0160",
+   "section": "3. Results",
+   "text": "Summary of findings and quality of evidence (GRADE)."
+  },
+  {
+   "sid": "s0161",
+   "section": "3. Results",
+   "text": "3.3.1."
+  },
+  {
+   "sid": "s0162",
+   "section": "3. Results",
+   "text": "Pain Intensity (vs. Usual Care/Waiting List)"
+  },
+  {
+   "sid": "s0163",
+   "section": "3. Results",
+   "text": "The influence analyses revealed that the study from Hedman-Lagerlof et al. and Dear et al. were outliers [66,110], so, we ran a sensitivity analysis without them (Appendix F)."
+  },
+  {
+   "sid": "s0164",
+   "section": "3. Results",
+   "text": "The sensitivity analysis showed a statistically significant trivial effect size (38 RCTs; n = 5337; SMD = −0.17; 95% CI −0.26, −0.09) of e-BMT on pain intensity, with a significant heterogeneity (Q = 67.4 (p < 0.01), I2 = 44% (18%, 62%), PI −0.48, 0.13) and a low strength of evidence (Figure 1)."
+  },
+  {
+   "sid": "s0165",
+   "section": "3. Results",
+   "text": "Since PI crosses zero, we cannot be confident that future studies will not find contradictory results."
+  },
+  {
+   "sid": "s0166",
+   "section": "3. Results",
+   "text": "The drapery plot revealed that the statistically significance of the results is robust through different p-value functions (Appendix F)."
+  },
+  {
+   "sid": "s0167",
+   "section": "3. Results",
+   "text": "With respect to the presence of publication bias, the visual evaluation of the shape of the funnel and Doi plot shown an asymmetrical pattern, showing a minor asymmetry (LFK index = −1.79) (Appendix F)."
+  },
+  {
+   "sid": "s0168",
+   "section": "3. Results",
+   "text": "When the sensitivity analysis is adjusted for publication bias, there is not anymore statistically significant effect (Appendix F)."
+  },
+  {
+   "sid": "s0169",
+   "section": "3. Results",
+   "text": "Subgroup analyses are detailed in Table 3."
+  },
+  {
+   "sid": "s0170",
+   "section": "3. Results",
+   "text": "Sensitivity analysis of the pain intensity variable for online behavioral techniques against usual care or waiting list."
+  },
+  {
+   "sid": "s0171",
+   "section": "3. Results",
+   "text": "The forest plot summarizes the results of included studies (sample size, mean, standard deviation (SD), standardized mean differences (SMDs), and weight)."
+  },
+  {
+   "sid": "s0172",
+   "section": "3. Results",
+   "text": "The small boxes with the squares represent the point estimate of the effect size and sample size."
+  },
+  {
+   "sid": "s0173",
+   "section": "3. Results",
+   "text": "The lines on either side of the box represent a 95% confidence interval (CI)."
+  },
+  {
+   "sid": "s0174",
+   "section": "3. Results",
+   "text": "Subgroup analyses of the pain intensity, pain interference and self-efficacy outcomes."
+  },
+  {
+   "sid": "s0175",
+   "section": "3. Results",
+   "text": "3.3.2."
+  },
+  {
+   "sid": "s0176",
+   "section": "3. Results",
+   "text": "Pain Intensity (vs. In-Person BMT)"
+  },
+  {
+   "sid": "s0177",
+   "section": "3. Results",
+   "text": "The influence analyses revealed no presence of outliers (Appendix G)."
+  },
+  {
+   "sid": "s0178",
+   "section": "3. Results",
+   "text": "The statistical analysis showed a statistically significant small effect size (5 RCTs; n = 486; SMD = 0.21; 95% CI 0.15, 0.27) of in-person BMT on pain intensity, with no significant heterogeneity (Q = 0.23 (p < 0.99), I2 = 0% (0%, 79.2%), PI 0.14, 0.28)) and a moderate strength of evidence (Figure 2)."
+  },
+  {
+   "sid": "s0179",
+   "section": "3. Results",
+   "text": "Since PI does not cross zero, we can be confident that future studies will not find contradictory results."
+  },
+  {
+   "sid": "s0180",
+   "section": "3. Results",
+   "text": "The drapery plot revealed that the statistically significance of the results is robust through different p-value functions (Appendix G)."
+  },
+  {
+   "sid": "s0181",
+   "section": "3. Results",
+   "text": "With respect to the presence of publication bias, the visual evaluation of the shape of the funnel and Doi plot shown an asymmetrical pattern, showing a major asymmetry (LFK index = −2.36) (Appendix G)."
+  },
+  {
+   "sid": "s0182",
+   "section": "3. Results",
+   "text": "However, the adjustment did not influence the results (Appendix G)."
+  },
+  {
+   "sid": "s0183",
+   "section": "3. Results",
+   "text": "When the sensitivity analysis is adjusted for publication bias, there is no influence of the results (Appendix G)."
+  },
+  {
+   "sid": "s0184",
+   "section": "3. Results",
+   "text": "Synthesis forest plot of pain intensity variable of online behavioral techniques against in-person behavioral techniques."
+  },
+  {
+   "sid": "s0185",
+   "section": "3. Results",
+   "text": "The forest plot summarizes the results of included studies (sample size, mean, standard deviation (SD), standardized mean differences (SMDs), and weight)."
+  },
+  {
+   "sid": "s0186",
+   "section": "3. Results",
+   "text": "The small boxes with the squares represent the point estimate of the effect size and sample size."
+  },
+  {
+   "sid": "s0187",
+   "section": "3. Results",
+   "text": "The lines on either side of the box represent a 95% confidence interval (CI)."
+  },
+  {
+   "sid": "s0188",
+   "section": "3. Results",
+   "text": "3.3.3."
+  },
+  {
+   "sid": "s0189",
+   "section": "3. Results",
+   "text": "Pain Interference (vs. Usual Care/Waiting List)"
+  },
+  {
+   "sid": "s0190",
+   "section": "3. Results",
+   "text": "The influence analyses revealed no presence of outliers (Appendix H)."
+  },
+  {
+   "sid": "s0191",
+   "section": "3. Results",
+   "text": "The statistical analysis showed a statistically significant small effect size (13 RCTs; n = 1642; SMD = −0.24; 95% CI −0.44, −0.05) of e-BMT on pain interference, with a significant heterogeneity (Q = 28.78 (p < 0.01), I2 = 58% (23%, 77%), PI −0.79, 0.31) and a low strength of evidence (Figure 3)."
+  },
+  {
+   "sid": "s0192",
+   "section": "3. Results",
+   "text": "Since PI crosses zero, we cannot be confident that future studies will not find contradictory results."
+  },
+  {
+   "sid": "s0193",
+   "section": "3. Results",
+   "text": "We cannot be confident of the significance of our results, the drapery plot revealed that the statistically significance of the results did not maintain at p = 0.01 (Appendix H)."
+  },
+  {
+   "sid": "s0194",
+   "section": "3. Results",
+   "text": "With respect to the presence of publication bias, the visual evaluation of the shape of the funnel and Doi plot showed a symmetrical pattern, showing no asymmetry (LFK index = −0.21) (Appendix H)."
+  },
+  {
+   "sid": "s0195",
+   "section": "3. Results",
+   "text": "Subgroup analyses are detailed in Table 3."
+  },
+  {
+   "sid": "s0196",
+   "section": "3. Results",
+   "text": "Synthesis forest plot of pain interference variable for online behavioral techniques against usual care or waiting list."
+  },
+  {
+   "sid": "s0197",
+   "section": "3. Results",
+   "text": "The forest plot summarizes the results of included studies (sample size, mean, standard deviation (SD), standardized mean differences (SMDs), and weight)."
+  },
+  {
+   "sid": "s0198",
+   "section": "3. Results",
+   "text": "The small boxes with the squares represent the point estimate of the effect size and sample size."
+  },
+  {
+   "sid": "s0199",
+   "section": "3. Results",
+   "text": "The lines on either side of the box represent a 95% confidence interval (CI)."
+  },
+  {
+   "sid": "s0200",
+   "section": "3. Results",
+   "text": "3.3.4."
+  },
+  {
+   "sid": "s0201",
+   "section": "3. Results",
+   "text": "Kinesiophobia (vs. Usual Care/Waiting List)"
+  },
+  {
+   "sid": "s0202",
+   "section": "3. Results",
+   "text": "The influence analyses revealed that the study from Friesen et al. was an outlier [69], so, we ran a sensitivity analysis without it (Appendix I)."
+  },
+  {
+   "sid": "s0203",
+   "section": "3. Results",
+   "text": "The sensitivity analysis showed a statistically significant small effect size (3 RCTs; n = 340; SMD = −0.57; 95% CI −1.08, −0.06) of e-BMT on kinesiophobia, with no significant heterogeneity (Q = 2.09 (p = 0.35), I2 = 4% (0%, 90%)) and a moderate strength of evidence (Figure 4)."
+  },
+  {
+   "sid": "s0204",
+   "section": "3. Results",
+   "text": "All the subscales of the pain catastrophizing scale were significantly improved."
+  },
+  {
+   "sid": "s0205",
+   "section": "3. Results",
+   "text": "The drapery plot revealed that the statistically significance of the results is robust through different p-value functions (Appendix I)."
+  },
+  {
+   "sid": "s0206",
+   "section": "3. Results",
+   "text": "With respect to the presence of publication bias, the visual evaluation of the shape of the funnel and Doi plot showed an asymmetrical pattern, showing a major asymmetry (LFK index = −4.12) (Appendix G)."
+  },
+  {
+   "sid": "s0207",
+   "section": "3. Results",
+   "text": "When the sensitivity analysis was adjusted for publication bias, there still was a statistically significant small effect (Appendix I)."
+  },
+  {
+   "sid": "s0208",
+   "section": "3. Results",
+   "text": "Sensitivity analysis of the kinesiophobia variable for online behavioral techniques against usual care or waiting list."
+  },
+  {
+   "sid": "s0209",
+   "section": "3. Results",
+   "text": "The forest plot summarizes the results of included studies (sample size, mean, standard deviation (SD), standardized mean differences (SMDs), and weight)."
+  },
+  {
+   "sid": "s0210",
+   "section": "3. Results",
+   "text": "The small boxes with the squares represent the point estimate of the effect size and sample size."
+  },
+  {
+   "sid": "s0211",
+   "section": "3. Results",
+   "text": "The lines on either side of the box represent a 95% confidence interval (CI)."
+  },
+  {
+   "sid": "s0212",
+   "section": "3. Results",
+   "text": "3.3.5."
+  },
+  {
+   "sid": "s0213",
+   "section": "3. Results",
+   "text": "Catastrophizing (vs. Usual Care/Waiting List)"
+  },
+  {
+   "sid": "s0214",
+   "section": "3. Results",
+   "text": "The influence analyses revealed that the studies from Ruehlman et al. and Trudeau et al. were outliers [93,103], so, we ran a sensitivity analysis without them (Appendix J)."
+  },
+  {
+   "sid": "s0215",
+   "section": "3. Results",
+   "text": "The sensitivity analysis showed a statistically significant small effect size (16 RCTs; n = 1613; SMD = −0.40; 95% CI −0.48, −0.32) of e-BMT on catastrophizing, with no significant heterogeneity (Q = 1.76 (p = 0.62) I2 = 31% (0%,56%)) and a moderate strength of evidence (Figure 5)."
+  },
+  {
+   "sid": "s0216",
+   "section": "3. Results",
+   "text": "All the subscales of the pain catastrophizing scale showed statistically significant improvements."
+  },
+  {
+   "sid": "s0217",
+   "section": "3. Results",
+   "text": "The drapery plot revealed that the statistically significance of the results is robust through different p-value functions (Appendix J)."
+  },
+  {
+   "sid": "s0218",
+   "section": "3. Results",
+   "text": "With respect to the presence of publication bias, the visual evaluation of the shape of the funnel and Doi plot showed a symmetrical pattern, showing no asymmetry (LFK index = −0.34) (Appendix J)."
+  },
+  {
+   "sid": "s0219",
+   "section": "3. Results",
+   "text": "Sensitivity analysis of the catastrophizing variable and the subscales of the pain catastrophizing scale (Helplessness, Magnification and Rumination) for online behavioral techniques against usual care or waiting list."
+  },
+  {
+   "sid": "s0220",
+   "section": "3. Results",
+   "text": "The forest plot summarizes the results of included studies (sample size, mean, standard deviation (SD), standardized mean differences (SMDs), and weight)."
+  },
+  {
+   "sid": "s0221",
+   "section": "3. Results",
+   "text": "The small boxes with the squares represent the point estimate of the effect size and sample size."
+  },
+  {
+   "sid": "s0222",
+   "section": "3. Results",
+   "text": "The lines on either side of the box represent a 95% confidence interval (CI)."
+  },
+  {
+   "sid": "s0223",
+   "section": "3. Results",
+   "text": "3.3.6."
+  },
+  {
+   "sid": "s0224",
+   "section": "3. Results",
+   "text": "Self-Efficacy (vs. Usual Care/Waiting List)"
+  },
+  {
+   "sid": "s0225",
+   "section": "3. Results",
+   "text": "The influence analyses revealed that the study from Kleiboer et al. was an outlier [79] (Appendix K) so, we ran a sensitivity analysis without it."
+  },
+  {
+   "sid": "s0226",
+   "section": "3. Results",
+   "text": "The sensitivity analysis showed a statistically significant small effect size (20 RCTs; n = 2811; SMD = 0.38; 95% CI 0.17, 0.60) of e-BMT on self-efficacy, with a significant heterogeneity (Q = 50.41 (p < 0.01), I2 = 62% (29%, 80%), PI −0.14, 0.91) and a low strength of evidence (Figure 6)."
+  },
+  {
+   "sid": "s0227",
+   "section": "3. Results",
+   "text": "Since PI crosses zero, we cannot be confident that future studies will not find contradictory results."
+  },
+  {
+   "sid": "s0228",
+   "section": "3. Results",
+   "text": "The drapery plot revealed that the statistically significance of the results is robust through different p-value functions (Appendix K)."
+  },
+  {
+   "sid": "s0229",
+   "section": "3. Results",
+   "text": "With respect to the presence of publication bias, the visual evaluation of the shape of the funnel and Doi plot showed a symmetrical pattern, showing a minor asymmetry (LFK index = 1.78) (Appendix K)."
+  },
+  {
+   "sid": "s0230",
+   "section": "3. Results",
+   "text": "When the sensitivity analysis was adjusted for publication bias, there was still a statistically significant small effect (Appendix K)."
+  },
+  {
+   "sid": "s0231",
+   "section": "3. Results",
+   "text": "Subgroup analyses are detailed in Table 3."
+  },
+  {
+   "sid": "s0232",
+   "section": "3. Results",
+   "text": "Sensitivity analysis of self-efficacy for online behavioral techniques against usual care or waiting list."
+  },
+  {
+   "sid": "s0233",
+   "section": "3. Results",
+   "text": "The forest plot summarizes the results of included studies (sample size, mean, standard deviation (SD), standardized mean differences (SMDs), and weight)."
+  },
+  {
+   "sid": "s0234",
+   "section": "3. Results",
+   "text": "The small boxes with the squares represent the point estimate of the effect size and sample size."
+  },
+  {
+   "sid": "s0235",
+   "section": "3. Results",
+   "text": "The lines on either side of the box represent a 95% confidence interval (CI)."
+  },
+  {
+   "sid": "s0236",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0237",
+   "section": "4. Discussion",
+   "text": "The aim of this systematic review was to assess the effectiveness of e-BMT in pain-related variables in patients with musculoskeletal chronic pain."
+  },
+  {
+   "sid": "s0238",
+   "section": "4. Discussion",
+   "text": "We found a trivial effect of e-BMT on pain intensity when compared with usual care or waiting list."
+  },
+  {
+   "sid": "s0239",
+   "section": "4. Discussion",
+   "text": "Subgroup analyses showed that e-BMT seems to be more effective in fibromyalgia, internet-based or an application of more than 1 month."
+  },
+  {
+   "sid": "s0240",
+   "section": "4. Discussion",
+   "text": "However, e-BMT showed a statistically significant lower improvement in pain intensity than an equivalent in-person BMT."
+  },
+  {
+   "sid": "s0241",
+   "section": "4. Discussion",
+   "text": "There was a small effect on pain interference, kinesiophobia, and self-efficacy when compared with usual care or waiting list."
+  },
+  {
+   "sid": "s0242",
+   "section": "4. Discussion",
+   "text": "Subgroup analyses showed that e-BMT seems to be more effective in unspecified chronic pain, CBT or self-management intervention, or an intervention that lasts between 1 and 3 months."
+  },
+  {
+   "sid": "s0243",
+   "section": "4. Discussion",
+   "text": "There was a small effect on catastrophizing when compared with usual care or waiting list, however, when analyzed per item, all the subscales (helplessness, rumination and magnification and the overall score) showed a small effect in favor of e-BMT."
+  },
+  {
+   "sid": "s0244",
+   "section": "4. Discussion",
+   "text": "Dario et al. reviewed the effect of e-BMT on chronic LBP patients and found no effect on pain intensity [27]."
+  },
+  {
+   "sid": "s0245",
+   "section": "4. Discussion",
+   "text": "We found that e-BMT had an overall significant effect on pain intensity, however, our subgroup analysis revealed no statistically significant effect for chronic LBP which confirms their results."
+  },
+  {
+   "sid": "s0246",
+   "section": "4. Discussion",
+   "text": "Unlike us, they included only four studies in their meta-analysis."
+  },
+  {
+   "sid": "s0247",
+   "section": "4. Discussion",
+   "text": "Du et al. reviewed the effect of online self-management on chronic LBP [24]."
+  },
+  {
+   "sid": "s0248",
+   "section": "4. Discussion",
+   "text": "Unlike us, they found that an online e-BMT has similar effect in pain intensity, nonetheless, in the present systematic review we add a quantitative analysis to confirm that in-person BMT is more effective."
+  },
+  {
+   "sid": "s0249",
+   "section": "4. Discussion",
+   "text": "We want to emphasize that there are no systematic reviews that provide meta-analyses on the effect of e-BMT, exclusively in adults, compared to usual care/waiting list on different important variables of the chronic pain patient (e.g., catastrophizing, pain interference, kinesiophobia, self-efficacy), nor that provide a quantitative comparison with in-person BMT."
+  },
+  {
+   "sid": "s0250",
+   "section": "4. Discussion",
+   "text": "The COVID-19 pandemic has confronted us with an important barrier to the appropriate management of the patient with chronic pain: social distancing [13,14]."
+  },
+  {
+   "sid": "s0251",
+   "section": "4. Discussion",
+   "text": "Their treatments were undermined by this situation, resulting in a worsening of their condition [13,14]."
+  },
+  {
+   "sid": "s0252",
+   "section": "4. Discussion",
+   "text": "Despite a current improvement of the COVID-19 pandemic situation, it has not concluded and the future is uncertain [121,122]."
+  },
+  {
+   "sid": "s0253",
+   "section": "4. Discussion",
+   "text": "This leaves us with a question from which we must learn to prepare ourselves for the future: how to provide an effective rehabilitation to chronic pain patients when it is impossible to be physically present?"
+  },
+  {
+   "sid": "s0254",
+   "section": "4. Discussion",
+   "text": "TR and the use of new technologies appear as a serious answer to this problem and have been recommended worldwide [14,123]."
+  },
+  {
+   "sid": "s0255",
+   "section": "4. Discussion",
+   "text": "Patients with chronic pain highlight the importance of health professionals to give them the tools to cope with the burden of chronic pain [124]. e-BMT offers the possibility to give to the patient tools to self-manage its condition through the different BMT (e.g., CBT, ACT) whatever the patient’s situation: from geographic isolation to social distancing."
+  },
+  {
+   "sid": "s0256",
+   "section": "4. Discussion",
+   "text": "In the present systematic review, we found that e-BMT is effective in the management of the patient with chronic pain."
+  },
+  {
+   "sid": "s0257",
+   "section": "4. Discussion",
+   "text": "We found that in-person BMT was superior to e-BMT in improving pain intensity."
+  },
+  {
+   "sid": "s0258",
+   "section": "4. Discussion",
+   "text": "Lewis et al. studied how patients perceived the transition from in-person to online treatment and found that 40% of patients thought the transition to online treatment may have affected the effectiveness of the treatment, and even more, 68% said they would not want to continue online when it would be possible to do so in person [125]."
+  },
+  {
+   "sid": "s0259",
+   "section": "4. Discussion",
+   "text": "Our results could be explained by some patients’ preference for face-to-face treatment and, therefore, some patients may have the worst expectations about their treatment."
+  },
+  {
+   "sid": "s0260",
+   "section": "4. Discussion",
+   "text": "Future studies should evaluate patient expectations of e-BMT as a possible confounding factor."
+  },
+  {
+   "sid": "s0261",
+   "section": "4. Discussion",
+   "text": "Finally, the data must be considered with caution due to the heterogeneity of the sample, although a subgroup analysis was carried out to assess the effect of each intervention within BMTs and also within each specific clinical population."
+  },
+  {
+   "sid": "s0262",
+   "section": "4. Discussion",
+   "text": "One of the things that the authors reflect on the results obtained is whether they are generalizable to all patients with persistent pain of musculoskeletal origin."
+  },
+  {
+   "sid": "s0263",
+   "section": "4. Discussion",
+   "text": "The answer would be that it depends."
+  },
+  {
+   "sid": "s0264",
+   "section": "4. Discussion",
+   "text": "First, it would have to be seen whether or not they have the presence of psychosocial variables such as catastrophic thoughts, movement-related fear or lack of self-efficacy."
+  },
+  {
+   "sid": "s0265",
+   "section": "4. Discussion",
+   "text": "If these variables are not present, it would make little sense to implement interventions aimed at improving them."
+  },
+  {
+   "sid": "s0266",
+   "section": "4. Discussion",
+   "text": "However, if they are present and can have an impact on the lives of patients with persistent pain, these tools should be considered."
+  },
+  {
+   "sid": "s0267",
+   "section": "4. Discussion",
+   "text": "However, future studies are necessary, especially in order to homogenize the sample, something that is always sought after in the treatment of patients with pain."
+  },
+  {
+   "sid": "s0268",
+   "section": "4. Discussion",
+   "text": "4.1."
+  },
+  {
+   "sid": "s0269",
+   "section": "4. Discussion",
+   "text": "Practical implication"
+  },
+  {
+   "sid": "s0270",
+   "section": "4. Discussion",
+   "text": "About clinical implications, the results showed good results in favor of e-BMT."
+  },
+  {
+   "sid": "s0271",
+   "section": "4. Discussion",
+   "text": "This gives us an effective treatment window in the COVID-19 era, so we are going to have a greater impact on patients with persistent pain."
+  },
+  {
+   "sid": "s0272",
+   "section": "4. Discussion",
+   "text": "In addition, there is a decentralization of interventions, which may have some positive effects such as improving and increasing adherence to treatments due to easier accessibility, as well as lowering barriers to access or facilitating follow-up."
+  },
+  {
+   "sid": "s0273",
+   "section": "4. Discussion",
+   "text": "Future studies should also focus on longer follow-ups to see this effectiveness and evaluate variables such as motivation or adherence to chronic pain treatments."
+  },
+  {
+   "sid": "s0274",
+   "section": "4. Discussion",
+   "text": "Finally, telemedicine rehabilitation may lead to lower costs for both patients and therapists, which may reduce waiting lists for clinical treatments."
+  },
+  {
+   "sid": "s0275",
+   "section": "4. Discussion",
+   "text": "4.2."
+  },
+  {
+   "sid": "s0276",
+   "section": "4. Discussion",
+   "text": "Limitations"
+  },
+  {
+   "sid": "s0277",
+   "section": "4. Discussion",
+   "text": "Despite the use of subgroup analyses to study the heterogeneity between studies, the difference between the protocols of e-BMT prevents us to offer to health professionals a specific intervention design to implement."
+  },
+  {
+   "sid": "s0278",
+   "section": "4. Discussion",
+   "text": "After adjusting for publication bias, our results on pain intensity versus usual care were no more statistically significant, so our results should be interpreted with caution."
+  },
+  {
+   "sid": "s0279",
+   "section": "4. Discussion",
+   "text": "Our results on pain intensity, pain interference and self-efficacy are supported by only very low to low quality of evidence, true effects might be or are probably different from our estimated effects [126]."
+  },
+  {
+   "sid": "s0280",
+   "section": "4. Discussion",
+   "text": "No study showed a low risk of bias according to the RoB2 scale, future studies should improve their quality to improve the confidence we can have in their results."
+  },
+  {
+   "sid": "s0281",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0282",
+   "section": "5. Conclusions",
+   "text": "Based on the results obtained, e-BMT seems to be an effective option for the management of patients with musculoskeletal conditions with chronic musculoskeletal pain, especially in the era of COVID-19 where social distancing must be privileged."
+  },
+  {
+   "sid": "s0283",
+   "section": "5. Conclusions",
+   "text": "However, it does not appear superior to in-person BMT in terms of improving pain intensity."
+  },
+  {
+   "sid": "s0284",
+   "section": "Appendix A. PRISMA 2020 Flow Diagram",
+   "text": "Appendix A. PRISMA 2020 Flow Diagram"
+  },
+  {
+   "sid": "s0285",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "Appendix B. Search Strategies in the Different Electronic Databases"
+  },
+  {
+   "sid": "s0286",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "Pubmed—350 results"
+  },
+  {
+   "sid": "s0287",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "((“Web”) OR (“ehealth”) OR (“mhealth”) OR (“remote treatment”) OR (“digital treatment”) OR (“Mobile Applications”[MesH]) OR (“Software”[Mesh]) OR (“Online”) OR (“Telephone”) OR (“Cell phone”[MesH]) OR (“eTherapy”) OR (“Internet”) OR (“Online”) OR (“Telerehabilitation”) OR (“Internet-Based Intervention”[MesH]) OR (“Telerehabilitation”[MesH]) OR (Telemedicine[MesH])) AND ((“Chronic Pain”) OR (“Chronic Pain”[Mesh])) AND (randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR clinical trials as topic[mesh:noexp] OR randomly[tiab] OR trial[ti] NOT (animals[mh] NOT humans [mh]) NOT (“protocol”) NOT (“Review”))"
+  },
+  {
+   "sid": "s0288",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "CINAHL—173 results"
+  },
+  {
+   "sid": "s0289",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "(web or internet or online or mobile or remote treatment or digital treatment or Internet-Based Intervention or Telerehabilitation or Telemedicine) AND (chronic pain or persistent pain or long term pain or long-term pain) AND (randomized controlled trials or rct or randomised control trials) NOT (systematic review or meta-analysis or literature review or review of literature) NOT (pediatric or child or children or infant or adolescent)"
+  },
+  {
+   "sid": "s0290",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "Psychology and Behavioral Sciences Collection (EBSCO)—12 results"
+  },
+  {
+   "sid": "s0291",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "(web or internet or online or mobile or remote treatment or digital treatment or Internet-Based Intervention or Telerehabilitation or Telemedicine or) AND (chronic pain or persistent pain or long term pain or long-term pain) AND (randomized controlled trials or rct or randomised control trials) NOT (systematic review or meta-analysis or literature review or review of literature) NOT (pediatric)"
+  },
+  {
+   "sid": "s0292",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "APA PsychINFO—75 results"
+  },
+  {
+   "sid": "s0293",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "(web or websites or internet or online or Online Therapy or mobile or Mobile Applications or remote treatment or digital treatment or Digital Interventions or Internet-Based Intervention or Telerehabilitation or Telemedicine) AND (chronic pain or persistent pain or long term pain or long-term pain) AND (randomized controlled trials or rct or randomised control trials) NOT (systematic review or meta-analysis or literature review or review of literature) NOT (pediatric or child or children or infant or adolescent)"
+  },
+  {
+   "sid": "s0294",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "Web of science—49 studies"
+  },
+  {
+   "sid": "s0295",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "TI = (Web OR eearth OR melth OR remote treatment OR digital treatment OR Mobile Applications OR Software OR Online OR Telephone OR Cell phone OR estherapy OR Internet OR Online OR Telerehabilitation OR Internet-Based Intervention OR Telerehabilitation OR Telemedicine) AND TI = (Chronic pain) AND TI = (randomi?ed controlled trial* OR rct)"
+  },
+  {
+   "sid": "s0296",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "Google Scholar"
+  },
+  {
+   "sid": "s0297",
+   "section": "Appendix B. Search Strategies in the Different Electronic Databases",
+   "text": "(“web” OR “online” OR “internet” OR “mobile” OR “telerehabilitation” OR “telemedicine”) AND [allintitle:”chronic pain” OR “persistent pain”] AND (“randomized controlled trial” OR “randomised controlled trial OR “RCT”)-review"
+  },
+  {
+   "sid": "s0298",
+   "section": "Appendix C. Details of the Interventions",
+   "text": "Appendix C. Details of the Interventions"
+  },
+  {
+   "sid": "s0299",
+   "section": "Appendix D. Assessment of the Studies Quality Based on PEDro Scale",
+   "text": "Appendix D. Assessment of the Studies Quality Based on PEDro Scale"
+  },
+  {
+   "sid": "s0300",
+   "section": "Appendix E. Risk of Bias Summary according to the ROB2 Scale",
+   "text": "Appendix E. Risk of Bias Summary according to the ROB2 Scale"
+  },
+  {
+   "sid": "s0301",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable"
+  },
+  {
+   "sid": "s0302",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Forest plot with all the studies"
+  },
+  {
+   "sid": "s0303",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Influence analyses of all the studies"
+  },
+  {
+   "sid": "s0304",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Leave-one-out figure of all the studies"
+  },
+  {
+   "sid": "s0305",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Contour-enhanced funnel plot of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0306",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Doi plot and LFK index of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0307",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Drapery plot of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0308",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Contour-enhanced funnel plot of the studies included in the sensitivity analysis and the studies filled to adjust for publication bias"
+  },
+  {
+   "sid": "s0309",
+   "section": "Appendix F. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable",
+   "text": "Forest plot of the studies included in the sensitivity analysis and the studies filled to adjust for publication bias"
+  },
+  {
+   "sid": "s0310",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)"
+  },
+  {
+   "sid": "s0311",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "Influence Analyses of all the studies"
+  },
+  {
+   "sid": "s0312",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "Leave-one-out figure of all the studies"
+  },
+  {
+   "sid": "s0313",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "Contour-enhanced funnel plot of all the studies"
+  },
+  {
+   "sid": "s0314",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "Doi plot and LFK index of all the studies"
+  },
+  {
+   "sid": "s0315",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "Drapery plot of all the studies"
+  },
+  {
+   "sid": "s0316",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "Contour-enhanced funnel plot of the studies included in the sensitivity analysis and the studies filled to adjust for publication bias."
+  },
+  {
+   "sid": "s0317",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "The Trim and Fill Method did not add any study."
+  },
+  {
+   "sid": "s0318",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "Forest plot of the studies included in the sensitivity analysis and the studies filled to adjust for publication bias."
+  },
+  {
+   "sid": "s0319",
+   "section": "Appendix G. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Intensity Variable (e-BMT vs. In-Person BMT)",
+   "text": "The Trim and Fill Method did not add any study."
+  },
+  {
+   "sid": "s0320",
+   "section": "Appendix H. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Interference Variable",
+   "text": "Appendix H. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Interference Variable"
+  },
+  {
+   "sid": "s0321",
+   "section": "Appendix H. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Interference Variable",
+   "text": "Influence Analyses of all the studies"
+  },
+  {
+   "sid": "s0322",
+   "section": "Appendix H. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Interference Variable",
+   "text": "Leave-one-out figure of all the studies"
+  },
+  {
+   "sid": "s0323",
+   "section": "Appendix H. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Interference Variable",
+   "text": "Contour-enhanced funnel plot of all the studies"
+  },
+  {
+   "sid": "s0324",
+   "section": "Appendix H. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Interference Variable",
+   "text": "Doi plot and LFK index of all the studies"
+  },
+  {
+   "sid": "s0325",
+   "section": "Appendix H. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Pain Interference Variable",
+   "text": "Drapery plot of all the studies"
+  },
+  {
+   "sid": "s0326",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable"
+  },
+  {
+   "sid": "s0327",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Forest plot of all studies"
+  },
+  {
+   "sid": "s0328",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Influence analyses of all studies"
+  },
+  {
+   "sid": "s0329",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Leave-one-out figure of all studies"
+  },
+  {
+   "sid": "s0330",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Contour-enhanced funnel plot of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0331",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Doi plot and LFK index of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0332",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Drapery plot of all studies of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0333",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Contour-enhanced funnel plot of the studies included in the sensitivity analysis and the studies filled to adjust for publication bias"
+  },
+  {
+   "sid": "s0334",
+   "section": "Appendix I. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Kinesiophobia Variable",
+   "text": "Forest plot of the studies included in the sensitivity analysis and the studies filled to adjust for publication bias"
+  },
+  {
+   "sid": "s0335",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable"
+  },
+  {
+   "sid": "s0336",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Forest plot of all studies"
+  },
+  {
+   "sid": "s0337",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Influence analyses of all the studies for the Overall score subgroup"
+  },
+  {
+   "sid": "s0338",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Leave-one-out figure of all the studies for the Overall score subgroup"
+  },
+  {
+   "sid": "s0339",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Influence Analyses of all the studies for the Helplessness score subgroup"
+  },
+  {
+   "sid": "s0340",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Leave-one-out figure of all the studies for the Helplessness score subgroup"
+  },
+  {
+   "sid": "s0341",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Influence analyses of all the studies for the Magnification score subgroup"
+  },
+  {
+   "sid": "s0342",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Leave-one-out figure of all the studies for the Magnification score subgroup"
+  },
+  {
+   "sid": "s0343",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Influence Analyses of all the studies for the Rumination score subgroup"
+  },
+  {
+   "sid": "s0344",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Leave-one-out figure of all the studies for the Rumination score subgroup"
+  },
+  {
+   "sid": "s0345",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Contour-enhanced funnel plot of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0346",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Doi plot and LFK index of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0347",
+   "section": "Appendix J. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Catastrophizing Variable",
+   "text": "Drapery plot of the studies included in the sensitivity analysis"
+  },
+  {
+   "sid": "s0348",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy"
+  },
+  {
+   "sid": "s0349",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Forest plot of all studies"
+  },
+  {
+   "sid": "s0350",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Influence analyses of all studies"
+  },
+  {
+   "sid": "s0351",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Leave-one-out figure of all studies"
+  },
+  {
+   "sid": "s0352",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Contour-enhanced funnel plot of the sensitivity analysis"
+  },
+  {
+   "sid": "s0353",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Doi plot and LFK index of all studies"
+  },
+  {
+   "sid": "s0354",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Drapery plot of all studies"
+  },
+  {
+   "sid": "s0355",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Contour-enhanced funnel plot of the studies included in the sensitivity analysis and the studies filled to adjust for publication bias"
+  },
+  {
+   "sid": "s0356",
+   "section": "Appendix K. Statistical Exploration of Heterogeneity, Outliers, Robustness and Publication Bias for the Self-Efficacy",
+   "text": "Forest plot of the studies included in the sensitivity analysis and the studies filled to adjust for publication bias"
+  },
+  {
+   "sid": "s0357",
+   "section": "Author Contributions",
+   "text": "Author Contributions"
+  },
+  {
+   "sid": "s0358",
+   "section": "Author Contributions",
+   "text": "Conceptualization, F.C.-M., L.L.-B. and C.V.-R.; methodology, F.C.-M., C.V.-R. and L.S.-M.; software, C.V.-R.; validation, J.C."
+  },
+  {
+   "sid": "s0359",
+   "section": "Author Contributions",
+   "text": "(Joaquín Calatayud), M.R.-P., L.L.-B. and J.C."
+  },
+  {
+   "sid": "s0360",
+   "section": "Author Contributions",
+   "text": "(José Casaña); formal analysis, F.C.-M. and C.V.-R.; investigation, F.C.-M., C.V.-R., L.S.-M., L.L.-B. and J.C."
+  },
+  {
+   "sid": "s0361",
+   "section": "Author Contributions",
+   "text": "(José Casaña); resources, A.H.-G., J.C."
+  },
+  {
+   "sid": "s0362",
+   "section": "Author Contributions",
+   "text": "(Joaquín Calatayud) and J.C."
+  },
+  {
+   "sid": "s0363",
+   "section": "Author Contributions",
+   "text": "(José Casaña); data curation, F.C.-M., L.S.-M., A.H.-G., M.R.-P. and C.V.-R.; writing—original draft preparation, all authors; writing—review and editing, all authors; visualization, all authors; supervision, F.C.-M. and J.C."
+  },
+  {
+   "sid": "s0364",
+   "section": "Author Contributions",
+   "text": "(José Casaña); project administration, J.C."
+  },
+  {
+   "sid": "s0365",
+   "section": "Author Contributions",
+   "text": "(José Casaña)."
+  },
+  {
+   "sid": "s0366",
+   "section": "Author Contributions",
+   "text": "All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0367",
+   "section": "Funding",
+   "text": "Funding"
+  },
+  {
+   "sid": "s0368",
+   "section": "Funding",
+   "text": "This research received no external funding."
+  },
+  {
+   "sid": "s0369",
+   "section": "Institutional Review Board Statement",
+   "text": "Institutional Review Board Statement"
+  },
+  {
+   "sid": "s0370",
+   "section": "Institutional Review Board Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0371",
+   "section": "Informed Consent Statement",
+   "text": "Informed Consent Statement"
+  },
+  {
+   "sid": "s0372",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0373",
+   "section": "Data Availability Statement",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0374",
+   "section": "Data Availability Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0375",
+   "section": "Conflicts of Interest",
+   "text": "Conflicts of Interest"
+  },
+  {
+   "sid": "s0376",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflict of interest."
+  },
+  {
+   "sid": "s0377",
+   "section": "Footnotes",
+   "text": "Footnotes"
+  },
+  {
+   "sid": "s0378",
+   "section": "Footnotes",
+   "text": "Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+  },
+  {
+   "sid": "s0379",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0380",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0381",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0382",
+   "section": "Associated Data",
+   "text": "Not applicable."
+  }
+ ]
+}

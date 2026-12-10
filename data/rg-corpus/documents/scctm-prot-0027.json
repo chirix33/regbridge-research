@@ -1,0 +1,2467 @@
+{
+ "doc_id": "scctm-prot-0027",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC6893558",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 27,
+  "scctm_split": "valid",
+  "paired_doc_id": "scctm-res-0027",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/027_PMC6893558.txt",
+  "text_sha256": "a423b35c5a474e59ab27b2f58d58ddd1db9be86110c315ed83ac8a745fe5eeda"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Remotely Monitored Gamification and Social Incentives to Improve Glycemic Control Among Adults With Uncontrolled Type 2 Diabetes (iDiabetes): Protocol for a Randomized Controlled Trial",
+   "is_header": false,
+   "start": 0,
+   "end": 184
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 186,
+   "end": 197
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 199,
+   "end": 213
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Type 2 diabetes is a significant cause of morbidity and mortality in the United States.",
+   "is_header": false,
+   "start": 215,
+   "end": 302
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Lifestyle modifications including increasing physical activity and losing weight have been demonstrated to improve glycemic control.",
+   "is_header": false,
+   "start": 303,
+   "end": 435
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "However, most patients struggle to make these changes.",
+   "is_header": false,
+   "start": 436,
+   "end": 490
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Many stakeholders are interested in using gamification and social incentives to increase engagement in healthy behaviors.",
+   "is_header": false,
+   "start": 491,
+   "end": 612
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "However, these approaches often do not appropriately leverage insights from behavioral economics that could be used to address predictable barriers to behavior change.",
+   "is_header": false,
+   "start": 613,
+   "end": 780
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Objective"
+   ],
+   "text": "Objective",
+   "is_header": true,
+   "start": 782,
+   "end": 795
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Objective"
+   ],
+   "text": "This study aimed to describe the protocol for the Influencing DIabetics to Adapt Behaviors related to Exercise and weighT by Enhancing Social incentives (iDiabetes) trial, which aimed to evaluate the effectiveness of gamification interventions that leverage insights from behavioral economics to enhance supportive, competitive, or collaborative social incentives to improve glycemic control, promote weight loss, and increase physical activity among overweight and obese adults with type 2 diabetes.",
+   "is_header": false,
+   "start": 797,
+   "end": 1297
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 1299,
+   "end": 1310
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "We are conducting a one-year four-arm randomized controlled trial of 361 overweight and obese patients with type 2 diabetes and a glycated hemoglobin (HbA1c) level ≥8.0.",
+   "is_header": false,
+   "start": 1312,
+   "end": 1481
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Wireless weight scales and wearable devices are provided to remotely monitor weight and physical activity and transmit data to the study team.",
+   "is_header": false,
+   "start": 1482,
+   "end": 1624
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Patients are recruited by email, following which they establish a baseline measure of weight, daily step count, HbA1c level, and low-density lipoprotein cholesterol level and then repeat these measures at 6 and 12 months.",
+   "is_header": false,
+   "start": 1625,
+   "end": 1846
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "The control arm receives no other interventions.",
+   "is_header": false,
+   "start": 1847,
+   "end": 1895
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Patients randomized to one of the three intervention arms are entered into a game designed using insights from behavioral economics to enhance supportive, competitive, or collaborative social incentives.",
+   "is_header": false,
+   "start": 1896,
+   "end": 2099
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "To examine predictors of strong or poor performance, participants completed validated questionnaires on a range of areas including their personality, risk preferences, and social network.",
+   "is_header": false,
+   "start": 2100,
+   "end": 2287
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Results",
+   "is_header": true,
+   "start": 2289,
+   "end": 2300
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Enrollment of 361 patients was completed in January 2019.",
+   "is_header": false,
+   "start": 2302,
+   "end": 2359
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Results are expected in 2020.",
+   "is_header": false,
+   "start": 2360,
+   "end": 2389
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusions"
+   ],
+   "text": "Conclusions",
+   "is_header": true,
+   "start": 2391,
+   "end": 2406
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusions"
+   ],
+   "text": "The iDiabetes trial represents a scalable model to remotely monitor the daily health behaviors of adults with type 2 diabetes.",
+   "is_header": false,
+   "start": 2408,
+   "end": 2534
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusions"
+   ],
+   "text": "Results from this trial will help provide insights into how to improve management of patients with type 2 diabetes.",
+   "is_header": false,
+   "start": 2535,
+   "end": 2650
+  },
+  {
+   "sid": "s0023",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial Registration"
+   ],
+   "text": "Trial Registration",
+   "is_header": true,
+   "start": 2652,
+   "end": 2674
+  },
+  {
+   "sid": "s0024",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial Registration"
+   ],
+   "text": "ClinicalTrials.gov  NCT02961192",
+   "is_header": false,
+   "start": 2676,
+   "end": 2707
+  },
+  {
+   "sid": "s0025",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "International Registered Report Identifier (IRRID)"
+   ],
+   "text": "International Registered Report Identifier (IRRID)",
+   "is_header": true,
+   "start": 2709,
+   "end": 2763
+  },
+  {
+   "sid": "s0026",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "International Registered Report Identifier (IRRID)"
+   ],
+   "text": "DERR1-10.2196/14180",
+   "is_header": false,
+   "start": 2765,
+   "end": 2784
+  },
+  {
+   "sid": "s0027",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "International Registered Report Identifier (IRRID)"
+   ],
+   "text": "Keywords: behavioral economics, gamification, social incentives, diabetes, glycemic control weight, physical activity, remote monitoring, wearable devices",
+   "is_header": false,
+   "start": 2786,
+   "end": 2940
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Introduction",
+   "is_header": true,
+   "start": 2942,
+   "end": 2957
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2959,
+   "end": 2973
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "Type 2 diabetes is a significant cause of morbidity and mortality in the United States [1,2].",
+   "is_header": false,
+   "start": 2975,
+   "end": 3068
+  },
+  {
+   "sid": "s0031",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "Lifestyle modifications including increasing physical activity and losing weight have been demonstrated to improve glycemic control [3,4].",
+   "is_header": false,
+   "start": 3069,
+   "end": 3207
+  },
+  {
+   "sid": "s0032",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "However, changing daily health behaviors can be challenging for many patients, especially those who start with lower levels of motivation.",
+   "is_header": false,
+   "start": 3208,
+   "end": 3346
+  },
+  {
+   "sid": "s0033",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "Recently, many stakeholders have become interested in using mobile technologies to passively monitor these daily behaviors and to deploy interventions at a broader scale [5,6].",
+   "is_header": false,
+   "start": 3347,
+   "end": 3523
+  },
+  {
+   "sid": "s0034",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "Gamification is the use of game design elements in nongame settings and is increasingly being used in interventions to promote healthy behaviors [7].",
+   "is_header": false,
+   "start": 3525,
+   "end": 3674
+  },
+  {
+   "sid": "s0035",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "Although gamification is used widely, it is often not designed to incorporate theories from health behavior [8-11].",
+   "is_header": false,
+   "start": 3675,
+   "end": 3790
+  },
+  {
+   "sid": "s0036",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "Behavioral economics is a field that incorporates principles from psychology and economics to help us understand why individuals make decisions that are predictably irrational [12,13].",
+   "is_header": false,
+   "start": 3791,
+   "end": 3975
+  },
+  {
+   "sid": "s0037",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "For example, individuals tend to be more motivated to avoid losses than gain an equivalent reward [14-16], by immediate rather than delayed gratification [17], and they tend to avoid the feeling of regret [18].",
+   "is_header": false,
+   "start": 3976,
+   "end": 4186
+  },
+  {
+   "sid": "s0038",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "In a randomized trial, members of our group found that insights from behavioral economics could be embedded within gamification design to enhance social incentives such as accountability, peer support, and collaboration to significantly increase physical activity among families in the community [19].",
+   "is_header": false,
+   "start": 4187,
+   "end": 4488
+  },
+  {
+   "sid": "s0039",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Background"
+   ],
+   "text": "We have also conducted a pilot study to demonstrate how these approaches could be used to promote weight loss [20].",
+   "is_header": false,
+   "start": 4489,
+   "end": 4604
+  },
+  {
+   "sid": "s0040",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Objective"
+   ],
+   "text": "Objective",
+   "is_header": true,
+   "start": 4606,
+   "end": 4619
+  },
+  {
+   "sid": "s0041",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Objective"
+   ],
+   "text": "The objective of this article was to describe the protocol for the Influencing DIabetics to Adapt Behaviors related to Exercise and weighT by Enhancing Social incentives (iDiabetes) trial, which aimed to evaluate the effectiveness of gamification interventions that leverage insights from behavioral economics to enhance either supportive, competitive, or collaborative social incentives to improve glycemic control, promote weight loss, and increase physical activity among overweight and obese adults with type 2 diabetes.",
+   "is_header": false,
+   "start": 4621,
+   "end": 5145
+  },
+  {
+   "sid": "s0042",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Objective"
+   ],
+   "text": "This builds upon on our previous work by testing more types of social incentives and implementing them with a more high-risk population.",
+   "is_header": false,
+   "start": 5146,
+   "end": 5282
+  },
+  {
+   "sid": "s0043",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction",
+    "Objective"
+   ],
+   "text": "The trial recruited patients from Penn Medicine, an academic health system in Philadelphia, and used a Web-based platform at the University of Pennsylvania, called Way to Health [21], which facilitated virtual recruitment, Web-based informed consent, automated study communication, and remote monitoring of behavior.",
+   "is_header": false,
+   "start": 5283,
+   "end": 5599
+  },
+  {
+   "sid": "s0044",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 5601,
+   "end": 5611
+  },
+  {
+   "sid": "s0045",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "Study Design",
+   "is_header": true,
+   "start": 5613,
+   "end": 5629
+  },
+  {
+   "sid": "s0046",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "iDiabetes is a 4-arm randomized controlled trial with a 1-year intervention period.",
+   "is_header": false,
+   "start": 5631,
+   "end": 5714
+  },
+  {
+   "sid": "s0047",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "The trial was conducted using Way to Health [21], an automated information technology platform at the University of Pennsylvania that integrates wireless devices, conducts clinical trial randomization and enrollment processes, delivers messaging (via text or email), delivers self- administered surveys, automates payment transfers, and securely captures data for research purposes.",
+   "is_header": false,
+   "start": 5715,
+   "end": 6097
+  },
+  {
+   "sid": "s0048",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "This platform has been used to run over 100 clinical trials including several by our group focusing on physical activity and weight loss [8,15,16,19,20,22-25].",
+   "is_header": false,
+   "start": 6098,
+   "end": 6257
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "All participants received US $25 for completing laboratory testing to assess baseline hemoglobin A1c (HbA1c) and low-density lipoprotein cholesterol (LDL-C) during the enrollment process.",
+   "is_header": false,
+   "start": 6258,
+   "end": 6445
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "Participants who were eligible and completed enrollment into the study received an additional US $25.",
+   "is_header": false,
+   "start": 6446,
+   "end": 6547
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "Participants received US $50 to obtain laboratory tests (HbA1c and LDL-C) and conduct a virtual weigh-in at home via FaceTime (Apple Inc.) or Skype (Microsoft Inc) after 6 months and 12 months, similar to prior work [20].",
+   "is_header": false,
+   "start": 6548,
+   "end": 6769
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "Participants were randomly assigned to the control arm or 1 of 3 gamification intervention arms designed to enhance supportive, competitive, or collaborative social incentives.",
+   "is_header": false,
+   "start": 6770,
+   "end": 6946
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "Data on participant characteristics were collected through validated questionnaires.",
+   "is_header": false,
+   "start": 6947,
+   "end": 7031
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study Design"
+   ],
+   "text": "The University of Pennsylvania Institutional Review Board approved the study.",
+   "is_header": false,
+   "start": 7032,
+   "end": 7109
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Recruitment"
+   ],
+   "text": "Participant Recruitment",
+   "is_header": true,
+   "start": 7111,
+   "end": 7138
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Recruitment"
+   ],
+   "text": "Potential participants were identified from EPIC, the electronic health record at Penn Medicine, by using Penn Data Store (the health system’s clinical data warehouse) and Clarity, an EPIC reporting database.",
+   "is_header": false,
+   "start": 7140,
+   "end": 7348
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Recruitment"
+   ],
+   "text": "The study team sent email invitations, letters, and made phone calls introducing the study and its eligibility criteria with instructions on how to learn more and begin the enrollment process online.",
+   "is_header": false,
+   "start": 7349,
+   "end": 7548
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Recruitment"
+   ],
+   "text": "Recruitment occurred from January 23, 2017, to January 7, 2019.",
+   "is_header": false,
+   "start": 7549,
+   "end": 7612
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Recruitment"
+   ],
+   "text": "Participants were eligible for the program if they were aged between 18 and 70 years, they were able to read and provide informed consent to participate, they had a diagnosis of type 2 diabetes with an HbA1c level of 8.0 or greater within the last 90 days, they had a self-reported body mass index of 25 or greater, and they owned a smartphone or tablet compatible with the wearable device and wireless weight scale.",
+   "is_header": false,
+   "start": 7614,
+   "end": 8030
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Recruitment"
+   ],
+   "text": "Participants were excluded if there was a condition that made their participation unfeasible (eg, inability to provide informed consent and illiteracy or inability to speak, read, and write English), if there was a condition that made participation unsafe (eg, pregnancy, previous diagnosis of an eating disorder, or history of unsafe weight loss practices), or if he or she was already enrolled in another study targeting physical activity, weight loss, or glycemic control or any other medical conditions or reasons because of which the participant would be unable to complete the 1-year program.",
+   "is_header": false,
+   "start": 8031,
+   "end": 8629
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "Participant Enrollment",
+   "is_header": true,
+   "start": 8631,
+   "end": 8657
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "Interested participants were instructed to visit the study website to create an account, review and complete informed consent, and complete the eligibility survey.",
+   "is_header": false,
+   "start": 8659,
+   "end": 8822
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "Eligible participants who had not recently had blood tests were then instructed to obtain baseline HbA1c and LDL-C laboratory tests that were conducted at either a qualifying Penn Medicine facility or a Quest Diagnostics laboratory.",
+   "is_header": false,
+   "start": 8823,
+   "end": 9055
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "Participants were also instructed to complete a series of assessments including surveys and validated questionnaires described in Table 1.",
+   "is_header": false,
+   "start": 9056,
+   "end": 9194
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "These included a baseline survey assessing sociodemographic and health characteristics, the domain-specific risk-tasking survey collecting data related to risk preferences [26], personality type (Big Five Inventory) [27], and the Medical Outcomes Study Social Support survey [28].",
+   "is_header": false,
+   "start": 9195,
+   "end": 9475
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "The qualitative assessment at the end of the study is conducted through an online survey and participants are asked to rate their satisfaction with the devices, interventions, and study overall by using Likert scales (strongly agree, agree, neutral, disagree, and strongly disagree).",
+   "is_header": false,
+   "start": 9476,
+   "end": 9759
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "Participants are also asked to respond to open-ended prompts to describe ways in which their experience helped or did not help them to lose weight, increase physical activity, and manage their diabetes.",
+   "is_header": false,
+   "start": 9760,
+   "end": 9962
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "Table 1 Participant survey assessments.",
+   "is_header": false,
+   "start": 9964,
+   "end": 10007
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "After baseline assessments were completed, participants were mailed a wearable device (Withings Steel) and were given instructions on how to authorize the device to send data to the Way to Health technology platform (Figure 1).",
+   "is_header": false,
+   "start": 10009,
+   "end": 10236
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "This wearable device tracked physical activity (daily step count) and sleep (minutes of total sleep, light sleep, and deep sleep).",
+   "is_header": false,
+   "start": 10237,
+   "end": 10367
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "These types of devices have been demonstrated by our previous study to be accurate for tracking step counts [29].",
+   "is_header": false,
+   "start": 10368,
+   "end": 10481
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "The wearable device was waterproof and had a battery that lasted about 6 months.",
+   "is_header": false,
+   "start": 10482,
+   "end": 10562
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "Participants were provided with a replacement battery at the beginning of the study and, if necessary, were mailed a new battery later.",
+   "is_header": false,
+   "start": 10563,
+   "end": 10698
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "The study team was available on phone to help participants set up the wearable device.",
+   "is_header": false,
+   "start": 10699,
+   "end": 10785
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant Enrollment"
+   ],
+   "text": "Figure 1 Depiction of the wireless devices used by participants.",
+   "is_header": false,
+   "start": 10789,
+   "end": 10853
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Baseline Step Count"
+   ],
+   "text": "Baseline Step Count",
+   "is_header": true,
+   "start": 10855,
+   "end": 10878
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Baseline Step Count"
+   ],
+   "text": "Once the participants’ wearable device was setup and connected to the study, they were asked to get used to wearing the device for several weeks.",
+   "is_header": false,
+   "start": 10880,
+   "end": 11025
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Baseline Step Count"
+   ],
+   "text": "During this period, a baseline step count was estimated using the second week of data—a method used in previous work [16,19].",
+   "is_header": false,
+   "start": 11026,
+   "end": 11151
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Baseline Step Count"
+   ],
+   "text": "The first week of data was ignored to diminish the potential upward bias of the estimate from higher activity during initial device use.",
+   "is_header": false,
+   "start": 11152,
+   "end": 11288
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Baseline Step Count"
+   ],
+   "text": "To prevent potential mismeasurement, we ignored any daily values less than 1000 steps because evidence indicates that these values are unlikely to represent capture of the actual activity [30,31].",
+   "is_header": false,
+   "start": 11289,
+   "end": 11485
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Baseline Step Count"
+   ],
+   "text": "If less than 4 days of data were available during the second week, the patient was contacted to inquire about any device issues, and the run-in period was expanded until at least four days of data were captured.",
+   "is_header": false,
+   "start": 11486,
+   "end": 11697
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "In-Person Visit and Randomization",
+   "is_header": true,
+   "start": 11699,
+   "end": 11736
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "After a baseline step count had been established, the participant was scheduled for an in-person visit with the study team to complete the enrollment process.",
+   "is_header": false,
+   "start": 11738,
+   "end": 11896
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "During this visit, all participants received education on the importance of diet and physical activity for weight loss and glycemic control.",
+   "is_header": false,
+   "start": 11897,
+   "end": 12037
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "The participants were provided with a wireless weight scale and had a baseline weight measured (Figure 1).",
+   "is_header": false,
+   "start": 12038,
+   "end": 12144
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "As weight can fluctuate based on time of day and clothing, we monitored for weights taken at home that were >5 lbs different.",
+   "is_header": false,
+   "start": 12145,
+   "end": 12270
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "In those cases, the study team reached out to participants to clarify the most accurate weight to use as his or her baseline.",
+   "is_header": false,
+   "start": 12271,
+   "end": 12396
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "At the in- person visit, participants were then randomized to one of the study arms.",
+   "is_header": false,
+   "start": 12397,
+   "end": 12481
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "A participant was considered ready to be randomized once he or she had completed all surveys, established a baseline step count, completed baseline laboratory work for HbA1c and LDL-C, and had come in for an in-person study visit to establish a baseline weight measurement.",
+   "is_header": false,
+   "start": 12482,
+   "end": 12755
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "Randomization was conducted electronically using block sizes of 4 groups with 3 participants per group.",
+   "is_header": false,
+   "start": 12756,
+   "end": 12859
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "The first participant in the group was randomly assigned to an arm, and the next 2 participants were assigned to fill that group.",
+   "is_header": false,
+   "start": 12860,
+   "end": 12989
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "In most cases, the participants in a group did not previously know each other.",
+   "is_header": false,
+   "start": 12990,
+   "end": 13068
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "However, if 2 participants did know each other and wanted to join together, then they were randomized together as either groups of 2 or 3 persons.",
+   "is_header": false,
+   "start": 13069,
+   "end": 13215
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "Participants were informed of their arm assignment during the in-person visit with the opportunity to ask any questions related to the intervention design.",
+   "is_header": false,
+   "start": 13216,
+   "end": 13371
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "In-Person Visit and Randomization"
+   ],
+   "text": "All investigators, statisticians, and data analysts were blinded to arm assignments until the study and analysis were completed.",
+   "is_header": false,
+   "start": 13373,
+   "end": 13501
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Interventions",
+   "is_header": true,
+   "start": 13503,
+   "end": 13520
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Participants in the control arm used the devices but received no other interventions and were not asked to conduct goal setting.",
+   "is_header": false,
+   "start": 13522,
+   "end": 13650
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Participants randomized to 1 of the 3 gamification arms conducted goal setting during the in-person visit.",
+   "is_header": false,
+   "start": 13651,
+   "end": 13757
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "This included selecting a HbA1c reduction goal (1.5%, 2%, or 2.5%), a weight loss goal (6%, 7%, or 8% of their baseline weight), or an increase in daily step counts (33%, 40%, or 50% greater than baseline, or any step goal that is at least 1500 steps above their baseline).",
+   "is_header": false,
+   "start": 13758,
+   "end": 14031
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "A number of design considerations were incorporated to help participants achieve their goals while minimizing risks.",
+   "is_header": false,
+   "start": 14032,
+   "end": 14148
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "First, the weight loss goal was set for a gradual decline over the first 26 weeks and then to maintain that level during the next 26 weeks.",
+   "is_header": false,
+   "start": 14149,
+   "end": 14288
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Participants were given a weight target each week, and if not achieved, the target remained the same for the following week.",
+   "is_header": false,
+   "start": 14289,
+   "end": 14413
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Second, participants had a 4-week ramp up toward their daily step goal.",
+   "is_header": false,
+   "start": 14414,
+   "end": 14485
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "For example, a participant with a baseline of 6000 steps per day and goal of 8000 steps per day was asked to achieve goals of 6500, 7000, 7500, and 8000 for each of the first 4 weeks of the study.",
+   "is_header": false,
+   "start": 14486,
+   "end": 14682
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Then, they were asked to maintain the 8000 steps per day goal for the remainder of the study.",
+   "is_header": false,
+   "start": 14683,
+   "end": 14776
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Finally, the HbA1c goal was set for the 6-month time point and was expected to be maintained through 1 year.",
+   "is_header": false,
+   "start": 14777,
+   "end": 14885
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Participants in the gamification arms were entered into an intervention approach based on prior work that used points and levels designed to incorporate insights from behavioral economics [19,20].",
+   "is_header": false,
+   "start": 14887,
+   "end": 15083
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "First, participants were asked to sign a precommitment pledge to strive to achieve their goals during the study.",
+   "is_header": false,
+   "start": 15084,
+   "end": 15196
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Precommitment has been demonstrated to motivate behavior change [32,33].",
+   "is_header": false,
+   "start": 15197,
+   "end": 15269
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Second, at the beginning of each week, the participant received 70 points (10 for each day that week).",
+   "is_header": false,
+   "start": 15270,
+   "end": 15372
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "If the participant did not weigh-in, they lost 10 points from their balance.",
+   "is_header": false,
+   "start": 15373,
+   "end": 15449
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "This leverages loss aversion, which has demonstrated that loss framing is more effective at motivating behavior change than gain framing [14-16].",
+   "is_header": false,
+   "start": 15450,
+   "end": 15595
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Third, at the end of each week, if participants had at least 40 points, achieved their weekly weight target, and averaged at or above their daily step goal, they were moved up a level (levels from lowest to highest: blue, bronze, silver, gold, and platinum).",
+   "is_header": false,
+   "start": 15596,
+   "end": 15854
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "If not, participants were dropped a level.",
+   "is_header": false,
+   "start": 15855,
+   "end": 15897
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "This design creates achievable goal gradients—the notion that the next highest level was attainable—and a sense of social status and progression through the game.",
+   "is_header": false,
+   "start": 15898,
+   "end": 16060
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "All participants begin at the silver level, so that they will feel the loss of dropping to bronze if they do not achieve enough points in the first week.",
+   "is_header": false,
+   "start": 16061,
+   "end": 16214
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Participants who finished in the platinum level received a trophy, and participants who finished in the gold level received a medal.",
+   "is_header": false,
+   "start": 16215,
+   "end": 16347
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Fourth, participants got a new set of 70 points every Monday.",
+   "is_header": false,
+   "start": 16348,
+   "end": 16409
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "This design leverages the fresh start effect that is the tendency for aspirational behavior around temporal landmarks such as the beginning of the year, month, or week [34].",
+   "is_header": false,
+   "start": 16410,
+   "end": 16583
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Fifth, to help re-engage participants who are struggling to meet their goals at months 3, 6, and 9 (defined as being in the blue or bronze levels of the game), the study coordinators called them to inquire about their progress in the study, reset them to the silver level, and offered them the opportunity to readjust their goals based on their initial options.",
+   "is_header": false,
+   "start": 16584,
+   "end": 16945
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Sixth, the participants’ primary care physician was mailed a monthly report with data on their change in weight, step goals, HbA1c, and LDL-C (Figure 2).",
+   "is_header": false,
+   "start": 16946,
+   "end": 17099
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "A copy of this letter was also mailed to the participant.",
+   "is_header": false,
+   "start": 17100,
+   "end": 17157
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Finally, the game varied based on the social incentive arm described as follows:",
+   "is_header": false,
+   "start": 17158,
+   "end": 17238
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Figure 2 Example of a physician letter.",
+   "is_header": false,
+   "start": 17242,
+   "end": 17281
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "1. In the supportive social incentive arm, participants were asked to identify a family member or friend to be their support sponsor.",
+   "is_header": false,
+   "start": 17285,
+   "end": 17418
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "This sponsor is encouraged to support the participant in their progress during the study.",
+   "is_header": false,
+   "start": 17419,
+   "end": 17508
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "A weekly report is sent by email to the sponsors with the participants’ performance including their points and level (Figure 3).",
+   "is_header": false,
+   "start": 17509,
+   "end": 17637
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Figure 3 Example of support partner messages.",
+   "is_header": false,
+   "start": 17641,
+   "end": 17686
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "2. In the competitive social incentive arm, participants are placed into a group of 3 participants.",
+   "is_header": false,
+   "start": 17690,
+   "end": 17789
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "These participants typically did not know each other before the study but were introduced to each other by email at the beginning of the intervention.",
+   "is_header": false,
+   "start": 17790,
+   "end": 17940
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "At the end of each week, the participants receive an email with a leaderboard that ranks them on their cumulative points in the study thus far and also displays their level.",
+   "is_header": false,
+   "start": 17941,
+   "end": 18114
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "In the event of a tie in total cumulative points, the participants will be secondarily ranked on level.",
+   "is_header": false,
+   "start": 18115,
+   "end": 18218
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "This feedback may help to induce participants to compete for the top spot among the group.",
+   "is_header": false,
+   "start": 18219,
+   "end": 18309
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "3. In the collaborative social incentive arm, participants are placed into a group of 3 participants as a team.",
+   "is_header": false,
+   "start": 18313,
+   "end": 18424
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "These participants typically did not know each other before the study but were introduced to each other by email at the beginning of the intervention.",
+   "is_header": false,
+   "start": 18425,
+   "end": 18575
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "Each day, one of the members of the group is randomly selected to represent his or her team for that day, and that information is shared with the entire group.",
+   "is_header": false,
+   "start": 18576,
+   "end": 18735
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "If the participant selected weighed in on the previous day, the team keeps their points.",
+   "is_header": false,
+   "start": 18736,
+   "end": 18824
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "If he or she did not, then the team is told that they lost 10 points.",
+   "is_header": false,
+   "start": 18825,
+   "end": 18894
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "In this design, each person is accountable to the others in the team, and this may induce a collaborative effort to meet their daily goals.",
+   "is_header": false,
+   "start": 18895,
+   "end": 19034
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions"
+   ],
+   "text": "The entire team moves up a level only if the team has at least 40 points by the end of the week.",
+   "is_header": false,
+   "start": 19035,
+   "end": 19131
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome Measures"
+   ],
+   "text": "Outcome Measures",
+   "is_header": true,
+   "start": 19133,
+   "end": 19153
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome Measures"
+   ],
+   "text": "The primary outcomes were change in HbA1c, change in weight in pounds, and change in mean daily steps from baseline to the end of the 1-year study.",
+   "is_header": false,
+   "start": 19155,
+   "end": 19302
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome Measures"
+   ],
+   "text": "Secondary outcomes include the change in LDL-C levels from baseline to end of the 1-year study, and change in mean daily steps, weight in pounds, and HbA1c from baseline to the 6-month time point of the study.",
+   "is_header": false,
+   "start": 19303,
+   "end": 19512
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "Power",
+   "is_header": true,
+   "start": 19514,
+   "end": 19523
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "We estimated that a sample size of 360 participants (90 per arm) will provide at least 80% power using a conservative Bonferroni adjustment of the type I error rate with a 2-sided alpha of .017 and accounting for a dropout rate of 10% to detect (1) an 1100-step change in physical activity with a standard deviation of 2000 steps; (2) a 6-lb change in weight with a standard deviation of 10 lbs; and (3) a 0.8% change in HbA1c with a standard deviation of 1.5%.",
+   "is_header": false,
+   "start": 19525,
+   "end": 19986
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "These values are based on prior work [19,20,35,36].",
+   "is_header": false,
+   "start": 19987,
+   "end": 20038
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "This trial has been powered for 2 phases of hypothesis testing.",
+   "is_header": false,
+   "start": 20039,
+   "end": 20102
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "In the first phase, we will compare each of the 3 intervention arms with control.",
+   "is_header": false,
+   "start": 20103,
+   "end": 20184
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "In the second phase, we will compare successful intervention arms with each other.",
+   "is_header": false,
+   "start": 20185,
+   "end": 20267
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "We expect that the magnitude of difference between intervention arms will be less than that of successful intervention arms compared with control.",
+   "is_header": false,
+   "start": 20268,
+   "end": 20414
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "For this second phase of analyses, we will use a conservative Bonferroni adjustment of the type I error rate with a 2-sided alpha of .017 to adjust for up to 3 comparisons.",
+   "is_header": false,
+   "start": 20415,
+   "end": 20587
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Power"
+   ],
+   "text": "As only intervention arms that demonstrated a significant difference with the control are compared with each other in the second phase, the overall family-wise error rate of this 2-phase procedure is controlled at 0.05 [37].",
+   "is_header": false,
+   "start": 20588,
+   "end": 20812
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "Statistical Analysis",
+   "is_header": true,
+   "start": 20814,
+   "end": 20838
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "All analyses will be performed using intention-to-treat.",
+   "is_header": false,
+   "start": 20840,
+   "end": 20896
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "For the main analysis, we will use multiple imputation for missing data.",
+   "is_header": false,
+   "start": 20897,
+   "end": 20969
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "Similar to prior work [16,19], for missing step data, including values less than 1000 steps per day, we will perform 5 sets of imputations, and results will be combined using Rubin’s standard rules [38].",
+   "is_header": false,
+   "start": 20970,
+   "end": 21173
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "We will perform sensitivity analyses using available data without imputation.",
+   "is_header": false,
+   "start": 21174,
+   "end": 21251
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "The primary analysis will fit a mixed effect regression model to evaluate changes in outcome measures adjusted for each participant baseline measure, time at the observation level using calendar month fixed effects, and participant random effects.",
+   "is_header": false,
+   "start": 21252,
+   "end": 21499
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "Secondary analyses will fit mixed effects regression models adjusted for other variables of interest such as participant characteristics.",
+   "is_header": false,
+   "start": 21500,
+   "end": 21637
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "To understand predictors of response to the interventions, exploratory analyses will fit mixed effects regression models to evaluate associations of participant characteristics or behaviors with strong or poor performance in the outcome measures.",
+   "is_header": false,
+   "start": 21639,
+   "end": 21885
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "In addition, we will use latent class analysis of the baseline variables to identify classes of participants and compare differences in their performance across the arms.",
+   "is_header": false,
+   "start": 21886,
+   "end": 22056
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical Analysis"
+   ],
+   "text": "We will also conduct an exploratory qualitative evaluation of the survey’s free text responses by using grounded theory to identify themes reported by the participants.",
+   "is_header": false,
+   "start": 22057,
+   "end": 22225
+  },
+  {
+   "sid": "s0163",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Results",
+   "is_header": true,
+   "start": 22227,
+   "end": 22237
+  },
+  {
+   "sid": "s0164",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "The study flow diagram is depicted in Figure 4.",
+   "is_header": false,
+   "start": 22239,
+   "end": 22286
+  },
+  {
+   "sid": "s0165",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Over a 2-year period, 361 participants were randomized into the trial.",
+   "is_header": false,
+   "start": 22287,
+   "end": 22357
+  },
+  {
+   "sid": "s0166",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Among the approximately 10,000 individuals identified in the electronic health record and invited to participate, 1420 created an account on Way to Health and were assessed for eligibility.",
+   "is_header": false,
+   "start": 22358,
+   "end": 22547
+  },
+  {
+   "sid": "s0167",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Reasons for exclusion included ineligibility (168), declining informed consent (61), and not completing all enrollment steps before recruitment closed (651).",
+   "is_header": false,
+   "start": 22548,
+   "end": 22705
+  },
+  {
+   "sid": "s0168",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "The trial will conclude in January 2020, and analyses will be reported separately.",
+   "is_header": false,
+   "start": 22706,
+   "end": 22788
+  },
+  {
+   "sid": "s0169",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Figure 4 Study flow diagram of participants randomized into the Influencing DIabetics to Adapt Behaviors related to Exercise and weighT by Enhancing Social incentives trial.",
+   "is_header": false,
+   "start": 22791,
+   "end": 22964
+  },
+  {
+   "sid": "s0170",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "BMI: body mass index; HbA1c: glycated hemoglobin; LDL-C: low-density lipoprotein cholesterol.",
+   "is_header": false,
+   "start": 22965,
+   "end": 23058
+  },
+  {
+   "sid": "s0171",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 23060,
+   "end": 23073
+  },
+  {
+   "sid": "s0172",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Overview"
+   ],
+   "text": "Overview",
+   "is_header": true,
+   "start": 23075,
+   "end": 23087
+  },
+  {
+   "sid": "s0173",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Overview"
+   ],
+   "text": "Daily behaviors related to management of type 2 diabetes have typically been challenging to address because they occur within the everyday lives of patients and not during in-person visits with a clinician.",
+   "is_header": false,
+   "start": 23089,
+   "end": 23295
+  },
+  {
+   "sid": "s0174",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Overview"
+   ],
+   "text": "The iDiabetes trial uses remotely monitored devices to test a scalable approach to monitor these behaviors and deploy interventions.",
+   "is_header": false,
+   "start": 23296,
+   "end": 23428
+  },
+  {
+   "sid": "s0175",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Overview"
+   ],
+   "text": "Insights from behavioral economics are incorporated within the gamification interventions to address predictable barriers to behavior change.",
+   "is_header": false,
+   "start": 23429,
+   "end": 23570
+  },
+  {
+   "sid": "s0176",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Overview"
+   ],
+   "text": "Social incentives, which are the influencers that motivate individuals to adjust their behaviors based on social ties and connections [39-41], are compared across different designs including supportive, competitive, and collaborative types.",
+   "is_header": false,
+   "start": 23571,
+   "end": 23811
+  },
+  {
+   "sid": "s0177",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Overview"
+   ],
+   "text": "We will also explore whether data from validated assessments completed by participants can identify predictors of response to interventions.",
+   "is_header": false,
+   "start": 23812,
+   "end": 23952
+  },
+  {
+   "sid": "s0178",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "Strengths and Limitations",
+   "is_header": true,
+   "start": 23954,
+   "end": 23983
+  },
+  {
+   "sid": "s0179",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "This study has several limitations.",
+   "is_header": false,
+   "start": 23985,
+   "end": 24020
+  },
+  {
+   "sid": "s0180",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "First, only a small portion of the individuals invited enrolled into the trial, and this may limit generalizability.",
+   "is_header": false,
+   "start": 24021,
+   "end": 24137
+  },
+  {
+   "sid": "s0181",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "Second, the control arm did not receive daily messaging; therefore, we cannot disentangle the impact of the gamification interventions with daily messaging.",
+   "is_header": false,
+   "start": 24138,
+   "end": 24294
+  },
+  {
+   "sid": "s0182",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "Third, we are evaluating physical activity using step counts and do not have other measures of physical activity or exercise.",
+   "is_header": false,
+   "start": 24295,
+   "end": 24420
+  },
+  {
+   "sid": "s0183",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "Finally, we are unable to measure variations in the amount of support, competition, or collaboration for each participant in those respective arms.",
+   "is_header": false,
+   "start": 24421,
+   "end": 24568
+  },
+  {
+   "sid": "s0184",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "This study also has several strengths.",
+   "is_header": false,
+   "start": 24570,
+   "end": 24608
+  },
+  {
+   "sid": "s0185",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "First, although gamification is used widely by insurance and workplace wellness programs, these designs often do not incorporate principles from theories of health behavior.",
+   "is_header": false,
+   "start": 24609,
+   "end": 24782
+  },
+  {
+   "sid": "s0186",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "Lessons from this study could help to inform the design of those programs to increase effectiveness.",
+   "is_header": false,
+   "start": 24783,
+   "end": 24883
+  },
+  {
+   "sid": "s0187",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "Second, insights from interventions among diabetics could be applied to patients with other chronic conditions that may benefit from changes in physical activity or weight.",
+   "is_header": false,
+   "start": 24884,
+   "end": 25056
+  },
+  {
+   "sid": "s0188",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "Third, this trial was conducted through a remote-monitoring approach that could be scaled more broadly at a lower cost than a more personnel-intensive approach.",
+   "is_header": false,
+   "start": 25057,
+   "end": 25217
+  },
+  {
+   "sid": "s0189",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Strengths and Limitations"
+   ],
+   "text": "Finally, our exploratory analysis will enable us to design more targeted interventions in the future by understanding which participants respond best to each of the interventions.",
+   "is_header": false,
+   "start": 25218,
+   "end": 25397
+  },
+  {
+   "sid": "s0190",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Conclusions"
+   ],
+   "text": "Conclusions",
+   "is_header": true,
+   "start": 25399,
+   "end": 25414
+  },
+  {
+   "sid": "s0191",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Conclusions"
+   ],
+   "text": "The iDiabetes study is one of the first evaluations of behaviorally designed gamification in a high-risk patient population.",
+   "is_header": false,
+   "start": 25416,
+   "end": 25540
+  },
+  {
+   "sid": "s0192",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Conclusions"
+   ],
+   "text": "This trial has demonstrated that it is feasible to conduct a remotely monitored intervention, and the findings could help us to understand how to improve the management of adults with type 2 diabetes.",
+   "is_header": false,
+   "start": 25541,
+   "end": 25741
+  },
+  {
+   "sid": "s0193",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "text": "Acknowledgments",
+   "is_header": true,
+   "start": 25743,
+   "end": 25761
+  },
+  {
+   "sid": "s0194",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "text": "This study was supported by grant 2016101 from the Doris Duke Charitable Foundation and the University of Pennsylvania Health System through the Penn Medicine Nudge Unit.",
+   "is_header": false,
+   "start": 25763,
+   "end": 25933
+  },
+  {
+   "sid": "s0195",
+   "section": "Acknowledgments",
+   "section_path": [
+    "Acknowledgments"
+   ],
+   "text": "The funder had no role in the design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the paper; and decision to submit the paper for publication.",
+   "is_header": false,
+   "start": 25934,
+   "end": 26159
+  },
+  {
+   "sid": "s0196",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 26161,
+   "end": 26177
+  },
+  {
+   "sid": "s0197",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "HbA1c| glycated hemoglobin",
+   "is_header": false,
+   "start": 26178,
+   "end": 26204
+  },
+  {
+   "sid": "s0198",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 26205,
+   "end": 26212
+  },
+  {
+   "sid": "s0199",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "iDiabetes| Influencing DIabetics to Adapt Behaviors related to Exercise and weighT by Enhancing Social incentives",
+   "is_header": false,
+   "start": 26213,
+   "end": 26326
+  },
+  {
+   "sid": "s0200",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "LDL-C| low-density lipoprotein cholesterol",
+   "is_header": false,
+   "start": 26327,
+   "end": 26369
+  },
+  {
+   "sid": "s0201",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Footnotes",
+   "is_header": true,
+   "start": 26371,
+   "end": 26383
+  },
+  {
+   "sid": "s0202",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Conflicts of Interest: MP is supported by career development awards from the Department of Veterans Affairs HSR&D and the Doris Duke Charitable Foundation.",
+   "is_header": false,
+   "start": 26385,
+   "end": 26540
+  },
+  {
+   "sid": "s0203",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "MP is the founder of Catalyst Health, a technology and behavior change consulting firm.",
+   "is_header": false,
+   "start": 26541,
+   "end": 26628
+  },
+  {
+   "sid": "s0204",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "MP also has received research funding from Deloitte, which is not related to the work described in this paper.",
+   "is_header": false,
+   "start": 26629,
+   "end": 26739
+  },
+  {
+   "sid": "s0205",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "No other disclosures were reported.",
+   "is_header": false,
+   "start": 26740,
+   "end": 26775
+  }
+ ],
+ "title": "Remotely Monitored Gamification and Social Incentives to Improve Glycemic Control Among Adults With Uncontrolled Type 2 Diabetes (iDiabetes): Protocol for a Randomized Controlled Trial"
+}

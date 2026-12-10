@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-07T19:10:03Z",
+  "approved_by": "coordinator (relaying the user's run plan), message of 2026-12-07: layout only, after all held-out runs finished",
+  "file": "backend/app/rg_eval/reports.py",
+  "change": "Systems run on a strict subset of the other runs' documents (ItemWise on the declared 'itemwise' subset) are left out of the main, ablation, change-type and Tier M tables, which compare systems on the full document set; a caption note points to the ItemWise-subset table. No change to metrics, scoring, selection or inference.",
+  "scoring_code_digest_frozen": "5329aa498959964a4e074f0b6629858839fed1ddda65d23d2457b74e955028e0",
+  "scoring_code_digest_new": "b25352a88fba41a9e3ce486c3e4b1a569b4039aa3f4470bcea89c84dd1a95655",
+  "freeze_json_sha256": "37a672cbfddbb833bd650d7ed66d3bb83596eae61b7e33a5b4fbac61534fb72e",
+  "verification": "gpt-oss-120b main, ablation and paired Tier P tables regenerated with the new code are byte-identical (apart from the caption line) to the headline55 tables generated with the frozen code",
+  "note": "check-freeze now reports a scoring_code mismatch; all held-out runs had finished before the change. Tier H scoring after the gold freeze uses metrics.py, which is unchanged."
+}

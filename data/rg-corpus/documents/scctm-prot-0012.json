@@ -1,0 +1,4239 @@
+{
+ "doc_id": "scctm-prot-0012",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC5153683",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 12,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0012",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/012_PMC5153683.txt",
+  "text_sha256": "ff47c14712b977c1cc3b8fb0b01b43d19276dc09be19b17420260f6b3f066967"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "The effect of bundling medication-assisted treatment for opioid addiction with mHealth: study protocol for a randomized clinical trial",
+   "is_header": false,
+   "start": 0,
+   "end": 134
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 136,
+   "end": 147
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 149,
+   "end": 163
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Opioid dependence has devastating and increasingly widespread consequences and costs, and the most common outcome of treatment is early relapse.",
+   "is_header": false,
+   "start": 165,
+   "end": 309
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "People who inject opioids are also at disproportionate risk for contracting the human immunodeficiency virus (HIV) and hepatitis C virus (HCV).",
+   "is_header": false,
+   "start": 310,
+   "end": 453
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "This study tests an approach that has been shown to improve recovery rates: medication along with other supportive services (medication-assisted treatment, or MAT) against MAT combined with a smartphone innovation called A-CHESS (MAT + A-CHESS).",
+   "is_header": false,
+   "start": 454,
+   "end": 699
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Methods/design",
+   "is_header": true,
+   "start": 701,
+   "end": 719
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "This unblinded study will randomly assign 440 patients to receive MAT + A-CHESS or MAT alone.",
+   "is_header": false,
+   "start": 721,
+   "end": 814
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Eligible patients will meet criteria for having an opioid use disorder of at least moderate severity and will be taking methadone, injectable naltrexone, or buprenorphine.",
+   "is_header": false,
+   "start": 815,
+   "end": 986
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Patients with A-CHESS will have smartphones for 16 months; all patients will be followed for 24 months.",
+   "is_header": false,
+   "start": 987,
+   "end": 1090
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The primary outcome is the difference between patients in the two arms in percentage of days using illicit opioids during the 24-month intervention.",
+   "is_header": false,
+   "start": 1091,
+   "end": 1239
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Secondary outcomes are differences between patients receiving MAT + A-CHESS versus MAT in other substance use, quality of life, retention in treatment, health service use, and, related to HIV and HCV, screening and testing rates, medication adherence, risk behaviors, and links to care.",
+   "is_header": false,
+   "start": 1240,
+   "end": 1526
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "We will also examine mediators and moderators of the effects of MAT + A-CHESS.",
+   "is_header": false,
+   "start": 1527,
+   "end": 1605
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "We will measure variables at baseline and months 4, 8, 12, 16, 20, and 24.",
+   "is_header": false,
+   "start": 1607,
+   "end": 1681
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "At each point, patients will respond to a 20- to 30-min phone survey; urine screens will be collected at baseline and up to twice a month thereafter.",
+   "is_header": false,
+   "start": 1682,
+   "end": 1831
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "We will use mixed-effects to evaluate the primary and secondary outcomes, with baseline scores functioning as covariates, treatment condition as a between- subject factor, and the outcomes reflecting scores for a given assessment at the six time points.",
+   "is_header": false,
+   "start": 1832,
+   "end": 2085
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Separate analyses will be conducted for each outcome.",
+   "is_header": false,
+   "start": 2086,
+   "end": 2139
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 2141,
+   "end": 2155
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "A-CHESS has been shown to improve recovery for people with alcohol dependence.",
+   "is_header": false,
+   "start": 2157,
+   "end": 2235
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "It offers an adaptive and extensive menu of services and can attend to patients nearly as constantly as addiction does.",
+   "is_header": false,
+   "start": 2236,
+   "end": 2355
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "This suggests the possibility of increasing both the effectiveness of, and access to, treatment for opioid dependence.",
+   "is_header": false,
+   "start": 2356,
+   "end": 2474
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2476,
+   "end": 2498
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "ClinicalTrials.gov,  NCT02712034.",
+   "is_header": false,
+   "start": 2500,
+   "end": 2533
+  },
+  {
+   "sid": "s0023",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Registered on 14 March 2016.",
+   "is_header": false,
+   "start": 2534,
+   "end": 2562
+  },
+  {
+   "sid": "s0024",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Electronic supplementary material",
+   "is_header": true,
+   "start": 2564,
+   "end": 2601
+  },
+  {
+   "sid": "s0025",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "The online version of this article (doi:10.1186/s13063-016-1726-1) contains supplementary material, which is available to authorized users.",
+   "is_header": false,
+   "start": 2603,
+   "end": 2742
+  },
+  {
+   "sid": "s0026",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Keywords: Technology, mHealth, Addiction, Medication-assisted treatment, Opioids, Smartphone, HIV, HCV",
+   "is_header": false,
+   "start": 2744,
+   "end": 2846
+  },
+  {
+   "sid": "s0027",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2848,
+   "end": 2861
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Opioid dependence has devastating consequences for patients, family members, and communities.",
+   "is_header": false,
+   "start": 2863,
+   "end": 2956
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In 2012, an estimated 2.1 million Americans had opioid use disorders (OUDs) related to prescription opioids, and 467,000 had OUDs related to heroin [1].",
+   "is_header": false,
+   "start": 2957,
+   "end": 3109
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The total volume of opioids prescribed in the health care system has risen steeply in recent years.",
+   "is_header": false,
+   "start": 3110,
+   "end": 3209
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In 1991, about 76 million prescriptions were written for opioids; in 2013, about 207 million prescriptions were written [2].",
+   "is_header": false,
+   "start": 3210,
+   "end": 3334
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A growing proportion of people with OUDs started their use of opioids by taking prescription opioids.",
+   "is_header": false,
+   "start": 3335,
+   "end": 3436
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Emergency department visits related to the nonmedical use of opioids rose from 144,600 in 2004 to 305,900 in 2007 [3] and unintentional overdose deaths from opioids have more than quadrupled since 1999, reaching their highest level ever in 2014 [2, 4].",
+   "is_header": false,
+   "start": 3437,
+   "end": 3689
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "OUDs also have been a primary driver of the increased spread of human immunodeficiency virus (HIV) and hepatitis C virus (HCV) in many rural and suburban communities in the US [5, 6].",
+   "is_header": false,
+   "start": 3690,
+   "end": 3873
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Existing treatments for OUDs often fail.",
+   "is_header": false,
+   "start": 3875,
+   "end": 3915
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Following detoxification from opioid dependence, early relapse is the most common outcome [7].",
+   "is_header": false,
+   "start": 3916,
+   "end": 4010
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "After inpatient treatment, the vast majority of patients relapse within a year, often within the first few months [8].",
+   "is_header": false,
+   "start": 4011,
+   "end": 4129
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Medication-assisted treatment (MAT) arose when methadone became available in the 1960s.",
+   "is_header": false,
+   "start": 4130,
+   "end": 4217
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Along with other supportive services, such as peer support, MAT has been shown to increase rates of recovery from OUD [9].",
+   "is_header": false,
+   "start": 4218,
+   "end": 4340
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Yet those who receive MAT still do not generally maintain long-term abstinence [8, 10].",
+   "is_header": false,
+   "start": 4341,
+   "end": 4428
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Access to treatment is an enormous challenge, with only 10.7% of OUD patients who needed treatment in 2012 receiving it [11].",
+   "is_header": false,
+   "start": 4430,
+   "end": 4555
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Effective treatment is complex and demanding because OUDs are chronic diseases that require ongoing medication, behavioral counseling, and overdose protection, as well as screening and treatment for infectious disease and comorbid psychiatric disease [2].",
+   "is_header": false,
+   "start": 4556,
+   "end": 4811
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Effective treatment is also complex because affected populations differ in the etiology and course of their addiction, motivation for treatment, and reasons for relapse, including notable differences between men and women [12].",
+   "is_header": false,
+   "start": 4812,
+   "end": 5039
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "For example, women tend to progress more quickly from the start of substance use to the start of dependence, have a higher rate of cooccurring mood and anxiety disorders, and have better outcomes on buprenorphine than on methadone [12].",
+   "is_header": false,
+   "start": 5040,
+   "end": 5276
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Finally, retention in treatment, which is known to reduce drug use [13], remains a challenge in treating OUDs [14–19]—so much so that treatment retention is often itself regarded as a desired outcome [20].",
+   "is_header": false,
+   "start": 5277,
+   "end": 5482
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Testing and links to care for HIV and HCV are essential for people who inject opioids.",
+   "is_header": false,
+   "start": 5484,
+   "end": 5570
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Those who inject drugs are at greater risk of contracting HIV and are less successfully linked to [21–23] and retained in [24–26] clinical care.",
+   "is_header": false,
+   "start": 5571,
+   "end": 5715
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Antiretroviral therapy is recommended for all patients living with HIV, but treatment is under-used [27] and often suboptimally effective [23, 28] among people who inject drugs.",
+   "is_header": false,
+   "start": 5716,
+   "end": 5893
+  },
+  {
+   "sid": "s0049",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "HCV occurs primarily in people who inject drugs, with 90% of older injection-drug users infected [29–31].",
+   "is_header": false,
+   "start": 5894,
+   "end": 5999
+  },
+  {
+   "sid": "s0050",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "HCV is the most common blood-borne infection in the US [32] and the most common cause of end-stage liver disease and the need for liver transplants.",
+   "is_header": false,
+   "start": 6000,
+   "end": 6148
+  },
+  {
+   "sid": "s0051",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The randomized clinical trial described here assesses the extent to which the considerable challenges of effectively treating OUDs can be addressed by an mHealth intervention.",
+   "is_header": false,
+   "start": 6150,
+   "end": 6325
+  },
+  {
+   "sid": "s0052",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Specifically, we pair MAT with a smartphone-based innovation called Addiction CHESS (A-CHESS).",
+   "is_header": false,
+   "start": 6326,
+   "end": 6420
+  },
+  {
+   "sid": "s0053",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A large (n = 349) randomized controlled trial (RCT) previously found that A-CHESS decreased risky drinking days and enhanced long-term abstinence among alcohol-dependent people leaving residential treatment, one third of whom reported illicit opioid use [33].",
+   "is_header": false,
+   "start": 6421,
+   "end": 6680
+  },
+  {
+   "sid": "s0054",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Related field tests in the Veterans Administration and drug courts and among pregnant women in Appalachia [34] also found a positive impact on alcohol and opioid abuse of providing smartphones with A-CHESS.",
+   "is_header": false,
+   "start": 6681,
+   "end": 6887
+  },
+  {
+   "sid": "s0055",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In this trial, we assess the potential of A-CHESS to improve long-term outcomes of MAT among OUD patients.",
+   "is_header": false,
+   "start": 6888,
+   "end": 6994
+  },
+  {
+   "sid": "s0056",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Furthermore, the study seeks to understand—through analyses of mediators and moderators and exploratory analyses—the ways in which A-CHESS works and does not work, for whom, and under what circumstances.",
+   "is_header": false,
+   "start": 6995,
+   "end": 7198
+  },
+  {
+   "sid": "s0057",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Our research team has also developed and pilot-tested systems for improving engagement in care for patients with HIV and improving testing and links to care for patients with HCV.",
+   "is_header": false,
+   "start": 7199,
+   "end": 7378
+  },
+  {
+   "sid": "s0058",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "For the present study, these innovations related to HIV and HCV have been incorporated into A-CHESS, allowing us to evaluate whether A-CHESS can also improve screening and treatment outcomes for these conditions.",
+   "is_header": false,
+   "start": 7379,
+   "end": 7591
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "Methods/design",
+   "is_header": true,
+   "start": 7593,
+   "end": 7610
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "Study design, hypotheses, and outcomes",
+   "is_header": true,
+   "start": 7612,
+   "end": 7654
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "The study, a RCT, will assign 440 opioid users from three addiction treatment centers to receive either MAT + A-CHESS or MAT alone.",
+   "is_header": false,
+   "start": 7656,
+   "end": 7787
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "Patients will be followed for 24 months.",
+   "is_header": false,
+   "start": 7788,
+   "end": 7828
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "The primary hypothesis is that participants assigned to MAT + A-CHESS will have, compared with a control group, a lower percentage of days using illicit opioids.",
+   "is_header": false,
+   "start": 7829,
+   "end": 7990
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "Secondary hypotheses are that those assigned to MAT + A-CHESS will have, compared to the control group, less use of other nonprescribed substances, higher quality of life, greater retention in treatment, and lower health service use.",
+   "is_header": false,
+   "start": 7991,
+   "end": 8224
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "Secondary hypotheses related to HIV/HCV are that those assigned to MAT + A-CHESS will have higher screening and testing rates, greater medication adherence, fewer risk behaviors, and better linkage to care (i.e., referrals that result in in-person visits with providers).",
+   "is_header": false,
+   "start": 8225,
+   "end": 8496
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "We also hypothesize that autonomy (or intrinsic motivation), competence, and relatedness [35] will mediate the effect of MAT + A-CHESS, along with negative affect and self-stigma.",
+   "is_header": false,
+   "start": 8497,
+   "end": 8676
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "We will also determine the person- level factors that moderate the impact of MAT + A-CHESS versus MAT alone (e.g., gender, SUD severity, pain severity, severity of withdrawal symptoms, and loneliness).",
+   "is_header": false,
+   "start": 8677,
+   "end": 8878
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "For patients receiving MAT + A-CHESS, we will examine whether patterns of using A-CHESS and communication style within peer discussion forums are predictors of study outcomes [36].",
+   "is_header": false,
+   "start": 8879,
+   "end": 9059
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "Figure 1 shows the logic and outcomes for the project.",
+   "is_header": false,
+   "start": 9060,
+   "end": 9114
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "We will use quantitative and qualitative analyses to examine long-term impact, with survey data collected every 4 months during the 24-month period.",
+   "is_header": false,
+   "start": 9115,
+   "end": 9263
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design, hypotheses, and outcomes"
+   ],
+   "text": "Fig. 1 Logic and outcomes of the study",
+   "is_header": false,
+   "start": 9266,
+   "end": 9304
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions"
+   ],
+   "text": "Interventions",
+   "is_header": true,
+   "start": 9306,
+   "end": 9323
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Control condition: MAT"
+   ],
+   "text": "Control condition: MAT",
+   "is_header": true,
+   "start": 9325,
+   "end": 9352
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Control condition: MAT"
+   ],
+   "text": "Patients in the control condition will receive treatment as usual including MAT.",
+   "is_header": false,
+   "start": 9354,
+   "end": 9434
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Control condition: MAT"
+   ],
+   "text": "Treatment could consist of a recovery plan, medication, and regularly scheduled behavioral interventions such as monthly group counseling sessions, sessions with a substance abuse counselor, and Narcotics Anonymous/Alcoholics Anonymous (NA/AA) meetings.",
+   "is_header": false,
+   "start": 9435,
+   "end": 9688
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Control condition: MAT"
+   ],
+   "text": "Medication may include methadone, injectable naltrexone, or buprenorphine.",
+   "is_header": false,
+   "start": 9689,
+   "end": 9763
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Control condition: MAT"
+   ],
+   "text": "The sequence and duration of medication and behavioral interventions will vary by patient and site.",
+   "is_header": false,
+   "start": 9764,
+   "end": 9863
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Control condition: MAT"
+   ],
+   "text": "Discussions with sites revealed that we should not try to control variations because they are tailored to individual patients.",
+   "is_header": false,
+   "start": 9864,
+   "end": 9990
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Control condition: MAT"
+   ],
+   "text": "We will document which medications are used and will include as covariates when and how medications change between the 4-month surveys.",
+   "is_header": false,
+   "start": 9991,
+   "end": 10126
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Experimental condition: MAT + A-CHESS",
+   "is_header": true,
+   "start": 10128,
+   "end": 10170
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Patients in the experimental condition will receive a smartphone with A-CHESS for 16 months along with MAT as described above.",
+   "is_header": false,
+   "start": 10172,
+   "end": 10298
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "A-CHESS is designed to improve recovery from addiction.",
+   "is_header": false,
+   "start": 10299,
+   "end": 10354
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "A-CHESS is based on self-determination theory (SDT), which holds that meeting three needs—for autonomy, competence, and relatedness—improves a person’s adaptive functioning [35, 37].",
+   "is_header": false,
+   "start": 10355,
+   "end": 10537
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Figure 2 shows how A-CHESS services relate to the constructs of SDT and to the determinants and antecedents of relapse identified by Marlatt [16, 38, 39].",
+   "is_header": false,
+   "start": 10538,
+   "end": 10692
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "A-CHESS services provide antecedent-appropriate intervention(s) that boost autonomy (intrinsic motivation) by selecting from multiple services those most likely to be most personally meaningful to the patient; offer information, monitoring, and tools to increase competence; and/or increase relatedness.",
+   "is_header": false,
+   "start": 10693,
+   "end": 10996
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "For example, the lower part of Fig. 2 shows antecedents of relapse, one of which is lifestyle imbalance (lower left of figure) and Marlatt’s suggestion that developing substitute indulgences helps (second level-left).",
+   "is_header": false,
+   "start": 10997,
+   "end": 11214
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "The left upper section shows how A-CHESS helps.",
+   "is_header": false,
+   "start": 11215,
+   "end": 11262
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Another example: A-CHESS monitoring tools include a weekly check-in and GPS-based tracking to identify when lifestyle imbalance may place a patient at risk of using drugs or engaging in unsafe sex.",
+   "is_header": false,
+   "start": 11263,
+   "end": 11460
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "As one healthy alternative, the A-CHESS healthy events calendar may suggest one of the patient’s healthy pleasures, such as going for a walk, and offer a map.",
+   "is_header": false,
+   "start": 11461,
+   "end": 11619
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "We anticipate that this just-in-time approach may be important to help maintain abstinence.",
+   "is_header": false,
+   "start": 11620,
+   "end": 11711
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Figure 3 shows the A-CHESS user interface.",
+   "is_header": false,
+   "start": 11712,
+   "end": 11754
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Key A-CHESS services are described below.",
+   "is_header": false,
+   "start": 11755,
+   "end": 11796
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Fig. 2 Overview of patient-facing A-CHESS services",
+   "is_header": false,
+   "start": 11799,
+   "end": 11849
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Fig. 3 A-CHESS user interface",
+   "is_header": false,
+   "start": 11853,
+   "end": 11882
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Help.",
+   "is_header": false,
+   "start": 11884,
+   "end": 11889
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "When a patient presses Help, the system shows a list of the patient’s preapproved supporters and their phone numbers so the patient can easily call for help.",
+   "is_header": false,
+   "start": 11890,
+   "end": 12047
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "The patient can also be linked to positive and potentially distracting activities such as selected games [40] and audio/video-based relaxation recordings [41].",
+   "is_header": false,
+   "start": 12048,
+   "end": 12207
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Cognitive behavioral therapy (CBT) boosters offer brief, easy-to-remember reviews of CBT skills that patients learned during treatment to prepare them for future challenges—e.g., how to handle urges and anticipating, avoiding, and mitigating the effects of high-risk people, places, and things related to past drug use.",
+   "is_header": false,
+   "start": 12209,
+   "end": 12528
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Monitoring functionality includes the location tracker (described below), self-assessment tools, and a record of A-CHESS use.",
+   "is_header": false,
+   "start": 12530,
+   "end": 12655
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "One self-assessment tool is the Brief Addiction Monitor (BAM) [42], which we implement as a weekly survey.",
+   "is_header": false,
+   "start": 12656,
+   "end": 12762
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "After completing the BAM, participants receive tailored feedback that acknowledges their use of protective behaviors over the past week and provides recommendations for addressing risky behaviors, including links to appropriate A-CHESS content.",
+   "is_header": false,
+   "start": 12763,
+   "end": 13007
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Participants reporting opioid or other drug use will be encouraged to seek appropriate help.",
+   "is_header": false,
+   "start": 13008,
+   "end": 13100
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "The location tracker uses GPS to monitor patient movement.",
+   "is_header": false,
+   "start": 13102,
+   "end": 13160
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "If a patient approaches a location that they previously defined as high risk, A-CHESS will initiate a patient-defined recovery process.",
+   "is_header": false,
+   "start": 13161,
+   "end": 13296
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "This might start with a beep, then a vibration, and then a list of preapproved contacts and options for distraction or mindfulness.",
+   "is_header": false,
+   "start": 13297,
+   "end": 13428
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "The GPS service is also often used to find a 12-step meeting.",
+   "is_header": false,
+   "start": 13429,
+   "end": 13490
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Patients may turn off the location tracker if they perceive certain services to be too burdensome or invasive.",
+   "is_header": false,
+   "start": 13491,
+   "end": 13601
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Triage and feedback functionality is designed to derail the relapse process, giving the patient just-in-time, tailored coping support.",
+   "is_header": false,
+   "start": 13603,
+   "end": 13737
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "A-CHESS will be customized at the start by each patient to set options that will be triggered in a moment of need.",
+   "is_header": false,
+   "start": 13738,
+   "end": 13852
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "For example, if a patient reports a craving triggered by environmental cues, such as seeing someone else use, A-CHESS might remind the patient of relaxation exercises, connect them to online peer support and the healthy events calendar, and/or notify a counselor, who may initiate contact via text or private message.",
+   "is_header": false,
+   "start": 13853,
+   "end": 14170
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Participants whose patterns of using A-CHESS demonstrate they are likely to stop using the system will receive automated messages and tailored messages from coaches to encourage them to reengage.",
+   "is_header": false,
+   "start": 14171,
+   "end": 14366
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "The counselor dashboard [43], developed by addiction physicians and psychologists, harvests clinically relevant data from A-CHESS and presents it to counselors to help them quickly: (1) identify patients who may be at high risk for relapse and/or benefit from clinical intervention, (2) see a detailed analysis of a patient’s recent history, e.g., trends in individual BAM items, A-CHESS use, and relapse data, and (3) intervene with patients (e.g., through texting in A-CHESS).",
+   "is_header": false,
+   "start": 14368,
+   "end": 14846
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "When a counselor logs into the counselor dashboard, he sees ‘red pins’ generated when A-CHESS (using counselor-determined priorities) detects that a patient may be at high risk.",
+   "is_header": false,
+   "start": 14847,
+   "end": 15024
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "The counselor can adjust the cutoffs for red pins so the ones he sees are most useful.",
+   "is_header": false,
+   "start": 15025,
+   "end": 15111
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "HIV/HCV services.",
+   "is_header": false,
+   "start": 15113,
+   "end": 15130
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "A-CHESS will integrate components of our team’s existing computerized risk reduction systems that collect data on patients’ HIV/HCV risk behaviors and deliver behavior change interventions tailored to the patient’s self-reported readiness for change.",
+   "is_header": false,
+   "start": 15131,
+   "end": 15381
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "At enrollment, participants in both study conditions will be asked if they have been screened for HIV and HCV.",
+   "is_header": false,
+   "start": 15382,
+   "end": 15492
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Patients who test negative or decline testing at baseline will be sent reminders from A-CHESS about future testing at a frequency based on reported risk behaviors.",
+   "is_header": false,
+   "start": 15493,
+   "end": 15656
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Patients found to be HIV or HCV-positive will be provided with targeted multimedia health education content, access to online resources, and location-specific links to clinical care and case management.",
+   "is_header": false,
+   "start": 15657,
+   "end": 15859
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Coach-monitored discussion groups [44] foster the exchange of emotional, informational, and instrumental support among patients.",
+   "is_header": false,
+   "start": 15861,
+   "end": 15989
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Discussions are monitored daily by an A-CHESS coach to encourage appropriate use.",
+   "is_header": false,
+   "start": 15990,
+   "end": 16071
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Coaches are not counselors, but are members of the research team trained on A-CHESS, risk identification, referral, and technology-based patient engagement.",
+   "is_header": false,
+   "start": 16072,
+   "end": 16228
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "They are skilled in constructive interaction and persistence and are willing to work unusual hours.",
+   "is_header": false,
+   "start": 16229,
+   "end": 16328
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "The coaches encourage individuals to follow up with their health care providers/prescribers regarding medication-assisted treatment questions.",
+   "is_header": false,
+   "start": 16329,
+   "end": 16471
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "We found that a coach increases and sustains use of A-CHESS [45].",
+   "is_header": false,
+   "start": 16472,
+   "end": 16537
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Every week, a coach reviews use data.",
+   "is_header": false,
+   "start": 16538,
+   "end": 16575
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Based on what the coach sees, they write messages to the participants.",
+   "is_header": false,
+   "start": 16576,
+   "end": 16646
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "For example, (1) to a patient active on A-CHESS, “Hi kfields05, Just wanted to say hello and see how things are going.",
+   "is_header": false,
+   "start": 16647,
+   "end": 16765
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Looks like you are doing a great job of recovery and tracking, which is wonderful.",
+   "is_header": false,
+   "start": 16766,
+   "end": 16848
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Let me know if there is anything I can help with.",
+   "is_header": false,
+   "start": 16849,
+   "end": 16898
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Take care and keep it up!",
+   "is_header": false,
+   "start": 16899,
+   "end": 16924
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Coach Lola.” and (2) to a patient who is not logging in: “Hi Teresa H, Just checking in to see how you are coming with your recovery goals.",
+   "is_header": false,
+   "start": 16925,
+   "end": 17064
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "You have not logged in for a while so I figured I would say hi.",
+   "is_header": false,
+   "start": 17065,
+   "end": 17128
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Take care and let me know what I can do to help!",
+   "is_header": false,
+   "start": 17129,
+   "end": 17177
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Coach Lola.”",
+   "is_header": false,
+   "start": 17178,
+   "end": 17190
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "Possible counselor alerts.",
+   "is_header": false,
+   "start": 17192,
+   "end": 17218
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "A-CHESS sends an email notification to an A-CHESS coach if a patient reports substance use or is over a preset risk threshold on self-monitoring items.",
+   "is_header": false,
+   "start": 17219,
+   "end": 17370
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Interventions",
+    "Experimental condition: MAT + A-CHESS"
+   ],
+   "text": "The coach may alert a counselor or encourage the patient to seek further support within A-CHESS (e.g., by using discussion groups, games, and relaxation exercises; revisiting their personal recovery motivation; or listening to personal stories from others in recovery) or recommend that the patient seek other professional help.",
+   "is_header": false,
+   "start": 17371,
+   "end": 17699
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethics"
+   ],
+   "text": "Ethics",
+   "is_header": true,
+   "start": 17701,
+   "end": 17711
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethics"
+   ],
+   "text": "The study received approval from the Health Sciences Institutional Review Board at the University of Wisconsin-Madison (#2015-1418) and the Western Institutional Review Board (#1163410) in Puyallup, Washington and is registered at ClinicalTrials.gov ( NCT02712034).",
+   "is_header": false,
+   "start": 17713,
+   "end": 17978
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethics"
+   ],
+   "text": "The study complies with the relevant Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) Statement and World Health Organization Checklist (see the SPIRIT Checklist and figures in Additional files 1 and 2).",
+   "is_header": false,
+   "start": 17979,
+   "end": 18209
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethics"
+   ],
+   "text": "The study is funded by the United States Department of Health and Human Services National Institute on Drug Abuse.",
+   "is_header": false,
+   "start": 18210,
+   "end": 18324
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Patient eligibility"
+   ],
+   "text": "Patient eligibility",
+   "is_header": true,
+   "start": 18326,
+   "end": 18349
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Patient eligibility"
+   ],
+   "text": "Patients will be recruited from outpatient detoxification and treatment programs at three sites, two in Massachusetts and one in Wisconsin.",
+   "is_header": false,
+   "start": 18351,
+   "end": 18490
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Patient eligibility"
+   ],
+   "text": "Patients are eligible for the study if they (1) are currently on MAT (methadone, injectable naltrexone, or buprenorphine) for their substance use disorder (SUD), (2) are aged 18 years or older, (3) meet criteria for having an OUD of at least moderate severity (4 or 5 Diagnostic and Statistical Manual of Mental Disorders, fifth edition (DSM-V) criteria), (4) have no acute medical problem requiring immediate inpatient treatment, (5) have no history of psychotic disorders, though patients with other comorbid psychopathology (mood disorders, anxiety, other substance use disorders) will be eligible, (6) are willing to participate in a randomized clinical trial, (7) provide the name, verified phone number, and address of at least two contacts willing to help locate the patient, if necessary, during follow-up, (8) are able to read and write in English, (9) are not pregnant, (10) are willing to share health- related data with primary care clinicians, and (11) are, at study intake, abstinent from opioids for at least 1 week and no longer than 2 months, except for medications used to treat the disorder.",
+   "is_header": false,
+   "start": 18491,
+   "end": 19601
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Recruitment"
+   ],
+   "text": "Recruitment",
+   "is_header": true,
+   "start": 19603,
+   "end": 19618
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Recruitment"
+   ],
+   "text": "Potential subjects will be identified by a staff person at each of the three sites and asked if they are interested in learning about a study for which they may be eligible.",
+   "is_header": false,
+   "start": 19620,
+   "end": 19793
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Recruitment"
+   ],
+   "text": "If they answer yes, the University of Wisconsin (UW) or site coordinator will provide a detailed overview of the study, including patient responsibilities and how patient confidentiality will be protected.",
+   "is_header": false,
+   "start": 19794,
+   "end": 19999
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Recruitment"
+   ],
+   "text": "Interested patients will then provide informed consent, complete a baseline survey, be randomized to receive MAT + A-CHESS or MAT, and, if applicable, be trained on A-CHESS.",
+   "is_header": false,
+   "start": 20000,
+   "end": 20173
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Recruitment"
+   ],
+   "text": "Figure 4 shows the flow of participants through the trial.",
+   "is_header": false,
+   "start": 20174,
+   "end": 20232
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Recruitment"
+   ],
+   "text": "Fig. 4 Participant flow",
+   "is_header": false,
+   "start": 20235,
+   "end": 20258
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Randomization"
+   ],
+   "text": "Randomization",
+   "is_header": true,
+   "start": 20260,
+   "end": 20277
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Randomization"
+   ],
+   "text": "The project director will use a computer-generated allocation sequence to randomize participants in a 1:1 ratio to MAT + A-CHESS or MAT alone, stratifying on gender and site and balancing on age, level of care (intensive outpatient treatment, day treatment, or weekly or monthly counseling), and whether patients had prior SUD treatment.",
+   "is_header": false,
+   "start": 20279,
+   "end": 20616
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Randomization"
+   ],
+   "text": "The project director will inform the site coordinator of the group assignment by email; in the email, the participant will be identified only by study ID (the code used to make the identity of participants unknown).",
+   "is_header": false,
+   "start": 20617,
+   "end": 20832
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Randomization"
+   ],
+   "text": "The site coordinator will initiate patients into the study condition and, if the patient is assigned to MAT + A-CHESS, provide training.",
+   "is_header": false,
+   "start": 20833,
+   "end": 20969
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Smartphone distribution"
+   ],
+   "text": "Smartphone distribution",
+   "is_header": true,
+   "start": 20971,
+   "end": 20998
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Smartphone distribution"
+   ],
+   "text": "Patients randomized to MAT + A-CHESS who do not already have an Android smartphone will be given one loaded with A-CHESS, along with a data plan that includes unlimited data, text, and voice for 16 months.",
+   "is_header": false,
+   "start": 21000,
+   "end": 21205
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Smartphone distribution"
+   ],
+   "text": "Patients who already have an Android smartphone will have A-CHESS installed on their phone.",
+   "is_header": false,
+   "start": 21206,
+   "end": 21297
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Smartphone distribution"
+   ],
+   "text": "We will provide up to one replacement phone to patients who report their phone lost, stolen, or broken.",
+   "is_header": false,
+   "start": 21298,
+   "end": 21401
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Smartphone distribution"
+   ],
+   "text": "If patients lose the second phone, we will offer to load A-CHESS onto an appropriate replacement smartphone (e.g., Samsung S5) that they obtain.",
+   "is_header": false,
+   "start": 21402,
+   "end": 21546
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Smartphone distribution"
+   ],
+   "text": "We have included in the budget a 20% allowance for replacement phones, which has proven sufficient in prior CHESS research, including trials with populations of addicted patients [33, 46].",
+   "is_header": false,
+   "start": 21547,
+   "end": 21735
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Training to use A-CHESS"
+   ],
+   "text": "Training to use A-CHESS",
+   "is_header": true,
+   "start": 21737,
+   "end": 21764
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Training to use A-CHESS"
+   ],
+   "text": "The UW or site coordinator will train patients to use the A-CHESS app and customize it − e.g., by sources of support (such as family), contacts who detract from recovery (such as friends who use illegal drugs) and support recovery, and so on.",
+   "is_header": false,
+   "start": 21766,
+   "end": 22008
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Training to use A-CHESS"
+   ],
+   "text": "A-CHESS will be updated monthly with activities for the healthy event calendar; changes, if any, to therapeutic goals and the recovery plan (e.g., self-help groups, medication) and in home, work, or educational responsibilities; and high-risk locations to avoid.",
+   "is_header": false,
+   "start": 22009,
+   "end": 22271
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Training to use A-CHESS"
+   ],
+   "text": "Patients must demonstrate that they can use A-CHESS (e.g., make one post to the discussion group) before they leave the training session with the phone.",
+   "is_header": false,
+   "start": 22272,
+   "end": 22424
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "Quantitative data collection",
+   "is_header": true,
+   "start": 22426,
+   "end": 22458
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "All subjects will complete follow-up surveys over the phone with the UW study coordinator at months 4, 8, 12, 16, 20, and 24.",
+   "is_header": false,
+   "start": 22460,
+   "end": 22585
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "Data collected will relate to the variables shown in Fig. 1.",
+   "is_header": false,
+   "start": 22586,
+   "end": 22646
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "Each phone survey is expected to take 20 to 30 min.",
+   "is_header": false,
+   "start": 22647,
+   "end": 22698
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "Surveys will be identified by study ID, not participant name.",
+   "is_header": false,
+   "start": 22699,
+   "end": 22760
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "The form linking study IDs and names will be kept in REDCap [47].",
+   "is_header": false,
+   "start": 22761,
+   "end": 22826
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "In addition, urine screens, which are done routinely as part of MAT, will be conducted at each study site and recorded for all subjects at baseline and up to twice a month thereafter.",
+   "is_header": false,
+   "start": 22827,
+   "end": 23010
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "Results will be used to validate self-reported information.",
+   "is_header": false,
+   "start": 23011,
+   "end": 23070
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quantitative data collection"
+   ],
+   "text": "Inconsistent results between urine drug tests and self-report results will not affect patients’ ability to continue in the study.",
+   "is_header": false,
+   "start": 23071,
+   "end": 23200
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "Qualitative data collection",
+   "is_header": true,
+   "start": 23202,
+   "end": 23233
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "We will administer in-depth interviews with patients to shed light on their perspectives as well as on what promotes and hinders implementing and sustaining MAT + A-CHESS.",
+   "is_header": false,
+   "start": 23235,
+   "end": 23406
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "We will explore patient perceptions of the effects of integrating MAT + A-CHESS, the most and least useful services in A-CHESS, gender-specific effects, and how patients feel about various A-CHESS services over time.",
+   "is_header": false,
+   "start": 23407,
+   "end": 23623
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "A second set of interviews will examine provider perceptions of benefits of and barriers to integrating and sustaining MAT + A-CHESS over time.",
+   "is_header": false,
+   "start": 23624,
+   "end": 23767
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "A third set of interviews will examine fine-tuning MAT + A-CHESS; communication between the research team, patients, and providers; and concerns from providers and patients.",
+   "is_header": false,
+   "start": 23768,
+   "end": 23941
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "These data will help to refine methods for developing mHealth systems generally.",
+   "is_header": false,
+   "start": 23942,
+   "end": 24022
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "UW research staff will also conduct a longitudinal case study of five female and five male patients to explicate MAT + A-CHESS effects, considering patients’ medical and addiction treatment history, family history, personal and gender-specific preferences, and environmental factors.",
+   "is_header": false,
+   "start": 24024,
+   "end": 24307
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "Case studies, though underused in health care [48], are a good way to understand how innovations work in real life [49].",
+   "is_header": false,
+   "start": 24308,
+   "end": 24428
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "They provide insight into patterns that might be overlooked in RCTs because they reveal the complexities of systems in which innovations are introduced.",
+   "is_header": false,
+   "start": 24429,
+   "end": 24581
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "By following these ten individuals over time, we will explore how women and men integrate new technologies into their lives, circumstances that favor or complicate the process, and barriers to sustainability.",
+   "is_header": false,
+   "start": 24582,
+   "end": 24790
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Qualitative data collection"
+   ],
+   "text": "Data collection from interviews and focus groups will ensure the comprehensiveness of findings and strengthen validity [50].",
+   "is_header": false,
+   "start": 24791,
+   "end": 24915
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Measures",
+   "is_header": true,
+   "start": 24917,
+   "end": 24929
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "All scales have good psychometric properties with similar populations.",
+   "is_header": false,
+   "start": 24931,
+   "end": 25001
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Listed below are the factors to be measured and instruments to be used, along with references to validation studies for the instruments.",
+   "is_header": false,
+   "start": 25002,
+   "end": 25138
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Intake and baseline.",
+   "is_header": false,
+   "start": 25140,
+   "end": 25160
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Treatment center staff will document patient eligibility.",
+   "is_header": false,
+   "start": 25161,
+   "end": 25218
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Then patients will complete the baseline survey.",
+   "is_header": false,
+   "start": 25219,
+   "end": 25267
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "They will report 12 demographic items (gender, age, race, education, etc.) and five items related to their opiate use history (age of first use, age of regular use, whether opioid use began with a physician-prescribed opioid, number of past quit attempts, and date of last use).",
+   "is_header": false,
+   "start": 25268,
+   "end": 25546
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Patients will also respond to items related to chronic pain diagnosis and treatment, current and past comorbid psychiatric diagnoses and treatment, pain severity (using the Numeric Rating Scale (NRS-11)) [51], and HIV/HCV status.",
+   "is_header": false,
+   "start": 25547,
+   "end": 25776
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Dependent variable.",
+   "is_header": false,
+   "start": 25778,
+   "end": 25797
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Self-reported illicit opioid use days will be analyzed in 30-day periods.",
+   "is_header": false,
+   "start": 25798,
+   "end": 25871
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "At baseline, a Timeline Followback (TLFB) [52] for the 30 days before admission will be obtained (with opioid use separated from other drug use) and a urine drug screen collected (CTN-approved drug use outcome measures).",
+   "is_header": false,
+   "start": 25872,
+   "end": 26092
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "For follow-up assessments, the TLFB for the previous 120 days will be obtained.",
+   "is_header": false,
+   "start": 26093,
+   "end": 26172
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "The TLFB has been successfully used to obtain drug use data for extended periods of time and with polydrug-using patients [53].",
+   "is_header": false,
+   "start": 26173,
+   "end": 26300
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "At months 4, 8, 12, 16, 20, and 24.",
+   "is_header": false,
+   "start": 26302,
+   "end": 26337
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "During phone surveys after baseline data collection, patients will complete a 120-day TLFB [54] to document their illicit opioid and other nonprescribed drug and alcohol use as well as health service use during the past 4 months.",
+   "is_header": false,
+   "start": 26338,
+   "end": 26567
+  },
+  {
+   "sid": "s0201",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Health service use will be collected for the categories listed under “Health service use and cost” below.",
+   "is_header": false,
+   "start": 26568,
+   "end": 26673
+  },
+  {
+   "sid": "s0202",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Patients will also complete measures of: relapse risk (Brief Addiction Monitor [55], nine items); pain severity (NRS scale [56], one item); HIV/HCV screening and link- to-care status (testing status and if tested, result, and if positive, whether the patient saw a medical provider); risk behaviors (HRBS [57], five items); status of current housing (two items) and employment (three items on type of employment, hours worked); quality of life (The Satisfaction with Life Scale [58], eight items); rating scale for withdrawal (three items); self-reported medication adherence (Morisky Medication Adherence Scale: MMAS-4 [59], four items); and loneliness (three items).",
+   "is_header": false,
+   "start": 26674,
+   "end": 27342
+  },
+  {
+   "sid": "s0203",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "We will collect number of phones lost, stolen, or broken (research records).",
+   "is_header": false,
+   "start": 27343,
+   "end": 27419
+  },
+  {
+   "sid": "s0204",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "For retention in treatment, we will take the proportion of appointments attended from clinic records.",
+   "is_header": false,
+   "start": 27420,
+   "end": 27521
+  },
+  {
+   "sid": "s0205",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "We will also determine if participants are engaging in other forms of treatment outside of the treatment facility, such as seeing a therapist, working with a sponsor, or attending NA/AA meetings.",
+   "is_header": false,
+   "start": 27522,
+   "end": 27717
+  },
+  {
+   "sid": "s0206",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Mediators.",
+   "is_header": false,
+   "start": 27719,
+   "end": 27729
+  },
+  {
+   "sid": "s0207",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Self-determination theory (SDT) constructs will be assessed as follows: autonomy, Treatment Self-Regulation Questionnaire [60] (six items); competence, revised Drug-Taking Confidence Questionnaire [61] (eight items); and relatedness, our own bonding scale (five items).",
+   "is_header": false,
+   "start": 27730,
+   "end": 27999
+  },
+  {
+   "sid": "s0208",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Negative affect will be assessed by Positive and Negative Affect: PANAS [62, 63] (20 items), and self- stigma by the self-devaluation subscale of the self-stigma in substance abuse scale [64] (seven items).",
+   "is_header": false,
+   "start": 28000,
+   "end": 28206
+  },
+  {
+   "sid": "s0209",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Moderators: we will focus our evaluation on gender but also collect data on other potential moderators (SUD severity as determined by the treatment site at intake using DSM-V criteria, pain as determined by the NRS-11, withdrawal, and loneliness).",
+   "is_header": false,
+   "start": 28208,
+   "end": 28455
+  },
+  {
+   "sid": "s0210",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "A-CHESS use.",
+   "is_header": false,
+   "start": 28457,
+   "end": 28469
+  },
+  {
+   "sid": "s0211",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "A-CHESS use will be collected in time-stamped log files and includes when a patient accessed A-CHESS, service(s) selected, duration of service use, pages viewed, messages posted versus received, and communication style and content of messages.",
+   "is_header": false,
+   "start": 28470,
+   "end": 28713
+  },
+  {
+   "sid": "s0212",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Content will be subject to computer-automated content analysis to identify communication styles that may predict study outcomes.",
+   "is_header": false,
+   "start": 28714,
+   "end": 28842
+  },
+  {
+   "sid": "s0213",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Cumulative use (number of pages viewed and days used) significantly predicted risky drinking days in the randomized trial of A-CHESS with alcohol- dependent patients [33].",
+   "is_header": false,
+   "start": 28843,
+   "end": 29014
+  },
+  {
+   "sid": "s0214",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "We will also collect data on sources of other SUD- related information and support.",
+   "is_header": false,
+   "start": 29015,
+   "end": 29098
+  },
+  {
+   "sid": "s0215",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Health service use and cost.",
+   "is_header": false,
+   "start": 29100,
+   "end": 29128
+  },
+  {
+   "sid": "s0216",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Our cost analysis is motivated by the potential that A-CHESS has shown to reduce the use of costly health services associated with relapse.",
+   "is_header": false,
+   "start": 29129,
+   "end": 29268
+  },
+  {
+   "sid": "s0217",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "(In a field test with US military veterans, A-CHESS users had substantially decreased rehospitalizations related to relapse.) Our approach to measuring and analyzing health use data is adapted from McCollister and French’s 2003 analysis of the economic benefit of addiction interventions [65].",
+   "is_header": false,
+   "start": 29269,
+   "end": 29562
+  },
+  {
+   "sid": "s0218",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "We will use the following categories of health service use: emergency room visits, hospital detox (day), and short-term residential treatment (day).",
+   "is_header": false,
+   "start": 29563,
+   "end": 29711
+  },
+  {
+   "sid": "s0219",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "We will also track costs for all other hospital visits and stays (in addition to emergency room visits and hospital detox); urgent care visits for any reason (to which we will apply cost estimates derived from a national survey of urgent care clinics [66]; individual psychotherapy or psychiatric care; and self-reported outpatient addiction treatment services after relapse (using the categories of outpatient addiction care outlined by McCollister and French [64], to which we will apply cost estimates provided in the 2008 national survey of 110 substance abuse treatment programs by French et al., adjusted for inflation [67]).",
+   "is_header": false,
+   "start": 29712,
+   "end": 30343
+  },
+  {
+   "sid": "s0220",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "We will also collect self-reported use of other health services (e.g., dental care, primary care, chiropractor), following the approach by Bell et al., to assess the cost-effectiveness of supervised versus unsupervised buprenorphine-naloxone administration [68].",
+   "is_header": false,
+   "start": 30344,
+   "end": 30606
+  },
+  {
+   "sid": "s0221",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "We will derive cost estimates for various types of health care use (e.g., emergency room visits, hospitalizations, primary care visits, etc.) using data from the American Hospital Association and the American Medical Association.",
+   "is_header": false,
+   "start": 30607,
+   "end": 30836
+  },
+  {
+   "sid": "s0222",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Timeline"
+   ],
+   "text": "Timeline",
+   "is_header": true,
+   "start": 30838,
+   "end": 30850
+  },
+  {
+   "sid": "s0223",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Timeline"
+   ],
+   "text": "Recruitment began in April 2016 and will end in February 2018.",
+   "is_header": false,
+   "start": 30852,
+   "end": 30914
+  },
+  {
+   "sid": "s0224",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Timeline"
+   ],
+   "text": "The intervention period will end in February 2020.",
+   "is_header": false,
+   "start": 30915,
+   "end": 30965
+  },
+  {
+   "sid": "s0225",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Timeline"
+   ],
+   "text": "Figure 5 shows the study timeline.",
+   "is_header": false,
+   "start": 30966,
+   "end": 31000
+  },
+  {
+   "sid": "s0226",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Timeline"
+   ],
+   "text": "Fig. 5 Study timeline",
+   "is_header": false,
+   "start": 31003,
+   "end": 31024
+  },
+  {
+   "sid": "s0227",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis"
+   ],
+   "text": "Data analysis",
+   "is_header": true,
+   "start": 31026,
+   "end": 31043
+  },
+  {
+   "sid": "s0228",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Power and sample size justification",
+   "is_header": true,
+   "start": 31045,
+   "end": 31085
+  },
+  {
+   "sid": "s0229",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Primary analysis.",
+   "is_header": false,
+   "start": 31087,
+   "end": 31104
+  },
+  {
+   "sid": "s0230",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Our study will be powered to detect a difference between MAT + A-CHESS and MAT in percentage of days using illicit opioids across the 24-month intervention period.",
+   "is_header": false,
+   "start": 31105,
+   "end": 31268
+  },
+  {
+   "sid": "s0231",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Based on data from the two sites from which most study participants will be recruited, we assume 35% attrition over the course of the study, providing an N of 286.",
+   "is_header": false,
+   "start": 31269,
+   "end": 31432
+  },
+  {
+   "sid": "s0232",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Using the power program by Hedeker et al. [69] and assuming up to cubic trends in the data, given expected attrition, recruitment of 440 patients will provide 80% power to uncover a standardized difference of .35 across the 24 months.",
+   "is_header": false,
+   "start": 31433,
+   "end": 31667
+  },
+  {
+   "sid": "s0233",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "From prior data [70, 71], this would be a difference of approximately three opioid use days/month depending on the observed standard deviation.",
+   "is_header": false,
+   "start": 31668,
+   "end": 31811
+  },
+  {
+   "sid": "s0234",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Secondary analyses.",
+   "is_header": false,
+   "start": 31813,
+   "end": 31832
+  },
+  {
+   "sid": "s0235",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Power for examining intervention effects for the secondary outcomes would be similar as for the percentage of opioid use days, though the difference implied by the standardized difference of .35 will depend on the actual standard deviation of each measure.",
+   "is_header": false,
+   "start": 31833,
+   "end": 32089
+  },
+  {
+   "sid": "s0236",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "For secondary outcomes related to HIV and HCV, the sample size also provides 80% power to find a two-tailed difference in proportion screened for HIV/HCV of 16% [72] (conservatively assuming that screening for one group nears 50%, the point requiring the largest difference to achieve a specified power).",
+   "is_header": false,
+   "start": 32090,
+   "end": 32394
+  },
+  {
+   "sid": "s0237",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Mediation and moderation analyses.",
+   "is_header": false,
+   "start": 32396,
+   "end": 32430
+  },
+  {
+   "sid": "s0238",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Power for detecting specific parameter changes in the structural model will be estimated using a procedure proposed by Satorra and Saris [73] that approximates the noncentral chi-square distribution.",
+   "is_header": false,
+   "start": 32431,
+   "end": 32630
+  },
+  {
+   "sid": "s0239",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "A total N of approximately 220 patients would provide adequate power (>.80) to detect a group difference in a parameter by 0.4 standard deviations (a moderate effect).",
+   "is_header": false,
+   "start": 32631,
+   "end": 32798
+  },
+  {
+   "sid": "s0240",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Since our primary analysis projects a final N of 286, we are confident our secondary process analysis will have adequate power.",
+   "is_header": false,
+   "start": 32799,
+   "end": 32926
+  },
+  {
+   "sid": "s0241",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Missing data.",
+   "is_header": false,
+   "start": 32928,
+   "end": 32941
+  },
+  {
+   "sid": "s0242",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "In previous addiction work, we completed 85% of surveys at 4, 8, and 12 months.",
+   "is_header": false,
+   "start": 32942,
+   "end": 33021
+  },
+  {
+   "sid": "s0243",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "We anticipate greater reductions at months 16, 20, and 24, reaching about 65% by month 24.",
+   "is_header": false,
+   "start": 33022,
+   "end": 33112
+  },
+  {
+   "sid": "s0244",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "In previous studies, we have kept missing data on core items in a survey to about 2% and expect a comparable rate in this study.",
+   "is_header": false,
+   "start": 33113,
+   "end": 33241
+  },
+  {
+   "sid": "s0245",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "In addiction treatment, data are not likely to be missing at random (i.e., the probability that data are missing is related to what the data would have been had the data been observed).",
+   "is_header": false,
+   "start": 33242,
+   "end": 33427
+  },
+  {
+   "sid": "s0246",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "For example, some patients may not want to disclose opioid use in surveys.",
+   "is_header": false,
+   "start": 33428,
+   "end": 33502
+  },
+  {
+   "sid": "s0247",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Because this may lead to biased parameter estimates for our models, we will identify missing data patterns and use pattern-mixture modeling to test the sensitivity of our longitudinal intervention analysis to missing data assumptions [74–77] and conduct other sensitivity analyses after imputing missing data with a range of clinically plausible values based on explicit assumptions for the missing data (e.g., best-case, worst-case; with and without multiple imputation) [78–80].",
+   "is_header": false,
+   "start": 33503,
+   "end": 33983
+  },
+  {
+   "sid": "s0248",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Intention-to-treat and subject noncompliance.",
+   "is_header": false,
+   "start": 33985,
+   "end": 34030
+  },
+  {
+   "sid": "s0249",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Standard intention-to-treat (ITT) estimates the average treatment effect by comparing outcomes based on assignment to treatment, but ignoring use of the treatment.",
+   "is_header": false,
+   "start": 34031,
+   "end": 34194
+  },
+  {
+   "sid": "s0250",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Because ITT estimates do not represent treatment efficacy under noncompliance (e.g., a patient is randomized to A-CHESS but does not use the system), we will address noncompliance by also estimating treatment effects only for compliers using as-treated, per-protocol [81], and CACE (Complier Average Causal Effect) [82].",
+   "is_header": false,
+   "start": 34195,
+   "end": 34515
+  },
+  {
+   "sid": "s0251",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Dropout rates.",
+   "is_header": false,
+   "start": 34517,
+   "end": 34531
+  },
+  {
+   "sid": "s0252",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "In our A-CHESS RCT with alcohol-dependent patients [33], 88 patients were using opioids as well as alcohol; 261 were not using opioids.",
+   "is_header": false,
+   "start": 34532,
+   "end": 34667
+  },
+  {
+   "sid": "s0253",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "We compared the post-test survey response rate of opioid-using patients to the response rate of patients who did not use opioids.",
+   "is_header": false,
+   "start": 34668,
+   "end": 34797
+  },
+  {
+   "sid": "s0254",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "The non-opioid-using patients’ response rates were 94.3% at 4 months; 90.6% at 8 months, and 86.7% at 12 months.",
+   "is_header": false,
+   "start": 34798,
+   "end": 34910
+  },
+  {
+   "sid": "s0255",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "The opioid-using patients’ response rates were 91.2%, 86%, and 79.1%.",
+   "is_header": false,
+   "start": 34911,
+   "end": 34980
+  },
+  {
+   "sid": "s0256",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Response rates declined in a relatively linear fashion in both groups, with reductions of about 5 percentage points in each period.",
+   "is_header": false,
+   "start": 34981,
+   "end": 35112
+  },
+  {
+   "sid": "s0257",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "We assumed a 65% response rate at 24 months by continuing the drop off rate for each of the three periods from 79% to 74% to 69% to 64%.",
+   "is_header": false,
+   "start": 35113,
+   "end": 35249
+  },
+  {
+   "sid": "s0258",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Hence, we believe it is likely that by the end of the study we will still be able to reach 65% of patients originally enrolled.",
+   "is_header": false,
+   "start": 35250,
+   "end": 35377
+  },
+  {
+   "sid": "s0259",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Mediation analysis.",
+   "is_header": false,
+   "start": 35379,
+   "end": 35398
+  },
+  {
+   "sid": "s0260",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Mediator variables will all be collected in the first two visits (at the 4- and 8-month visits) while the outcome (illicit drug use days) will be collected at months 12, 16, 20, and 24.",
+   "is_header": false,
+   "start": 35399,
+   "end": 35584
+  },
+  {
+   "sid": "s0261",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Because mediator-outcome relations might reflect the effects of drug use while the mediator is being assessed (e.g., drug use might suppress ratings of competence), drug use that occurs during the mediator assessment period will be covaried out of models to examine and control its influence.",
+   "is_header": false,
+   "start": 35585,
+   "end": 35877
+  },
+  {
+   "sid": "s0262",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Moreover, to assess the nonorthogonality of the mediators (which seems likely with the self-determination variables), we will use multiple mediator analyses based on a Bayesian approach illustrated in Yuan and MacKinnon [83].",
+   "is_header": false,
+   "start": 35878,
+   "end": 36103
+  },
+  {
+   "sid": "s0263",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "This Bayesian estimation of the meditational models can be implemented through Markov Chain Monte Carlo (MCMC) techniques.",
+   "is_header": false,
+   "start": 36104,
+   "end": 36226
+  },
+  {
+   "sid": "s0264",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Unlike more traditional estimation methods, such as maximum likelihood or least squares methods, for example, MCMC methods rely on sampling techniques to estimate model parameters and resulting mediation effects (i.e., iterative sampling from the parameter distributions is used to estimate confidence intervals to identify significant effects).",
+   "is_header": false,
+   "start": 36227,
+   "end": 36572
+  },
+  {
+   "sid": "s0265",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "An appealing feature of the method is its relative ease of implementation, particularly for complex statistical models.",
+   "is_header": false,
+   "start": 36573,
+   "end": 36692
+  },
+  {
+   "sid": "s0266",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Similar to Yuan and MacKinnon, we will implement MCMC using WinBUGS 1.4 [84].",
+   "is_header": false,
+   "start": 36693,
+   "end": 36770
+  },
+  {
+   "sid": "s0267",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "The multiple mediator models will be conducted with only those mediators shown to be significant in univariate models.",
+   "is_header": false,
+   "start": 36771,
+   "end": 36889
+  },
+  {
+   "sid": "s0268",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "See Bolt et al. [85] for our previous application of this analytic approach.",
+   "is_header": false,
+   "start": 36890,
+   "end": 36966
+  },
+  {
+   "sid": "s0269",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Qualitative analysis.",
+   "is_header": false,
+   "start": 36968,
+   "end": 36989
+  },
+  {
+   "sid": "s0270",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Content analysis [86] of interview transcripts will describe the role that MAT + A-CHESS plays in sustaining opioid recovery and reducing HIV/HCV risk; identify potential improvements in MAT and A-CHESS; and supplement the quantitative analysis.",
+   "is_header": false,
+   "start": 36990,
+   "end": 37235
+  },
+  {
+   "sid": "s0271",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "UW research staff will: (1) construct a coding scheme [87] by combining categories flowing from the research questions, categories used in previous studies, and a preliminary examination of the data.",
+   "is_header": false,
+   "start": 37236,
+   "end": 37435
+  },
+  {
+   "sid": "s0272",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Ideas will be our unit of analysis (rather than words or paragraphs) to capture references to a concept as well as direct statements about it, (2) test the coding scheme on a sample of data.",
+   "is_header": false,
+   "start": 37436,
+   "end": 37626
+  },
+  {
+   "sid": "s0273",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "Three coders will independently code the data in NVivo.",
+   "is_header": false,
+   "start": 37627,
+   "end": 37682
+  },
+  {
+   "sid": "s0274",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "We will calculate intercoder reliability and develop a set of coding instructions to insure reliability of at least .80, (3) code the full dataset and create a conceptual model to help explain the mechanisms by which, and conditions under which, the interventions affect opioid use and HIV/HCV screening.",
+   "is_header": false,
+   "start": 37683,
+   "end": 37987
+  },
+  {
+   "sid": "s0275",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data analysis",
+    "Power and sample size justification"
+   ],
+   "text": "These conclusions will help us understand the benefits of and modifications needed for MAT + A-CHESS (and MAT alone) to sustain recovery over the long term.",
+   "is_header": false,
+   "start": 37988,
+   "end": 38144
+  },
+  {
+   "sid": "s0276",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 38146,
+   "end": 38159
+  },
+  {
+   "sid": "s0277",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This study is the first to our knowledge to test whether MAT for OUDs, when combined with a smartphone-based relapse prevention system, can significantly improve long-term recovery from opioid dependence when compared with MAT alone.",
+   "is_header": false,
+   "start": 38161,
+   "end": 38394
+  },
+  {
+   "sid": "s0278",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The study will also explore for whom, and under what circumstances, A-CHESS does and does not work, and whether the tested bundle of services can reduce relapse-related health service use.",
+   "is_header": false,
+   "start": 38395,
+   "end": 38583
+  },
+  {
+   "sid": "s0279",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We believe that the HIV/HCV component of the study adds value to the intervention in two ways: (1) the prevalence of HIV/HCV infection is high among opioid-using populations, yet most addiction treatment centers do not perform routine testing; bundling HIV/HCV services with A-CHESS could improve screening rates in a high-risk population for two serious but highly treatable conditions, (2) screening for HIV/HCV is consistent with the project’s overall goal of improving access to comprehensive health services for opioid-dependent patients, rather than focusing narrowly on promoting abstinence from opioids.",
+   "is_header": false,
+   "start": 38585,
+   "end": 39196
+  },
+  {
+   "sid": "s0280",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We recognize that, despite the availability of evidence-based interventions, many patients who have injected opioids will relapse.",
+   "is_header": false,
+   "start": 39197,
+   "end": 39327
+  },
+  {
+   "sid": "s0281",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The bundled intervention seeks to meet a public health goal of reducing the number of people who are infected with HIV or HCV but are unaware of being infected and, therefore, continue to place others at risk.",
+   "is_header": false,
+   "start": 39328,
+   "end": 39537
+  },
+  {
+   "sid": "s0282",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Public health impact"
+   ],
+   "text": "Public health impact",
+   "is_header": true,
+   "start": 39539,
+   "end": 39563
+  },
+  {
+   "sid": "s0283",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Public health impact"
+   ],
+   "text": "mHealth systems can attend to patients nearly as constantly as addiction does.",
+   "is_header": false,
+   "start": 39565,
+   "end": 39643
+  },
+  {
+   "sid": "s0284",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Public health impact"
+   ],
+   "text": "At the end of this project, we will understand whether bundling MAT with an mHealth relapse prevention system can improve long-term recovery from opioid dependence.",
+   "is_header": false,
+   "start": 39644,
+   "end": 39808
+  },
+  {
+   "sid": "s0285",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Public health impact"
+   ],
+   "text": "Just as important, we will better understand factors that will improve the design and delivery of treatment.",
+   "is_header": false,
+   "start": 39809,
+   "end": 39917
+  },
+  {
+   "sid": "s0286",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Public health impact"
+   ],
+   "text": "This new knowledge could have wide and lasting benefits for patients who suffer from SUDs and other chronic conditions and for the health systems designed to help them.",
+   "is_header": false,
+   "start": 39918,
+   "end": 40086
+  },
+  {
+   "sid": "s0287",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "Trial status",
+   "is_header": true,
+   "start": 40088,
+   "end": 40104
+  },
+  {
+   "sid": "s0288",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "The trial has received ethical approval and recruited 23 participants to date (8 June 2016).",
+   "is_header": false,
+   "start": 40106,
+   "end": 40198
+  },
+  {
+   "sid": "s0289",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "We anticipate ending recruitment in February 2018.",
+   "is_header": false,
+   "start": 40199,
+   "end": 40249
+  },
+  {
+   "sid": "s0290",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 40251,
+   "end": 40270
+  },
+  {
+   "sid": "s0291",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "The authors also wish to thank the people who are making the research possible: Nancy Paull, Lisa Garcia, Robin Quinterno, Claudio DosSantos, and Pat Affonso at Stanley Street Treatment and Resources (Fall River, Massachusetts); Raymond Tamasi and Kelly McCarthy at Gosnold on Cape Cod (Falmouth, Massachusetts); and Norman Briggs and Laura Fabick at ARC Community Services (Madison, Wisconsin).",
+   "is_header": false,
+   "start": 40272,
+   "end": 40667
+  },
+  {
+   "sid": "s0292",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "In addition, the authors thank the project staff and tech team members at CHESS: Adam Maus, Julie Judkins, Samyuktha Anumolu, Matthew Wright, Patrick Rogne, Kristina Fischer, and Cameron Hall, as well as the patients and health care practitioners who have helped us understand opioid dependence and develop an approach that may help relieve it.",
+   "is_header": false,
+   "start": 40668,
+   "end": 41012
+  },
+  {
+   "sid": "s0293",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 41014,
+   "end": 41025
+  },
+  {
+   "sid": "s0294",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "The National Institute on Drug Abuse (NIDA) is funding the study (1R01DA040449-01).",
+   "is_header": false,
+   "start": 41027,
+   "end": 41110
+  },
+  {
+   "sid": "s0295",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "The funder has no role in the design of the study; the collection, analysis, and study design, the interpretation of data, or the publication of results.",
+   "is_header": false,
+   "start": 41111,
+   "end": 41264
+  },
+  {
+   "sid": "s0296",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "Availability of data and materials",
+   "is_header": true,
+   "start": 41266,
+   "end": 41304
+  },
+  {
+   "sid": "s0297",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "The datasets and materials used and/or analyzed during the current study will be available from the first author (DHG Sr.) on reasonable request.",
+   "is_header": false,
+   "start": 41306,
+   "end": 41451
+  },
+  {
+   "sid": "s0298",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 41453,
+   "end": 41479
+  },
+  {
+   "sid": "s0299",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Authors’ contributions"
+   ],
+   "text": "DHG Sr. and DS designed the study.",
+   "is_header": false,
+   "start": 41481,
+   "end": 41515
+  },
+  {
+   "sid": "s0300",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Authors’ contributions"
+   ],
+   "text": "DHG Sr. drafted the original manuscript.",
+   "is_header": false,
+   "start": 41516,
+   "end": 41556
+  },
+  {
+   "sid": "s0301",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Authors’ contributions"
+   ],
+   "text": "GL, FM, MLM, RAJ, RK, RPW, AQ, EA, DHG Jr., KP, and CT contributed to the design and conduct of the study.",
+   "is_header": false,
+   "start": 41557,
+   "end": 41663
+  },
+  {
+   "sid": "s0302",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Authors’ contributions"
+   ],
+   "text": "DHG Sr., GL, RAJ, and RK made critical revisions to the manuscript.",
+   "is_header": false,
+   "start": 41664,
+   "end": 41731
+  },
+  {
+   "sid": "s0303",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Authors’ contributions"
+   ],
+   "text": "All authors read, contributed to, and approved the final manuscript.",
+   "is_header": false,
+   "start": 41732,
+   "end": 41800
+  },
+  {
+   "sid": "s0304",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 41802,
+   "end": 41825
+  },
+  {
+   "sid": "s0305",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Competing interests"
+   ],
+   "text": "Authors Gustafson, McTavish, Johnson, and Quanbeck have a shareholder interest in CHESS Mobile Health, a small business that develops web-based health care technology for patients and family members.",
+   "is_header": false,
+   "start": 41827,
+   "end": 42026
+  },
+  {
+   "sid": "s0306",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Competing interests"
+   ],
+   "text": "This relationship is extensively managed by the authors and the University of Wisconsin.",
+   "is_header": false,
+   "start": 42027,
+   "end": 42115
+  },
+  {
+   "sid": "s0307",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Competing interests"
+   ],
+   "text": "All other authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 42116,
+   "end": 42180
+  },
+  {
+   "sid": "s0308",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Consent for publication"
+   ],
+   "text": "Consent for publication",
+   "is_header": true,
+   "start": 42182,
+   "end": 42209
+  },
+  {
+   "sid": "s0309",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Consent for publication"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 42211,
+   "end": 42226
+  },
+  {
+   "sid": "s0310",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Ethical approval and consent to participate"
+   ],
+   "text": "Ethical approval and consent to participate",
+   "is_header": true,
+   "start": 42228,
+   "end": 42275
+  },
+  {
+   "sid": "s0311",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Ethical approval and consent to participate"
+   ],
+   "text": "The study received approval from the Health Sciences Institutional Review Board at the University of Wisconsin-Madison (#2015-1418) and the Western Institutional Review Board in Puyallup, Washington (#1163410).",
+   "is_header": false,
+   "start": 42277,
+   "end": 42487
+  },
+  {
+   "sid": "s0312",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Ethical approval and consent to participate"
+   ],
+   "text": "We will obtain informed consent from all participants in the study.",
+   "is_header": false,
+   "start": 42488,
+   "end": 42555
+  },
+  {
+   "sid": "s0313",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 42557,
+   "end": 42573
+  },
+  {
+   "sid": "s0314",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "A-CHESS| Addiction CHESS (Comprehensive Health Enhancement Support System)",
+   "is_header": false,
+   "start": 42574,
+   "end": 42648
+  },
+  {
+   "sid": "s0315",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 42649,
+   "end": 42656
+  },
+  {
+   "sid": "s0316",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "BAM| Brief Addiction Monitor",
+   "is_header": false,
+   "start": 42657,
+   "end": 42685
+  },
+  {
+   "sid": "s0317",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "DSM-V|  Diagnostic and statistical manual of mental disorders, fifth edition",
+   "is_header": false,
+   "start": 42686,
+   "end": 42762
+  },
+  {
+   "sid": "s0318",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "HCV| Hepatitis C virus",
+   "is_header": false,
+   "start": 42763,
+   "end": 42785
+  },
+  {
+   "sid": "s0319",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "HIV| Human immunodeficiency virus",
+   "is_header": false,
+   "start": 42786,
+   "end": 42819
+  },
+  {
+   "sid": "s0320",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MAT| Medication-assisted treatment",
+   "is_header": false,
+   "start": 42820,
+   "end": 42854
+  },
+  {
+   "sid": "s0321",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "NA/AA| Narcotics Anonymous, Alcoholics Anonymous",
+   "is_header": false,
+   "start": 42855,
+   "end": 42903
+  },
+  {
+   "sid": "s0322",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "OUD| Opioid use disorder",
+   "is_header": false,
+   "start": 42904,
+   "end": 42928
+  },
+  {
+   "sid": "s0323",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SUD| Substance use disorder",
+   "is_header": false,
+   "start": 42929,
+   "end": 42956
+  },
+  {
+   "sid": "s0324",
+   "section": "",
+   "section_path": [
+    ""
+   ],
+   "text": "",
+   "is_header": true,
+   "start": 42958,
+   "end": 42960
+  },
+  {
+   "sid": "s0325",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Additional files",
+   "is_header": true,
+   "start": 42962,
+   "end": 42982
+  },
+  {
+   "sid": "s0326",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Additional file 1:(149K, doc)",
+   "is_header": false,
+   "start": 42984,
+   "end": 43013
+  },
+  {
+   "sid": "s0327",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Completed SPIRIT Checklist, the addendum to which contains the completed WHO Checklist.",
+   "is_header": false,
+   "start": 43015,
+   "end": 43102
+  },
+  {
+   "sid": "s0328",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "(DOC 148 kb)",
+   "is_header": false,
+   "start": 43103,
+   "end": 43115
+  },
+  {
+   "sid": "s0329",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Additional file 2:(103K, pdf)",
+   "is_header": false,
+   "start": 43117,
+   "end": 43146
+  },
+  {
+   "sid": "s0330",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Completed SPIRIT figure.",
+   "is_header": false,
+   "start": 43148,
+   "end": 43172
+  },
+  {
+   "sid": "s0331",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "(PDF 103 kb)",
+   "is_header": false,
+   "start": 43173,
+   "end": 43185
+  },
+  {
+   "sid": "s0332",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 43187,
+   "end": 43213
+  },
+  {
+   "sid": "s0333",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "David H.",
+   "is_header": false,
+   "start": 43215,
+   "end": 43223
+  },
+  {
+   "sid": "s0334",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Gustafson, Sr, Email: ude.csiw@fatsughd.",
+   "is_header": false,
+   "start": 43224,
+   "end": 43264
+  },
+  {
+   "sid": "s0335",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Gina Landucci, Email: ude.csiw@iccudnal.anig.",
+   "is_header": false,
+   "start": 43266,
+   "end": 43311
+  },
+  {
+   "sid": "s0336",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Fiona McTavish, Email: ude.csiw@ivatcmmf.",
+   "is_header": false,
+   "start": 43313,
+   "end": 43354
+  },
+  {
+   "sid": "s0337",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Rachel Kornfield, Email: ude.csiw@dleifnrokr.",
+   "is_header": false,
+   "start": 43356,
+   "end": 43401
+  },
+  {
+   "sid": "s0338",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Roberta A.",
+   "is_header": false,
+   "start": 43403,
+   "end": 43413
+  },
+  {
+   "sid": "s0339",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Johnson, Email: ude.csiw@nosnhoj.eibbob.",
+   "is_header": false,
+   "start": 43414,
+   "end": 43454
+  },
+  {
+   "sid": "s0340",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Marie-Louise Mares, Email: ude.csiw@seram.",
+   "is_header": false,
+   "start": 43456,
+   "end": 43498
+  },
+  {
+   "sid": "s0341",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Ryan P.",
+   "is_header": false,
+   "start": 43500,
+   "end": 43507
+  },
+  {
+   "sid": "s0342",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Westergaard, Email: ude.csiw.enicidem@wpr.",
+   "is_header": false,
+   "start": 43508,
+   "end": 43550
+  },
+  {
+   "sid": "s0343",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Andrew Quanbeck, Email: ude.csiw@ebnauqra.",
+   "is_header": false,
+   "start": 43552,
+   "end": 43594
+  },
+  {
+   "sid": "s0344",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Esra Alagoz, Email: ude.csiw@zogalae.",
+   "is_header": false,
+   "start": 43596,
+   "end": 43633
+  },
+  {
+   "sid": "s0345",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Klaren Pe-Romashko, Email: ude.csiw@epsk.",
+   "is_header": false,
+   "start": 43635,
+   "end": 43676
+  },
+  {
+   "sid": "s0346",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Chantelle Thomas, Email: ude.csiw@5samohtc.",
+   "is_header": false,
+   "start": 43678,
+   "end": 43721
+  },
+  {
+   "sid": "s0347",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Dhavan Shah, Email: ude.csiw@hahsd.",
+   "is_header": false,
+   "start": 43723,
+   "end": 43758
+  }
+ ],
+ "title": "The effect of bundling medication-assisted treatment for opioid addiction with mHealth: study protocol for a randomized clinical trial"
+}

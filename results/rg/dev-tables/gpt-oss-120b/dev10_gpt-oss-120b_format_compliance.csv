@@ -1,0 +1,11 @@
+System,Model,Requested rows,Valid decisions,Invalid rows n (%),Missing rows n (%),Unparseable responses,Pipeline-failed items n (%),Coerced free text n (%),Failed docs
+"Long-Context (dev/pilot, not reportable)",gpt-oss-120b,459,458,1 (0.2),0 (0.0),0,0 (0.0),0 (0.0),0
+"ItemWise (dev/pilot, not reportable)",gpt-oss-120b,459,455,3 (0.7),1 (0.2),4,0 (0.0),0 (0.0),0
+"RAG (dev/pilot, not reportable)",gpt-oss-120b,459,459,0 (0.0),0 (0.0),3,0 (0.0),0 (0.0),0
+"Agent (dev/pilot, not reportable)",gpt-oss-120b,459,417,0 (0.0),42 (9.2),0,0 (0.0),270 (64.7),1
+"Rules-only (dev/pilot, not reportable)",—,459,459,0 (0.0),0 (0.0),0,0 (0.0),0 (0.0),0
+"RegBridge (dev/pilot, not reportable)",gpt-oss-120b,459,453,0 (0.0),0 (0.0),0,6 (1.3),0 (0.0),0
+"RegBridge w/o graph (dev/pilot, not reportable)",gpt-oss-120b,459,387,0 (0.0),6 (1.3),0,66 (14.4),0 (0.0),0
+"RegBridge w/o rules (dev/pilot, not reportable)",gpt-oss-120b,459,448,0 (0.0),6 (1.3),0,5 (1.1),0 (0.0),0
+"RegBridge w/o semantic check (dev/pilot, not reportable)",gpt-oss-120b,459,459,0 (0.0),0 (0.0),0,0 (0.0),0 (0.0),0
+"RegBridge w/o abstention (dev/pilot, not reportable)",gpt-oss-120b,459,451,0 (0.0),0 (0.0),0,8 (1.7),0 (0.0),0

@@ -1,0 +1,1283 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-47",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Lifestyle Interventions to Improve Glycemic Control in Adults with Type 2 Diabetes Living in Low-and-Middle Income Countries: A Systematic Review and Meta-Analysis of Randomized Controlled Trials (RCTs)",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_47",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC8296019",
+  "doi": "10.3390/ijerph18126273",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "a5f47b8da150a150bba97e9dd9a582670b4d866db7ff4bd1da3c682433cd3c82",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Lifestyle Interventions to Improve Glycemic Control in Adults with Type 2 Diabetes Living in Low-and-Middle Income Countries: A Systematic Review and Meta-Analysis of Randomized Controlled Trials (RCTs)"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Alongside glucose lowering therapy, clinical guidelines recommend lifestyle interventions as cornerstone in the care of people living with type 2 diabetes (T2DM)."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "There is a specific need for an up-to-date review assessing the effectiveness of lifestyle interventions for people with T2DM living in low-and-middle income countries (MICs)."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Four electronic databases were searched for RCTs published between 1990 and 2020."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "T2DM, lifestyle interventions, LMICs and their synonyms were used as search terms."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Data codebooks were developed and data were extracted."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Narrative synthesis and meta-analysis were conducted using random effects models to calculate mean differences (MD) and standardized mean differences (SMD) and 95% confidence intervals (CI)."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Of 1284 articles identified, 30 RCTs (n = 16,670 participants) met the inclusion criteria."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "Pooled analysis revealed significant improvement in HBA1c (MD −0.63; CI: −0.86, −0.40), FBG (SMD −0.35; CI: −0.54, −0.16) and BMI (MD −0.5; CI: −0.8, −0.2)."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "In terms of intervention characteristics, those that included promoted self-management using multiple education components (e.g., diet, physical activity, medication adherence, smoking cessation) and were delivered by healthcare professionals in a hospital/clinic setting were deemed most effective."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "However, when interpreting these results, it is important to consider that most included studies were evaluated as being of low quality and there was a significant amount of intervention characteristics heterogeneity."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "There is a need for further well-designed studies to inform the evidence base on which lifestyle interventions are most effective for glycemic control in adults with T2DM living in LMICs."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Keywords: lifestyle intervention, dietary advice, physical activity guidelines, self-management programs, type 2 diabetes, low-middle income countries, HBA1c, FBG, body mass index, systematic review, meta-analysis"
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "Between 1980 and 2014, the global prevalence of diabetes nearly doubled from 4.7% to 8.5%, with most new cases in low-and-middle income countries (LMIC) [1]."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "South-East Asia has an estimated 96 million people living with diabetes (90% T2DM), a significantly higher prevalence than within the World Health Organization’s (WHO) European (n = 60 million) or American (n = 47 million) regions [2,3]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "Furthermore, the WHO 2016 Global Report stated that, since 2012, the lower socioeconomic class of middle-income countries (MIC) had the highest mortality attributed to hyperglycemia and T2DM, which is detrimental to population health in LMICs [4]."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "It has significant economic consequences, threatening to reverse economic gains in developing countries, which will further limit resources, making them even less equipped to manage this diabetes epidemic [5]."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "In addition to glucose-lowering therapies, lifestyle management, including nutritional education, physical activity (PA), weight loss and self-efficacy education is recommended as a cornerstone in the care of a patient living with T2DM [6]."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "Healthcare and community-based lifestyle interventions have been shown to be both clinically and cost-effective ways of curbing the growth of diabetes [7]."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "A substantial number of systematic reviews that mainly include studies conducted in high income countries provide considerable evidence supporting lifestyle interventions as cost and clinically effective in the prevention [8,9] and management of T2DM by reducing body weight and improving glucose control [10,11,12]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "There are a number of reviews exploring the evidence for the prevention [9,13] and lifestyle management [11,12,13] of T2DM in LMICs."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "Previous reviews of management interventions have focused on specific regions or continent sub-regions, such the Asian Western Pacific (AWP) [11] region and Southeast Asia [12], a specific type of intervention, for example, diabetes self-management education [11] or specific site of delivery [13]."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "A review published in 2016 [14] that included literature up until 2014 for both prevention and management trials in LMICs concluded that there was a lack of large experimental trials exploring diabetes control."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "Moreover, the quality of the documented studies was poor and, due to the heterogeneity in the reported interventions, the authors were not able to pool findings; hence, reported results are only based on descriptive data."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "Therefore, the aim of this review was to synthesize the most up-to-date evidence in relation to lifestyle interventions that target glycemic control in adults with T2DM living in LMICs."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "Our specific objectives were:"
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "To explore core components of lifestyle interventions, specifically in relation to strategies and intervention characteristics for the management of T2DM (method, context of delivery, by whom, with what intensity and for how long)."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "To complete a quality assessment on included randomized control trials (RCTs)."
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "To conduct a meta-analysis to establish the effectiveness of these interventions on improving glycemic control and anthropometry."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "To compile recommendations for future research on this topic."
+  },
+  {
+   "sid": "s0032",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0033",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0034",
+   "section": "2. Materials and Methods",
+   "text": "Registration"
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Materials and Methods",
+   "text": "This review was registered prospectively on the International prospective register of systematic reviews (PROSPERO 2020: CRD42020151938) and conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-analyses guidelines."
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Materials and Methods",
+   "text": "[15]."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Materials and Methods",
+   "text": "Search Strategy"
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Materials and Methods",
+   "text": "Four electronic databases (PubMed, CINAHL, Embase and CENTRAL) were searched."
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Materials and Methods",
+   "text": "The search strategy was constructed around the PICOS tool: (P) Population: adults living in LMIC with type 2 diabetes; (I) Intervention: any intervention specifically targeting lifestyle behaviors; (C) Comparator: usual care, wait-list control, placebo; (O) Outcomes: glycemic control; and (S) Study Type: randomized controlled trials (RCTs)."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Materials and Methods",
+   "text": "A complete list of the search terms is available in Table S1."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Materials and Methods",
+   "text": "In addition to the databases, the reference lists of included articles were scanned for additional studies that met the inclusion criteria."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Materials and Methods",
+   "text": "Inclusion Criteria"
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Materials and Methods",
+   "text": "RCTs published in English and conducted in LMICs between January 1990 and October 2020 were included."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Materials and Methods",
+   "text": "Adults were defined as ≥18 years."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Materials and Methods",
+   "text": "T2DM was defined using one or more of the following criteria: fasting blood glucose (FBG) of ≥126 mg/dL (7.0 mmol/L) and/or 2-h FBG ≥ 200 mg/dL (11.1 mmol/L) and/or glycosylated hemoglobin (HbA1c) ≥ 6.5% [16]."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Materials and Methods",
+   "text": "LMICs were classified using the World Bank Classifications from 2019 [17]."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Materials and Methods",
+   "text": "A lifestyle intervention was any intervention that included a focus on increasing physical activity and/or changing dietary habits."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Materials and Methods",
+   "text": "Outcome Measures"
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Materials and Methods",
+   "text": "The primary outcome was change in glycemic control, as measured by glycated hemoglobin (HBA1c)."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Materials and Methods",
+   "text": "Secondary outcomes were fasting blood glucose (FBG), other measures of metabolic risk (high density lipoproteins (HDL), low density lipoproteins (LDL), systolic and diastolic blood pressure (SBP and DBP), triglycerides (TG)), anthropometry (body weight, body mass index (BMI), waist circumference and percentage body fat) and quality of life."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Materials and Methods",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Materials and Methods",
+   "text": "Selection Process"
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "All studies were imported into EndNote (Version 9X) and de-duplicated."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "Two authors independently screened titles, and subsequently abstracts, for potential inclusion (RF, IC)."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "Following a review for accuracy, full texts were retrieved and independently assessed for inclusion in the review (JD, KM)."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "Any disagreement over the eligibility was resolved through discussion with an additional reviewer (GO’D)."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "2.6."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "Data Extraction"
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "Microsoft excel was used to develop a comprehensive codebook for data extraction."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "The following information was recorded: study details, participant demographics, intervention components (coded according to the Template for Intervention Description and Replication Checklist (TIDieR), comparator information, primary and secondary outcomes at baseline and follow-up and quality assessment material."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Materials and Methods",
+   "text": "The same authors involved in the screening process extracted data into the codebook."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Materials and Methods",
+   "text": "2.7."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Materials and Methods",
+   "text": "Quality Assessment"
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Materials and Methods",
+   "text": "To assess the risk of bias, the Effective Public Health Practice Project quality assessment tool was used [18]."
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Materials and Methods",
+   "text": "All articles were assessed by two independent reviewers (RF and IC) and discrepancies were resolved with an additional reviewer (CO’S)."
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Materials and Methods",
+   "text": "2.8."
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Materials and Methods",
+   "text": "Data Synthesis"
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Materials and Methods",
+   "text": "Firstly, the included trials were qualitatively described."
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Materials and Methods",
+   "text": "The narrative synthesis included sample demographics, primary and secondary outcomes, intervention components and research quality."
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Materials and Methods",
+   "text": "Quantitatively, meta-analyses were conducted in RevMan (version 5) for the primary outcome (HBA1c) and secondary outcomes of interest (FBG, BMI)."
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Materials and Methods",
+   "text": "Post-intervention means and standard deviations were pooled using random-effects models and inverse variance methods to calculate mean differences (MD), where outcomes were homogenous, or standardized mean differences (SMD) where outcomes were reported in different units and at 95% confidence intervals (CI)."
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Materials and Methods",
+   "text": "Where outcomes were measured at multiple timepoints, the post-intervention data were chosen to be pooled a priori as not all trials had follow-up measurements."
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Materials and Methods",
+   "text": "For the primary outcome of HbA1c, measurements were only pooled if they were taken at least 12 weeks after baseline testing, as HbA1c is a measure of long-term glycaemic control over 2 to 3 months."
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Materials and Methods",
+   "text": "Statistical heterogeneity was assessed using the I2 statistic, where I2 values >50% were considered to represent substantial heterogeneity [19]."
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Materials and Methods",
+   "text": "Sub-group analyses were conducted to explore whether intervention type, delivery or setting, were observed to impact results."
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Materials and Methods",
+   "text": "Intervention type was defined as either self-management education, consisting of a multifactorial program that focused on providing education around multiple risk factors associated with T2DM, or a structured nutrition/exercise intervention, where the focus was on prescribed or supervised individualized programming."
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Materials and Methods",
+   "text": "Intervention delivery was categorized as being delivered by a healthcare Professional (HCP) or healthcare multidisciplinary team, or as being delivered by peers."
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Materials and Methods",
+   "text": "Additionally, setting was based on whether the intervention was delivered in a hospital, community or home environment."
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Materials and Methods",
+   "text": "2.9."
+  },
+  {
+   "sid": "s0083",
+   "section": "2. Materials and Methods",
+   "text": "Assessment of Publication Bias"
+  },
+  {
+   "sid": "s0084",
+   "section": "2. Materials and Methods",
+   "text": "Where we included at least 10 studies in a meta-analysis, we generated funnel plots of effect estimates against their standard errors (on a reversed scale) using RevMan software."
+  },
+  {
+   "sid": "s0085",
+   "section": "2. Materials and Methods",
+   "text": "We assessed the potential risk of publication bias through visual analysis of the funnel plots."
+  },
+  {
+   "sid": "s0086",
+   "section": "2. Materials and Methods",
+   "text": "Roughly symmetrical funnel plots indicated a low risk of publication bias and asymmetrical plots a high risk."
+  },
+  {
+   "sid": "s0087",
+   "section": "2. Materials and Methods",
+   "text": "As this is a subjective judgement and asymmetry might also arise from other sources, we further attempted to avoid publication bias by not including multiple publications referring to the same data."
+  },
+  {
+   "sid": "s0088",
+   "section": "2. Materials and Methods",
+   "text": "2.10."
+  },
+  {
+   "sid": "s0089",
+   "section": "2. Materials and Methods",
+   "text": "Grading of the Quality of Evidence"
+  },
+  {
+   "sid": "s0090",
+   "section": "2. Materials and Methods",
+   "text": "To evaluate the quality of the evidence in the subgroup analysis, the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) approach was used."
+  },
+  {
+   "sid": "s0091",
+   "section": "2. Materials and Methods",
+   "text": "As all included trials were randomized controlled trials, the quality rating starts at “high”."
+  },
+  {
+   "sid": "s0092",
+   "section": "2. Materials and Methods",
+   "text": "All studies were allocated five points initially and were downgraded by one point, respectively, if there was evidence of: 1. risk of bias (40% or more of the trials had a global rating of week on the EPHPP tool); 2. unexplained heterogeneity (I2 > 50%); 3. indirectness in outcomes or population; 4. imprecision in results (wide 95% CI > 0.8) for SMD; or 5. publication bias (visual inspection of funnel plots when there were at least 10 trials in the meta-analysis)."
+  },
+  {
+   "sid": "s0093",
+   "section": "2. Materials and Methods",
+   "text": "The quality of these data was then graded as follows: 1 = very low; 2 = low; 3 = medium; and 4 or 5 = high."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "Literature Selection"
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Results",
+   "text": "A total of 1284 articles were initially identified."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "Following review by title and abstract, 75 studies progressed to full manuscript review."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "Of these, 45 were excluded as they did not fulfill the inclusion criteria."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "The remaining 30 trials were included in this review."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "All 30 contributed to the qualitative analysis and 25 contributed to the quantitative analysis."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "The detailed process is illustrated in Figure 1."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "PRISMA study flow diagram."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Results",
+   "text": "Study Characteristics"
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Results",
+   "text": "Eighteen trials were conducted in upper middle-income countries [20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38], nine in lower middle-income countries [39,40,41,42,43,44,45,46,47] and two in low-income countries [48,49]."
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Results",
+   "text": "The total sample size was 16,670, with individual study participants ranging from 41 [49] to 8120 [40], with 11 of the 30 studies included having a sample size greater than 200."
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Results",
+   "text": "Mean age of participants was 55.4 (SD = 5.6) years and 58% were female (n = 9521)."
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Results",
+   "text": "Diabetes duration ranged from 2.3 to 11 years, but was only reported in 12 studies, and diabetes medication was only reported in six studies."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Results",
+   "text": "Study duration ranged from four weeks [28] to 348 weeks [35], with more than a third of studies exceeding a one-year duration."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Results",
+   "text": "The most commonly investigated outcome measures were HBA1c (n = 20 studies), FBG (n = 13) and BMI (n = 13)."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Results",
+   "text": "Table 1 provides a detailed account of all study characteristics."
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Results",
+   "text": "Characteristics of studies included in the review."
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Results",
+   "text": "Lifestyle Intervention Characteristics"
+  },
+  {
+   "sid": "s0116",
+   "section": "3. Results",
+   "text": "Of the 30 included trials, 24 of the interventions were described as diabetes self-management education programs [20,21,22,23,25,26,27,29,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,48], where the focus was on disease management skills including decision making, problem solving, and action planning."
+  },
+  {
+   "sid": "s0117",
+   "section": "3. Results",
+   "text": "These programs were multifactorial in terms of their content."
+  },
+  {
+   "sid": "s0118",
+   "section": "3. Results",
+   "text": "The majority included education relating to physical activity and diet (n = 19) and medication advice (n = 18)."
+  },
+  {
+   "sid": "s0119",
+   "section": "3. Results",
+   "text": "Other content covered was foot and skin care (n = 12), glucose monitoring (n = 14), smoking cessation (n = 7), stress control (n = 2) and blood pressure monitoring (n = 1)."
+  },
+  {
+   "sid": "s0120",
+   "section": "3. Results",
+   "text": "Of the remaining six trials, three investigated the effectiveness of nutrition/diet interventions [28,30,31], two prescribed exercise programs [47,49] and one was a combined diet and exercise program [24]."
+  },
+  {
+   "sid": "s0121",
+   "section": "3. Results",
+   "text": "In 16 trials, the intervention was delivered by healthcare professionals [21,22,23,24,28,30,32,33,35,37,39,42,44,45,46,47]."
+  },
+  {
+   "sid": "s0122",
+   "section": "3. Results",
+   "text": "Trained educators delivered five programs [23,36,41,43,48] and peer leaders or lay facilitators delivered three [26,38,40]."
+  },
+  {
+   "sid": "s0123",
+   "section": "3. Results",
+   "text": "In one trial, the intervention was delivered by the researchers [25] and, in another, it was delivered online [31]."
+  },
+  {
+   "sid": "s0124",
+   "section": "3. Results",
+   "text": "Five trials did not provide information relating to intervention delivery [20,27,29,34,49]."
+  },
+  {
+   "sid": "s0125",
+   "section": "3. Results",
+   "text": "In terms of where the interventions were delivered, eighteen took place in either a hospital or healthcare setting [20,21,27,29,30,31,32,33,34,35,37,39,41,44,45,46,47,48] but did not differentiate between hospital and clinic settings."
+  },
+  {
+   "sid": "s0126",
+   "section": "3. Results",
+   "text": "Five interventions were conducted in community health centers [24,26,36,38,40], three took place at home [22,40,43], two were reported as being in any location where technology was accessible [25,31] and the remaining two did not report a location for intervention delivery [23,49]."
+  },
+  {
+   "sid": "s0127",
+   "section": "3. Results",
+   "text": "Table S2 provides a complete overview of the interventions and all their characteristics."
+  },
+  {
+   "sid": "s0128",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0129",
+   "section": "3. Results",
+   "text": "Effects of Lifestyle Interventions on Clinical Outcome Measures"
+  },
+  {
+   "sid": "s0130",
+   "section": "3. Results",
+   "text": "A meta-analysis was conducted on three clinical outcomes—HbA1c, FBG and BMI, as illustrated in Figure 2."
+  },
+  {
+   "sid": "s0131",
+   "section": "3. Results",
+   "text": "Twenty of the 30 included trials provided post-intervention data on HbA1c and data from 19 trials were included in the meta-analysis."
+  },
+  {
+   "sid": "s0132",
+   "section": "3. Results",
+   "text": "One trial was excluded as it measured HbA1c at day 30."
+  },
+  {
+   "sid": "s0133",
+   "section": "3. Results",
+   "text": "Forest plots illustrating group data from meta-analysis of HbA1c, FBG and BMI."
+  },
+  {
+   "sid": "s0134",
+   "section": "3. Results",
+   "text": "Compared to the control group, in 19 trials with 5428 participants, intervention group participants reduced their HbA1c by 0.63% (95% CI, −0.86 to −0.40)."
+  },
+  {
+   "sid": "s0135",
+   "section": "3. Results",
+   "text": "Thirteen trials (n = 3306) were included in the meta-analysis exploring FBG, with results revealing a small reduction in FBG in the intervention group compared to control group (−0.35; 95% CI, −0.54 to −0.16)."
+  },
+  {
+   "sid": "s0136",
+   "section": "3. Results",
+   "text": "Finally, when compared to control group participants, intervention group participants reduced their BMI by 0.5 kg/m2 (95% CI −0.8 to −0.2) in 13 trials with 3461 participants."
+  },
+  {
+   "sid": "s0137",
+   "section": "3. Results",
+   "text": "Details of all the other clinical outcomes reported in the studies can be found in Table S3."
+  },
+  {
+   "sid": "s0138",
+   "section": "3. Results",
+   "text": "A subgroup analysis provided data relating to the effectiveness of the intervention type and its delivery."
+  },
+  {
+   "sid": "s0139",
+   "section": "3. Results",
+   "text": "The self-management education programs that included multi-components demonstrated moderate to large effects on HbA1c, FBG and BMI, while interventions that focused specifically on structured diet/exercise or a combination of both demonstrated no effect or small effects (Table 2)."
+  },
+  {
+   "sid": "s0140",
+   "section": "3. Results",
+   "text": "Programs delivered by healthcare professionals demonstrated larger effects on HbA1c and FBG than those that were peer-led."
+  },
+  {
+   "sid": "s0141",
+   "section": "3. Results",
+   "text": "Additionally, in terms of settings, interventions delivered in healthcare or/hospital settings appeared to be more effective at improving glycemic control than those delivered in the community or at home."
+  },
+  {
+   "sid": "s0142",
+   "section": "3. Results",
+   "text": "Subgroup analysis, based on intervention type, delivery and setting."
+  },
+  {
+   "sid": "s0143",
+   "section": "3. Results",
+   "text": "3.5."
+  },
+  {
+   "sid": "s0144",
+   "section": "3. Results",
+   "text": "Risk of Bias Assessment"
+  },
+  {
+   "sid": "s0145",
+   "section": "3. Results",
+   "text": "Twelve trials were rated as “weak”, 14 as “moderate,” and four as “strong” on the Effective Public Health Practice Project quality assessment tool."
+  },
+  {
+   "sid": "s0146",
+   "section": "3. Results",
+   "text": "No trial was categorized as strong in all six components."
+  },
+  {
+   "sid": "s0147",
+   "section": "3. Results",
+   "text": "Selection bias was apparent in most studies."
+  },
+  {
+   "sid": "s0148",
+   "section": "3. Results",
+   "text": "Most authors did not report the rationale behind their participant selection."
+  },
+  {
+   "sid": "s0149",
+   "section": "3. Results",
+   "text": "The randomization procedure was described adequately in 20 trials, with the remaining 10 using the word “random”; however, these trials did not describe a randomization process [21,22,23,31,37,44,45,46,48,49]."
+  },
+  {
+   "sid": "s0150",
+   "section": "3. Results",
+   "text": "A major source of bias identified across all trials was blinding."
+  },
+  {
+   "sid": "s0151",
+   "section": "3. Results",
+   "text": "Apart from three trials [30,36,39], it was not stated clearly whether the trial participants were aware of the research question."
+  },
+  {
+   "sid": "s0152",
+   "section": "3. Results",
+   "text": "Data collection was recorded as strong, apart from in four studies; three were classified as weak [22] and one was classified as moderate [31,36,39]."
+  },
+  {
+   "sid": "s0153",
+   "section": "3. Results",
+   "text": "Studies provided a range of detail on participant attrition, with only one providing complete numbers [21] and others not reporting drop-out rates at all [30,36,39]."
+  },
+  {
+   "sid": "s0154",
+   "section": "3. Results",
+   "text": "Further details relating to trial quality are provided in Table S4."
+  },
+  {
+   "sid": "s0155",
+   "section": "3. Results",
+   "text": "3.6."
+  },
+  {
+   "sid": "s0156",
+   "section": "3. Results",
+   "text": "Publication Bias"
+  },
+  {
+   "sid": "s0157",
+   "section": "3. Results",
+   "text": "As we included ≥10 studies in the meta-analysis of HbA1c, FBG and BMI, we generated funnel plots."
+  },
+  {
+   "sid": "s0158",
+   "section": "3. Results",
+   "text": "The funnel plots were nearly symmetrical and every meta-analysis exhibited negative and positive results, which meant that there is little possibility of publication bias in this study."
+  },
+  {
+   "sid": "s0159",
+   "section": "3. Results",
+   "text": "See Figure S1 for detailed information."
+  },
+  {
+   "sid": "s0160",
+   "section": "3. Results",
+   "text": "3.7."
+  },
+  {
+   "sid": "s0161",
+   "section": "3. Results",
+   "text": "Strength of the Evidence"
+  },
+  {
+   "sid": "s0162",
+   "section": "3. Results",
+   "text": "There was high quality evidence that lifestyle intervention, using self-management education, resulted in a significant decrease in HbA1c and BMI, with moderate quality evidence for its effectiveness in decreasing FBG."
+  },
+  {
+   "sid": "s0163",
+   "section": "3. Results",
+   "text": "The quality of the evidence in relation to the different subgroups was varied, but mostly deemed to be of moderate or low quality, with 50% (9/18 subgroups) categorized as low or very low."
+  },
+  {
+   "sid": "s0164",
+   "section": "3. Results",
+   "text": "Most subgroups were downgraded due to a high risk of bias in most of the included trials, high heterogeneity between trials and imprecision of results."
+  },
+  {
+   "sid": "s0165",
+   "section": "3. Results",
+   "text": "Table S6 provides details."
+  },
+  {
+   "sid": "s0166",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0167",
+   "section": "4. Discussion",
+   "text": "This systematic review analyzed the evidence from 30 RCTs with 16,670 participants, to assess the effect of lifestyle interventions on the management of T2DM in LMICs."
+  },
+  {
+   "sid": "s0168",
+   "section": "4. Discussion",
+   "text": "Overall, the results are positive, showing these interventions can improve key clinical markers in T2DM, including HbA1c, FBG and BMI."
+  },
+  {
+   "sid": "s0169",
+   "section": "4. Discussion",
+   "text": "The primary outcome in this review was improvement in glycemic control (HbA1c) and a meta-analysis including 19 trials found a significant reduction in HbA1c (−0.63%; 95%CI, −0.86 to −0.40)."
+  },
+  {
+   "sid": "s0170",
+   "section": "4. Discussion",
+   "text": "Our subgroup analyses further explored core characteristics of included lifestyle interventions."
+  },
+  {
+   "sid": "s0171",
+   "section": "4. Discussion",
+   "text": "Findings suggest: (1) self-management education programs may be more effective than lifestyle modification that focused specifically on diet and exercise, (2) interventions delivered by healthcare professionals (HCPs) resulted in better outcomes than those delivered by peers or lay educators, and (3) interventions delivered in the clinical environment were superior to those delivered in the community or home settings."
+  },
+  {
+   "sid": "s0172",
+   "section": "4. Discussion",
+   "text": "The reduction in HbA1 found in this study is clinically significant [50] and has been shown to have a positive effect on both morbidity and mortality."
+  },
+  {
+   "sid": "s0173",
+   "section": "4. Discussion",
+   "text": "A systematic review of trials that decreased HbA1c by at least 0.5% found that they were associated with a significant reduction in incident cardiovascular events and myocardial infarction, commonly recognized complications of T2DM [51]."
+  },
+  {
+   "sid": "s0174",
+   "section": "4. Discussion",
+   "text": "Furthermore, a recent update on the cost effectiveness of interventions to manage T2DM categorized diabetes self-management programs as very cost effective [52], suggesting they are a very worthwhile component of a multipronged approach in the management of T2DM."
+  },
+  {
+   "sid": "s0175",
+   "section": "4. Discussion",
+   "text": "With reference to previous research, our findings are both confirming and conflicting."
+  },
+  {
+   "sid": "s0176",
+   "section": "4. Discussion",
+   "text": "From the perspective of program types, we found that participants in self-management education programs had better clinical outcomes than those availed by an intervention that focused solely on diet and/or exercise."
+  },
+  {
+   "sid": "s0177",
+   "section": "4. Discussion",
+   "text": "This is contrary to the findings reported by Huang et al. [10], where physical activity and diet modifications yielded a greater reduction in HbA1c and BMI than education programs."
+  },
+  {
+   "sid": "s0178",
+   "section": "4. Discussion",
+   "text": "Interestingly, though, while we found self-management education programs clinically effective in reducing HbA1 (−8.1% HbA1c), our improvements following diet/exercise modification (−0.3% HbA1c) cannot be classified as clinically effective (minimum change of −0.5% HbA1c) [50] and were less than those reported by Huang et al. (−0.30mmol)."
+  },
+  {
+   "sid": "s0179",
+   "section": "4. Discussion",
+   "text": "Although the interventions in both our review and that of Huang et al. were categorized as self-management education or exercise/diet modification, there was still significant heterogeneity between programs."
+  },
+  {
+   "sid": "s0180",
+   "section": "4. Discussion",
+   "text": "For example, Huang et al. only classified a program as an exercise intervention if it was individualized and strictly supervised."
+  },
+  {
+   "sid": "s0181",
+   "section": "4. Discussion",
+   "text": "Indeed, supervised exercise programs may be superior to unsupervised exercise for glycemic control and weight loss in people with T2DM [53]."
+  },
+  {
+   "sid": "s0182",
+   "section": "4. Discussion",
+   "text": "Furthermore, they reported exercise and diet as two separate programs."
+  },
+  {
+   "sid": "s0183",
+   "section": "4. Discussion",
+   "text": "In this current review, we classified an intervention as an exercise intervention if its primary focus was on physical activity or exercise and we did not stipulate supervision or individual programming as inclusion criteria."
+  },
+  {
+   "sid": "s0184",
+   "section": "4. Discussion",
+   "text": "We also combined exercise and/or diet interventions to conduct the analysis."
+  },
+  {
+   "sid": "s0185",
+   "section": "4. Discussion",
+   "text": "A number of other reviews have been published that confirm our findings, illustrating that, irrespective of type, interventions focused on lifestyle change, are effective for the management of T2DM [11,12,54]."
+  },
+  {
+   "sid": "s0186",
+   "section": "4. Discussion",
+   "text": "When compared to a control group, these reviews, exploring self-management education [11] in the Asian Western Pacific region, diet/exercise modification [12] in a Southeast Asian population and a combination of both (primarily in high-income countries) [54], reported a significant reduction in HbA1c and BMI from the baseline in the lifestyle intervention groups."
+  },
+  {
+   "sid": "s0187",
+   "section": "4. Discussion",
+   "text": "Specifically with regard to LMICs, a very recent review exploring health system interventions for adults with T2DM with similar cohort selection criteria to ours found diabetes multicomponent self-management education interventions to be successful at improving glycemic control [55]."
+  },
+  {
+   "sid": "s0188",
+   "section": "4. Discussion",
+   "text": "In clinical practice, intervention setting and by whom the intervention is delivered have been shown to be important influencers of outcomes due to their potential to influence uptake and attrition [56,57]."
+  },
+  {
+   "sid": "s0189",
+   "section": "4. Discussion",
+   "text": "Our sub-group meta-analyses was designed to explicitly explore the effect of these factors which, to the best of our knowledge, has not previously been conducted in reviews of T2DM lifestyle management in LMICs."
+  },
+  {
+   "sid": "s0190",
+   "section": "4. Discussion",
+   "text": "Our findings showed that programs delivered by HCPs in a clinical environment were more effective in reducing HbA1c than those delivered by peer educators at home or in a community setting."
+  },
+  {
+   "sid": "s0191",
+   "section": "4. Discussion",
+   "text": "Previous reviews have reported on the differences between interventions that are delivered by one healthcare professional versus a multidisciplinary team [11,55], showing a team approach to be more effective."
+  },
+  {
+   "sid": "s0192",
+   "section": "4. Discussion",
+   "text": "A very recent review exploring the effectiveness of peer- and community health worker-led self-management education programs in LMICs showed inconsistent improvements in clinical, behavior and psychological outcomes [58]."
+  },
+  {
+   "sid": "s0193",
+   "section": "4. Discussion",
+   "text": "Ideally, based on the findings of our current review alongside those previously reported, T2DM lifestyle interventions, be they self-management education or active lifestyle modification using diet and exercise, would be led by HCPs and delivered in a clinical setting."
+  },
+  {
+   "sid": "s0194",
+   "section": "4. Discussion",
+   "text": "However, this is perhaps an unrealistic goal, as most LMICs do not have the extensive health systems of high-income countries nor the number of HCPs working in the field of chronic disease management [59]."
+  },
+  {
+   "sid": "s0195",
+   "section": "4. Discussion",
+   "text": "An alternative may be the use of healthcare–community partnerships."
+  },
+  {
+   "sid": "s0196",
+   "section": "4. Discussion",
+   "text": "This approach differs from a peer-led process as it ensures the patient has the opportunity to interact with an HCP for initial education/goal setting and again at a number of agreed time points over the intervention duration."
+  },
+  {
+   "sid": "s0197",
+   "section": "4. Discussion",
+   "text": "In between, patients return to their local communities, where a support mechanism using peer led educators is in place to facilitate and sustain healthy behaviors [60]."
+  },
+  {
+   "sid": "s0198",
+   "section": "4. Discussion",
+   "text": "This may be a viable option as, while it still includes HCP input, it is less demanding on healthcare personnel and has the potential to reach a much larger number of patients."
+  },
+  {
+   "sid": "s0199",
+   "section": "4. Discussion",
+   "text": "It has been used successfully in HICs but further research into its feasibility and efficacy in LMICs is required."
+  },
+  {
+   "sid": "s0200",
+   "section": "4. Discussion",
+   "text": "This study has several strengths and weaknesses."
+  },
+  {
+   "sid": "s0201",
+   "section": "4. Discussion",
+   "text": "The review was systematic and exhaustive."
+  },
+  {
+   "sid": "s0202",
+   "section": "4. Discussion",
+   "text": "A considerable sample size of adults living with T2DM (n = 16,670) was included, thus providing us with the power to detect statistically significant mean differences in glycemic control."
+  },
+  {
+   "sid": "s0203",
+   "section": "4. Discussion",
+   "text": "Only RCTs, the gold standard for evaluating the effectiveness of an intervention, were included."
+  },
+  {
+   "sid": "s0204",
+   "section": "4. Discussion",
+   "text": "Our review shares a number of limitations with the studies on which it is based."
+  },
+  {
+   "sid": "s0205",
+   "section": "4. Discussion",
+   "text": "Although we attempted to limit heterogeneity by using strict inclusion and exclusion criteria, we fully acknowledge that the lifestyle intervention are diverse and, although data were analyzed according to intervention sub-type and delivery, the wide variability in terms of age, sex, and duration of follow-up could have confounded our findings."
+  },
+  {
+   "sid": "s0206",
+   "section": "4. Discussion",
+   "text": "Due to the observed heterogeneity in terms of intervention duration, we conducted some pre-liminary exploration but found it to be meaningless because of the frequency versus duration issues, i.e., some intense studies may have been short in duration and some studies with a really long follow-up may have only had two hours of intervention."
+  },
+  {
+   "sid": "s0207",
+   "section": "4. Discussion",
+   "text": "Furthermore, defining lifestyle intervention is challenging and there is no available consensus definition."
+  },
+  {
+   "sid": "s0208",
+   "section": "4. Discussion",
+   "text": "In terms of outcomes, this review mainly focused on glycemic control (HbA1c and FBG)."
+  },
+  {
+   "sid": "s0209",
+   "section": "4. Discussion",
+   "text": "This was due to the limited availability of secondary clinical outcomes data (other metabolic markers) and the issue of calculating an effect size for outcomes that were reported using several different measurement tools (e.g., quality of life, self-efficacy, diabetes knowledge)."
+  },
+  {
+   "sid": "s0210",
+   "section": "4. Discussion",
+   "text": "Finally, 26 of the included RCTs were recorded as weak or moderate on the Effective Public Health Practice Project quality assessment tool [18]; hence, the results of this present review should be interpreted in a conservative manner."
+  },
+  {
+   "sid": "s0211",
+   "section": "4. Discussion",
+   "text": "Future research should consider some of the limitations noted above."
+  },
+  {
+   "sid": "s0212",
+   "section": "4. Discussion",
+   "text": "Gaining consensus around the definition of a lifestyle intervention, maybe specifically in relation to LMIC, would be useful and could perhaps address some of the homogeneity issues we came across when analyzing the data in this review; for example, in duration to intervention duration and content."
+  },
+  {
+   "sid": "s0213",
+   "section": "4. Discussion",
+   "text": "In terms of outcomes that should be measured, a recent consensus study identified 18 core outcomes across five domains for randomized effectiveness trials in T2DM [61]."
+  },
+  {
+   "sid": "s0214",
+   "section": "4. Discussion",
+   "text": "The implementation of such a core outcome set in future trials could help to ensure that outcomes of importance to all stakeholders are measured and reported."
+  },
+  {
+   "sid": "s0215",
+   "section": "4. Discussion",
+   "text": "This, in turn, will facilitate the comparison of results across trials, allow for pooled analyses in reviews and, inevitably, result in enhanced relevance of reported research findings."
+  },
+  {
+   "sid": "s0216",
+   "section": "4. Discussion",
+   "text": "Finally, based on the GRADE quality of evidence assessment, the evidence available for lifestyle interventions delivered in the home setting was deemed to be of a low quality."
+  },
+  {
+   "sid": "s0217",
+   "section": "4. Discussion",
+   "text": "This was, in part, due to a lack of studies conducted in this environment, highlighting the necessity for further exploration."
+  },
+  {
+   "sid": "s0218",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0219",
+   "section": "5. Conclusions",
+   "text": "Despite its limitations, this review identified and summarized the available evidence from LMICs regarding the effectiveness of lifestyle interventions in the management of adults living with T2DM."
+  },
+  {
+   "sid": "s0220",
+   "section": "5. Conclusions",
+   "text": "The results suggest that overall lifestyle interventions are associated with clinically significant improvements in glycemic control."
+  },
+  {
+   "sid": "s0221",
+   "section": "5. Conclusions",
+   "text": "Interventions that promote self-management, including multiple education components, delivered by healthcare professionals in a clinical setting appear to be optimal."
+  },
+  {
+   "sid": "s0222",
+   "section": "5. Conclusions",
+   "text": "However, this is perhaps unworkable in terms of population reach in LMICs, due to a shortage of resources and HCPs working in the area of chronic disease management."
+  },
+  {
+   "sid": "s0223",
+   "section": "5. Conclusions",
+   "text": "Exploring the option of a hybrid model using health–community and home delivery might be a more realistic option."
+  },
+  {
+   "sid": "s0224",
+   "section": "5. Conclusions",
+   "text": "There is, however, a need to further investigate such options in well-designed trials to better inform this evidence base."
+  },
+  {
+   "sid": "s0225",
+   "section": "Acknowledgments",
+   "text": "Acknowledgments"
+  },
+  {
+   "sid": "s0226",
+   "section": "Acknowledgments",
+   "text": "The authors would like to acknowledge Diarmuid Stokes, Liaison Librarian for Health and Science in University College Dublin, for his advice and assistance regarding electronic literatures search."
+  },
+  {
+   "sid": "s0227",
+   "section": "Supplementary Materials",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0228",
+   "section": "Supplementary Materials",
+   "text": "The following are available online at https://www.mdpi.com/article/10.3390/ijerph18126273/s1, Table S1: Search Strategy, Table S2: Lifestyle interventions’ characteristics, Table S3: Outcome measures reported in included trials, Table S4: EPHPP tool quality assessment ratings, Figure S1: Funnel Plots, Table S5: GRADE quality of evidence, Table S6: PRISMA 2020 checklist."
+  },
+  {
+   "sid": "s0229",
+   "section": "Supplementary Materials",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0230",
+   "section": "Author Contributions",
+   "text": "Author Contributions"
+  },
+  {
+   "sid": "s0231",
+   "section": "Author Contributions",
+   "text": "Conceptualization, G.O. and C.O.; methodology, G.O., C.O. and C.P.; validation, G.O., C.O., I.C., J.D., R.F. and K.M.; formal analysis, G.O. and C.P.; investigation, G.O., I.C., J.D., R.F. and K.M., C.P.; data curation, G.O., I.C., J.D., R.F., K.M. and C.P.; original draft preparation, G.O., I.C., J.D., R.F. and K.M.; writing—review and editing, G.O., C.O., I.C., J.D., R.F., K.M. and C.P.; supervision, G.O. and C.O."
+  },
+  {
+   "sid": "s0232",
+   "section": "Author Contributions",
+   "text": "All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0233",
+   "section": "Funding",
+   "text": "Funding"
+  },
+  {
+   "sid": "s0234",
+   "section": "Funding",
+   "text": "This research received no external funding."
+  },
+  {
+   "sid": "s0235",
+   "section": "Institutional Review Board Statement",
+   "text": "Institutional Review Board Statement"
+  },
+  {
+   "sid": "s0236",
+   "section": "Institutional Review Board Statement",
+   "text": "Ethical review and approval were not required."
+  },
+  {
+   "sid": "s0237",
+   "section": "Informed Consent Statement",
+   "text": "Informed Consent Statement"
+  },
+  {
+   "sid": "s0238",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0239",
+   "section": "Data Availability Statement",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0240",
+   "section": "Data Availability Statement",
+   "text": "All data extracted and analyzed are contained within the article or Supplementary Materials."
+  },
+  {
+   "sid": "s0241",
+   "section": "Conflicts of Interest",
+   "text": "Conflicts of Interest"
+  },
+  {
+   "sid": "s0242",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflict of interest."
+  },
+  {
+   "sid": "s0243",
+   "section": "Footnotes",
+   "text": "Footnotes"
+  },
+  {
+   "sid": "s0244",
+   "section": "Footnotes",
+   "text": "Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+  },
+  {
+   "sid": "s0245",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0246",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0247",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0248",
+   "section": "Associated Data",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0249",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0250",
+   "section": "Associated Data",
+   "text": "All data extracted and analyzed are contained within the article or Supplementary Materials."
+  }
+ ]
+}

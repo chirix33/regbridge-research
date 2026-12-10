@@ -1,0 +1,4896 @@
+{
+ "doc_id": "scctm-prot-0092",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC6503132",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by-nc-nd",
+  "redistributable_text": false,
+  "scctm_pair_id": 92,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0092",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/092_PMC6503132.txt",
+  "text_sha256": "222bc4073012b56e8075b1bd658d98c156a005a8011c428d6ae85718ea2152b0"
+ },
+ "text_removed": "article licence does not allow redistribution; rebuild with release_texts.py rebuild",
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "is_header": false,
+   "start": 0,
+   "end": 117,
+   "text": null,
+   "text_sha256": "b858cc36a37480f435d4c97757343fc48c01fc3abd5eae9d53284c79d5f65b81"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": true,
+   "start": 119,
+   "end": 130,
+   "text": null,
+   "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 132,
+   "end": 220,
+   "text": null,
+   "text_sha256": "ea868bc5e6f0415d567e305ecccf7709e77ad99a259680378ac3080ee279507a"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 221,
+   "end": 447,
+   "text": null,
+   "text_sha256": "d2a776b7464966acc8c0297bad17fef4fc3d78d529f10441b60168beb101e3f7"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 448,
+   "end": 686,
+   "text": null,
+   "text_sha256": "53886629078667347ad5fe16bff3d2c7702d70106ba7879424fbf40cd6c5648f"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 687,
+   "end": 798,
+   "text": null,
+   "text_sha256": "d7cc46eacb1d62aebc6392b839001bbb9d4027583d7dbac4b1165a9f61271288"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 799,
+   "end": 911,
+   "text": null,
+   "text_sha256": "ad4cefe3c31ffbd8914bea0d43e28af36518f32aaf88634badc8f36e52ae67fa"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 912,
+   "end": 1069,
+   "text": null,
+   "text_sha256": "ae48696acb42adc1a492143084f9e38fd553ec6528f7b7ee37d9dfe63a599545"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1070,
+   "end": 1208,
+   "text": null,
+   "text_sha256": "1fb0099afecf23f4dcefca28892282fc2dd471325b5ef9964b316063db74bdca"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1209,
+   "end": 1486,
+   "text": null,
+   "text_sha256": "e8abc5537622a2f5fa5417117d16cef08bdac1f8f3475ac6a00786edd6fa660a"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1487,
+   "end": 1708,
+   "text": null,
+   "text_sha256": "9466e63f52cfe19ec6d63067f47375a57a65f5a698f9745737aa9b79272c0924"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1709,
+   "end": 1773,
+   "text": null,
+   "text_sha256": "ed17a7b65341f8728e944189aa30aec04069f576c40e55c2dd54c2e577943912"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1774,
+   "end": 1915,
+   "text": null,
+   "text_sha256": "ceaa83aa7b73fabfedb103e2ca3d84aec5c03e43776acd407779f435ebaf796b"
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1917,
+   "end": 2013,
+   "text": null,
+   "text_sha256": "8730b70b9e50d4d56d2a2140053f1ab6ed5a7016682d5e5cd328b05049d1f0c2"
+  },
+  {
+   "sid": "s0014",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": true,
+   "start": 2015,
+   "end": 2031,
+   "text": null,
+   "text_sha256": "e05e2aeff5c60d2adf4d8541cd92e829ef16ade6198c4874b4975b44cc93bedb"
+  },
+  {
+   "sid": "s0015",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2033,
+   "end": 2079,
+   "text": null,
+   "text_sha256": "7886b0e4f680346ee1ad687bdfa5868abfcab8663bf00afedeeb5d63f4acc696"
+  },
+  {
+   "sid": "s0016",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2080,
+   "end": 2098,
+   "text": null,
+   "text_sha256": "a7c3d0b358f31c1848b98cca4aaad91b209457242880a0e452f4ae1600f3563a"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2099,
+   "end": 2135,
+   "text": null,
+   "text_sha256": "dd00ac08633450b97aab8e5c2c049f6d3de59dd280478eb4d13ade6bab82e027"
+  },
+  {
+   "sid": "s0018",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2137,
+   "end": 2157,
+   "text": null,
+   "text_sha256": "3a4ee9d79a1fc4a6366c206a2e67e53698760801782a3415525b85e50e01b173"
+  },
+  {
+   "sid": "s0019",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2159,
+   "end": 2196,
+   "text": null,
+   "text_sha256": "e7fccbe2006404d957c69e4a5f3bae45ff2a3b83df98e9241e01034b9ef0bb4f"
+  },
+  {
+   "sid": "s0020",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2198,
+   "end": 2239,
+   "text": null,
+   "text_sha256": "297adce16692767848ee83b5a82f60cd35ce0008cf573bf8405f7924b6fc6bfc"
+  },
+  {
+   "sid": "s0021",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2241,
+   "end": 2266,
+   "text": null,
+   "text_sha256": "22803ad9abdf38860bf596d04ec67cfc31708f5f531f607ca8df2826e1ccbf34"
+  },
+  {
+   "sid": "s0022",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2268,
+   "end": 2299,
+   "text": null,
+   "text_sha256": "7f72c899caf46181e3688d65c7e10ee6a89cc0d244e14584c7f3529ae2bcfe35"
+  },
+  {
+   "sid": "s0023",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2301,
+   "end": 2327,
+   "text": null,
+   "text_sha256": "7625beb822f090ebb9f6f0f4e160dd05c4cade7761fea2832eaff0bd891dfdec"
+  },
+  {
+   "sid": "s0024",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2329,
+   "end": 2362,
+   "text": null,
+   "text_sha256": "ef4d88a2edb330005201877a326bd9f105820225bd33b55c16530618f1ad84f9"
+  },
+  {
+   "sid": "s0025",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2364,
+   "end": 2397,
+   "text": null,
+   "text_sha256": "6bc086f2bbd171b2bd4c1369e3eaeab74193cbe785699a55bedb8421053e8088"
+  },
+  {
+   "sid": "s0026",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2399,
+   "end": 2447,
+   "text": null,
+   "text_sha256": "b10aefdfcbea4cada48bccd240de712a554900c4080ba84aa902512191dbfc0a"
+  },
+  {
+   "sid": "s0027",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2449,
+   "end": 2486,
+   "text": null,
+   "text_sha256": "84cc24107e895de25cc1efbd9d2c63e5ad04166f4ffc4d76509b05d4c39bc38b"
+  },
+  {
+   "sid": "s0028",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2488,
+   "end": 2520,
+   "text": null,
+   "text_sha256": "030ba65a263f57984bdb04f47e5653ed77b4fd6ff9d48a460eff7922af0b11bf"
+  },
+  {
+   "sid": "s0029",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2522,
+   "end": 2566,
+   "text": null,
+   "text_sha256": "fae2cc7a4376f0d563078cb34025d0a02fdd179cfc040184281b38738c4b21f5"
+  },
+  {
+   "sid": "s0030",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2568,
+   "end": 2594,
+   "text": null,
+   "text_sha256": "5a12a2fa5b968aee0db9462ad8e7ac37cfa055ddaac69823579779cde97568a5"
+  },
+  {
+   "sid": "s0031",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2596,
+   "end": 2619,
+   "text": null,
+   "text_sha256": "85127cdfd5ea51e0b534a42966cd52b2032ad999030e8d779737b00b7cdf5ad2"
+  },
+  {
+   "sid": "s0032",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2621,
+   "end": 2677,
+   "text": null,
+   "text_sha256": "359db5d1a19a06be59cbe1ec4004c2b6d41da8e2dbcb1b425cc78a583afe0f7c"
+  },
+  {
+   "sid": "s0033",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2679,
+   "end": 2711,
+   "text": null,
+   "text_sha256": "62bff932bceb9badb97629881082e438c9ed670f7dd1bf4d4e2268a95b502760"
+  },
+  {
+   "sid": "s0034",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2713,
+   "end": 2754,
+   "text": null,
+   "text_sha256": "81d63f951522e8df41e7db837be0fb618d65374a9011672eac55999ceccd07a0"
+  },
+  {
+   "sid": "s0035",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2756,
+   "end": 2795,
+   "text": null,
+   "text_sha256": "cd6a6681b9c445562e7f209a093456d107cbfc69a3ac33724ab484ea31e6ac52"
+  },
+  {
+   "sid": "s0036",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2797,
+   "end": 2846,
+   "text": null,
+   "text_sha256": "d3a9acbbbec635b25d952e48451e0218fa477a4e934f250d53cc38e81e6b374f"
+  },
+  {
+   "sid": "s0037",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2848,
+   "end": 2877,
+   "text": null,
+   "text_sha256": "b2a5cc11e532aff8eee947e03f34752b402770d8c50c81bac21b179178b691fd"
+  },
+  {
+   "sid": "s0038",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2879,
+   "end": 2902,
+   "text": null,
+   "text_sha256": "cedb300eef25477c8490f6244c3a9a2772bb1fc819365823a7d16d048619b491"
+  },
+  {
+   "sid": "s0039",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2904,
+   "end": 2927,
+   "text": null,
+   "text_sha256": "7df9ae36049fdf080b07b445bf749e80b02ef16e8613ec32272c32649b40bdc9"
+  },
+  {
+   "sid": "s0040",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2929,
+   "end": 2966,
+   "text": null,
+   "text_sha256": "1fe4d422f99ed2528274cacecf066173f11cb60a84fa6bbe5173e344db781c40"
+  },
+  {
+   "sid": "s0041",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2968,
+   "end": 2984,
+   "text": null,
+   "text_sha256": "91c438a7336bef93ec8e5d769b69e3fef9ede471f328e5a36b7a18730ab3a16e"
+  },
+  {
+   "sid": "s0042",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 2986,
+   "end": 3032,
+   "text": null,
+   "text_sha256": "5325cfab6b94b96110285fd5aec20e86ca94bcc985a292cc7345781dfd5c42fa"
+  },
+  {
+   "sid": "s0043",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3034,
+   "end": 3098,
+   "text": null,
+   "text_sha256": "4f864bdedf41c5679f68e889074f54dad0b1678a5404f22f3003e0e033a61381"
+  },
+  {
+   "sid": "s0044",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3100,
+   "end": 3132,
+   "text": null,
+   "text_sha256": "65ee70aac6ad65bddcaa0bfc3589c004cbb230556e1956412a574036aa6c76e6"
+  },
+  {
+   "sid": "s0045",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3134,
+   "end": 3174,
+   "text": null,
+   "text_sha256": "e4d4238626d459ea6260ca9f98b665805f11bcc6fe6eb6ab2cf633d217c8f5fc"
+  },
+  {
+   "sid": "s0046",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3176,
+   "end": 3260,
+   "text": null,
+   "text_sha256": "9460f0b8a82f8b759cc870c7a5b1b8677cc33911060d00fcc36652ae91dbcda4"
+  },
+  {
+   "sid": "s0047",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3262,
+   "end": 3279,
+   "text": null,
+   "text_sha256": "282d19b57776650fd41a0e788fb773049f817d32d3b3fc12955bfa76b9813900"
+  },
+  {
+   "sid": "s0048",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3281,
+   "end": 3298,
+   "text": null,
+   "text_sha256": "92da05a3ab7cf51676482ccaff4bdb7656ffd26f5e0bf9fdd19f8be9e2520838"
+  },
+  {
+   "sid": "s0049",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3300,
+   "end": 3336,
+   "text": null,
+   "text_sha256": "ed75bbd4908d3342fb2c41dae2afe0b428f6d0842aac5a8a2c99aacbb7436f7c"
+  },
+  {
+   "sid": "s0050",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3338,
+   "end": 3385,
+   "text": null,
+   "text_sha256": "8c7568975546584e2b25fc68455ba8cb9eeb7c1ba36b82d392894519f5f1eb59"
+  },
+  {
+   "sid": "s0051",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3387,
+   "end": 3404,
+   "text": null,
+   "text_sha256": "b50340993958ab055d1b5bba9fd4ea9256e11056c77f3d22e15a08d2507515df"
+  },
+  {
+   "sid": "s0052",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3406,
+   "end": 3451,
+   "text": null,
+   "text_sha256": "825564dd8cd5b041a6cd8ecaaf38d05c7eb41673cdec589f9ae98df5b4db6c02"
+  },
+  {
+   "sid": "s0053",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "is_header": false,
+   "start": 3453,
+   "end": 3489,
+   "text": null,
+   "text_sha256": "343a0e5e3abfd6f6454c0ff4a660bdc3fc7b62559c6cef81681885694da8b5be"
+  },
+  {
+   "sid": "s0054",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": true,
+   "start": 3491,
+   "end": 3509,
+   "text": null,
+   "text_sha256": "6e62ee82e3df2a7dfcaba91e18eab2a77c9c7f7b4a5dceb49528346078b636d2"
+  },
+  {
+   "sid": "s0055",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3511,
+   "end": 3731,
+   "text": null,
+   "text_sha256": "fe12e9762903f64ca406f53d7c3a6ebf70a07ea1d75d287a13300e569a8297b4"
+  },
+  {
+   "sid": "s0056",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3732,
+   "end": 3948,
+   "text": null,
+   "text_sha256": "e3733fa79eeeffc17a6d4c34e9811925051b494ef48dc3dfef52611e792185fd"
+  },
+  {
+   "sid": "s0057",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3949,
+   "end": 4136,
+   "text": null,
+   "text_sha256": "5ce399456d48b3e567202532f02668ffe932655678416c793432e015408cf280"
+  },
+  {
+   "sid": "s0058",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4137,
+   "end": 4439,
+   "text": null,
+   "text_sha256": "137d76be5f803f354ccc6c46b86d406891701980a0c577a76ff482f6a8f470e4"
+  },
+  {
+   "sid": "s0059",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4440,
+   "end": 4652,
+   "text": null,
+   "text_sha256": "56543fb152aad7dd9e3d62db3a5665a08a904fd6b8577e08f1e200587b2257cb"
+  },
+  {
+   "sid": "s0060",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4654,
+   "end": 4767,
+   "text": null,
+   "text_sha256": "d15ba24d5b6cc88c0417b71420df7fa6d429d548d9159c9a3bf061a08b5df159"
+  },
+  {
+   "sid": "s0061",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4768,
+   "end": 4933,
+   "text": null,
+   "text_sha256": "c34ef20f73b71c668ed8d7e312dfbfa184ae7cb04d09b558d58584fbb27dcf19"
+  },
+  {
+   "sid": "s0062",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4934,
+   "end": 5107,
+   "text": null,
+   "text_sha256": "50d211bb6d3be5ee258ded9b067aa7efb3f593c7dae585eb451921650949740d"
+  },
+  {
+   "sid": "s0063",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5108,
+   "end": 5209,
+   "text": null,
+   "text_sha256": "451b6af76b4497fddb1fb8a8bd82bad1c3e1c24e79a716f008c540d2e2386746"
+  },
+  {
+   "sid": "s0064",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5210,
+   "end": 5332,
+   "text": null,
+   "text_sha256": "ec3c98dc6623a93a13520fe03879f5a2426ff1371b2e86a380800d1c704a8b88"
+  },
+  {
+   "sid": "s0065",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5334,
+   "end": 5433,
+   "text": null,
+   "text_sha256": "e9a2a15858866d24487bcce3bd823f4b80847ccd664554faf25bd83be798a7e9"
+  },
+  {
+   "sid": "s0066",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5434,
+   "end": 5563,
+   "text": null,
+   "text_sha256": "23a8bcf907ed76761790dcb7e00066b6b7586f33494dc8d17fa13d3a49db84ae"
+  },
+  {
+   "sid": "s0067",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5564,
+   "end": 5744,
+   "text": null,
+   "text_sha256": "5e38217f63ac40aaddee252e5d4891a2362727c6e94161675971cd7fca08d219"
+  },
+  {
+   "sid": "s0068",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5745,
+   "end": 5908,
+   "text": null,
+   "text_sha256": "2c9191e729690b2adfc7d4a2d028fd35a31dd48916391d74bbc4630fa3f44261"
+  },
+  {
+   "sid": "s0069",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5909,
+   "end": 6014,
+   "text": null,
+   "text_sha256": "1e9d5c7d32ee377fbac5dc43eb9ce88be823b3777d79074c1b6854f0abab394f"
+  },
+  {
+   "sid": "s0070",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6015,
+   "end": 6123,
+   "text": null,
+   "text_sha256": "f9f2105a3c73a46620b4921c5be72352fa9c3d453dd814c9c05521554ffa0f9b"
+  },
+  {
+   "sid": "s0071",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6124,
+   "end": 6257,
+   "text": null,
+   "text_sha256": "41103327f5d7b2979dcc5d625fb8a7debd9cb435221f3a2c4c7e7beccf75d2c3"
+  },
+  {
+   "sid": "s0072",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6258,
+   "end": 6452,
+   "text": null,
+   "text_sha256": "ba1cf9082e4d28ff62d76cca5cfcf886b0c9d8dbbb40e39233174708fa3dab26"
+  },
+  {
+   "sid": "s0073",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6454,
+   "end": 6841,
+   "text": null,
+   "text_sha256": "a37322cca3ccd8648961d1a19bb873849b0e95c5174384e60b2d273dc888ed92"
+  },
+  {
+   "sid": "s0074",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6842,
+   "end": 7171,
+   "text": null,
+   "text_sha256": "1a782491252a2122aa305d5ccce3c3df1b0f5dad178dc089232fe96f4d77d244"
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design"
+   ],
+   "is_header": true,
+   "start": 7173,
+   "end": 7193,
+   "text": null,
+   "text_sha256": "5f9ad91c84efe10af2026a9a888494a837c279edc2bbb135e5872e6061861c6f"
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": true,
+   "start": 7195,
+   "end": 7218,
+   "text": null,
+   "text_sha256": "a4a8f7f70fa3594eff6bfe94afe6ea6c9ce3e82b521f313fd402862737231488"
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 7220,
+   "end": 7392,
+   "text": null,
+   "text_sha256": "d2a62caf4a95670eb90b2826d20e5bf252281952e30ccfc45753e6a0f41210a4"
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 7393,
+   "end": 7562,
+   "text": null,
+   "text_sha256": "76da0749d4bca2d2a435f705ed4ef95bf0d9980b86beae09f03eeae2df68f8ad"
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 7563,
+   "end": 7750,
+   "text": null,
+   "text_sha256": "7cb158185d8a159d74d2f88a488d9928f73b76da153f4d2a342c923ea250ce27"
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 7751,
+   "end": 7857,
+   "text": null,
+   "text_sha256": "f783090408600be3b72e4930fbe66cd4dd0028d85952346e96968891190f0c8b"
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 7859,
+   "end": 8293,
+   "text": null,
+   "text_sha256": "b0b94a55f29d0583c39dc08c1c7e7d572bb9e3ec206a4a00b7c8e136de15a96c"
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 8294,
+   "end": 8546,
+   "text": null,
+   "text_sha256": "1d3b012e0856eee7bd0180d1f9f9f6348a6d9f4abde812ee4bcd31dc51e254e7"
+  },
+  {
+   "sid": "s0083",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 8548,
+   "end": 8763,
+   "text": null,
+   "text_sha256": "7417adf1e964c11b1b7402beb3bd5098d07312a9642191257b12c1178cc3cd5f"
+  },
+  {
+   "sid": "s0084",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 8764,
+   "end": 8849,
+   "text": null,
+   "text_sha256": "03f7913cc091f6be50ac8dff35a0135a8073fc12de3e180dc237974ae073f7c4"
+  },
+  {
+   "sid": "s0085",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 8850,
+   "end": 8884,
+   "text": null,
+   "text_sha256": "0ff7c85fafbab5bdea42d2054fd0bbdb70dcb0b481e14fe1260443398550faf7"
+  },
+  {
+   "sid": "s0086",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 8885,
+   "end": 8974,
+   "text": null,
+   "text_sha256": "340c7929655eec0339bce63fc8955381a1a70b2af58916f1160f5d061d5783c3"
+  },
+  {
+   "sid": "s0087",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 8975,
+   "end": 9125,
+   "text": null,
+   "text_sha256": "99f1294794d152a0b98cdc9c8a117ea7242386a3bc12df4997a121eceaa26ee5"
+  },
+  {
+   "sid": "s0088",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.1. Study overview"
+   ],
+   "is_header": false,
+   "start": 9126,
+   "end": 9324,
+   "text": null,
+   "text_sha256": "867fb0d443f92c385ad1521150aa23e9dec207ee720283b553e9d6a9bac45226"
+  },
+  {
+   "sid": "s0089",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": true,
+   "start": 9326,
+   "end": 9364,
+   "text": null,
+   "text_sha256": "5dc44fd1b3aa5ddcef8841416b33e3799eedd1a72973f235668eb1dce51bed59"
+  },
+  {
+   "sid": "s0090",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 9366,
+   "end": 9441,
+   "text": null,
+   "text_sha256": "4d103c3c385b2883be9d7f4c2f848edc99797e1d4c63bd7f3e08ba6371341345"
+  },
+  {
+   "sid": "s0091",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 9442,
+   "end": 9757,
+   "text": null,
+   "text_sha256": "6997686ba5d556a52481d6e2b4854fb3eb88928c0d97a4787f1e7f73cd7c66f2"
+  },
+  {
+   "sid": "s0092",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 9759,
+   "end": 9951,
+   "text": null,
+   "text_sha256": "4612bdcabd2d49cbcdd095edb40cb01c3df7dd29bbf473ff34038ad61efc4342"
+  },
+  {
+   "sid": "s0093",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 9952,
+   "end": 10158,
+   "text": null,
+   "text_sha256": "0fff2aeb2baa3dbed3392f6a98b2a186a65ffb9fcf1932eb1fc1c1b198c7308b"
+  },
+  {
+   "sid": "s0094",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 10159,
+   "end": 10233,
+   "text": null,
+   "text_sha256": "e8ff8f47a95bb5d5a0edebc85f6842d28578da1d93c5a4034eead5aa7a6d1c82"
+  },
+  {
+   "sid": "s0095",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 10234,
+   "end": 10355,
+   "text": null,
+   "text_sha256": "48c8dad09ee2d54f00cbfc760336d611de33875f5684f0cb934e67df0ba3a6d3"
+  },
+  {
+   "sid": "s0096",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 10356,
+   "end": 10481,
+   "text": null,
+   "text_sha256": "d1c695d9c026c3deca7a706e11503b8e8c102f9f72bc62e6fad9a3ad93071907"
+  },
+  {
+   "sid": "s0097",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 10482,
+   "end": 10572,
+   "text": null,
+   "text_sha256": "82f9e78e418fededfdfbe46f9d0226f526eaf3b8a789d341423ed9c59531b081"
+  },
+  {
+   "sid": "s0098",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 10573,
+   "end": 10714,
+   "text": null,
+   "text_sha256": "26c03caf70275d4c127ceb44f409631c6aa5f86a642085e294c123baabbb30fe"
+  },
+  {
+   "sid": "s0099",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 10715,
+   "end": 10906,
+   "text": null,
+   "text_sha256": "814d571e89e91c9a981487b6fd13f009b55249f4dd64345979cac19860fdfec5"
+  },
+  {
+   "sid": "s0100",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 10907,
+   "end": 11035,
+   "text": null,
+   "text_sha256": "12d42b6296f2cab9754f3615c3e6f0a356f62a9113730c770e4477335c39fef0"
+  },
+  {
+   "sid": "s0101",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 11037,
+   "end": 11253,
+   "text": null,
+   "text_sha256": "c7f203d8d9796f5f7f7497a0fe572fa5933e1085be925d14a09d4534771db625"
+  },
+  {
+   "sid": "s0102",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 11254,
+   "end": 11377,
+   "text": null,
+   "text_sha256": "799983468371372cb0a9af981cd938d4e2db9e1a21c21ff92ea2aad53f47f80d"
+  },
+  {
+   "sid": "s0103",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 11378,
+   "end": 11597,
+   "text": null,
+   "text_sha256": "0cb7ac77c0abddf3bd5e2021055b587dd2fdb8f4f06d725b94a463ebad81bd79"
+  },
+  {
+   "sid": "s0104",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 11598,
+   "end": 11838,
+   "text": null,
+   "text_sha256": "6f9130a70c16a3446f835cfded8a9a44ff706c4c996ba9febafa2287613d8ee3"
+  },
+  {
+   "sid": "s0105",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 11839,
+   "end": 12096,
+   "text": null,
+   "text_sha256": "c5db98f53fda6f01fada0e593a9572f798724d68109fe1ddb5cbcd5e0965c3d8"
+  },
+  {
+   "sid": "s0106",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 12097,
+   "end": 12234,
+   "text": null,
+   "text_sha256": "82d45c8fe73fa425a1b7c6256e182320dad9a8ab58bc5df9050333ad9b7bea29"
+  },
+  {
+   "sid": "s0107",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.2. Location and study population"
+   ],
+   "is_header": false,
+   "start": 12235,
+   "end": 12454,
+   "text": null,
+   "text_sha256": "66a50a8938b71c2b20836ad49e98f93aed792cf1e7c6b32799099f2f2cc32bbe"
+  },
+  {
+   "sid": "s0108",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions"
+   ],
+   "is_header": true,
+   "start": 12456,
+   "end": 12478,
+   "text": null,
+   "text_sha256": "437d6f120898f22c078afd41b78a9e9220d0d9ac198878c1b2f21083d679693b"
+  },
+  {
+   "sid": "s0109",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": true,
+   "start": 12480,
+   "end": 12510,
+   "text": null,
+   "text_sha256": "a2ccaf7f608ed122409e532017a4593fe92596f024126341aca816cd2f850e48"
+  },
+  {
+   "sid": "s0110",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 12512,
+   "end": 12684,
+   "text": null,
+   "text_sha256": "e9d43c266fba6c02267b8a03543eaa176ab6bb335689e2536a8b124122320b11"
+  },
+  {
+   "sid": "s0111",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 12685,
+   "end": 12827,
+   "text": null,
+   "text_sha256": "bece938500500898e15dac506d3cd3d1c30f62ed155115ff8b8f18b3059d7f75"
+  },
+  {
+   "sid": "s0112",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 12828,
+   "end": 12936,
+   "text": null,
+   "text_sha256": "cd99123f1bcac569475d09b6357c7a02627c6246c6f349d19fb8273eec5fe621"
+  },
+  {
+   "sid": "s0113",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 12937,
+   "end": 13072,
+   "text": null,
+   "text_sha256": "70e823ce9a211ada403aef84acb0de9eb00b1fe57dc0fa65bef8c71aa24187ad"
+  },
+  {
+   "sid": "s0114",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 13073,
+   "end": 13278,
+   "text": null,
+   "text_sha256": "cadaa6ce980cda8f5eb6c5c9e18b429d861528605d8771ab7701f6db0aa5bbf5"
+  },
+  {
+   "sid": "s0115",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 13279,
+   "end": 13363,
+   "text": null,
+   "text_sha256": "cd253b80f783971de5007325c09be4039a7535b7bf56ebf6b6dfe98a9e710285"
+  },
+  {
+   "sid": "s0116",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 13364,
+   "end": 13498,
+   "text": null,
+   "text_sha256": "2863662a63e0c1728a73a18838a6943c6d1ade3435956335fbe09fd696c7a59e"
+  },
+  {
+   "sid": "s0117",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 13500,
+   "end": 13631,
+   "text": null,
+   "text_sha256": "f58cdd93e0fdc82ee60bf280c0fbc2e6d465ef7bc69997794639fe8b775bfc28"
+  },
+  {
+   "sid": "s0118",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 13632,
+   "end": 13743,
+   "text": null,
+   "text_sha256": "38d1a4f783f188c877b363796f703e46eb152158437b7964e26c8af662d769a6"
+  },
+  {
+   "sid": "s0119",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 13744,
+   "end": 13859,
+   "text": null,
+   "text_sha256": "058dcbed3a768379e67ea194791455f9f77de65b9fbdebde700404cb04b3ef26"
+  },
+  {
+   "sid": "s0120",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 13860,
+   "end": 13969,
+   "text": null,
+   "text_sha256": "6fab78523227fc086d06cb7cea7c91053281f182f7eaab3806bfa6ffd883e014"
+  },
+  {
+   "sid": "s0121",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 13970,
+   "end": 14114,
+   "text": null,
+   "text_sha256": "b7c8a1ac927fe430f43cd06a09b38171e23f437d6f3fb48c744de2a7fecc4484"
+  },
+  {
+   "sid": "s0122",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.1. Intervention group"
+   ],
+   "is_header": false,
+   "start": 14115,
+   "end": 14326,
+   "text": null,
+   "text_sha256": "b56a65f3aed6cc9dea3a92b16933518a27afacce1ee1607c3dda60f953ed1249"
+  },
+  {
+   "sid": "s0123",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.2. Control group"
+   ],
+   "is_header": true,
+   "start": 14328,
+   "end": 14353,
+   "text": null,
+   "text_sha256": "ecad972ab1437df7a84b6a240cc7ef02f27826e04f58e10dd89d79f5dd23fe36"
+  },
+  {
+   "sid": "s0124",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.2. Control group"
+   ],
+   "is_header": false,
+   "start": 14355,
+   "end": 14506,
+   "text": null,
+   "text_sha256": "497771f17b2f7239b3d91274124b6e2c075e64a9c111da414b9134e940d08506"
+  },
+  {
+   "sid": "s0125",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.2. Control group"
+   ],
+   "is_header": false,
+   "start": 14507,
+   "end": 14661,
+   "text": null,
+   "text_sha256": "999aebe710e84e376b473ee1cbc02dc5d8db9f3a2ed4ba9e1a658df03fb05e91"
+  },
+  {
+   "sid": "s0126",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.2. Control group"
+   ],
+   "is_header": false,
+   "start": 14662,
+   "end": 14810,
+   "text": null,
+   "text_sha256": "64a393a2970413da8eb3eef2df4888843039fca35bdab3ab7ab1fd2fa28e2e63"
+  },
+  {
+   "sid": "s0127",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.2. Control group"
+   ],
+   "is_header": false,
+   "start": 14811,
+   "end": 14917,
+   "text": null,
+   "text_sha256": "3198ae57ed98ba616a24fe0d4fe5d2c4ad356d7ffdab4cf782582638f8a865eb"
+  },
+  {
+   "sid": "s0128",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.3. Interventions",
+    "2.3.2. Control group"
+   ],
+   "is_header": false,
+   "start": 14919,
+   "end": 14990,
+   "text": null,
+   "text_sha256": "8a158ee47d4cbd23a1d6459a099a1ca48a842d075754c3563ca09d425e427a8b"
+  },
+  {
+   "sid": "s0129",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": true,
+   "start": 14992,
+   "end": 15022,
+   "text": null,
+   "text_sha256": "7214d8ce27351ceb35a43ab99b58d3b6133ff7e32c300cdd25444a9dbeee70e0"
+  },
+  {
+   "sid": "s0130",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15024,
+   "end": 15148,
+   "text": null,
+   "text_sha256": "86e2eabed63918ecfb1d78452f9ab91a1aaea36a7b0e7b4b5755385c6bacd1f6"
+  },
+  {
+   "sid": "s0131",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15149,
+   "end": 15262,
+   "text": null,
+   "text_sha256": "7374018049522054341aabf27a0323ec8ff3e6b82d2c9b67c06fc51c2b3a92e3"
+  },
+  {
+   "sid": "s0132",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15263,
+   "end": 15297,
+   "text": null,
+   "text_sha256": "51da06f2295bb02936bb5f154460e4366c69e84dffbe0f9cacc458572c805e34"
+  },
+  {
+   "sid": "s0133",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15299,
+   "end": 15377,
+   "text": null,
+   "text_sha256": "983e85b067b627c378c8ab83001fb48611dba245a4d297b49c016a4fb73e7e02"
+  },
+  {
+   "sid": "s0134",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15378,
+   "end": 15486,
+   "text": null,
+   "text_sha256": "233df8f672c7f7834a78bf64c26c795899eb73eaa7f48540980e9bb2b18f33f3"
+  },
+  {
+   "sid": "s0135",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15487,
+   "end": 15577,
+   "text": null,
+   "text_sha256": "9df89b83695bd14f639fd8f7c4859b8bd03d8e1432d24b57d526d530617aeed5"
+  },
+  {
+   "sid": "s0136",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15578,
+   "end": 15720,
+   "text": null,
+   "text_sha256": "50443a9d19d810486a3a5b042a7dcd48eebd494c73532bbbb8956eada75d0080"
+  },
+  {
+   "sid": "s0137",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15721,
+   "end": 15852,
+   "text": null,
+   "text_sha256": "0305be1bdf2519590d412fbb790f96b9e26bea6f905f2f238198aa18e65d964d"
+  },
+  {
+   "sid": "s0138",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.4. Intervention products"
+   ],
+   "is_header": false,
+   "start": 15853,
+   "end": 16033,
+   "text": null,
+   "text_sha256": "b3bedfbc13a7255b6798a96b148afd3af2094917dff21894e2091715b6966e41"
+  },
+  {
+   "sid": "s0139",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method"
+   ],
+   "is_header": true,
+   "start": 16035,
+   "end": 16079,
+   "text": null,
+   "text_sha256": "1b6368f7c3ba47612b6aa61d27f78ed4625d87ac77ab9327c384b75fa5fe7c12"
+  },
+  {
+   "sid": "s0140",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": true,
+   "start": 16081,
+   "end": 16116,
+   "text": null,
+   "text_sha256": "087511067a40d0f02b9e0c1eabaa2160ac39f7c8c342414545669bd75d460440"
+  },
+  {
+   "sid": "s0141",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 16118,
+   "end": 16387,
+   "text": null,
+   "text_sha256": "3fa6604d9342a72e5c0e3d58a58e1a46991cf72c33a00d08fd54f342d533a53c"
+  },
+  {
+   "sid": "s0142",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 16388,
+   "end": 16691,
+   "text": null,
+   "text_sha256": "848eb85c6c9a6bc175115070f6c43a3b4e046246124cd7c309da5b808c96714c"
+  },
+  {
+   "sid": "s0143",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 16693,
+   "end": 16752,
+   "text": null,
+   "text_sha256": "ed0e3f28493b1fda6dc639528a9deb95d42d1dd8877e3150fd0703dca43a4a07"
+  },
+  {
+   "sid": "s0144",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 16754,
+   "end": 16830,
+   "text": null,
+   "text_sha256": "b72257455874f012bf6156b03ec1f9b729ca2dfef23207ff102b1dc4fa761b56"
+  },
+  {
+   "sid": "s0145",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 16831,
+   "end": 16905,
+   "text": null,
+   "text_sha256": "ba7c07fff5a2b1704ae68616fa5b9abb34867580709252d22232a67b44deb4cf"
+  },
+  {
+   "sid": "s0146",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 16906,
+   "end": 17056,
+   "text": null,
+   "text_sha256": "5946e1889ab2ea762aba556d7695481a304cd2b223f587ca4480d24478ef535f"
+  },
+  {
+   "sid": "s0147",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 17057,
+   "end": 17185,
+   "text": null,
+   "text_sha256": "4ef64093c872902d25610e2f8600d98a36bae2b142f0c0fc85618d5eaa211295"
+  },
+  {
+   "sid": "s0148",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 17186,
+   "end": 17493,
+   "text": null,
+   "text_sha256": "1a071d7f409033e43ff819b9b9cdb71736be14082ad0c98f175728f6b1cdf048"
+  },
+  {
+   "sid": "s0149",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 17495,
+   "end": 17626,
+   "text": null,
+   "text_sha256": "e7ed6d8fc281db740e1d329f3d4ad33e1c03ed06bb38270bde11009ba600b894"
+  },
+  {
+   "sid": "s0150",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 17627,
+   "end": 17779,
+   "text": null,
+   "text_sha256": "0e6ad4673c37b7607ad09b29edee1b5eb916ecf02ba15490ebd08a455ca27da3"
+  },
+  {
+   "sid": "s0151",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 17781,
+   "end": 17970,
+   "text": null,
+   "text_sha256": "e434b9f473caf183fc7081787eb206a060f16f9c149642de19ef9b6238481bb9"
+  },
+  {
+   "sid": "s0152",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 17971,
+   "end": 18101,
+   "text": null,
+   "text_sha256": "71718e1e7e2e9cb175cd840d6f07cd981747e05b14cd4fc33cacfe86c19508b2"
+  },
+  {
+   "sid": "s0153",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.1. Participant eligibility"
+   ],
+   "is_header": false,
+   "start": 18102,
+   "end": 18239,
+   "text": null,
+   "text_sha256": "ffc552901bac186c70c47a01f97cbccf6b2ba51f931bfafc8c2b78026fa6c1eb"
+  },
+  {
+   "sid": "s0154",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.2. Recruitment"
+   ],
+   "is_header": true,
+   "start": 18241,
+   "end": 18264,
+   "text": null,
+   "text_sha256": "7a114075d16be53f5664fd7000e2a8ac6f3fda721313675aec0e86d9e679ec4a"
+  },
+  {
+   "sid": "s0155",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.2. Recruitment"
+   ],
+   "is_header": false,
+   "start": 18266,
+   "end": 18354,
+   "text": null,
+   "text_sha256": "07fc5b059f7bdf3f1aad78a34987b8387d7a1f0e6ddfe7ebbdfd2f27a7e26685"
+  },
+  {
+   "sid": "s0156",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.2. Recruitment"
+   ],
+   "is_header": false,
+   "start": 18355,
+   "end": 18423,
+   "text": null,
+   "text_sha256": "3d794ff3dfc187941871946b0b965573e1e07ca19972947479f9b1867a3648d8"
+  },
+  {
+   "sid": "s0157",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.2. Recruitment"
+   ],
+   "is_header": false,
+   "start": 18424,
+   "end": 18609,
+   "text": null,
+   "text_sha256": "ad884b57a3998e3c04ed51df881c9141f47f35022a1364cadc44f330e89af4e4"
+  },
+  {
+   "sid": "s0158",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.2. Recruitment"
+   ],
+   "is_header": false,
+   "start": 18610,
+   "end": 18828,
+   "text": null,
+   "text_sha256": "0cd517f9ab068502bac2296040d27e378ff7816f37455746622e28498a1b10e5"
+  },
+  {
+   "sid": "s0159",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.2. Recruitment"
+   ],
+   "is_header": false,
+   "start": 18829,
+   "end": 18999,
+   "text": null,
+   "text_sha256": "886431e3263bc21d40ba7f4490e72495d39df1ddaf884f059e973e6260b571e4"
+  },
+  {
+   "sid": "s0160",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.2. Recruitment"
+   ],
+   "is_header": false,
+   "start": 19000,
+   "end": 19061,
+   "text": null,
+   "text_sha256": "6ce90b4ea695369fc3d398f24b96de97571d3d70b3f7f7f6115d94f8f683ae45"
+  },
+  {
+   "sid": "s0161",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.5. Participants and recruitment method",
+    "2.5.2. Recruitment"
+   ],
+   "is_header": false,
+   "start": 19063,
+   "end": 19089,
+   "text": null,
+   "text_sha256": "f1937f67b4b3cacf34fb95870ecec4bc37ab51fa862280ea5b9f38c3917b0e54"
+  },
+  {
+   "sid": "s0162",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments"
+   ],
+   "is_header": true,
+   "start": 19091,
+   "end": 19111,
+   "text": null,
+   "text_sha256": "6c70b91e03a2b4ef61a13cd4cdab41f6631b2b816dcdc6c83b8a02f6abc2d8bc"
+  },
+  {
+   "sid": "s0163",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": true,
+   "start": 19113,
+   "end": 19134,
+   "text": null,
+   "text_sha256": "130d5d63bf7f63078d7acaee8cc072d7898053e9d5f4992b089d3f3944a9b7ce"
+  },
+  {
+   "sid": "s0164",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 19136,
+   "end": 19304,
+   "text": null,
+   "text_sha256": "8561deb9f13e2db539ffba0dec42aa57cfcb2005a80e8b1375842e7714a6ad9e"
+  },
+  {
+   "sid": "s0165",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 19305,
+   "end": 19425,
+   "text": null,
+   "text_sha256": "127a6bd7da1dd1266117f0b0ee4c3f5234de746f2478861f5424864dd133a2c0"
+  },
+  {
+   "sid": "s0166",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 19426,
+   "end": 19728,
+   "text": null,
+   "text_sha256": "1712983148e3f27c84fde4b5a74571735d7a8fd66a6d3f6760db80b8d77e6fcc"
+  },
+  {
+   "sid": "s0167",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 19729,
+   "end": 19832,
+   "text": null,
+   "text_sha256": "7741092b4e649963609e1805dd2a2dd1fb7ed18fd2924af0320b4245e0717259"
+  },
+  {
+   "sid": "s0168",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 19834,
+   "end": 19995,
+   "text": null,
+   "text_sha256": "1d8c5ce611cf2aad0be241309f67735ecf55821c7751591c6d1f051e6e888845"
+  },
+  {
+   "sid": "s0169",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 19996,
+   "end": 20128,
+   "text": null,
+   "text_sha256": "abb3a36c07ba31f9c2658e202939359d31d40c2092b510fd9b0208131c7290e4"
+  },
+  {
+   "sid": "s0170",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 20129,
+   "end": 20443,
+   "text": null,
+   "text_sha256": "b1c79f7f4d5f7523876ff993ac2ff38d4172b91bc5eb2ccf946358dc53689a87"
+  },
+  {
+   "sid": "s0171",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 20445,
+   "end": 20627,
+   "text": null,
+   "text_sha256": "df26d9fa8cb1b34135314b16d3a039d27e8362b7a8bd3ec2d2fecb568ba495ac"
+  },
+  {
+   "sid": "s0172",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 20628,
+   "end": 20804,
+   "text": null,
+   "text_sha256": "153d7b85a04d6183dfc5e7d3e7dd6dd1875c5b20a1704bec20f6e3c3e6b3a145"
+  },
+  {
+   "sid": "s0173",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 20805,
+   "end": 20968,
+   "text": null,
+   "text_sha256": "045a511f0b8ce1bb814d56af6bc9c9641cd4038b5d92380aeca70d864707a916"
+  },
+  {
+   "sid": "s0174",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.1. Screening"
+   ],
+   "is_header": false,
+   "start": 20969,
+   "end": 21100,
+   "text": null,
+   "text_sha256": "73b3f6fbf9a64c10650f20c0ecd3d98f827a715d06137d2326c973567ae9bd9e"
+  },
+  {
+   "sid": "s0175",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.2. Study visits and safety"
+   ],
+   "is_header": true,
+   "start": 21102,
+   "end": 21137,
+   "text": null,
+   "text_sha256": "57362f187c797f62f814f35efc883d9553f3035bd406256977376d25ce871e43"
+  },
+  {
+   "sid": "s0176",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.2. Study visits and safety"
+   ],
+   "is_header": false,
+   "start": 21139,
+   "end": 21341,
+   "text": null,
+   "text_sha256": "5dd72842c35e0954c0340dc20414c361a4dbd09601b8b618c7154af54fb6ef7f"
+  },
+  {
+   "sid": "s0177",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.2. Study visits and safety"
+   ],
+   "is_header": false,
+   "start": 21342,
+   "end": 21472,
+   "text": null,
+   "text_sha256": "93cb64af986a72971ccedf210e5760a703006c6b928cdad707e7f836cdc931ad"
+  },
+  {
+   "sid": "s0178",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.2. Study visits and safety"
+   ],
+   "is_header": false,
+   "start": 21473,
+   "end": 21596,
+   "text": null,
+   "text_sha256": "18d2123cedf7f0e1bb702569ecd50fac355d1a90a422042f3e36f46a643b4685"
+  },
+  {
+   "sid": "s0179",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.2. Study visits and safety"
+   ],
+   "is_header": false,
+   "start": 21597,
+   "end": 21795,
+   "text": null,
+   "text_sha256": "355479a39f0183b28bb17e612286c425870742a116479f140d0834f44af514a3"
+  },
+  {
+   "sid": "s0180",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.2. Study visits and safety"
+   ],
+   "is_header": false,
+   "start": 21796,
+   "end": 21842,
+   "text": null,
+   "text_sha256": "d21aa16772a6d58ea9baa2fb52d2159f8e48426354200a2ca61a8a14867aaadc"
+  },
+  {
+   "sid": "s0181",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.2. Study visits and safety"
+   ],
+   "is_header": false,
+   "start": 21844,
+   "end": 21905,
+   "text": null,
+   "text_sha256": "458ff7376a26e4370f61f6d2762bbf5485446e87d8cb90def2d129d04effce46"
+  },
+  {
+   "sid": "s0182",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": true,
+   "start": 21907,
+   "end": 21946,
+   "text": null,
+   "text_sha256": "59c562004dd1253637209ad2ec27adee349f56d36045ed54b0135e71c0f3e790"
+  },
+  {
+   "sid": "s0183",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 21948,
+   "end": 21989,
+   "text": null,
+   "text_sha256": "14de6e094713e7a173c476d849042fbda037028259e2af1d74c874e70ebc316c"
+  },
+  {
+   "sid": "s0184",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 21991,
+   "end": 22003,
+   "text": null,
+   "text_sha256": "ad2573c18d4b5a6a7558e213664c9a792a4121023943159294b701806d271b96"
+  },
+  {
+   "sid": "s0185",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 22005,
+   "end": 22318,
+   "text": null,
+   "text_sha256": "9c425a6d6f66f021c9d281a6eb6abbadcd9c2e940e9c0381083cb53b2785c174"
+  },
+  {
+   "sid": "s0186",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 22320,
+   "end": 22385,
+   "text": null,
+   "text_sha256": "5bca8a9e789fa9f411428b4031a698fd3ebfdbbb5b8c09a49c2e4eed7156ba40"
+  },
+  {
+   "sid": "s0187",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 22386,
+   "end": 22537,
+   "text": null,
+   "text_sha256": "9c22682cdffb5499423fc1bb9e1bb57e7131b6759a84598de6153ac84f1b485b"
+  },
+  {
+   "sid": "s0188",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 22538,
+   "end": 22631,
+   "text": null,
+   "text_sha256": "607519d0b09ff64807091d697f5c3f70c7da5ebae5ec6f8f0301af89c4984a29"
+  },
+  {
+   "sid": "s0189",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 22632,
+   "end": 22805,
+   "text": null,
+   "text_sha256": "1ac71ad4d5deec5f815cb22858f0ca47327ab43fa060f6628a68554ab5bfb5ad"
+  },
+  {
+   "sid": "s0190",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 22807,
+   "end": 23080,
+   "text": null,
+   "text_sha256": "3990b95f5992f563ccbaac75766d1a844853a29c950930a0552f0dcbbab4c6a5"
+  },
+  {
+   "sid": "s0191",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 23081,
+   "end": 23275,
+   "text": null,
+   "text_sha256": "0ce18848f2ac262b9f0aa4b6267a92066de824ee01c572bba4c148d477080665"
+  },
+  {
+   "sid": "s0192",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 23276,
+   "end": 23344,
+   "text": null,
+   "text_sha256": "5d50501b97546ceac15138bf26c141b26f9f912166d7ad1bcb7dd70d2d206812"
+  },
+  {
+   "sid": "s0193",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 23345,
+   "end": 23498,
+   "text": null,
+   "text_sha256": "9ff7a98533f21688b78fc088e2da90a90e66ad93dd51d25381837590c9c1557e"
+  },
+  {
+   "sid": "s0194",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 23500,
+   "end": 23512,
+   "text": null,
+   "text_sha256": "a3e7697dc2215043424adfca2d888510a53c01db9747fadee702e14b2f99ae7c"
+  },
+  {
+   "sid": "s0195",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 23514,
+   "end": 23750,
+   "text": null,
+   "text_sha256": "cf89eea0a49216b7c9d94a29c98fe383b2941e4f4a4e79754188b3124b316051"
+  },
+  {
+   "sid": "s0196",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 23752,
+   "end": 23840,
+   "text": null,
+   "text_sha256": "393bac36dba5569cb2b577ff87b6b2cf511fdbf796a3f80d2edaf3bbed57c4ab"
+  },
+  {
+   "sid": "s0197",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 23841,
+   "end": 23976,
+   "text": null,
+   "text_sha256": "9a2f412a22f66d42c1ae3488f49fd126ec3cc37024254c79031d812f48068236"
+  },
+  {
+   "sid": "s0198",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 23977,
+   "end": 24117,
+   "text": null,
+   "text_sha256": "53b9e9d039c9a6b89db316a0b0b0a9d74690ca8f4b200ec769307e9f389bad10"
+  },
+  {
+   "sid": "s0199",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 24119,
+   "end": 24255,
+   "text": null,
+   "text_sha256": "bcf1752119cb495fde713f3436c80e347b16e158a67529cc6af9491fc33bbcc6"
+  },
+  {
+   "sid": "s0200",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 24256,
+   "end": 24316,
+   "text": null,
+   "text_sha256": "571aec0142b4fed15f944977226a9077acf5aab689fb13f396e4882b1711fc47"
+  },
+  {
+   "sid": "s0201",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 24317,
+   "end": 24511,
+   "text": null,
+   "text_sha256": "435abea12e623caf651a4a6240e579cd5de74024be62c589d53b40db1c7293a1"
+  },
+  {
+   "sid": "s0202",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 24512,
+   "end": 24677,
+   "text": null,
+   "text_sha256": "f7ac9e535192c5a9c701430232ac7cddb5642629605670679e7b6dba93c1d8f4"
+  },
+  {
+   "sid": "s0203",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 24678,
+   "end": 24871,
+   "text": null,
+   "text_sha256": "306c33fbb52bcb22c98874204eccf813c45c34248fb87ad477014106343a0f67"
+  },
+  {
+   "sid": "s0204",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 24872,
+   "end": 25016,
+   "text": null,
+   "text_sha256": "de80b04030747a21fe342178df594ad4b8fc559537df5b49d3f39da248087fa5"
+  },
+  {
+   "sid": "s0205",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 25018,
+   "end": 25030,
+   "text": null,
+   "text_sha256": "c0f2e693104df96603c1954cf60dcb6f856b65ade40d13a7ab7d47720bde60b9"
+  },
+  {
+   "sid": "s0206",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 25032,
+   "end": 25188,
+   "text": null,
+   "text_sha256": "e3af988b755f2d9ab4a2147858e6f2e0049cd775bdc6d944963e30e002b059e4"
+  },
+  {
+   "sid": "s0207",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 25189,
+   "end": 25458,
+   "text": null,
+   "text_sha256": "7f99d939452988669f4d6a6b89d7341037bfcb9c03ee7fba7af4eb4cb23df5fc"
+  },
+  {
+   "sid": "s0208",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 25460,
+   "end": 25472,
+   "text": null,
+   "text_sha256": "002aec7bee93d5dadb4679ea565bac8e8302fbfa6a8cc7ead4bc99fef8b54106"
+  },
+  {
+   "sid": "s0209",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 25474,
+   "end": 25659,
+   "text": null,
+   "text_sha256": "27561eb525819a1e710556b14f0eacb39a09fdd03dfeffaeeac63a87e1fb63ec"
+  },
+  {
+   "sid": "s0210",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 25660,
+   "end": 25732,
+   "text": null,
+   "text_sha256": "f7feed8d291077b7fcc92e4d14cff92f65ec31d7021cf4bc7f550415339c85cc"
+  },
+  {
+   "sid": "s0211",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 25733,
+   "end": 25930,
+   "text": null,
+   "text_sha256": "f8e20dafa9899708a2064e4a99a876e60730a78f5912070d8ed7d3c36f315235"
+  },
+  {
+   "sid": "s0212",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.3. Primary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 25931,
+   "end": 26001,
+   "text": null,
+   "text_sha256": "113324a442d936585301be3f269287a22f158d288fffe9242827666a3c313ecd"
+  },
+  {
+   "sid": "s0213",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": true,
+   "start": 26003,
+   "end": 26044,
+   "text": null,
+   "text_sha256": "59a28dc6ad0ca5fcc1020ed80ddd4c812d4c4fcd92098f42b9cc2ed67b8a00d9"
+  },
+  {
+   "sid": "s0214",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 26046,
+   "end": 26166,
+   "text": null,
+   "text_sha256": "e803e5e2e332f9736b14dbc32ddedc31490a7292e5fcabf4a2cc2e62ada9d1f2"
+  },
+  {
+   "sid": "s0215",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 26167,
+   "end": 26461,
+   "text": null,
+   "text_sha256": "5f5da515bfe27935eb943f145109f7902c93604141e977cd4111ca87565ff8c8"
+  },
+  {
+   "sid": "s0216",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 26463,
+   "end": 26554,
+   "text": null,
+   "text_sha256": "0b576e0f0c9c57ec728fbed18f3318c1efbfef369c080706ec66fe954aee24cb"
+  },
+  {
+   "sid": "s0217",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 26555,
+   "end": 26777,
+   "text": null,
+   "text_sha256": "56e49c5c186084c5c2a9228a9630f36f1d56136f7e67ff3fc62b40c477ac86a6"
+  },
+  {
+   "sid": "s0218",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 26778,
+   "end": 26979,
+   "text": null,
+   "text_sha256": "5d978248155f916255fa4ef164d00fbdf3ffe690e8e145478ae41fa05327c546"
+  },
+  {
+   "sid": "s0219",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 26980,
+   "end": 27064,
+   "text": null,
+   "text_sha256": "2e76718e0e330f87a65aebef469164db902e1a66464e046d44304f86a0554f2a"
+  },
+  {
+   "sid": "s0220",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 27065,
+   "end": 27226,
+   "text": null,
+   "text_sha256": "d8eb524c3c8d0f94ab1ffa3d646aeb8fd286fa5ed1df28b4bd2ce892d1c42ea9"
+  },
+  {
+   "sid": "s0221",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 27227,
+   "end": 27399,
+   "text": null,
+   "text_sha256": "6e01da61b19eb75a86ee73167c47cef3a45459c5bf5a22f80f0c1eb9577c322d"
+  },
+  {
+   "sid": "s0222",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 27401,
+   "end": 27500,
+   "text": null,
+   "text_sha256": "8429bfe1ca77a0b6aa09b909b6240da0339ad352d6e016fff145000a6afee622"
+  },
+  {
+   "sid": "s0223",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 27501,
+   "end": 27699,
+   "text": null,
+   "text_sha256": "f703709ead1278b3d103e4de7679c8ed9c78e8c1258a335a1116770cbb26dcd2"
+  },
+  {
+   "sid": "s0224",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 27700,
+   "end": 27760,
+   "text": null,
+   "text_sha256": "d1b0f265e8c3de3bf062f3e6a6fbf449866c860e3b9b6cade4c9b79f66c05032"
+  },
+  {
+   "sid": "s0225",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 27762,
+   "end": 27923,
+   "text": null,
+   "text_sha256": "12866dc5a9168537fe15cb6e4ebcf5c049535c6e51b9ddddeee1ed73e8b73326"
+  },
+  {
+   "sid": "s0226",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 27924,
+   "end": 27991,
+   "text": null,
+   "text_sha256": "754e95b5031ad93aa3c1c0abd9cbd4cd8a17d196d130653aadf5e0a2edb5a764"
+  },
+  {
+   "sid": "s0227",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 27992,
+   "end": 28071,
+   "text": null,
+   "text_sha256": "bd0588a984185b7dd1aedcc7a69cc43bd8e418fa107a33b50390a8f9327684fe"
+  },
+  {
+   "sid": "s0228",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28072,
+   "end": 28159,
+   "text": null,
+   "text_sha256": "78f6c9eebaeccfcaae453c5e76b7b3628d79b7361c9b7cb8f8fd30020dda5332"
+  },
+  {
+   "sid": "s0229",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28160,
+   "end": 28248,
+   "text": null,
+   "text_sha256": "0498d5cef538a8a80b492ac8988c1c54d5017daa3cd593c3c95288aff7cb4e2d"
+  },
+  {
+   "sid": "s0230",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28249,
+   "end": 28355,
+   "text": null,
+   "text_sha256": "868b2c5c3603d5086be551d801c3922741b5d052d71ff9e13060e47746dc168b"
+  },
+  {
+   "sid": "s0231",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28356,
+   "end": 28521,
+   "text": null,
+   "text_sha256": "5adb0d5fc81073536374734a9fbd248be9bc1a62522e346689a4d47bb487a029"
+  },
+  {
+   "sid": "s0232",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28523,
+   "end": 28606,
+   "text": null,
+   "text_sha256": "b9d1ff78b6501aa0a10bd83a761584671a341d647651dcc1b4e3f535cb5fb1f8"
+  },
+  {
+   "sid": "s0233",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28607,
+   "end": 28693,
+   "text": null,
+   "text_sha256": "71ea04c35a9e628bf0229be7d2aa3464654504d103a317134b7196061c650693"
+  },
+  {
+   "sid": "s0234",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28694,
+   "end": 28920,
+   "text": null,
+   "text_sha256": "7a80ccce1353e7fe102ce342473ed7f1b5e7648c1490a9152ff22fc98d7a0a01"
+  },
+  {
+   "sid": "s0235",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28921,
+   "end": 28977,
+   "text": null,
+   "text_sha256": "c4aa37bfa833455e8959eeb32433724c012f94398b74efb5c796f505a1e56fb6"
+  },
+  {
+   "sid": "s0236",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 28979,
+   "end": 29108,
+   "text": null,
+   "text_sha256": "f04ea3c64f8db9c6e5654d4a5fb29e008b38e8c19c55bb3049433085715f7a08"
+  },
+  {
+   "sid": "s0237",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 29109,
+   "end": 29274,
+   "text": null,
+   "text_sha256": "2a9dfbe9dcc1c3c64532e3078cc552c19ab258051b27a795c6e173fd13b31a4e"
+  },
+  {
+   "sid": "s0238",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 29276,
+   "end": 29402,
+   "text": null,
+   "text_sha256": "ebdce5cf3414cca7c47272f363d323bc600632bd40db8ad3180925e387abd71d"
+  },
+  {
+   "sid": "s0239",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 29403,
+   "end": 29485,
+   "text": null,
+   "text_sha256": "6021ee05340979a38746f27c2bfbc614f746f59f285a85a37b672f32c8390a19"
+  },
+  {
+   "sid": "s0240",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 29487,
+   "end": 29569,
+   "text": null,
+   "text_sha256": "c045a99e076fae0468c04d4ad13947db001c8bfdc08badfb1586385ed81b7d24"
+  },
+  {
+   "sid": "s0241",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 29570,
+   "end": 29638,
+   "text": null,
+   "text_sha256": "8edb962def5a4f2f7a9b209d3da5251ae5e3f6e39fe9c3c71fbadc585039d304"
+  },
+  {
+   "sid": "s0242",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 29639,
+   "end": 29795,
+   "text": null,
+   "text_sha256": "ab603108749929498a2226c87c89a26d3b9a52fa2afc1428600a955a972ac6d8"
+  },
+  {
+   "sid": "s0243",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 29797,
+   "end": 29954,
+   "text": null,
+   "text_sha256": "78afc4ff03c01bb475ac4caf3363222e4f4709901332a9032093a34b1d9ce747"
+  },
+  {
+   "sid": "s0244",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 29955,
+   "end": 30204,
+   "text": null,
+   "text_sha256": "e8a89725df2927cc731efdbec43bf4b2b275342d0b35a59e97910a65596eec8e"
+  },
+  {
+   "sid": "s0245",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.4. Secondary outcome assessments"
+   ],
+   "is_header": false,
+   "start": 30205,
+   "end": 30286,
+   "text": null,
+   "text_sha256": "d5ddab0b1d684fc0e2daccdc9a529ea3b0fe251c25494a347330a9e387de649a"
+  },
+  {
+   "sid": "s0246",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.5. Dietary assessments"
+   ],
+   "is_header": true,
+   "start": 30288,
+   "end": 30319,
+   "text": null,
+   "text_sha256": "9f20d92b74ec7f417f667d9324230757114f218afe911fed22a960d01ee7ed8f"
+  },
+  {
+   "sid": "s0247",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.5. Dietary assessments"
+   ],
+   "is_header": false,
+   "start": 30321,
+   "end": 30411,
+   "text": null,
+   "text_sha256": "e3f15a7496ec43feaf1b625547b31efb83d6fcaf1533363ba878a2740f0ae556"
+  },
+  {
+   "sid": "s0248",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.5. Dietary assessments"
+   ],
+   "is_header": false,
+   "start": 30412,
+   "end": 30615,
+   "text": null,
+   "text_sha256": "223ebcd47f43b72de63f81bc1bfc25dc784d5d907fc26248a40b7c80d7ca0242"
+  },
+  {
+   "sid": "s0249",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.5. Dietary assessments"
+   ],
+   "is_header": false,
+   "start": 30616,
+   "end": 30680,
+   "text": null,
+   "text_sha256": "c18028509d80a577be82cbdadce6bf78233eb40674999ddc7e1365af251cecac"
+  },
+  {
+   "sid": "s0250",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.5. Dietary assessments"
+   ],
+   "is_header": false,
+   "start": 30681,
+   "end": 30719,
+   "text": null,
+   "text_sha256": "8eed700b2e5a2b7cb3b2346e99087cbd9a4b88122fa899310458be57afd72dc8"
+  },
+  {
+   "sid": "s0251",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.5. Dietary assessments"
+   ],
+   "is_header": false,
+   "start": 30720,
+   "end": 30809,
+   "text": null,
+   "text_sha256": "38536b895820082246d37f45dffe5f0659423d3d0e1f3af757a9a6ea472fb65d"
+  },
+  {
+   "sid": "s0252",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.5. Dietary assessments"
+   ],
+   "is_header": false,
+   "start": 30810,
+   "end": 31124,
+   "text": null,
+   "text_sha256": "5814e09bc7c9e6a066907f523fd247dc601fc964286b8a0497f2ea9e213288ba"
+  },
+  {
+   "sid": "s0253",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.5. Dietary assessments"
+   ],
+   "is_header": false,
+   "start": 31125,
+   "end": 31329,
+   "text": null,
+   "text_sha256": "90c65113c3554a3de2d282b77c849cb21296cd20c1b1a9b818570218756c1569"
+  },
+  {
+   "sid": "s0254",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.6. Blood sample assessments"
+   ],
+   "is_header": true,
+   "start": 31331,
+   "end": 31367,
+   "text": null,
+   "text_sha256": "838ab4fb34ec24e4bc456f6709f83ee69c584b0bb5f346a522eec167d1f66c52"
+  },
+  {
+   "sid": "s0255",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.6. Blood sample assessments"
+   ],
+   "is_header": false,
+   "start": 31369,
+   "end": 31460,
+   "text": null,
+   "text_sha256": "22a048888d33010c2c3467c2b107331f852662f0e472331792d731b83728d018"
+  },
+  {
+   "sid": "s0256",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.6. Blood sample assessments"
+   ],
+   "is_header": false,
+   "start": 31461,
+   "end": 31587,
+   "text": null,
+   "text_sha256": "c28f97539de7fa65dae76c29213e1baf5e72766860cdfc83a7f59f28f104811a"
+  },
+  {
+   "sid": "s0257",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.6. Blood sample assessments"
+   ],
+   "is_header": false,
+   "start": 31588,
+   "end": 31700,
+   "text": null,
+   "text_sha256": "d7cfc5d16d3fa362139d20ca3659cdee34539d572d3644d7bbab57d4b3693146"
+  },
+  {
+   "sid": "s0258",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.6. Blood sample assessments"
+   ],
+   "is_header": false,
+   "start": 31701,
+   "end": 31824,
+   "text": null,
+   "text_sha256": "dd2228df26eb690e0dc1aac9379dce7965f146a1349b0383ecba2f6deb71d8e3"
+  },
+  {
+   "sid": "s0259",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.6. Blood sample assessments"
+   ],
+   "is_header": false,
+   "start": 31825,
+   "end": 31857,
+   "text": null,
+   "text_sha256": "4ce0f3c9e0ac08f1169d5040cbb1e505f137b66dbd72ae52cae03e1ebbd5557f"
+  },
+  {
+   "sid": "s0260",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.6. Blood sample assessments"
+   ],
+   "is_header": false,
+   "start": 31858,
+   "end": 31925,
+   "text": null,
+   "text_sha256": "4dd288965df376fe480ca4e0b4c4e6109c045e981824d66313ed3b34180fe9c0"
+  },
+  {
+   "sid": "s0261",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.7. Participant compensation"
+   ],
+   "is_header": true,
+   "start": 31927,
+   "end": 31963,
+   "text": null,
+   "text_sha256": "4f49f0c163411f92f629e349519a83d24548b7ba61adbf69c683ccf897a3fe62"
+  },
+  {
+   "sid": "s0262",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.7. Participant compensation"
+   ],
+   "is_header": false,
+   "start": 31965,
+   "end": 32065,
+   "text": null,
+   "text_sha256": "a2cdc1a377794c7fdf0d9b05fc89cb9ae09b52bc5981f89fd38496d9e05657c5"
+  },
+  {
+   "sid": "s0263",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.7. Participant compensation"
+   ],
+   "is_header": false,
+   "start": 32066,
+   "end": 32212,
+   "text": null,
+   "text_sha256": "f1fb7355c8e04995c08de21a4ad962d9aa6093e0b3af99b986e4f974aef3d4af"
+  },
+  {
+   "sid": "s0264",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.7. Participant compensation"
+   ],
+   "is_header": false,
+   "start": 32213,
+   "end": 32301,
+   "text": null,
+   "text_sha256": "263462d8cf6df8ddfc0ef4310b524a56b59b9419bd860b5dc270fb755da454c7"
+  },
+  {
+   "sid": "s0265",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.7. Participant compensation"
+   ],
+   "is_header": false,
+   "start": 32302,
+   "end": 32513,
+   "text": null,
+   "text_sha256": "f04cc2606862bd83f78b88139d87999f9159b075f1079928e7da09498b43ef13"
+  },
+  {
+   "sid": "s0266",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.7. Participant compensation"
+   ],
+   "is_header": false,
+   "start": 32514,
+   "end": 32663,
+   "text": null,
+   "text_sha256": "7884d7a018f060671cfd30f61a226d0284e252c36a27c47ebac70dc7e5f731d9"
+  },
+  {
+   "sid": "s0267",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.6. Assessments",
+    "2.6.7. Participant compensation"
+   ],
+   "is_header": false,
+   "start": 32664,
+   "end": 32750,
+   "text": null,
+   "text_sha256": "fddbcb008cefccc039b9cde314049946ea595dac503db3fefdafe1fa0bf02139"
+  },
+  {
+   "sid": "s0268",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach"
+   ],
+   "is_header": true,
+   "start": 32752,
+   "end": 32798,
+   "text": null,
+   "text_sha256": "ca8f65443e37ecac1414091a6f897dd0bcc35e1c2008a770e4f6e9b16374a7b9"
+  },
+  {
+   "sid": "s0269",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.1. Randomization"
+   ],
+   "is_header": true,
+   "start": 32800,
+   "end": 32825,
+   "text": null,
+   "text_sha256": "f7592f44b65030c57429edc97185629b72ace7123d2318c14e187435f5ce5f90"
+  },
+  {
+   "sid": "s0270",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.1. Randomization"
+   ],
+   "is_header": false,
+   "start": 32827,
+   "end": 33047,
+   "text": null,
+   "text_sha256": "91939e453a0dcbe7c677ffcbbbcb0d2a56ca14f6338468a3e7ec28daa84ffa2a"
+  },
+  {
+   "sid": "s0271",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.1. Randomization"
+   ],
+   "is_header": false,
+   "start": 33048,
+   "end": 33389,
+   "text": null,
+   "text_sha256": "24cb9d6fed9064d9988f92259c5672f67b9e829886bfa67a64eebf66d9583a8f"
+  },
+  {
+   "sid": "s0272",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.1. Randomization"
+   ],
+   "is_header": false,
+   "start": 33390,
+   "end": 33495,
+   "text": null,
+   "text_sha256": "d221598f4de85dad1ad1aaef4e59de55bf2a886b0323722f6d1603e116772d65"
+  },
+  {
+   "sid": "s0273",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.1. Randomization"
+   ],
+   "is_header": false,
+   "start": 33496,
+   "end": 33600,
+   "text": null,
+   "text_sha256": "fdfe3b98590e313c8ae2533c3f9169af3a2e6cb71e9917cc42606b859a708d19"
+  },
+  {
+   "sid": "s0274",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.2. Sample size"
+   ],
+   "is_header": true,
+   "start": 33602,
+   "end": 33625,
+   "text": null,
+   "text_sha256": "3fc13aaa3642d9bdd3c6b0e9ee506293fe1d5485ca52c19edc5c0fd2d2a3e40e"
+  },
+  {
+   "sid": "s0275",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.2. Sample size"
+   ],
+   "is_header": false,
+   "start": 33627,
+   "end": 33876,
+   "text": null,
+   "text_sha256": "0062c4742787d4f4cf6b9668e2dbcb14d6f0847c611bfd4448bc802c747e8985"
+  },
+  {
+   "sid": "s0276",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.2. Sample size"
+   ],
+   "is_header": false,
+   "start": 33877,
+   "end": 34094,
+   "text": null,
+   "text_sha256": "bb915f8bb3496fdf12a311b4e28c6925bff190ba9dcd85edf7e0fd144399c9ca"
+  },
+  {
+   "sid": "s0277",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.2. Sample size"
+   ],
+   "is_header": false,
+   "start": 34096,
+   "end": 34273,
+   "text": null,
+   "text_sha256": "0ce05797a35885894a991a38bc017ab6d7319bdc0058b2aafed0f05b0cbdb0bb"
+  },
+  {
+   "sid": "s0278",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.2. Sample size"
+   ],
+   "is_header": false,
+   "start": 34274,
+   "end": 34442,
+   "text": null,
+   "text_sha256": "7e7bf7d9610012f977945d79681a7d37abfeed144042a236f278cb49baf1bbfb"
+  },
+  {
+   "sid": "s0279",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.2. Sample size"
+   ],
+   "is_header": false,
+   "start": 34443,
+   "end": 34667,
+   "text": null,
+   "text_sha256": "f93c2eb6cd85370e297aa5c8af7628297bc859d281c6a3d14dc9325820169529"
+  },
+  {
+   "sid": "s0280",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.2. Sample size"
+   ],
+   "is_header": false,
+   "start": 34668,
+   "end": 34762,
+   "text": null,
+   "text_sha256": "c7c50ff15320cf9b03dcbb8d211d23076ec6b8d878d183b042f1cda84f74febc"
+  },
+  {
+   "sid": "s0281",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.2. Sample size"
+   ],
+   "is_header": false,
+   "start": 34763,
+   "end": 34928,
+   "text": null,
+   "text_sha256": "a5131f9e6217a4ad65bfae89b9d8596f57bad3576307a890693c97370250e8ca"
+  },
+  {
+   "sid": "s0282",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": true,
+   "start": 34930,
+   "end": 34971,
+   "text": null,
+   "text_sha256": "a257e38cbe3b28f0287cf82abc58b1503f07c71ba17700653bbc542018572b5c"
+  },
+  {
+   "sid": "s0283",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 34973,
+   "end": 35194,
+   "text": null,
+   "text_sha256": "d0bf20194e90a35e5cfcdc063981233d4ecd71960462009f92e290535fc3f7a4"
+  },
+  {
+   "sid": "s0284",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 35195,
+   "end": 35296,
+   "text": null,
+   "text_sha256": "03954b141db99b173a1858d1901f735854492d85643185e8e3735aadd60a5d47"
+  },
+  {
+   "sid": "s0285",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 35297,
+   "end": 35375,
+   "text": null,
+   "text_sha256": "608c2cf05915544b12e3c0c295fd1cee5b5744a1a650b17e7e00ebc48d64da22"
+  },
+  {
+   "sid": "s0286",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 35376,
+   "end": 35512,
+   "text": null,
+   "text_sha256": "526dd435d11d6cce3f44cc283e051529c1bddf630e52bce74c31ab3dfdd44d06"
+  },
+  {
+   "sid": "s0287",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 35513,
+   "end": 35653,
+   "text": null,
+   "text_sha256": "264d3cf57101668b303405d4a680890836b152ba21c55dd653648db3e9f3ee02"
+  },
+  {
+   "sid": "s0288",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 35654,
+   "end": 36033,
+   "text": null,
+   "text_sha256": "d1e219aae84b3ec6b52a2ee5cc1b77ed16487fe3004604e37223200b48388b9c"
+  },
+  {
+   "sid": "s0289",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 36035,
+   "end": 36276,
+   "text": null,
+   "text_sha256": "49726209c0d490c7d7865e0049d51ea19ecf81fcd97322b16bbc82d6c5ac1f77"
+  },
+  {
+   "sid": "s0290",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 36277,
+   "end": 36439,
+   "text": null,
+   "text_sha256": "b4fef7d408e2fb7d9e8fa1af3840e1422a34ab1a89c4a00e558e72c8f662eddc"
+  },
+  {
+   "sid": "s0291",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.3. Data acquisition and security"
+   ],
+   "is_header": false,
+   "start": 36441,
+   "end": 36603,
+   "text": null,
+   "text_sha256": "d9b90a488efac33fb0fdbdd57ad01e73a4382a40901466d1a6e15480dd5647cf"
+  },
+  {
+   "sid": "s0292",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": true,
+   "start": 36605,
+   "end": 36634,
+   "text": null,
+   "text_sha256": "72f651e0b20b1cb9644bd0effda46f46c653908c0688307cd48c85af24b42331"
+  },
+  {
+   "sid": "s0293",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 36636,
+   "end": 36745,
+   "text": null,
+   "text_sha256": "faadc56bda357be887d70c5dcf16fcd04303caca24da66889d1bfb6246536126"
+  },
+  {
+   "sid": "s0294",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 36746,
+   "end": 36961,
+   "text": null,
+   "text_sha256": "1f951db6fa3f8563f7e5fe192cf7eb1dbbff1ee68c69d762e7264fd5ec7c481d"
+  },
+  {
+   "sid": "s0295",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 36962,
+   "end": 37061,
+   "text": null,
+   "text_sha256": "b7a4aacb386b478dfb7f671317ca84fb960cc3c449c3854fdad8f3cfa187cbb4"
+  },
+  {
+   "sid": "s0296",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 37062,
+   "end": 37374,
+   "text": null,
+   "text_sha256": "565691ca8387975fb05cc37a868eeb0818c602b6cc4af3134da226f15b92436f"
+  },
+  {
+   "sid": "s0297",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 37375,
+   "end": 37709,
+   "text": null,
+   "text_sha256": "61bcc4ef8e0f869b7bdde264c8aa9ead238aa1ffdc40575de3039eaea7c43632"
+  },
+  {
+   "sid": "s0298",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 37711,
+   "end": 37864,
+   "text": null,
+   "text_sha256": "82cc99dae7cd41332c807e5295acf9764a78fa0ebefd74706319148d74aef291"
+  },
+  {
+   "sid": "s0299",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 37865,
+   "end": 38016,
+   "text": null,
+   "text_sha256": "ab3e503640ddd823174a9dc16acbd5be7f895ad766c9327dda775d7b11dfacd2"
+  },
+  {
+   "sid": "s0300",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 38017,
+   "end": 38394,
+   "text": null,
+   "text_sha256": "492e8b1929d81fd2db69e45795556ae5a99a7c235ba93dd7084b3cb8a4bff4a6"
+  },
+  {
+   "sid": "s0301",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 38395,
+   "end": 38534,
+   "text": null,
+   "text_sha256": "064ffca39726ce1545ca1e5d984f84c0ceac20347d46d14bd49e7a0773289e52"
+  },
+  {
+   "sid": "s0302",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 38536,
+   "end": 38787,
+   "text": null,
+   "text_sha256": "510fa5efe749601c526214f233cebf22b6e74b9f695dc4f541c8160a13ae50d0"
+  },
+  {
+   "sid": "s0303",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 38788,
+   "end": 38905,
+   "text": null,
+   "text_sha256": "eb4afe43324ff539e125dfa8ebbd6b9f89aca6d9149e03117006c3a91304e9a2"
+  },
+  {
+   "sid": "s0304",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 38906,
+   "end": 39003,
+   "text": null,
+   "text_sha256": "ae9a8efb34d66c60a83c106d8ee3d2d5737bf181b659bda9330530fdecdcc65d"
+  },
+  {
+   "sid": "s0305",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 39004,
+   "end": 39103,
+   "text": null,
+   "text_sha256": "8e07bbe11e59f4f9a6f22aac09bb806cbc0e6c8073b9d412193cb24c4744506a"
+  },
+  {
+   "sid": "s0306",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 39105,
+   "end": 39303,
+   "text": null,
+   "text_sha256": "36d41c7ae4a51e0f5c367256123f7a7bbcee32f65de3bdd05918a359e9dabeba"
+  },
+  {
+   "sid": "s0307",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 39304,
+   "end": 39419,
+   "text": null,
+   "text_sha256": "72492f5b26eb92beaca1d88778483591afac4b5ff13f5f2525eae6ee2cebe2cf"
+  },
+  {
+   "sid": "s0308",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 39421,
+   "end": 39529,
+   "text": null,
+   "text_sha256": "470cd5bd9a86f662e6b8c1e84a8e43b6a91e3460bf2045351a8a5cde20c13a79"
+  },
+  {
+   "sid": "s0309",
+   "section": "2. Methods/design",
+   "section_path": [
+    "2. Methods/design",
+    "2.7. Data management and analytic approach",
+    "2.7.4. Analytic approach"
+   ],
+   "is_header": false,
+   "start": 39530,
+   "end": 39620,
+   "text": null,
+   "text_sha256": "c4b1d153ec06072abab00eb3f58b5076336bfc9862e117a1145b4dfe8860aa19"
+  },
+  {
+   "sid": "s0310",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": true,
+   "start": 39622,
+   "end": 39638,
+   "text": null,
+   "text_sha256": "b9c07b8330b791b506107b31b1da94c9b67aed43d05b46b7c4382169b8024923"
+  },
+  {
+   "sid": "s0311",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 39640,
+   "end": 39884,
+   "text": null,
+   "text_sha256": "3e1e18f63538a8154a81a39fc0384c7f27ef5cdebfc3d9c67880304a5a0839eb"
+  },
+  {
+   "sid": "s0312",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 39885,
+   "end": 40148,
+   "text": null,
+   "text_sha256": "2534ec73d3e4bfa610cd6ddfa84655c8682b557bf6faa18aa74a16b716b64696"
+  },
+  {
+   "sid": "s0313",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 40149,
+   "end": 40445,
+   "text": null,
+   "text_sha256": "bec18209a2dec7f323abf975ef7bfedcc16cfb2a0bf9de63c346aa261bfe916e"
+  },
+  {
+   "sid": "s0314",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 40447,
+   "end": 40568,
+   "text": null,
+   "text_sha256": "b4ce31e5901fb7fdde448e35841bd14d3b30c831999dbc58acd37f20bd93a59e"
+  },
+  {
+   "sid": "s0315",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 40569,
+   "end": 40705,
+   "text": null,
+   "text_sha256": "a464de263253d84ff165ec73982fc0eab73bcfe5124d814d732d741c60e36358"
+  },
+  {
+   "sid": "s0316",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 40706,
+   "end": 41185,
+   "text": null,
+   "text_sha256": "bd5986107d1a20417328b55037b0d9569550a1012e13e6cf871c1aa429dcbced"
+  },
+  {
+   "sid": "s0317",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 41186,
+   "end": 41359,
+   "text": null,
+   "text_sha256": "8e896086f58a848e011a57a6a6605ee38748edfb7a6b23382f368fe9a6a4c6d9"
+  },
+  {
+   "sid": "s0318",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 41360,
+   "end": 41484,
+   "text": null,
+   "text_sha256": "1adc4ae19fc03b7709f504d9722db3af074ff8c0e2922aec53e18d3e906e7e54"
+  },
+  {
+   "sid": "s0319",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 41486,
+   "end": 41839,
+   "text": null,
+   "text_sha256": "e16f306a08f20359909c49e7a82fce7fe61500d27906e05a31c6287cbb101b27"
+  },
+  {
+   "sid": "s0320",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 41840,
+   "end": 42089,
+   "text": null,
+   "text_sha256": "59e93adde57c73a93e61310088e3b687437a2e9cf11fb0ee69a4f00f41805c4e"
+  },
+  {
+   "sid": "s0321",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 42090,
+   "end": 42252,
+   "text": null,
+   "text_sha256": "8ce5a5bf9bf60eb5727e8c99ba75205897854d8d62ca2629f84c8c456ff23258"
+  },
+  {
+   "sid": "s0322",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 42253,
+   "end": 42362,
+   "text": null,
+   "text_sha256": "1deae689c112bbabb55a6d0249c6190670bad61d5a33a521539191114bf8156f"
+  },
+  {
+   "sid": "s0323",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 42364,
+   "end": 42556,
+   "text": null,
+   "text_sha256": "08bb0845756734f14df20e5ee9bd995327549b2edfa84e1712176fbd38bb4576"
+  },
+  {
+   "sid": "s0324",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 42557,
+   "end": 42827,
+   "text": null,
+   "text_sha256": "2207bb132286a9eadfa726f2882dab3e2eaf4b84ad93327d768258e71bbce72f"
+  },
+  {
+   "sid": "s0325",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 42829,
+   "end": 42988,
+   "text": null,
+   "text_sha256": "3828dad97e9f2bf7982ecf056ccf14e7d83eb3c5f1198a64deeca1b9b10b5f1b"
+  },
+  {
+   "sid": "s0326",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 42989,
+   "end": 43316,
+   "text": null,
+   "text_sha256": "9d0fb0ae3d24546afc5b568c4e4f397691379f4aa1e5af130e626310f5a190a9"
+  },
+  {
+   "sid": "s0327",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 43317,
+   "end": 43525,
+   "text": null,
+   "text_sha256": "8b1adefa2207062dae7aa62ecde66f8c7fb14c091324e7c372d67fcf88077377"
+  },
+  {
+   "sid": "s0328",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 43527,
+   "end": 43678,
+   "text": null,
+   "text_sha256": "c8065d5f8b5ab34be2756f10f1d9cac2d88c6d6ff165fe1b64c5697b6851a961"
+  },
+  {
+   "sid": "s0329",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 43679,
+   "end": 43897,
+   "text": null,
+   "text_sha256": "71a5f6acbcb6f2d3e1dc5e86ca732cc700a29d1ede49ac5d4b94e79fc711c0cf"
+  },
+  {
+   "sid": "s0330",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 43899,
+   "end": 44060,
+   "text": null,
+   "text_sha256": "4a4e03ba710feb5c46359667cc19fa778804344cb575fb08992e14edb035dfe5"
+  },
+  {
+   "sid": "s0331",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 44061,
+   "end": 44327,
+   "text": null,
+   "text_sha256": "61336a5aaccdaf4efccfc0f74d725abde46176b4e3e397ab46f2f9de3fb04cb4"
+  },
+  {
+   "sid": "s0332",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 44329,
+   "end": 44475,
+   "text": null,
+   "text_sha256": "167c822d83da978e03b136398a11e2d869c97a2afa21d50e90a00a2ccac46bdf"
+  },
+  {
+   "sid": "s0333",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 44476,
+   "end": 44691,
+   "text": null,
+   "text_sha256": "b96606513dc0cb315575ae0ddb0b97f725a9a098f88bbb5c45b4431a1fcb2b53"
+  },
+  {
+   "sid": "s0334",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 44692,
+   "end": 44884,
+   "text": null,
+   "text_sha256": "09cbc19bcd006069ff4c32c82821960c60602f61d7e8e757a5e89b13ff408664"
+  },
+  {
+   "sid": "s0335",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 44885,
+   "end": 45096,
+   "text": null,
+   "text_sha256": "dfd149ce990dffef85a063bfd2d5bf412e830e60ec43b5dffbdb323ecc547541"
+  },
+  {
+   "sid": "s0336",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 45097,
+   "end": 45243,
+   "text": null,
+   "text_sha256": "5e572ea370faed97d336f09b4b4bc387d05e38a945028a520ad86c4a12efa2e5"
+  },
+  {
+   "sid": "s0337",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 45245,
+   "end": 45316,
+   "text": null,
+   "text_sha256": "3d59ebc4cf2e76bc506aabc844456de256462c050f3cbcb4381176d2670752ad"
+  },
+  {
+   "sid": "s0338",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 45317,
+   "end": 45472,
+   "text": null,
+   "text_sha256": "946ba57aca43630a3b9e9a1ec7d118e5e2e7f73894795f25b4bb69e1342df8cb"
+  },
+  {
+   "sid": "s0339",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 45473,
+   "end": 45622,
+   "text": null,
+   "text_sha256": "90ba0ee59f37492dabc7a79672264bed6200a9dc6b8593e72180b9197bc9d300"
+  },
+  {
+   "sid": "s0340",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 45623,
+   "end": 45750,
+   "text": null,
+   "text_sha256": "4dbaafeea889bb505a811d6f4320860f3afeeb226c63bf94607cf18486e09192"
+  },
+  {
+   "sid": "s0341",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 45751,
+   "end": 45906,
+   "text": null,
+   "text_sha256": "9c2cf37a8a2cfb1e3e45a764300eee57685acc17c06cf99cbfe10530658e07d8"
+  },
+  {
+   "sid": "s0342",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 45907,
+   "end": 45974,
+   "text": null,
+   "text_sha256": "fac23f6a33a3ddc42111cc9a5e35bbc28b21a5cf43b6c1b5f48e2479c9652e71"
+  },
+  {
+   "sid": "s0343",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 45975,
+   "end": 46306,
+   "text": null,
+   "text_sha256": "b4df291cda4faaf2883ed737f85e342a7fce1f3a2e168e2d0048680b66a96c30"
+  },
+  {
+   "sid": "s0344",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 46307,
+   "end": 46408,
+   "text": null,
+   "text_sha256": "565302abb21ad6e05e238a46279cc37531d812dfc22b0c2661eff4632d09e4a0"
+  },
+  {
+   "sid": "s0345",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 46409,
+   "end": 46660,
+   "text": null,
+   "text_sha256": "ee343d1bf653b4ef3ab5a034c1c5bd343a8137d3a984f6b77a4cd619ade481ad"
+  },
+  {
+   "sid": "s0346",
+   "section": "Conflicts of interest",
+   "section_path": [
+    "Conflicts of interest"
+   ],
+   "is_header": true,
+   "start": 46662,
+   "end": 46686,
+   "text": null,
+   "text_sha256": "9d1c47e25711f8e165294851241958f34ceba2bd8a8e63ac5880acc67b80f79b"
+  },
+  {
+   "sid": "s0347",
+   "section": "Conflicts of interest",
+   "section_path": [
+    "Conflicts of interest"
+   ],
+   "is_header": false,
+   "start": 46688,
+   "end": 46754,
+   "text": null,
+   "text_sha256": "ccb57a29b5fd346cffc6963a46d45bc803f406c455da85d33fd8a13762248a04"
+  },
+  {
+   "sid": "s0348",
+   "section": "Conflicts of interest",
+   "section_path": [
+    "Conflicts of interest"
+   ],
+   "is_header": false,
+   "start": 46755,
+   "end": 46992,
+   "text": null,
+   "text_sha256": "c9a3b68592c3354d0c2c981a05262912aebf480f19be0796813f840ac9bc19ef"
+  },
+  {
+   "sid": "s0349",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": true,
+   "start": 46994,
+   "end": 47013,
+   "text": null,
+   "text_sha256": "c9015d53b90846454375a2fdf2829c66fad7a2e52de1e89e73949ca59c905e49"
+  },
+  {
+   "sid": "s0350",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": false,
+   "start": 47015,
+   "end": 47143,
+   "text": null,
+   "text_sha256": "0097f502fb4f9f0fa001783409c6ed2c21283caaf5983847b4f3312621be7584"
+  },
+  {
+   "sid": "s0351",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": false,
+   "start": 47144,
+   "end": 47268,
+   "text": null,
+   "text_sha256": "9eabddf3748733c7b2f6c6eb011108a9e907e670f88d7222bd1cf213dfbf710d"
+  },
+  {
+   "sid": "s0352",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": false,
+   "start": 47269,
+   "end": 47410,
+   "text": null,
+   "text_sha256": "b27632efddc23b647a733ab4fd95c8e817e71c35842abb8aaf94533a14b84b4d"
+  },
+  {
+   "sid": "s0353",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": false,
+   "start": 47411,
+   "end": 47537,
+   "text": null,
+   "text_sha256": "86e62999c571f9e1b8fc4b89ab99134b1cd2d88017efc07adc519bd25c259305"
+  },
+  {
+   "sid": "s0354",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": false,
+   "start": 47538,
+   "end": 47659,
+   "text": null,
+   "text_sha256": "ea85865a4fbdbf484972b0a7e2b8a3b786530d9f4d01523c04dcfdf2b5eaf939"
+  },
+  {
+   "sid": "s0355",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": true,
+   "start": 47661,
+   "end": 47673,
+   "text": null,
+   "text_sha256": "ad6fb546c8b88ca54685d9d84088589f6541b808f25027c422c1bfac467c5616"
+  },
+  {
+   "sid": "s0356",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 47675,
+   "end": 47788,
+   "text": null,
+   "text_sha256": "ceb254a74abb665d0e5ce03d975f5f034c6cf1b43c6252c8e1987fd01f389833"
+  },
+  {
+   "sid": "s0357",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": true,
+   "start": 47790,
+   "end": 47816,
+   "text": null,
+   "text_sha256": "1fec666955013dab8ba95ed931d6284b8db0a2d04559607fc2172537949457ad"
+  },
+  {
+   "sid": "s0358",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47818,
+   "end": 47832,
+   "text": null,
+   "text_sha256": "7fec6a6d841c96a9836441e10b9667016850ef3b8c8cb7e25377ed313b2e1479"
+  },
+  {
+   "sid": "s0359",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47836,
+   "end": 47846,
+   "text": null,
+   "text_sha256": "a4b61590e0b73150dd08bc5d2f72bc82266323dc19109a33079bc55c587ba6b7"
+  },
+  {
+   "sid": "s0360",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47847,
+   "end": 47866,
+   "text": null,
+   "text_sha256": "10556e4c113ca9da0d77288d2edcb51d8acf6b48af6ba500d36b4648603b2d9e"
+  },
+  {
+   "sid": "s0361",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47867,
+   "end": 47882,
+   "text": null,
+   "text_sha256": "d12dab94e0ef3f63c28ef4a7bff7a88e9f6bf13b5dbbdbadc02ef6e403b1a88d"
+  },
+  {
+   "sid": "s0362",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47883,
+   "end": 47907,
+   "text": null,
+   "text_sha256": "c3a61c3640457a838fb606894a834bad527b4ff4b738d280f4445f31517d483b"
+  },
+  {
+   "sid": "s0363",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47908,
+   "end": 47927,
+   "text": null,
+   "text_sha256": "72c1e71966e84aeadbebd5159a513b73f5b6683b96424df1658c495526d8b5dd"
+  },
+  {
+   "sid": "s0364",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47928,
+   "end": 47947,
+   "text": null,
+   "text_sha256": "a3c20eac6d49aea309f9d08d3efa2e176a59086d650f9ad00897f5e012e708e8"
+  },
+  {
+   "sid": "s0365",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47948,
+   "end": 47972,
+   "text": null,
+   "text_sha256": "173e6e11ef12a499bfe2c1d36d82eb189562535b489205f0bb921c31830fd21e"
+  },
+  {
+   "sid": "s0366",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "is_header": false,
+   "start": 47973,
+   "end": 47977,
+   "text": null,
+   "text_sha256": "56c6eafbe65d79069d6ac79e7560eb42fa7a941e8ac3c0fa259bda2fbd2ee5db"
+  },
+  {
+   "sid": "s0367",
+   "section": "Appendix A. Supplementary data",
+   "section_path": [
+    "Appendix A. Supplementary data"
+   ],
+   "is_header": true,
+   "start": 47979,
+   "end": 48012,
+   "text": null,
+   "text_sha256": "c09b53c645c5c5f3fea4e3d403dd2a8297689c61d66975929fe2db2531fc00dc"
+  },
+  {
+   "sid": "s0368",
+   "section": "Appendix A. Supplementary data",
+   "section_path": [
+    "Appendix A. Supplementary data"
+   ],
+   "is_header": false,
+   "start": 48014,
+   "end": 48070,
+   "text": null,
+   "text_sha256": "2d1c9facabd819a59240c40bb3b1286b6b43b4606ea453184cdc537241f629cb"
+  },
+  {
+   "sid": "s0369",
+   "section": "Appendix A. Supplementary data",
+   "section_path": [
+    "Appendix A. Supplementary data"
+   ],
+   "is_header": false,
+   "start": 48072,
+   "end": 48095,
+   "text": null,
+   "text_sha256": "428d1d19855d55c1dd09afe2401e066c00311dd28d173f80d3c0805b078500c7"
+  },
+  {
+   "sid": "s0370",
+   "section": "Appendix A. Supplementary data",
+   "section_path": [
+    "Appendix A. Supplementary data"
+   ],
+   "is_header": false,
+   "start": 48097,
+   "end": 48154,
+   "text": null,
+   "text_sha256": "5169aaee03bce751c0618ca6d0ca12686f97a8f018a273d90f1647ac0f9664ba"
+  }
+ ],
+ "title_sha256": "b858cc36a37480f435d4c97757343fc48c01fc3abd5eae9d53284c79d5f65b81"
+}

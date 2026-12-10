@@ -1,0 +1,2723 @@
+{
+ "doc_id": "scctm-res-0061",
+ "pair_id": "consort-2010-2025",
+ "doc_type": "results_report",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC7439552",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 61,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-prot-0061",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Results/061_PMC7439552.txt",
+  "text_sha256": "0e4c72c7a6db6ba577c6e1be16b5f8273482a640a077651c498ca008f3f34147"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Primary and secondary three-month outcomes of a cluster-randomized trial of home-based postpartum contraceptive delivery in southwest Trifinio, Guatemala",
+   "is_header": false,
+   "start": 0,
+   "end": 153
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 155,
+   "end": 166
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Design"
+   ],
+   "text": "Design",
+   "is_header": true,
+   "start": 168,
+   "end": 178
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Design"
+   ],
+   "text": "This a cluster-randomized parallel arm pragmatic trial to observe the association of home-based postpartum contraceptive provision, including the contraceptive implant, with implant utilization rates at 3 months post- enrollment.",
+   "is_header": false,
+   "start": 180,
+   "end": 409
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 411,
+   "end": 422
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "In a region of rural Guatemala referred to as the Southwest Trifinio, twelve communities are served by a community-based antenatal and postnatal care program.",
+   "is_header": false,
+   "start": 424,
+   "end": 582
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "The communities were combined into eight clusters based on 2017 birth rates and randomized to receive the home-based contraceptive delivery (condoms, pills, injection, implant) during the routine 40-day postpartum visit.",
+   "is_header": false,
+   "start": 583,
+   "end": 803
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "All participants receive comprehensive contraceptive counseling beginning at the first antenatal visit, so control clusters received this as part of routine care; this education preceded the study intervention.",
+   "is_header": false,
+   "start": 804,
+   "end": 1014
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Results",
+   "is_header": true,
+   "start": 1016,
+   "end": 1027
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Once the 12 communities were combined into 8 clusters by expected birth volume and nurse team, which we expected to translate to eventual postpartum visits, the allocation sequence was generated in SAS.",
+   "is_header": false,
+   "start": 1029,
+   "end": 1231
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Of 208 women enrolled in the study, 108 were in four intervention and 100 in four control clusters.",
+   "is_header": false,
+   "start": 1232,
+   "end": 1331
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "We used descriptive statistics to produce counts and percentages of characteristics of the study population overall and by intervention arm followed by univariate modeling using a mixed effects regression adjusted for cluster.",
+   "is_header": false,
+   "start": 1332,
+   "end": 1558
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Three-month contraceptive initiation rates were 56.0% in the control clusters compared to 76.8% in the intervention clusters, p < 0.001.",
+   "is_header": false,
+   "start": 1559,
+   "end": 1695
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Women in control clusters overwhelmingly opted for the injectable contraceptive (94.6%) while women in intervention clusters chose both the injection (61.5%) and the implant (33.7%), p < 0.001.",
+   "is_header": false,
+   "start": 1696,
+   "end": 1889
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Results"
+   ],
+   "text": "Implant use by 3 months, the primary outcome of the study, was significantly higher in the intervention arm (25.9%) compared to the control arm (3.6%), p < 0.001, RR 1.3 CI [1.2, 1.4].",
+   "is_header": false,
+   "start": 1890,
+   "end": 2074
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusion"
+   ],
+   "text": "Conclusion",
+   "is_header": true,
+   "start": 2076,
+   "end": 2090
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusion"
+   ],
+   "text": "Our study was designed to respond to previously identified barriers to contraceptive uptake, and it was successful.",
+   "is_header": false,
+   "start": 2092,
+   "end": 2207
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Conclusion"
+   ],
+   "text": "Not only did it increase overall use of contraception by 3 months, but it shifted that contraceptive use away from short-acting methods in favor of longer-acting methods, with high continuation and satisfaction rates and no adverse outcomes reported.",
+   "is_header": false,
+   "start": 2208,
+   "end": 2458
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2460,
+   "end": 2482
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "clinicaltrials.gov,  NCT04005391; Retrospectively Registered 7/2/2019,",
+   "is_header": false,
+   "start": 2484,
+   "end": 2554
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Keywords: Postpartum contraception, Implant, Guatemala",
+   "is_header": false,
+   "start": 2556,
+   "end": 2610
+  },
+  {
+   "sid": "s0021",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "Plain English summary",
+   "is_header": true,
+   "start": 2612,
+   "end": 2636
+  },
+  {
+   "sid": "s0022",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "Postpartum contraception is important for spacing and preventing undesired or unplanned pregnancies.",
+   "is_header": false,
+   "start": 2638,
+   "end": 2738
+  },
+  {
+   "sid": "s0023",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "In Guatemala, two out of every three women have an unmet need for contraception.",
+   "is_header": false,
+   "start": 2739,
+   "end": 2819
+  },
+  {
+   "sid": "s0024",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "In a rural area in the Southwest of the country, there is a region that is home to a large migrant worker community.",
+   "is_header": false,
+   "start": 2820,
+   "end": 2936
+  },
+  {
+   "sid": "s0025",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "The community is served by home-based community nursing programs that provide maternal and child health.",
+   "is_header": false,
+   "start": 2937,
+   "end": 3041
+  },
+  {
+   "sid": "s0026",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "Preliminary data from the community suggests that most women’s need for postpartum contraception is met through the community maternal health program, but primarily through short-acting contraceptive methods; there are access barriers to the use of long-acting contraceptives.",
+   "is_header": false,
+   "start": 3042,
+   "end": 3318
+  },
+  {
+   "sid": "s0027",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "We designed a trial that randomized subgroups of the community into two arms; one that received a home-based postpartum contraceptive intervention where nurses brought modern contraceptives (including the long-acting implant) to women’s forty-day postpartum visit, and the other arm received standard postpartum care, which included postpartum contraceptive education, but not provision of the methods.",
+   "is_header": false,
+   "start": 3319,
+   "end": 3721
+  },
+  {
+   "sid": "s0028",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "When we surveyed the women who consented to participate in the trial at 3 months, we found that the rate of contraceptive uptake in the intervention communities was higher overall than in the control communities, and that the rate of implant use was significantly higher as well.",
+   "is_header": false,
+   "start": 3722,
+   "end": 4001
+  },
+  {
+   "sid": "s0029",
+   "section": "Plain English summary",
+   "section_path": [
+    "Plain English summary"
+   ],
+   "text": "Our study was designed to respond to previously identified barriers to contraceptive uptake, and it was successful; it shifted that contraceptive use away from short-acting methods in favor of longer-acting methods, with high continuation and satisfaction rates and no adverse outcomes reported.",
+   "is_header": false,
+   "start": 4002,
+   "end": 4297
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Introduction",
+   "is_header": true,
+   "start": 4299,
+   "end": 4314
+  },
+  {
+   "sid": "s0031",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Postpartum contraception is important to prevent unintended, undesired, and closely-spaced pregnancies [1].",
+   "is_header": false,
+   "start": 4316,
+   "end": 4423
+  },
+  {
+   "sid": "s0032",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "In Latin America, 66% of reproductive age women do not desire pregnancy, but over a fifth of them are not using effective contraception, and end up accounting for 75% of unintended pregnancies in the region [2].",
+   "is_header": false,
+   "start": 4424,
+   "end": 4635
+  },
+  {
+   "sid": "s0033",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Prior research has found an estimated a 67.6% unmet need for postpartum contraception in Guatemala, with only 25.8% of the population utilizing modern contraceptives postpartum [3].",
+   "is_header": false,
+   "start": 4636,
+   "end": 4817
+  },
+  {
+   "sid": "s0034",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "In our study population of interest in the Southwest Trifinio, analysis of historical unpublished data suggests that about 88% of women in the region are using or are interested in using contraception by 40 days postpartum.",
+   "is_header": false,
+   "start": 4818,
+   "end": 5041
+  },
+  {
+   "sid": "s0035",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Of these users, 0.5% used condoms, 0.5% pills, 0.5% lactational amenorrhea, 1.5% natural family planning, almost 4% long-acting reversible contraceptives (around 3% using the implant), 21% sterilization, and 72% opted for injectable contraception.",
+   "is_header": false,
+   "start": 5042,
+   "end": 5289
+  },
+  {
+   "sid": "s0036",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "According to the literature, if women receive comprehensive contraceptive education, around 11% will choose to use the contraceptive implant [4].",
+   "is_header": false,
+   "start": 5290,
+   "end": 5435
+  },
+  {
+   "sid": "s0037",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Prior research from our community has found barriers to the use of long-acting reversible contraceptives (LARC) include lack of spousal approval, difficulty accessing contraceptive methods, lack of knowledge, and fear of adverse effects [5].",
+   "is_header": false,
+   "start": 5436,
+   "end": 5677
+  },
+  {
+   "sid": "s0038",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Therefore, we hypothesized that if we addressed difficulty accessing contraceptive methods by bringing contraceptives to women’s homes, we would increase our implant uptake rate.",
+   "is_header": false,
+   "start": 5678,
+   "end": 5856
+  },
+  {
+   "sid": "s0039",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Our study, the protocol of which has been published, was a cluster-randomized, pragmatic, parallel arm trial whereby women in intervention clusters had experienced study nurses bring contraceptives (condoms, pills, injection, implant) to postpartum mothers’ in their homes [6].",
+   "is_header": false,
+   "start": 5858,
+   "end": 6135
+  },
+  {
+   "sid": "s0040",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "The objective of the study was to observe if the reduced access barrier by providing contraceptives at the final home visit was associated with an increase in implant uptake by 3 months postpartum.",
+   "is_header": false,
+   "start": 6136,
+   "end": 6333
+  },
+  {
+   "sid": "s0041",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "The objective and hypothesis pertain to the individual participant level.",
+   "is_header": false,
+   "start": 6334,
+   "end": 6407
+  },
+  {
+   "sid": "s0042",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Our pre-specified primary outcome was implant initiation among women by 3 months post-enrollment, by study arm [6].",
+   "is_header": false,
+   "start": 6408,
+   "end": 6523
+  },
+  {
+   "sid": "s0043",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Our pre-specified secondary outcome measures were overall contraceptive uptake among women at three and 12 months post-enrollment as well as contraceptive continuation, satisfaction, and pregnancy rates, by study arm [6].",
+   "is_header": false,
+   "start": 6524,
+   "end": 6745
+  },
+  {
+   "sid": "s0044",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "These outcomes pertain to the cluster and participant level.",
+   "is_header": false,
+   "start": 6746,
+   "end": 6806
+  },
+  {
+   "sid": "s0045",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 6808,
+   "end": 6818
+  },
+  {
+   "sid": "s0046",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting"
+   ],
+   "text": "Setting",
+   "is_header": true,
+   "start": 6820,
+   "end": 6831
+  },
+  {
+   "sid": "s0047",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting"
+   ],
+   "text": "The University of Colorado, through a partnership with AgroAmerica, supports a clinic and community-based maternal and child health programming in a rural area of Guatemala that borders Mexico referred to as the Southwest Trifinio region [7].",
+   "is_header": false,
+   "start": 6833,
+   "end": 7075
+  },
+  {
+   "sid": "s0048",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting"
+   ],
+   "text": "The maternal health program, referred to as Madres Sanas, currently provides four antenatal and two postnatal visits to women in their homes [7].",
+   "is_header": false,
+   "start": 7076,
+   "end": 7221
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting"
+   ],
+   "text": "The program, which began in 2011, has prioritized contraceptive education prior to study initiation, in order to address the barriers of lack of knowledge and fear of adverse effects.",
+   "is_header": false,
+   "start": 7222,
+   "end": 7405
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting"
+   ],
+   "text": "Our nurses already provided education to all women in the program on contraception starting at the first prenatal visit [7].",
+   "is_header": false,
+   "start": 7406,
+   "end": 7530
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "Trial design",
+   "is_header": true,
+   "start": 7532,
+   "end": 7548
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "Our study, the protocol of which has been published, was a cluster-randomized, pragmatic, parallel arm trial [6].",
+   "is_header": false,
+   "start": 7550,
+   "end": 7663
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "The rationale for using a cluster design was that the region is already historically divided into twelve communities that define themselves by their cultural identity (Fig. 1).",
+   "is_header": false,
+   "start": 7664,
+   "end": 7840
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "Nurses are assigned to communities and provide care to women through that organizational structure, and as such, it would likely have been less successful to divide the region into clusters through another mechanism, and an individual- randomized design would not have respected the correlation that exists within these communities.",
+   "is_header": false,
+   "start": 7841,
+   "end": 8173
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "The twelve communities in the Southwest Trifinio were combined into eight clusters based on data from births by community in 2017 [6].",
+   "is_header": false,
+   "start": 8174,
+   "end": 8308
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "The clusters combined communities already served by the Madres Sanas nurse teams with around twenty-five expected births (postpartum visits) per cluster over the year of projected study enrollment [6].",
+   "is_header": false,
+   "start": 8309,
+   "end": 8510
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "Clusters were then randomized to intervention or control status, within each nurse team (Table 1) [6].",
+   "is_header": false,
+   "start": 8511,
+   "end": 8613
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "There were no changes to these methods after trial commencement.",
+   "is_header": false,
+   "start": 8614,
+   "end": 8678
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "Fig. 1 Map of the Southwest Trifinio Region and Communities",
+   "is_header": false,
+   "start": 8680,
+   "end": 8739
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial design"
+   ],
+   "text": "Table 1 Cluster Randomization by Nurse Team.",
+   "is_header": false,
+   "start": 8741,
+   "end": 8789
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "Randomization/blinding",
+   "is_header": true,
+   "start": 8792,
+   "end": 8818
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "Once the clusters were assigned by expected birth volume, which we expected to translate to eventual postpartum visits, the allocation sequence was generated [6].",
+   "is_header": false,
+   "start": 8820,
+   "end": 8982
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "The initial allocation sequence was generated using SAS to assign the clusters to either the intervention or the control arm of the trial [6].",
+   "is_header": false,
+   "start": 8983,
+   "end": 9125
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "Once the nurses were educated about the study and understood all study procedures and activities, they were informed about the cluster assignment [6].",
+   "is_header": false,
+   "start": 9126,
+   "end": 9276
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "One of the nurse teams was unenthused about participation given they were not assigned an intervention group; as a result the nursing supervisor requested that the randomization be rerun and each nurse team have an intervention and a control group [6].",
+   "is_header": false,
+   "start": 9277,
+   "end": 9529
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "As such, the allocation sequence was rerun to accommodate the “real world” constraints of the study to respond to the request of the study staff in order to proceed with study activities [6].",
+   "is_header": false,
+   "start": 9530,
+   "end": 9721
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "How the communities were combined into clusters and assigned to nurse teams, as well as study arm can be found in the published protocol [6].",
+   "is_header": false,
+   "start": 9722,
+   "end": 9863
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "Allocation was therefore at the cluster level and was not concealed; the protocol also did not involve any blinding of study staff or participants [6].",
+   "is_header": false,
+   "start": 9864,
+   "end": 10015
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization/blinding"
+   ],
+   "text": "When a woman was visited for her postpartum visit, whether or not she was offered the intervention depended on the community in which she resided [6].",
+   "is_header": false,
+   "start": 10016,
+   "end": 10166
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "Interventions/implementation",
+   "is_header": true,
+   "start": 10168,
+   "end": 10200
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "The forty-day postpartum visit is a routinely scheduled visit as part of the Madres Sanas program [7].",
+   "is_header": false,
+   "start": 10202,
+   "end": 10304
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "Culturally, women tend to remain abstinent for 40 days after birth, which is why the visit is scheduled at that time [8].",
+   "is_header": false,
+   "start": 10305,
+   "end": 10426
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "Nurse teams visited women in their homes for the postpartum visit and provided routine postpartum care per World Health Organization guidelines [7, 9].",
+   "is_header": false,
+   "start": 10427,
+   "end": 10578
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "After the provision of routine care, women were screened, offered enrollment, and consented to participate in the trial [6].",
+   "is_header": false,
+   "start": 10579,
+   "end": 10703
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "For women in control clusters, they consented to be followed for a year for study staff to observe their contraceptive and reproductive decisions.",
+   "is_header": false,
+   "start": 10704,
+   "end": 10850
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "For women in the intervention arm, they consented to be offered contraceptives in their home followed by a year of observation of their contraceptive and reproductive decisions.",
+   "is_header": false,
+   "start": 10851,
+   "end": 11028
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "Routine postpartum care was provided to women in control and intervention clusters (this included comprehensive contraceptive education through the program to all women) [6].",
+   "is_header": false,
+   "start": 11029,
+   "end": 11203
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "For intervention clusters, nurses brought a contraceptive kit to the visit [6].",
+   "is_header": false,
+   "start": 11205,
+   "end": 11284
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "The kit was stocked with 10 condoms (Vive Amor®), one pack of pills (Segura Plus®), one syringe of medroxyprogesterone (Cyclofem®), and one implant (Jadelle®), as well as all the necessary materials to place the implant or administer the injection under sterile conditions [6].",
+   "is_header": false,
+   "start": 11285,
+   "end": 11562
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "Contraceptives were financed through the study at no cost to participants and were procured from local providers, as all methods are routinely available in Guatemala.",
+   "is_header": false,
+   "start": 11563,
+   "end": 11729
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "However, outside the context of the study, the closest location to get an implant is in Coatepeque, Guatemala, which is about an hour away from the site [6].",
+   "is_header": false,
+   "start": 11730,
+   "end": 11887
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "Prior to offering these methods, patients were screened using Medical Eligibility Criteria to ensure safety [6, 10].",
+   "is_header": false,
+   "start": 11888,
+   "end": 12004
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Interventions/implementation"
+   ],
+   "text": "The intervention was administered by cluster, at the individual participant level.",
+   "is_header": false,
+   "start": 12005,
+   "end": 12087
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants"
+   ],
+   "text": "Participants",
+   "is_header": true,
+   "start": 12089,
+   "end": 12105
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants"
+   ],
+   "text": "Women were eligible to enroll if they were between the ages of 15–35, and they had not already started a contraceptive method by the time of study enrollment (the forty-day postpartum visit) [6].",
+   "is_header": false,
+   "start": 12107,
+   "end": 12302
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants"
+   ],
+   "text": "There were no eligibility criteria for clusters.",
+   "is_header": false,
+   "start": 12303,
+   "end": 12351
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants"
+   ],
+   "text": "All communities were offered enrollment when the study was discussed with the Community Advisory Board, and all communities agreed to participate, resulting in the participation of all clusters.",
+   "is_header": false,
+   "start": 12352,
+   "end": 12546
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants"
+   ],
+   "text": "The setting in which data was collected was in the home setting of women who were seen as part of the Madres Sanas program [6, 7].",
+   "is_header": false,
+   "start": 12547,
+   "end": 12677
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants"
+   ],
+   "text": "Those women who had received antepartum care through the program, delivered, and were being evaluated for their routinely scheduled forty-day postpartum visit were offered enrollment [6].",
+   "is_header": false,
+   "start": 12678,
+   "end": 12865
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants"
+   ],
+   "text": "The eligibility screen, offer of participation, and consent process took place in the woman’s home after routine forty-day postpartum care was provided [6].",
+   "is_header": false,
+   "start": 12866,
+   "end": 13022
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participants"
+   ],
+   "text": "Adolescents were able to assent with consent of an adult spouse or parent [6].",
+   "is_header": false,
+   "start": 13023,
+   "end": 13101
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "Sample size",
+   "is_header": true,
+   "start": 13103,
+   "end": 13118
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "Based on historical data from the Madres Sanas program, we expected over the course of the year of projected enrollment to observe around 260 women who would meet eligibility criteria [6].",
+   "is_header": false,
+   "start": 13120,
+   "end": 13308
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "To detect a change in implant uptake rates from 3 to 15% at 85% power with 5% significance and an intraclass correlation of 2%, with equal cluster sizes assumed (25 births), our sample size was calculated to require 200 women, 100 in each arm [6].",
+   "is_header": false,
+   "start": 13309,
+   "end": 13556
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "As this was a pragmatic trial testing a hypothesis about how reducing a barrier to access might increase use of already approved and commercially available contraceptives, there were no pre-specified stopping guidelines [6].",
+   "is_header": false,
+   "start": 13557,
+   "end": 13781
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcomes"
+   ],
+   "text": "Outcomes",
+   "is_header": true,
+   "start": 13783,
+   "end": 13795
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcomes"
+   ],
+   "text": "Our pre-specified primary outcome was implant initiation among women by 3 months post-enrollment, by study arm [6].",
+   "is_header": false,
+   "start": 13797,
+   "end": 13912
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcomes"
+   ],
+   "text": "Our pre-specified secondary outcome measures were overall contraceptive uptake among women at three and 12 months post-enrollment as well as contraceptive continuation, satisfaction, and pregnancy rates, by study arm [6].",
+   "is_header": false,
+   "start": 13913,
+   "end": 14134
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcomes"
+   ],
+   "text": "These outcomes pertain to the cluster and participant level.",
+   "is_header": false,
+   "start": 14135,
+   "end": 14195
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcomes"
+   ],
+   "text": "After the trial commenced, we did add on additional secondary outcomes.",
+   "is_header": false,
+   "start": 14196,
+   "end": 14267
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcomes"
+   ],
+   "text": "We wished to collect implementation outcomes data on the reach, effectiveness, adoption, and implementation of our study intervention.",
+   "is_header": false,
+   "start": 14268,
+   "end": 14402
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcomes"
+   ],
+   "text": "These outcomes were assessed by conducting a nurse survey and focus group at the 3-month timepoint with the addition of survey questions to the twelve- month patient survey.",
+   "is_header": false,
+   "start": 14403,
+   "end": 14576
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcomes"
+   ],
+   "text": "We added these outcomes as we felt we could contribute not only to the effectiveness literature, but to the implementation literature to assist others who might wish to disseminate our findings.",
+   "is_header": false,
+   "start": 14577,
+   "end": 14771
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "text": "Statistical methods",
+   "is_header": true,
+   "start": 14773,
+   "end": 14796
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "text": "We used descriptive statistics to produce counts and percentages of characteristics of the study population overall and by intervention arm.",
+   "is_header": false,
+   "start": 14798,
+   "end": 14938
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "text": "We performed univariate comparisons with a mixed effects regression adjusted for cluster of these characteristics to ensure randomization was effective, which it was; p-values were not significant and not shown.",
+   "is_header": false,
+   "start": 14939,
+   "end": 15150
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "text": "We also performed comparisons of implant use at 3 months (primary outcome) and overall method use at 3 months (secondary outcome) by intervention arm, using a mixed effects regression adjusted for cluster that converted the comparisons to risk ratios with 95% confidence intervals.",
+   "is_header": false,
+   "start": 15151,
+   "end": 15432
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "text": "We continued to use descriptive statistics to produce counts and percentages of contraceptive uptake and use by intervention arm and by study timepoints, describing initial method choices in the intervention clusters as well as use of methods by 3 months in all study participants.",
+   "is_header": false,
+   "start": 15433,
+   "end": 15714
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "text": "These same methods were used to describe secondary outcomes of continuation and satisfaction and reasons for contraceptive choices among study participants.",
+   "is_header": false,
+   "start": 15715,
+   "end": 15871
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical methods"
+   ],
+   "text": "STATA software version 15.2 (StataCorp LP, College Station, TX, USA) was used for analysis.",
+   "is_header": false,
+   "start": 15872,
+   "end": 15963
+  },
+  {
+   "sid": "s0111",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Results",
+   "is_header": true,
+   "start": 15965,
+   "end": 15975
+  },
+  {
+   "sid": "s0112",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Fig. 1 is a map of the Southwest Trifinio communities included in the trial, and Table 1 illustrates how the communities were clustered and randomized by nurse team.",
+   "is_header": false,
+   "start": 15977,
+   "end": 16142
+  },
+  {
+   "sid": "s0113",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Figure 2 presents the participant flow through the trial.",
+   "is_header": false,
+   "start": 16143,
+   "end": 16200
+  },
+  {
+   "sid": "s0114",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "There were no eligibility criteria for communities and all community leaders agreed to support participation in the study with none excluded.",
+   "is_header": false,
+   "start": 16201,
+   "end": 16342
+  },
+  {
+   "sid": "s0115",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Using previously described methods these communities were matched on expected births, by nursing teams, into eight clusters that were then randomized in order that each nurse team had at least one intervention and control group.",
+   "is_header": false,
+   "start": 16343,
+   "end": 16571
+  },
+  {
+   "sid": "s0116",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Four clusters were randomized to intervention, four to control.",
+   "is_header": false,
+   "start": 16572,
+   "end": 16635
+  },
+  {
+   "sid": "s0117",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "All intervention clusters received the intervention with no control clusters receiving the intervention, as planned.",
+   "is_header": false,
+   "start": 16636,
+   "end": 16752
+  },
+  {
+   "sid": "s0118",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Enrollment began October 10, 2018 and ceased September 24, 2019.",
+   "is_header": false,
+   "start": 16753,
+   "end": 16817
+  },
+  {
+   "sid": "s0119",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "The mean size of intervention clusters was 25 women with a 4.7 standard deviation.",
+   "is_header": false,
+   "start": 16818,
+   "end": 16900
+  },
+  {
+   "sid": "s0120",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "The mean cluster size of control clusters was 27 women with a 15.4 standard deviation.",
+   "is_header": false,
+   "start": 16901,
+   "end": 16987
+  },
+  {
+   "sid": "s0121",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of the 141 women approached to participate in the study in the intervention clusters, 26 were not eligible and 7 declined to participate.",
+   "is_header": false,
+   "start": 16988,
+   "end": 17125
+  },
+  {
+   "sid": "s0122",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of 108 women who received the intervention, 3-month outcome data was available for 101 of them.",
+   "is_header": false,
+   "start": 17126,
+   "end": 17221
+  },
+  {
+   "sid": "s0123",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "In the control clusters, of 143 women approached for study participation 24 were not eligible and 19 declined to consent.",
+   "is_header": false,
+   "start": 17222,
+   "end": 17343
+  },
+  {
+   "sid": "s0124",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of the 100 women who were enrolled, none were lost to follow-up by 3 months.",
+   "is_header": false,
+   "start": 17344,
+   "end": 17420
+  },
+  {
+   "sid": "s0125",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Fig. 2 CONSORT DIAGRAM",
+   "is_header": false,
+   "start": 17422,
+   "end": 17444
+  },
+  {
+   "sid": "s0126",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Table 2 describes the overall study population and the subpopulations of women by intervention arm.",
+   "is_header": false,
+   "start": 17446,
+   "end": 17545
+  },
+  {
+   "sid": "s0127",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Women were young, with a median age around 22 years old, the majority had had some education (around 90%), and most were married (around 88%).",
+   "is_header": false,
+   "start": 17546,
+   "end": 17688
+  },
+  {
+   "sid": "s0128",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "The largest subpopulation of the cohort was primiparous (around 39%) and the majority had received greater than four prenatal visits (about 81%) through the Madres Sanas program.",
+   "is_header": false,
+   "start": 17689,
+   "end": 17867
+  },
+  {
+   "sid": "s0129",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "About two-thirds of women experienced vaginal birth and were delivered by a nurse or physician, about half delivered in a facility, and around three-fourths gave birth to infant weighing at least 2500 g.",
+   "is_header": false,
+   "start": 17868,
+   "end": 18071
+  },
+  {
+   "sid": "s0130",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "The majority of babies were born alive and remained alive by the 72-h postpartum visit (around 93%), most were alive at the 40-day enrollment visit (about 95%), around 7% of women were already sexually active by the time of enrollment, and over one-third of women did not desire future fertility (about 37%).",
+   "is_header": false,
+   "start": 18072,
+   "end": 18380
+  },
+  {
+   "sid": "s0131",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Randomization was effective and study arms were not statistically different by any of these characteristics when checked (p-values not shown).",
+   "is_header": false,
+   "start": 18381,
+   "end": 18523
+  },
+  {
+   "sid": "s0132",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Table 2 Characteristics of Study Population by Cluster",
+   "is_header": false,
+   "start": 18525,
+   "end": 18583
+  },
+  {
+   "sid": "s0133",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Table 3 presents the primary outcome of the paper, which was comparing implant uptake at 3 months by study arm.",
+   "is_header": false,
+   "start": 18585,
+   "end": 18696
+  },
+  {
+   "sid": "s0134",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "First, however, it illustrates overall contraceptive use by 3 months and how that varies by study arm.",
+   "is_header": false,
+   "start": 18697,
+   "end": 18799
+  },
+  {
+   "sid": "s0135",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "In control clusters 56.0% of women were using a method compared to 76.8% of women in intervention clusters, p < 0.001, RR 1.3 [1.1,1.5].",
+   "is_header": false,
+   "start": 18800,
+   "end": 18936
+  },
+  {
+   "sid": "s0136",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "It then shows how that usage breaks down by method of contraception including modern and traditional methods.",
+   "is_header": false,
+   "start": 18937,
+   "end": 19046
+  },
+  {
+   "sid": "s0137",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Before this current study regarding implant usage, we observed high usage of short-acting methods, which included condoms, pills, and the injection.",
+   "is_header": false,
+   "start": 19047,
+   "end": 19195
+  },
+  {
+   "sid": "s0138",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "The use of these methods did not vary by study arm with respect to use by 3 months (although 94.6% of women in control clusters opting for these methods compared to 61.4% of women in intervention clusters), p = 0.72, RR 0.98 [0.8,1.1].",
+   "is_header": false,
+   "start": 19196,
+   "end": 19431
+  },
+  {
+   "sid": "s0139",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Finally, for our primary outcome, implant usage by 3 months was statistically significantly different between study arms with 2 women from control clusters using the method compared to 28 women in the intervention arm, p < 0.001, RR 1.3 [1.2,1.4].",
+   "is_header": false,
+   "start": 19432,
+   "end": 19679
+  },
+  {
+   "sid": "s0140",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of note, no adverse outcomes or pregnancies have been reported to date (data not shown).",
+   "is_header": false,
+   "start": 19680,
+   "end": 19768
+  },
+  {
+   "sid": "s0141",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Table 3 Implant Utilization by Three Months (Primary Outcome) and Overall Contraceptive Use by Three Months (Secondary Outcome)",
+   "is_header": false,
+   "start": 19770,
+   "end": 19901
+  },
+  {
+   "sid": "s0142",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Fig. 3 visually illustrates the contraceptive choices of women in the intervention arm of the trial who were offered free contraceptives in their homes at the time of their 40-day postpartum visit as well as the method they were using by 3 months post-enrollment.",
+   "is_header": false,
+   "start": 19903,
+   "end": 20166
+  },
+  {
+   "sid": "s0143",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Seventy-four of the 108 women (68.5%) in the intervention clusters initiated a contraceptive method at enrollment; 2 opted for condoms (1.9%), 5 for pills (4.6%), 37 for the injection (34.3%), and 30 for the implant (27.8%).",
+   "is_header": false,
+   "start": 20167,
+   "end": 20391
+  },
+  {
+   "sid": "s0144",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "The remaining 34 women (31.5%) declined to initiate a method with no missing data at that timepoint.",
+   "is_header": false,
+   "start": 20392,
+   "end": 20492
+  },
+  {
+   "sid": "s0145",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "By the 3-month post- enrollment timepoint, the continuation rates of these methods were 50, 80, 76, and 90%, respectively.",
+   "is_header": false,
+   "start": 20493,
+   "end": 20615
+  },
+  {
+   "sid": "s0146",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "In the intervention population, by 3 months, 18 women were still not using a method (16.7%) and 7 (6.5%) had been lost to follow-up.",
+   "is_header": false,
+   "start": 20616,
+   "end": 20748
+  },
+  {
+   "sid": "s0147",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of those that had initiated, continued, or started a second method, 3 women (2.8%) were using natural family planning, 1 (0.9%) condoms, 4 pills (3.7%), 46 (42.6%) the injection, 28 (25.9%) the implant, and 1 (0.9%) sought female sterilization.",
+   "is_header": false,
+   "start": 20749,
+   "end": 20993
+  },
+  {
+   "sid": "s0148",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Fig. 3 INTERVENTION CLUSTERS, Enrollment and Three-Month Contraceptive Use Among Women.",
+   "is_header": false,
+   "start": 20996,
+   "end": 21083
+  },
+  {
+   "sid": "s0149",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "NFP: Natural Family Planning, LAM: Lactational Amenorrhea, IUD: Intrauterine Device",
+   "is_header": false,
+   "start": 21084,
+   "end": 21167
+  },
+  {
+   "sid": "s0150",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Table 4 presents secondary outcomes collected at 3 months in the intervention arm.",
+   "is_header": false,
+   "start": 21169,
+   "end": 21251
+  },
+  {
+   "sid": "s0151",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of women still on their initial method of choice, 90% were very satisfied.",
+   "is_header": false,
+   "start": 21252,
+   "end": 21326
+  },
+  {
+   "sid": "s0152",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of those who discontinued (n = 11), 3 discontinued due to side effects, 2 due to partner preference, 1 did not know why she discontinued, 2 did not want to contracept anymore, 1 sought sterilization, and 1 forgot to take her pills.",
+   "is_header": false,
+   "start": 21327,
+   "end": 21558
+  },
+  {
+   "sid": "s0153",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of the women who discontinued and did not initiate another method (n = 4), each one had a different reason, including: partner preference, could not continue due to resource constraints, did not know, and did not want to contracept anymore.",
+   "is_header": false,
+   "start": 21559,
+   "end": 21799
+  },
+  {
+   "sid": "s0154",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "In the population of women who originally declined a method at the 40 day visit (n = 34), 19 subsequently initiated a method by seeking it in the community, and 100% of them reported they were very satisfied on that method.",
+   "is_header": false,
+   "start": 21800,
+   "end": 22023
+  },
+  {
+   "sid": "s0155",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of the remaining 15 women still using no method by 3 months (44% of those who originally declined), 13 reported a reason for not initiating a method, which included: not having a partner or due to partner preference, not knowing, unable to obtain a method because the health post was closed, declining to start because menses had not resumed, not wanting to use a method, and not wanting to “ruin” her uterus.",
+   "is_header": false,
+   "start": 22024,
+   "end": 22433
+  },
+  {
+   "sid": "s0156",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Table 4 INTERVENTION ARM, Three Month Secondary Outcomes",
+   "is_header": false,
+   "start": 22435,
+   "end": 22495
+  },
+  {
+   "sid": "s0157",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Fig. 4 and Table 5 illustrate the experience of women in the control clusters.",
+   "is_header": false,
+   "start": 22497,
+   "end": 22575
+  },
+  {
+   "sid": "s0158",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Of the 100 women followed through 3 months, with no lost to follow-up, 44 (44%) had not initiated a method.",
+   "is_header": false,
+   "start": 22576,
+   "end": 22683
+  },
+  {
+   "sid": "s0159",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Reasons these women cited for not choosing a method were: not having a partner or due to partner preference, could not continue due to resource constraints, did not know, did not want to, wanted to menstruate first, wanted to wait until the baby was older, was already using or wanted another method (natural family planning, intrauterine device, sterilization), and forgot or was afraid to start a method.",
+   "is_header": false,
+   "start": 22684,
+   "end": 23090
+  },
+  {
+   "sid": "s0160",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "In the remaining 56 women who chose to start a contraceptive by 3 months, 53 sought the injection, 1 used natural family planning, and 1 woman obtained the implant.",
+   "is_header": false,
+   "start": 23091,
+   "end": 23255
+  },
+  {
+   "sid": "s0161",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "These 56 women were largely very satisfied or a little satisfied with the method they chose (n = 53), with 2 women reporting a little dissatisfaction and 1 woman reporting she was very dissatisfied.",
+   "is_header": false,
+   "start": 23256,
+   "end": 23454
+  },
+  {
+   "sid": "s0162",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Fig. 4 CONTROL CLUSTERS, Contraceptive Use by Three Months",
+   "is_header": false,
+   "start": 23456,
+   "end": 23514
+  },
+  {
+   "sid": "s0163",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Table 5 CONTROL ARM, Three Month Secondary Outcomes",
+   "is_header": false,
+   "start": 23516,
+   "end": 23571
+  },
+  {
+   "sid": "s0164",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 23573,
+   "end": 23586
+  },
+  {
+   "sid": "s0165",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Our cluster-randomized parallel-arm pragmatic trial designed to test the hypothesis that reducing barriers to accessing the contraceptive implant would increase usage at 3 months, was a positive trial.",
+   "is_header": false,
+   "start": 23588,
+   "end": 23789
+  },
+  {
+   "sid": "s0166",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "By 3 months, the intervention clusters had a higher overall contraceptive uptake rate, but in the entire study population the use of postpartum contraception was 66.8%.",
+   "is_header": false,
+   "start": 23790,
+   "end": 23958
+  },
+  {
+   "sid": "s0167",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The significantly higher rates of contraceptive use in the intervention clusters was driven by implant uptake as there was no difference in rates of short- acting modern contraceptive utilization by 3-month between the arms.",
+   "is_header": false,
+   "start": 23959,
+   "end": 24183
+  },
+  {
+   "sid": "s0168",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In intervention clusters, continuation rates ranged from 50.0–90.0% with the highest continuation among implant users, and 90% of that population was very or a little satisfied.",
+   "is_header": false,
+   "start": 24184,
+   "end": 24361
+  },
+  {
+   "sid": "s0169",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In control clusters, among women who initiated a method by 3 months, 94.6% of women were very or a little satisfied with their choice.",
+   "is_header": false,
+   "start": 24362,
+   "end": 24496
+  },
+  {
+   "sid": "s0170",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The historical (2015–2017) implant use rate of around 3.0% was similar to the use rate in our control clusters, but significantly different from the use in the intervention clusters.",
+   "is_header": false,
+   "start": 24497,
+   "end": 24679
+  },
+  {
+   "sid": "s0171",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Observing contraceptive use patterns in the intervention cohort enhances an understanding of contraceptive seeking behavior.",
+   "is_header": false,
+   "start": 24681,
+   "end": 24805
+  },
+  {
+   "sid": "s0172",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In terms of contraceptive initiation, almost a third of women (27.8%) opted for a long-acting reversible contraceptive (LARC) implant.",
+   "is_header": false,
+   "start": 24806,
+   "end": 24940
+  },
+  {
+   "sid": "s0173",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Traditionally, use of LARC in Latin America and the Caribbean is low, with calls from prominent authors and organizations published in Lancet Global Health for LARC promotion, availability through suitable family planning services, information, and counseling in this region [11].",
+   "is_header": false,
+   "start": 24941,
+   "end": 25221
+  },
+  {
+   "sid": "s0174",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We feel our work has responded to that call and shown that information and counseling (provided through the Madres Sanas program pre-study) coupled with a reduced access barrier through the provision of suitable, home-based family planning services, has successfully increased LARC uptake.",
+   "is_header": false,
+   "start": 25222,
+   "end": 25511
+  },
+  {
+   "sid": "s0175",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Therefore, our positive trial has not only potentially changed lives in our community of focus, but has also shown that this work has the potential to be disseminated more widely in the region in response to a woman’s health priority laid out by the Pan American Health Organization (PAHO) [11].",
+   "is_header": false,
+   "start": 25512,
+   "end": 25807
+  },
+  {
+   "sid": "s0176",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "However, though initial contraceptive uptake and decision-making is important, continuing contraceptives in order to achieve family planning aims or to reduce undesired, unintended, or closely spaced pregnancies is also important [1].",
+   "is_header": false,
+   "start": 25809,
+   "end": 26043
+  },
+  {
+   "sid": "s0177",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Three-month continuation rates in our intervention arm are relatively consistent with data from high-income countries, with long-acting methods shown to have higher continuation rates than shorter acting methods [12].",
+   "is_header": false,
+   "start": 26044,
+   "end": 26261
+  },
+  {
+   "sid": "s0178",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Continuation rates seem to correlate with satisfaction rates in the literature, which is also evidenced by our findings; women in intervention clusters who continued their initial method of choice were also satisfied with that choice [12].",
+   "is_header": false,
+   "start": 26262,
+   "end": 26501
+  },
+  {
+   "sid": "s0179",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Decision-making regarding postpartum contraception among women in the control arm of the trial is also informative.",
+   "is_header": false,
+   "start": 26503,
+   "end": 26618
+  },
+  {
+   "sid": "s0180",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Historically, as presented previously, women in this community were overwhelmingly using the short-acting injectable contraceptive as their primary means of postpartum contraception.",
+   "is_header": false,
+   "start": 26619,
+   "end": 26801
+  },
+  {
+   "sid": "s0181",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Our unpublished data suggest the rate was a high as 72%.",
+   "is_header": false,
+   "start": 26802,
+   "end": 26858
+  },
+  {
+   "sid": "s0182",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In the control clusters of our study, among the 56 women who started a method by 3 months, 53 women (94.6%) opted for the injection.",
+   "is_header": false,
+   "start": 26859,
+   "end": 26991
+  },
+  {
+   "sid": "s0183",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This is consistent with the literature which suggests that in low- and middle-income countries, women rely overwhelmingly on short-acting methods (51–96%), which is often the injection [13].",
+   "is_header": false,
+   "start": 26992,
+   "end": 27182
+  },
+  {
+   "sid": "s0184",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "It is very interesting that use of short-acting methods by 3 months did not vary by intervention group.",
+   "is_header": false,
+   "start": 27183,
+   "end": 27286
+  },
+  {
+   "sid": "s0185",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Our results suggest that our intervention shifted postpartum contraceptive use in the community from the injection to the implant for those who immediately initiated a method, but for women who did not initially choose the long-acting method, the injection was still the preferred contraceptive.",
+   "is_header": false,
+   "start": 27287,
+   "end": 27582
+  },
+  {
+   "sid": "s0186",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The final result we wish to address is the role of a woman’s partner in decision-making regarding her contraceptive use in this setting.",
+   "is_header": false,
+   "start": 27584,
+   "end": 27720
+  },
+  {
+   "sid": "s0187",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "While women in the intervention clusters reported discontinuation due to side effects and other reasons, partner “not permitting contraceptive use” was not only a reason for discontinuation, but also a reason for not starting another method, and for not starting a method among women who initially declined a method at enrollment.",
+   "is_header": false,
+   "start": 27721,
+   "end": 28051
+  },
+  {
+   "sid": "s0188",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Similarly, in control clusters, decision-making referenced the partner’s permission to contracept as an influence in women’s decision making (11.4% of those who did not start a method).",
+   "is_header": false,
+   "start": 28052,
+   "end": 28237
+  },
+  {
+   "sid": "s0189",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Prior research has found overall acceptance of contraceptive use may be higher among women than men in areas of Latin America and the Caribbean with changing norms conflicting with established beliefs and practices [14].",
+   "is_header": false,
+   "start": 28238,
+   "end": 28458
+  },
+  {
+   "sid": "s0190",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In our community we previously found that a barrier to contraceptive use (LARC use, specifically) was lack of spousal approval, which suggests that areas for future research may include incorporating male partner involvement as a specific aim of the Madres Sanas program or considering prospective interventions to improve family planning information and counseling targeted at males [5].",
+   "is_header": false,
+   "start": 28459,
+   "end": 28847
+  },
+  {
+   "sid": "s0191",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Our trial, which was pragmatic in nature, may have been limited by the lack of specificity in standard operating procedures regarding counseling on contraceptives.",
+   "is_header": false,
+   "start": 28849,
+   "end": 29012
+  },
+  {
+   "sid": "s0192",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The nurses use visual flip charts for education and the consent process, which may offer some consistency, but the fact that we did not script these activities may have allowed for variable information to be given to participants.",
+   "is_header": false,
+   "start": 29013,
+   "end": 29243
+  },
+  {
+   "sid": "s0193",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This “fidelity” to the intervention intent will be explored as one of our implementation outcomes.",
+   "is_header": false,
+   "start": 29244,
+   "end": 29342
+  },
+  {
+   "sid": "s0194",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Potential sources of bias include participation bias.",
+   "is_header": false,
+   "start": 29343,
+   "end": 29396
+  },
+  {
+   "sid": "s0195",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We noted that a large number of women reported (Table 1) that they no longer desired children, or that they desired to space their pregnancies by at least two to 3 years.",
+   "is_header": false,
+   "start": 29397,
+   "end": 29567
+  },
+  {
+   "sid": "s0196",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "As we do not have this information on women who were excluded or declined to participate, this may suggest that women who participated in the trial were more interested in and likely to use postpartum contraception, which may bias our results towards higher rates of postpartum contraceptive uptake.",
+   "is_header": false,
+   "start": 29568,
+   "end": 29867
+  },
+  {
+   "sid": "s0197",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This may reduce generalizability of our findings, although we have found that about 45–63% of women in high-income settings initiate postpartum contraception [15, 16].",
+   "is_header": false,
+   "start": 29868,
+   "end": 30035
+  },
+  {
+   "sid": "s0198",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Our population, however, is one of migrant agricultural workers, with diverse ethnic and cultural backgrounds, differing from the more insular Mayan populations in Guatemala, which we feel may increase the generalizability of our findings within Latin America or beyond [7].,",
+   "is_header": false,
+   "start": 30036,
+   "end": 30311
+  },
+  {
+   "sid": "s0199",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In conclusion, our study was designed to respond to previously identified barriers to LARC uptake, and we found that our intervention was successful.",
+   "is_header": false,
+   "start": 30313,
+   "end": 30462
+  },
+  {
+   "sid": "s0200",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Not only did it increase overall use of contraception by 3 months, but it shifted that contraceptive use away from shorting-acting methods in favor of longer-acting methods, with high continuation and satisfaction rates and no adverse outcomes reported.",
+   "is_header": false,
+   "start": 30463,
+   "end": 30716
+  },
+  {
+   "sid": "s0201",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We look forward to our 12-month outcomes to provide additional detail on longer-term continuation, satisfaction, and pregnancy rates as well as reach and effectiveness of our intervention from women’s perspectives.",
+   "is_header": false,
+   "start": 30717,
+   "end": 30931
+  },
+  {
+   "sid": "s0202",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 30933,
+   "end": 30952
+  },
+  {
+   "sid": "s0203",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "We want to thank all the women and men involved in collection of the data analyzed in this work and all the women who participated in the study—their health, well-being, and successful pregnancy outcomes are the motivation for performing this work.",
+   "is_header": false,
+   "start": 30954,
+   "end": 31202
+  },
+  {
+   "sid": "s0204",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 31204,
+   "end": 31229
+  },
+  {
+   "sid": "s0205",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "MSH and JS conceived of the project with feedback from SBM, CR, EA, GH, and SB.",
+   "is_header": false,
+   "start": 31231,
+   "end": 31310
+  },
+  {
+   "sid": "s0206",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "SBM and CR coordinate the study with oversight from MSH and AB, and data management assistance from AJZ.",
+   "is_header": false,
+   "start": 31311,
+   "end": 31415
+  },
+  {
+   "sid": "s0207",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "GH aided with the site initiation visit and interpretation of results.",
+   "is_header": false,
+   "start": 31416,
+   "end": 31486
+  },
+  {
+   "sid": "s0208",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "MSH performed the analysis and wrote the manuscript with input from all authors.",
+   "is_header": false,
+   "start": 31487,
+   "end": 31567
+  },
+  {
+   "sid": "s0209",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "The author(s) read and approved the final manuscript.",
+   "is_header": false,
+   "start": 31568,
+   "end": 31621
+  },
+  {
+   "sid": "s0210",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 31623,
+   "end": 31633
+  },
+  {
+   "sid": "s0211",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "Funding for this project comes from the Eunice Kennedy Shriver National Institutes of Child Health and Human Development Women’s Reproductive Health Research K12 award (5K12HD001271) and the Doris Duke Charitable Foundation.",
+   "is_header": false,
+   "start": 31635,
+   "end": 31859
+  },
+  {
+   "sid": "s0212",
+   "section": "Availability of data and materials",
+   "section_path": [
+    "Availability of data and materials"
+   ],
+   "text": "Availability of data and materials",
+   "is_header": true,
+   "start": 31861,
+   "end": 31898
+  },
+  {
+   "sid": "s0213",
+   "section": "Availability of data and materials",
+   "section_path": [
+    "Availability of data and materials"
+   ],
+   "text": "Data available on request due to privacy/ethical restrictions.",
+   "is_header": false,
+   "start": 31900,
+   "end": 31962
+  },
+  {
+   "sid": "s0214",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval and consent to participate",
+   "is_header": true,
+   "start": 31964,
+   "end": 32009
+  },
+  {
+   "sid": "s0215",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "The study protocol, the data collection forms, and the consent form were approved by both the Colorado Multiple Institutional Review Board and their International Research Advisory Committee (COMIRB # 17–1314) in the United States of American as well as by the Instituto de Nurtición de Centro América y Panamá (INCAP) in Guatemala (CIE-REV 076/2018), and by the Community Advisory Board of the Madres Sanas program in the Southwest Trifinio.",
+   "is_header": false,
+   "start": 32011,
+   "end": 32453
+  },
+  {
+   "sid": "s0216",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Both ethics review committees are providing ongoing review of the study as it is being conducted.",
+   "is_header": false,
+   "start": 32454,
+   "end": 32551
+  },
+  {
+   "sid": "s0217",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 32553,
+   "end": 32575
+  },
+  {
+   "sid": "s0218",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors have no relationships to disclose that may be deemed to influence the objectivity of this paper and its review.",
+   "is_header": false,
+   "start": 32577,
+   "end": 32700
+  },
+  {
+   "sid": "s0219",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors report no commercial associations, either directly or through immediate family, in areas such as expert testimony, consulting, honoraria, stock holdings, equity interest, ownership, patent-licensing situations or employment that might pose a conflict of interest to this analysis.",
+   "is_header": false,
+   "start": 32701,
+   "end": 32993
+  },
+  {
+   "sid": "s0220",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Additionally, the authors have no conflicts such as personal relationships or academic competition to disclose.",
+   "is_header": false,
+   "start": 32994,
+   "end": 33105
+  },
+  {
+   "sid": "s0221",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The findings presented in this paper represent the views of the named authors only, and not the views of their institutions or organizations.",
+   "is_header": false,
+   "start": 33106,
+   "end": 33247
+  },
+  {
+   "sid": "s0222",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "A consent for publication section was not necessary.",
+   "is_header": false,
+   "start": 33248,
+   "end": 33300
+  },
+  {
+   "sid": "s0223",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "No individual-level data is presented in this manuscript, only de-identified aggregated data of women who consented to participate in the study and publication of the analysis.",
+   "is_header": false,
+   "start": 33301,
+   "end": 33477
+  },
+  {
+   "sid": "s0224",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Footnotes",
+   "is_header": true,
+   "start": 33479,
+   "end": 33491
+  },
+  {
+   "sid": "s0225",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Publisher’s Note",
+   "is_header": false,
+   "start": 33493,
+   "end": 33509
+  },
+  {
+   "sid": "s0226",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 33511,
+   "end": 33629
+  },
+  {
+   "sid": "s0227",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 33631,
+   "end": 33657
+  },
+  {
+   "sid": "s0228",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Margo S.",
+   "is_header": false,
+   "start": 33659,
+   "end": 33667
+  },
+  {
+   "sid": "s0229",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Harrison, Email: ude.ztuhcsnauc@nosirrah.ogram.",
+   "is_header": false,
+   "start": 33668,
+   "end": 33715
+  },
+  {
+   "sid": "s0230",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Saskia Bunge-Montes, Email: ude.ztuhcsnauc@setnomegnub.aiksas.",
+   "is_header": false,
+   "start": 33717,
+   "end": 33779
+  },
+  {
+   "sid": "s0231",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Claudia Rivera, Email: moc.liamg@ucgisf.arevir.aidualc.",
+   "is_header": false,
+   "start": 33781,
+   "end": 33836
+  },
+  {
+   "sid": "s0232",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Andrea Jimenez-Zambrano, Email: ude.ztuhcsnauc@onarbmaz-zenemij.aerdna.",
+   "is_header": false,
+   "start": 33838,
+   "end": 33909
+  },
+  {
+   "sid": "s0233",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Gretchen Heinrichs, Email: gro.ahhd@shcirnieh.nehcterg.",
+   "is_header": false,
+   "start": 33911,
+   "end": 33966
+  },
+  {
+   "sid": "s0234",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Antonio Bolanos, Email: ude.ztuhcsnauc@sonalob.oinotna.",
+   "is_header": false,
+   "start": 33968,
+   "end": 34023
+  },
+  {
+   "sid": "s0235",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Edwin Asturias, Email: ude.ztuhcsnauc@sairutsa.niwde.",
+   "is_header": false,
+   "start": 34025,
+   "end": 34078
+  },
+  {
+   "sid": "s0236",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Stephen Berman, Email: ude.ztuhcsnauc@namreb.nehpets.",
+   "is_header": false,
+   "start": 34080,
+   "end": 34133
+  },
+  {
+   "sid": "s0237",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Jeanelle Sheeder, Email: ude.ztuhcsnauc@redeehs.ellenaej.",
+   "is_header": false,
+   "start": 34135,
+   "end": 34192
+  }
+ ],
+ "title": "Primary and secondary three-month outcomes of a cluster-randomized trial of home-based postpartum contraceptive delivery in southwest Trifinio, Guatemala"
+}

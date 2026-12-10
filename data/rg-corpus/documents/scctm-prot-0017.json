@@ -1,0 +1,5807 @@
+{
+ "doc_id": "scctm-prot-0017",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC3481366",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 17,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0017",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/017_PMC3481366.txt",
+  "text_sha256": "d1cde5ec9a4e76e635217e6ecccbfbe3f0c15aa71fdec98e74a649424e502c71"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "CRASH-3 - tranexamic acid for the treatment of significant traumatic brain injury: study protocol for an international randomized, double-blind, placebo-controlled trial",
+   "is_header": false,
+   "start": 0,
+   "end": 169
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 171,
+   "end": 182
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 184,
+   "end": 198
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Worldwide, over 10 million people are killed or hospitalized because of traumatic brain injury each year.",
+   "is_header": false,
+   "start": 200,
+   "end": 305
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "About 90% of deaths occur in low- and middle-income countries.",
+   "is_header": false,
+   "start": 306,
+   "end": 368
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The condition mostly affects young adults, and many experience long lasting or permanent disability.",
+   "is_header": false,
+   "start": 369,
+   "end": 469
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The social and economic burden is considerable.",
+   "is_header": false,
+   "start": 470,
+   "end": 517
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Tranexamic acid (TXA) is commonly given to surgical patients to reduce bleeding and the need for blood transfusion.",
+   "is_header": false,
+   "start": 518,
+   "end": 633
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "It has been shown to reduce the number of patients receiving a blood transfusion by about a third, reduces the volume of blood transfused by about one unit, and halves the need for further surgery to control bleeding in elective surgical patients.",
+   "is_header": false,
+   "start": 634,
+   "end": 881
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Methods/design",
+   "is_header": true,
+   "start": 883,
+   "end": 901
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The CRASH-3 trial is an international, multicenter, pragmatic, randomized, double-blind, placebo-controlled trial to quantify the effects of the early administration of TXA on death and disability in patients with traumatic brain injury.",
+   "is_header": false,
+   "start": 903,
+   "end": 1140
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Ten thousand adult patients who fulfil the eligibility criteria will be randomized to receive TXA or placebo.",
+   "is_header": false,
+   "start": 1141,
+   "end": 1250
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Adults with traumatic brain injury, who are within 8 h of injury and have any intracranial bleeding on computerized tomography (CT scan) or Glasgow Coma Score (GCS) of 12 or less can be included if the responsible doctor is substantially uncertain as to whether or not to use TXA in this patient.",
+   "is_header": false,
+   "start": 1251,
+   "end": 1547
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Patients with significant extracranial bleeding will be excluded since there is evidence that TXA improves outcome in these patients.",
+   "is_header": false,
+   "start": 1548,
+   "end": 1681
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Treatment will entail a 1 g loading dose followed by a 1 g maintenance dose over 8 h.",
+   "is_header": false,
+   "start": 1682,
+   "end": 1767
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The main analyses will be on an ‘intention-to-treat’ basis, irrespective of whether the allocated treatment was received.",
+   "is_header": false,
+   "start": 1769,
+   "end": 1890
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Results will be presented as appropriate effect estimates with a measure of precision (95% confidence intervals).",
+   "is_header": false,
+   "start": 1891,
+   "end": 2004
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Subgroup analyses for the primary outcome will be based on time from injury to randomization, the severity of the injury, location of the bleeding, and baseline risk.",
+   "is_header": false,
+   "start": 2005,
+   "end": 2171
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Interaction tests will be used to test whether the effect of treatment differs across these subgroups.",
+   "is_header": false,
+   "start": 2172,
+   "end": 2274
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "A study with 10,000 patients will have approximately 90% power to detect a 15% relative reduction from 20% to 17% in all-cause mortality.",
+   "is_header": false,
+   "start": 2275,
+   "end": 2412
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2414,
+   "end": 2436
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Current Controlled Trials ISRCTN15088122; Clinicaltrials.gov  NCT01402882",
+   "is_header": false,
+   "start": 2438,
+   "end": 2511
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Keywords: Antifibrinolytic, Clinical trial, Emergency care, Intracranial bleeding, Tranexamic acid, Traumatic brain injury",
+   "is_header": false,
+   "start": 2513,
+   "end": 2635
+  },
+  {
+   "sid": "s0023",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2637,
+   "end": 2650
+  },
+  {
+   "sid": "s0024",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Worldwide, over 10 million people are killed or hospitalized because of traumatic brain injury (TBI) each year [1].",
+   "is_header": false,
+   "start": 2652,
+   "end": 2767
+  },
+  {
+   "sid": "s0025",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Approximately 90% of deaths from TBI occur in low- and middle-income countries [2].",
+   "is_header": false,
+   "start": 2768,
+   "end": 2851
+  },
+  {
+   "sid": "s0026",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "TBI predominantly affects young adults, and many patients experience long lasting or permanent disability.",
+   "is_header": false,
+   "start": 2852,
+   "end": 2958
+  },
+  {
+   "sid": "s0027",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The social and economic burden of TBI is considerable.",
+   "is_header": false,
+   "start": 2959,
+   "end": 3013
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "With rapidly increasing motorization, the incidence of TBI is predicted to rise in low- and middle-income countries [3].",
+   "is_header": false,
+   "start": 3014,
+   "end": 3134
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "An effective, widely practicable and affordable treatment for TBI could save many thousands of lives and substantially reduce the burden of disability.",
+   "is_header": false,
+   "start": 3135,
+   "end": 3286
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The antifibrinolytic agent tranexamic acid (TXA) is commonly given to surgical patients to reduce bleeding and the need for blood transfusion.",
+   "is_header": false,
+   "start": 3288,
+   "end": 3430
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A systematic review of randomized trials of TXA in elective surgical patients shows that TXA reduces the number of patients receiving a blood transfusion by about one- third, reduces the volume of blood transfused by about one unit, and halves the need for further surgery to control bleeding [4].",
+   "is_header": false,
+   "start": 3431,
+   "end": 3728
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These differences are all highly statistically significant.",
+   "is_header": false,
+   "start": 3729,
+   "end": 3788
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Furthermore, there is no evidence of any increased risk of vascular occlusive events with TXA [4].",
+   "is_header": false,
+   "start": 3789,
+   "end": 3887
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "More recently, TXA has been shown to reduce mortality in trauma patients with significant extracranial bleeding.",
+   "is_header": false,
+   "start": 3889,
+   "end": 4001
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The CRASH-2 trial, which enrolled 20,211 bleeding trauma patients from hospitals in 40 countries, showed that the administration of TXA within 8 h of injury significantly reduces deaths due to bleeding ((RR Relative Risk) = 0.85, 95% confidence interval (CI) 0.76 to 0.96; P = 0.008), and all-cause mortality (RR = 0.91, 95% CI 0.85 to 0.97; P = 0.0035) compared to placebo, with no apparent increase in vascular occlusive events [5].",
+   "is_header": false,
+   "start": 4002,
+   "end": 4436
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Among patients treated very soon after injury, the reduction in mortality with TXA is even greater [6].",
+   "is_header": false,
+   "start": 4437,
+   "end": 4540
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Cost-effectiveness analysis has shown that the administration of TXA to bleeding trauma patients is highly cost effective in low-, middle- and high-income settings [7].",
+   "is_header": false,
+   "start": 4541,
+   "end": 4709
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "As a consequence of the CRASH-2 trial results, TXA has been incorporated into trauma treatment protocols worldwide and has been included on the World Health Organization (WHO) List of Essential Medicines.",
+   "is_header": false,
+   "start": 4710,
+   "end": 4914
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The knowledge that TXA reduces blood loss in surgery and reduces mortality in traumatic bleeding raises the possibility that it might also be effective in TBI.",
+   "is_header": false,
+   "start": 4916,
+   "end": 5075
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Intracranial hemorrhage is common after TBI, and is associated with increased mortality and disability.",
+   "is_header": false,
+   "start": 5076,
+   "end": 5179
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In the Medical Research Council (MRC) CRASH-1 trial, which included 10,008 TBI patients, 73% of patients with moderate or severe TBI had intracranial hemorrhage on computerized tomography (CT) scan [8].",
+   "is_header": false,
+   "start": 5180,
+   "end": 5382
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Hemorrhage size is strongly associated with outcome.",
+   "is_header": false,
+   "start": 5383,
+   "end": 5435
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Patients with a large intracranial hemorrhage, whatever the location, have a substantially higher mortality than patients with a small hemorrhage [9].",
+   "is_header": false,
+   "start": 5436,
+   "end": 5586
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In many TBI patients, the intracranial bleeding continues after hospital admission [10,11].",
+   "is_header": false,
+   "start": 5587,
+   "end": 5678
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Among patients with moderate or severe TBI, who are found to have intracranial bleeding on a CT scan taken soon after hospital admission, intracranial bleeding progresses in 84% of patients.",
+   "is_header": false,
+   "start": 5679,
+   "end": 5869
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Approximately one-third of patients with TBI have laboratory evidence of abnormal coagulation at hospital admission [12].",
+   "is_header": false,
+   "start": 5871,
+   "end": 5992
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These patients have an increased risk of intracranial hemorrhage and higher mortality.",
+   "is_header": false,
+   "start": 5993,
+   "end": 6079
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Increased fibrinolysis, as indicated by high levels of fibrinogen degradation products, is common in TBI and is a strong independent predictor of progressive intracranial hemorrhage [13].",
+   "is_header": false,
+   "start": 6080,
+   "end": 6267
+  },
+  {
+   "sid": "s0049",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These observations raise the possibility that TXA might reduce intracranial hemorrhage and improve outcome in TBI patients.",
+   "is_header": false,
+   "start": 6268,
+   "end": 6391
+  },
+  {
+   "sid": "s0050",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In addition, it has been shown that progressive tissue damage and edema develops in regions surrounding intracranial bleeding lesions, and is associated with a worse outcome [14].",
+   "is_header": false,
+   "start": 6393,
+   "end": 6572
+  },
+  {
+   "sid": "s0051",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Tissue plasminogen activator (tPA) has been shown to be an important factor in this process of peri-lesional edema [15-17].",
+   "is_header": false,
+   "start": 6573,
+   "end": 6696
+  },
+  {
+   "sid": "s0052",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "By blocking the conversion from plasminogen to plasmin, TXA counteracts the effect of tPA and, therefore, it is possible that TXA might also be beneficial in traumatic intracerebral hemorrhage by decreasing peri- lesional edema through a specific neuroprotective effect.",
+   "is_header": false,
+   "start": 6697,
+   "end": 6967
+  },
+  {
+   "sid": "s0053",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Two studies have evaluated the effect of TXA in traumatic brain injury.",
+   "is_header": false,
+   "start": 6969,
+   "end": 7040
+  },
+  {
+   "sid": "s0054",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The CRASH-2 Intracranial Bleeding Study was a nested, randomized trial conducted in 270 trauma patients who had evidence of TBI on a pre-randomization CT scan.",
+   "is_header": false,
+   "start": 7041,
+   "end": 7200
+  },
+  {
+   "sid": "s0055",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A second scan was conducted 24 to 48 h after randomization.",
+   "is_header": false,
+   "start": 7201,
+   "end": 7260
+  },
+  {
+   "sid": "s0056",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "There was a reduction in intracranial hemorrhage growth (RR = 0.80; 95% CI 0.59 to 1.09), fewer ischemic lesions and lower all-cause mortality (RR = 0.60; 95% CI 0.32 to 1.11) in TXA allocated patients, but these results were not statistically significant [18].",
+   "is_header": false,
+   "start": 7261,
+   "end": 7522
+  },
+  {
+   "sid": "s0057",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A second randomized trial conducted in 240 patients with isolated TBI also found reductions in hemorrhage growth (RR = 0.56; 95% CI 0.32 to 0.97) and mortality (RR = 0.67; 95% CI 0.34 to 1.32) with TXA, but this trial did not collect data on ischemic lesions [19].",
+   "is_header": false,
+   "start": 7523,
+   "end": 7787
+  },
+  {
+   "sid": "s0058",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Meta-analysis of the two trials shows a significant reduction in hemorrhage growth (RR = 0.72; 95% CI 0.55 to 0.94) and mortality (RR = 0.63; 95% CI 0.40 to 0.99) with TXA.",
+   "is_header": false,
+   "start": 7788,
+   "end": 7960
+  },
+  {
+   "sid": "s0059",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Although the results from these trials are promising, the estimates are imprecise and there are no data on the effect of TXA on disability.",
+   "is_header": false,
+   "start": 7962,
+   "end": 8101
+  },
+  {
+   "sid": "s0060",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Furthermore, because patients in the CRASH-2 Intracranial Bleeding Study also had significant extracranial bleeding, the extent to which the results can be generalized to patients with isolated TBI is open to question.",
+   "is_header": false,
+   "start": 8102,
+   "end": 8320
+  },
+  {
+   "sid": "s0061",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The CRASH-3 trial will provide reliable evidence about the effect of TXA on mortality and disability in patients with TBI.",
+   "is_header": false,
+   "start": 8321,
+   "end": 8443
+  },
+  {
+   "sid": "s0062",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The effect of TXA on the risk of vascular occlusive events and seizures will also be assessed.",
+   "is_header": false,
+   "start": 8444,
+   "end": 8538
+  },
+  {
+   "sid": "s0063",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "If such a simple and widely practicable treatment was shown to improve outcomes in patients with TBI, then it could be used in high-, middle- and low-income countries, saving many thousands of lives and reducing the burden of disability.",
+   "is_header": false,
+   "start": 8539,
+   "end": 8776
+  },
+  {
+   "sid": "s0064",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Objective"
+   ],
+   "text": "Objective",
+   "is_header": true,
+   "start": 8778,
+   "end": 8791
+  },
+  {
+   "sid": "s0065",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Objective"
+   ],
+   "text": "The CRASH-3 trial will provide reliable evidence as to whether the antifibrinolytic agent TXA can reduce mortality and disability in patients with traumatic brain injury.",
+   "is_header": false,
+   "start": 8793,
+   "end": 8963
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion"
+   ],
+   "text": "Methods, design, discussion",
+   "is_header": true,
+   "start": 8965,
+   "end": 8995
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview"
+   ],
+   "text": "Overview",
+   "is_header": true,
+   "start": 8997,
+   "end": 9009
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview"
+   ],
+   "text": "The CRASH-3 trial is an international, multicenter, pragmatic, randomized, double-blind, placebo-controlled trial to quantify the effects of the early administration (within 8 h of injury) of TXA on death and disability in TBI patients.",
+   "is_header": false,
+   "start": 9011,
+   "end": 9247
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview"
+   ],
+   "text": "A total of 10,000 adult TBI patients who fulfil the eligibility criteria will be randomized to receive either TXA or placebo.",
+   "is_header": false,
+   "start": 9248,
+   "end": 9373
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview"
+   ],
+   "text": "The eligibility criteria are based on the uncertainty principle Figure11.",
+   "is_header": false,
+   "start": 9374,
+   "end": 9447
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview"
+   ],
+   "text": "Figure 1 Trial Overview.",
+   "is_header": false,
+   "start": 9451,
+   "end": 9475
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "Pragmatic design and the uncertainty principle",
+   "is_header": true,
+   "start": 9477,
+   "end": 9528
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "The pragmatic design will allow us to find out how effective the treatment actually is in routine everyday practice.",
+   "is_header": false,
+   "start": 9530,
+   "end": 9646
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "Ethically, this randomized controlled trial can only be undertaken if there is collective scientific uncertainty about which of the interventions being compared is more likely to benefit patients [20,21].",
+   "is_header": false,
+   "start": 9647,
+   "end": 9851
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "However, for an individual clinician to be able to recommend enrolment of a patient into a trial, they must be substantially uncertain about the appropriateness of the trial treatment in that particular patient.",
+   "is_header": false,
+   "start": 9852,
+   "end": 10063
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "The eligibility criteria for the CRASH-3 trial are based on this uncertainty principle.",
+   "is_header": false,
+   "start": 10064,
+   "end": 10151
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "This approach to assessing trial eligibility is well established [22].",
+   "is_header": false,
+   "start": 10152,
+   "end": 10222
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "A patient can be enrolled if, and only if, the responsible clinician is substantially uncertain as to which of the trial treatments would be most appropriate for that particular patient.",
+   "is_header": false,
+   "start": 10224,
+   "end": 10410
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "A patient should not be enrolled if the responsible clinician or the patient (or his/her representative) are for any medical or non-medical reasons reasonably certain that one of the treatments that might be allocated would be inappropriate for this particular individual (in comparison with either no treatment or some other treatment that could be offered to the patient in or outside the trial).",
+   "is_header": false,
+   "start": 10411,
+   "end": 10809
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Pragmatic design and the uncertainty principle"
+   ],
+   "text": "Using the uncertainty principle should allow the process of this trial to be closer to what is appropriate in normal medical practice.",
+   "is_header": false,
+   "start": 10810,
+   "end": 10944
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "Eligible patients",
+   "is_header": true,
+   "start": 10946,
+   "end": 10968
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "Adults with TBI who are within 8 h of injury, with any intracranial bleeding on CT scan, or, if no scan is available, who have a Glasgow Coma Score (GCS) of 12 or less, and no significant extracranial bleeding (that is, not in need of immediate blood transfusion) are eligible, if the responsible clinician is substantially uncertain as to the appropriateness of TXA for them.",
+   "is_header": false,
+   "start": 10970,
+   "end": 11346
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "The fundamental eligibility criterion is the responsible clinician’s ‘uncertainty’ as to whether or not to use TXA in a particular patient with TBI.",
+   "is_header": false,
+   "start": 11347,
+   "end": 11495
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "This pragmatic approach will allow us to see whether the intervention improves patient outcomes under real-life conditions.",
+   "is_header": false,
+   "start": 11496,
+   "end": 11619
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "Although some increase in the risk of vascular occlusive events (arterial or venous thrombosis) might be expected with TXA on theoretical grounds, clinical trials in trauma patients have not found any increase [4-6].",
+   "is_header": false,
+   "start": 11621,
+   "end": 11837
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "In the CRASH-2 trial, in which 20,211 trauma patients were randomly assigned within 8 h of injury to either TXA (loading dose 1 g over 10 min followed by infusion of 1 g over 8 h) or placebo, there were fewer vascular occlusive events in patients allocated to receive TXA (168 (1.7%) TXA versus 201 (2.1%) placebo; RR = 0.84; 95% CI 0.68 to 1.02).",
+   "is_header": false,
+   "start": 11838,
+   "end": 12185
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "Because TXA is eliminated by renal excretion there is a risk of accumulation in patients with renal impairment.",
+   "is_header": false,
+   "start": 12187,
+   "end": 12298
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "However, because the CRASH-3 trial involves a very short course of TXA (a loading dose followed by an infusion over 8 h) the risk of accumulation should be minimal.",
+   "is_header": false,
+   "start": 12299,
+   "end": 12463
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "Although high doses of TXA have been associated with seizures in patients undergoing cardiac surgery, there were no reports of serious unexpected adverse events involving seizures in the 20,211 trauma patients randomized into the CRASH-2 trial, half of whom received the dose of TXA that is being used in the CRASH-3 trial [23].",
+   "is_header": false,
+   "start": 12465,
+   "end": 12793
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "Even though there are no absolute contraindications to TXA administration in patients with traumatic brain injury, patients with TBI should only be enrolled if their doctor is reasonably ‘uncertain’ as to whether or not to use TXA for that particular patient.",
+   "is_header": false,
+   "start": 12795,
+   "end": 13054
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Eligible patients"
+   ],
+   "text": "The summary of product characteristics for TXA and an Investigator’s Brochure will be provided to investigators to ensure that they have the information needed to assess the balance of harms and benefits in each patient.",
+   "is_header": false,
+   "start": 13055,
+   "end": 13275
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Randomization"
+   ],
+   "text": "Randomization",
+   "is_header": true,
+   "start": 13277,
+   "end": 13295
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Randomization"
+   ],
+   "text": "Patients will receive all-usual treatment for TBI.",
+   "is_header": false,
+   "start": 13297,
+   "end": 13347
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Randomization"
+   ],
+   "text": "Patients eligible for inclusion should be randomized and the study treatment started as soon as possible.",
+   "is_header": false,
+   "start": 13348,
+   "end": 13453
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Randomization"
+   ],
+   "text": "The Entry Form (Additional file 1: Form 1) will be used to assess eligibility and collect baseline information.",
+   "is_header": false,
+   "start": 13454,
+   "end": 13565
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Randomization"
+   ],
+   "text": "The next consecutively numbered treatment pack, taken from a box of eight packs, should then be chosen.",
+   "is_header": false,
+   "start": 13566,
+   "end": 13669
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Randomization"
+   ],
+   "text": "Once a patient has been randomized, outcome data need to be collected even if the trial treatment is interrupted or is not actually given.",
+   "is_header": false,
+   "start": 13670,
+   "end": 13808
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Follow-up"
+   ],
+   "text": "Follow-up",
+   "is_header": true,
+   "start": 13810,
+   "end": 13824
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Follow-up"
+   ],
+   "text": "No extra tests are required for the trial but an Outcome Form (Additional file 2: Form 2) should be completed 28 days after randomization, or at death or hospital discharge if either happens sooner.",
+   "is_header": false,
+   "start": 13826,
+   "end": 14024
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Follow-up"
+   ],
+   "text": "Short-term disability will be assessed on the Outcome Form using the Disability Rating Scale (DRS).",
+   "is_header": false,
+   "start": 14025,
+   "end": 14124
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Follow-up"
+   ],
+   "text": "This scale measures the level of disability in six diagnostic categories of (1) eye opening, (2) best verbal response, (3) best motor response, (4) self-care ability for feeding, grooming and toileting, (5) level of cognitive functioning, and (6) employability, and can be used across the span of recovery.",
+   "is_header": false,
+   "start": 14125,
+   "end": 14431
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Follow-up"
+   ],
+   "text": "The maximum score a patient can obtain is 29, which represents an extreme vegetative state.",
+   "is_header": false,
+   "start": 14432,
+   "end": 14523
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Follow-up"
+   ],
+   "text": "A person without disability would score zero [24].",
+   "is_header": false,
+   "start": 14524,
+   "end": 14574
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Follow-up"
+   ],
+   "text": "We will also assess specific patient orientated outcomes that have been identified by patients and their families as being important.",
+   "is_header": false,
+   "start": 14576,
+   "end": 14709
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Follow-up"
+   ],
+   "text": "They were identified from the literature and then considered and agreed by patient representatives from RoadPeace, the UK national charity for those killed or injured in road crashes.",
+   "is_header": false,
+   "start": 14710,
+   "end": 14893
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Settings"
+   ],
+   "text": "Settings",
+   "is_header": true,
+   "start": 14895,
+   "end": 14908
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Settings"
+   ],
+   "text": "Patients will be recruited from hospitals in high-, middle- and low-income countries.",
+   "is_header": false,
+   "start": 14910,
+   "end": 14995
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Settings"
+   ],
+   "text": "There is no limit to the maximum number of patients to be recruited at each site.",
+   "is_header": false,
+   "start": 14996,
+   "end": 15077
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Number of patients needed"
+   ],
+   "text": "Number of patients needed",
+   "is_header": true,
+   "start": 15079,
+   "end": 15109
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Number of patients needed"
+   ],
+   "text": "Two main factors determine the number of patients needed in a trial: the estimated event rate and size of the treatment effect.",
+   "is_header": false,
+   "start": 15111,
+   "end": 15238
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Number of patients needed"
+   ],
+   "text": "The primary end point for CRASH-3 is death in hospital within 28 days.",
+   "is_header": false,
+   "start": 15239,
+   "end": 15309
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Estimated event rate"
+   ],
+   "text": "Estimated event rate",
+   "is_header": true,
+   "start": 15311,
+   "end": 15336
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Estimated event rate"
+   ],
+   "text": "In the CRASH-1 trial, among patients with moderate or severe TBI (GCS of 12 or less), the risk of death in the control group was approximately 20%.",
+   "is_header": false,
+   "start": 15338,
+   "end": 15485
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Sample size and size of treatment effect that should be detectable"
+   ],
+   "text": "Sample size and size of treatment effect that should be detectable",
+   "is_header": true,
+   "start": 15487,
+   "end": 15558
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Sample size and size of treatment effect that should be detectable"
+   ],
+   "text": "A study with 10,000 TBI patients would have about 90% power (two sided alpha = 1%) to detect a 15% relative reduction (from 20% to 17%) in all-cause mortality.",
+   "is_header": false,
+   "start": 15560,
+   "end": 15719
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Sample size and size of treatment effect that should be detectable"
+   ],
+   "text": "With 10,000 patients, the study would also have over 90% power to detect a difference in mean DRS score of 1.0 (assuming a SD of DRS of 9.0).",
+   "is_header": false,
+   "start": 15720,
+   "end": 15861
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Sample size and size of treatment effect that should be detectable"
+   ],
+   "text": "Experience from the CRASH-1 and CRASH-2 trials suggests that the anticipated rates of loss to follow-up (less than 1%) would not impact importantly on study power.",
+   "is_header": false,
+   "start": 15862,
+   "end": 16025
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Recruitment of collaborating investigators"
+   ],
+   "text": "Recruitment of collaborating investigators",
+   "is_header": true,
+   "start": 16027,
+   "end": 16074
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Recruitment of collaborating investigators"
+   ],
+   "text": "The trial will recruit hospitals from many countries around the world and we will continue to add hospitals throughout the trial until the sample size is achieved.",
+   "is_header": false,
+   "start": 16076,
+   "end": 16239
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Recruitment of collaborating investigators"
+   ],
+   "text": "Suitable collaborating hospitals and investigators will be assessed in terms of the trauma service that they provide and their ability to conduct the trial.",
+   "is_header": false,
+   "start": 16240,
+   "end": 16396
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Recruitment of collaborating investigators"
+   ],
+   "text": "Before the trial can begin at any site, the local Principal Investigator must agree to adhere to Good Clinical Practice Guidelines and all relevant national regulations.",
+   "is_header": false,
+   "start": 16397,
+   "end": 16566
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Recruitment of collaborating investigators"
+   ],
+   "text": "In addition, all relevant regulatory and ethics approvals should be in place before the trial starts at a site.",
+   "is_header": false,
+   "start": 16567,
+   "end": 16678
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Ethical considerations, information giving and written informed consent",
+   "is_header": true,
+   "start": 16680,
+   "end": 16756
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "The Glasgow Coma Score (GCS) is a method of assessing the level of consciousness in TBI patients.",
+   "is_header": false,
+   "start": 16758,
+   "end": 16855
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Patients with a GCS score of 15 are generally considered fully conscious, but those with a GCS score of 12 or less are not fully conscious and would not be mentally capable of giving informed consent to participation in a clinical trial.",
+   "is_header": false,
+   "start": 16856,
+   "end": 17093
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Intracranial bleeding is a clinical sign indicating significant brain injury, and patients with this diagnosis would not be physically or mentally capable of giving informed consent to participation in a clinical trial.",
+   "is_header": false,
+   "start": 17094,
+   "end": 17313
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Therefore, given that patients are eligible for inclusion in the CRASH-3 trial if they have sustained a traumatic brain injury and have either intracranial bleeding on a CT scan or a GCS of 12 or less, they will, by default, be physically or mentally incapable of giving consent.",
+   "is_header": false,
+   "start": 17314,
+   "end": 17593
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Traumatic brain injury is an emergency condition that requires urgent treatment.",
+   "is_header": false,
+   "start": 17595,
+   "end": 17675
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Because intracranial bleeding occurs soon after injury, any treatment needs to be given as soon as possible.",
+   "is_header": false,
+   "start": 17676,
+   "end": 17784
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "There is evidence from trials in traumatic extracranial bleeding that TXA is more effective when given early [25].",
+   "is_header": false,
+   "start": 17785,
+   "end": 17899
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "The need for urgent treatment in the CRASH-3 trial means that the implementation of the research cannot be delayed and that it would be inappropriate to delay treatment until fully informed consent can be obtained from a relative or other legal representative.",
+   "is_header": false,
+   "start": 17900,
+   "end": 18160
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Patients who are incapable of giving consent in emergency situations are an established exception to the general rule of informed consent in clinical trials.",
+   "is_header": false,
+   "start": 18161,
+   "end": 18318
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "This is clearly acknowledged in the Declaration of Helsinki.",
+   "is_header": false,
+   "start": 18319,
+   "end": 18379
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "“Research involving subjects who are physically or mentally incapable of giving consent, for example, unconscious patients, may be done only if the physical or mental condition that prevents giving informed consent is a necessary characteristic of the research population.",
+   "is_header": false,
+   "start": 18381,
+   "end": 18653
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "In such circumstances the physician should seek informed consent from the legally authorized representative.",
+   "is_header": false,
+   "start": 18654,
+   "end": 18762
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "If no such representative is available if the research cannot be delayed, the study may proceed without informed consent provided that the specific reasons for involving subjects with a condition that renders them unable to give informed consent have been stated in the research protocol and the study has been approved by a research ethics committee.",
+   "is_header": false,
+   "start": 18763,
+   "end": 19114
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Consent to remain in the research should be obtained as soon as possible from the subject or a legally authorized representative.”",
+   "is_header": false,
+   "start": 19115,
+   "end": 19245
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "(WMA Declaration of Helsinki 2008 – Ethical Principles for Medical Research Involving Human Subjects)",
+   "is_header": false,
+   "start": 19246,
+   "end": 19347
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "The following procedure which is in accordance with the Declaration of Helsinki will be used for giving information and obtaining informed consent for the CRASH-3 trial Figure22.",
+   "is_header": false,
+   "start": 19349,
+   "end": 19527
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Ethical considerations, information giving and written informed consent"
+   ],
+   "text": "Figure 2 Consent procedure diagram.",
+   "is_header": false,
+   "start": 19531,
+   "end": 19566
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "Prior information giving",
+   "is_header": true,
+   "start": 19568,
+   "end": 19597
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "If relatives are present, bearing in mind the clinical situation and their level of distress, they will be provided with brief information about the trial.",
+   "is_header": false,
+   "start": 19599,
+   "end": 19754
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "Specifically, the responsible doctor will explain to the relatives that the patient will receive the usual emergency treatments for traumatic brain injury but that, in addition to these, the patient has been enrolled in a research study that aims to improve the treatment of patients with this condition.",
+   "is_header": false,
+   "start": 19755,
+   "end": 20059
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "It will be explained that the study is being done to see whether using a drug called TXA will help patients with head injury by reducing the amount of bleeding into the brain, therefore preventing further brain damage.",
+   "is_header": false,
+   "start": 20060,
+   "end": 20278
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "The relative will be informed that the patient will be given an infusion into a vein over 8 h of either TXA or a dummy medicine (a liquid which does not contain TXA).",
+   "is_header": false,
+   "start": 20279,
+   "end": 20445
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "The doctor will explain that TXA has been shown to improve outcome in patients with other types of severe injury and that, whilst we hope that it will also improve recovery after head injury, at present we cannot be sure about this.",
+   "is_header": false,
+   "start": 20446,
+   "end": 20678
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "Further information will only be provided on request.",
+   "is_header": false,
+   "start": 20679,
+   "end": 20732
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "If requested, a brief information sheet will be provided (Additional file 3: Form 3).",
+   "is_header": false,
+   "start": 20733,
+   "end": 20818
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "If relatives object to the inclusion of the patient in the trial, their views will be respected.",
+   "is_header": false,
+   "start": 20819,
+   "end": 20915
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "If no relatives are present, two doctors (one independent of the trial) will consider the patient’s eligibility criteria and any known views of the patient about trial participation.",
+   "is_header": false,
+   "start": 20916,
+   "end": 21098
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "Together they will decide whether or not to enrol the patient into the trial.",
+   "is_header": false,
+   "start": 21099,
+   "end": 21176
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Overview",
+    "Prior information giving"
+   ],
+   "text": "Examples of the information sheets and consent forms to be used are given in the additional files provided (Additional file 4 and 5).",
+   "is_header": false,
+   "start": 21177,
+   "end": 21310
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "Randomization",
+   "is_header": true,
+   "start": 21312,
+   "end": 21329
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "Randomization codes will be generated and secured by an independent statistical consultant from Sealed Envelope Ltd (London, UK).",
+   "is_header": false,
+   "start": 21331,
+   "end": 21460
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "The codes will be made available to a GMP certified clinical trial supply company explicitly for the treatment packs to be created in accordance with the randomization list.",
+   "is_header": false,
+   "start": 21461,
+   "end": 21634
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "Eligibility will be determined from the routinely collected clinical information and no trial specific tests are required.",
+   "is_header": false,
+   "start": 21635,
+   "end": 21757
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "Patients eligible for inclusion should be randomized to receive either TXA or placebo (sodium chloride 0.9%) and the trial treatment started as soon as possible.",
+   "is_header": false,
+   "start": 21758,
+   "end": 21919
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "Baseline information will be collected on the Entry Form (Additional file 1: Form 1) and the next lowest consecutively numbered pack will be taken from a box of eight treatment packs.",
+   "is_header": false,
+   "start": 21921,
+   "end": 22104
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "When the treatment ampoules are confirmed as being intact, the patient is considered to be randomized into the trial.",
+   "is_header": false,
+   "start": 22105,
+   "end": 22222
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "The entry form data will be sent to the Trial Coordinating Centre as soon as possible after entry.",
+   "is_header": false,
+   "start": 22223,
+   "end": 22321
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Randomization"
+   ],
+   "text": "Once a patient has been randomized, the outcome of the patient should be obtained even if the trial treatment is interrupted or is not actually given.",
+   "is_header": false,
+   "start": 22322,
+   "end": 22472
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Treatment"
+   ],
+   "text": "Treatment",
+   "is_header": true,
+   "start": 22474,
+   "end": 22487
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Treatment"
+   ],
+   "text": "TXA will be compared with matching placebo (sodium chloride 0.9%).",
+   "is_header": false,
+   "start": 22489,
+   "end": 22555
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "Dose selection",
+   "is_header": true,
+   "start": 22557,
+   "end": 22575
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "TXA has been used to reduce bleeding in elective surgery for many years.",
+   "is_header": false,
+   "start": 22577,
+   "end": 22649
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "A systematic review of randomized trials of TXA in surgery shows that dose regimens of TXA vary widely [4].",
+   "is_header": false,
+   "start": 22650,
+   "end": 22757
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "Loading doses range from 2.5 mg/kg to 100 mg/kg and maintenance doses from 0.25 mg/kg/h to 4 mg/kg/h delivered over periods of 1 to 12 h.",
+   "is_header": false,
+   "start": 22758,
+   "end": 22895
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "Studies examining the impact of different doses of TXA on bleeding and transfusion requirements showed no significant difference between a high dose and a low dose [4,26].",
+   "is_header": false,
+   "start": 22896,
+   "end": 23067
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "In emergency situations, the administration of a fixed dose is more practicable because weighing patients in such situations is difficult.",
+   "is_header": false,
+   "start": 23069,
+   "end": 23207
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "In the CRASH-3 trial, a fixed dose of 1 g loading dose of TXA, followed by a 1 g maintenance dose over 8 h has been selected.",
+   "is_header": false,
+   "start": 23208,
+   "end": 23333
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "This fixed dose is within the dose range which has been shown to inhibit fibrinolysis and provide hemostatic benefit.",
+   "is_header": false,
+   "start": 23334,
+   "end": 23451
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "It should be efficacious for larger patients (>100 kg) but also safe in smaller patients (<50 kg), as the estimated dose/kg that the latter group would receive has been used in other trials without adverse effects.",
+   "is_header": false,
+   "start": 23452,
+   "end": 23666
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "Furthermore, this fixed dose was used in 20,211 patients enrolled in the CRASH-2 trial and was found to be both effective and safe.",
+   "is_header": false,
+   "start": 23667,
+   "end": 23798
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Dose selection"
+   ],
+   "text": "The same fixed dose was also used in two studies of TXA in TBI patients, again with no evidence of adverse effects.",
+   "is_header": false,
+   "start": 23799,
+   "end": 23914
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "Drug manufacture, blinding and supply of trial treatment",
+   "is_header": true,
+   "start": 23916,
+   "end": 23976
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "The active trial drug TXA (Cyklokapron® Injection) will be purchased on the open market.",
+   "is_header": false,
+   "start": 23978,
+   "end": 24066
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "TXA is manufactured by Pfizer Ltd under Marketing Authorization Number PL00032/0314.",
+   "is_header": false,
+   "start": 24067,
+   "end": 24151
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "The Marketing Authorization guarantees that the product has been manufactured and released in accordance with the UK Good Manufacturing Regulations.",
+   "is_header": false,
+   "start": 24152,
+   "end": 24300
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "Placebo (sodium chloride 0.9%) will be manufactured specially to match the TXA by a GMP certified manufacturer.",
+   "is_header": false,
+   "start": 24302,
+   "end": 24413
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "Ampoules and packaging will be identical in appearance.",
+   "is_header": false,
+   "start": 24415,
+   "end": 24470
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "The blinding process and first stage Qualified Person (QP) release will be done by the designated clinical trial supply company.",
+   "is_header": false,
+   "start": 24471,
+   "end": 24599
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "The blinding process will involve complete removal of the original manufacturer’s label and replacement with the clinical trial label bearing the randomization number which will be used as the pack identification.",
+   "is_header": false,
+   "start": 24600,
+   "end": 24813
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "Other pack label text will be identical for both TXA and placebo treatments and will be in compliance with requirements for investigational medicinal products.",
+   "is_header": false,
+   "start": 24814,
+   "end": 24973
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "The designated clinical trial supply company will also be responsible for maintaining the Product Specification File (PSF) until final database lock and unblinding of the trial data.",
+   "is_header": false,
+   "start": 24975,
+   "end": 25157
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "Quality control checks to assure the blinding process will be performed on a random sample of final QP released drug packs.",
+   "is_header": false,
+   "start": 25158,
+   "end": 25281
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "High-performance liquid chromatography (HPLC) analyses, separation of known TXA, will be assessed against blinded samples to confirm which ampoule contains the placebo and active treatments.",
+   "is_header": false,
+   "start": 25282,
+   "end": 25472
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "The tested samples will be unblinded to assure accuracy of blinding.",
+   "is_header": false,
+   "start": 25473,
+   "end": 25541
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "The Trial Coordinating Centre (TCC) will be responsible for assuring all relevant approvals are available at the TCC before release of the trial treatment to a site.",
+   "is_header": false,
+   "start": 25543,
+   "end": 25708
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "A separate Manual of Operating Procedures will detail the drug accountability system.",
+   "is_header": false,
+   "start": 25709,
+   "end": 25794
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Drug manufacture, blinding and supply of trial treatment"
+   ],
+   "text": "The Investigator’s Brochure will detail labeling of the trial treatment and other processes for assuring adherence to Good Manufacturing Practice.",
+   "is_header": false,
+   "start": 25795,
+   "end": 25941
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment"
+   ],
+   "text": "Administration of trial treatment",
+   "is_header": true,
+   "start": 25943,
+   "end": 25980
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment"
+   ],
+   "text": "Each treatment pack will contain:",
+   "is_header": false,
+   "start": 25982,
+   "end": 26015
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment"
+   ],
+   "text": "· 4 × 500 mg ampoules of TXA or placebo",
+   "is_header": false,
+   "start": 26017,
+   "end": 26056
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment"
+   ],
+   "text": "· 2 × sterile 10 mL syringe and 21FG needle",
+   "is_header": false,
+   "start": 26058,
+   "end": 26101
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment",
+    "Loading dose"
+   ],
+   "text": "Loading dose",
+   "is_header": true,
+   "start": 26103,
+   "end": 26120
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment",
+    "Loading dose"
+   ],
+   "text": "2 ampoules = 1 g – added to 100 mL sodium chloride 0.9% and infused over 10 minutes.",
+   "is_header": false,
+   "start": 26122,
+   "end": 26206
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment",
+    "Maintenance dose"
+   ],
+   "text": "Maintenance dose",
+   "is_header": true,
+   "start": 26208,
+   "end": 26229
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment",
+    "Maintenance dose"
+   ],
+   "text": "2 ampoules = 1 g – Added to 500 mL of any isotonic intravenous solution and infused at 120 mg/h (60 mL/h) for about 8 h.",
+   "is_header": false,
+   "start": 26231,
+   "end": 26351
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Administration of trial treatment",
+    "Maintenance dose"
+   ],
+   "text": "The trial treatment injections should not be mixed with blood for transfusion, or infusion solutions containing penicillin or mannitol.",
+   "is_header": false,
+   "start": 26353,
+   "end": 26488
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Other treatments for traumatic brain injury"
+   ],
+   "text": "Other treatments for traumatic brain injury",
+   "is_header": true,
+   "start": 26490,
+   "end": 26537
+  },
+  {
+   "sid": "s0201",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Other treatments for traumatic brain injury"
+   ],
+   "text": "There is a wide spectrum of treatments for TBI.",
+   "is_header": false,
+   "start": 26539,
+   "end": 26586
+  },
+  {
+   "sid": "s0202",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Other treatments for traumatic brain injury"
+   ],
+   "text": "As the trial will be conducted worldwide, each participating site should follow its own clinical guidelines for the treatment of TBI patients.",
+   "is_header": false,
+   "start": 26587,
+   "end": 26729
+  },
+  {
+   "sid": "s0203",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Other treatments for traumatic brain injury"
+   ],
+   "text": "There is no need to withhold any clinically indicated treatment in this trial.",
+   "is_header": false,
+   "start": 26730,
+   "end": 26808
+  },
+  {
+   "sid": "s0204",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Other treatments for traumatic brain injury"
+   ],
+   "text": "TXA or placebo would be provided as an additional treatment to the usual management of TBI.",
+   "is_header": false,
+   "start": 26809,
+   "end": 26900
+  },
+  {
+   "sid": "s0205",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Adverse events"
+   ],
+   "text": "Adverse events",
+   "is_header": true,
+   "start": 26902,
+   "end": 26920
+  },
+  {
+   "sid": "s0206",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Adverse events"
+   ],
+   "text": "TXA has a well documented safety profile.",
+   "is_header": false,
+   "start": 26922,
+   "end": 26963
+  },
+  {
+   "sid": "s0207",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Adverse events"
+   ],
+   "text": "Although the Summary of Product Characteristics suggests that rare cases of thromboembolic events might be associated with TXA administration, there is no evidence that the TXA treatment regimen used in this trial is associated with an increased risk of vascular occlusive events.",
+   "is_header": false,
+   "start": 26964,
+   "end": 27244
+  },
+  {
+   "sid": "s0208",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Adverse events"
+   ],
+   "text": "Nevertheless, data on vascular occlusive events and seizures will be collected as secondary outcomes and will be presented to the independent Data Monitoring Committee (DMC) for unblinded review.",
+   "is_header": false,
+   "start": 27245,
+   "end": 27440
+  },
+  {
+   "sid": "s0209",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Definitions",
+   "is_header": true,
+   "start": 27442,
+   "end": 27457
+  },
+  {
+   "sid": "s0210",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Adverse event: Any untoward medical occurrence affecting a trial participant during the course of a clinical trial",
+   "is_header": false,
+   "start": 27459,
+   "end": 27573
+  },
+  {
+   "sid": "s0211",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Serious Adverse Event (SAE): A serious adverse event (experience) is any untoward medical occurrence that results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, or results in persistent or significant disability/incapacity.",
+   "is_header": false,
+   "start": 27575,
+   "end": 27862
+  },
+  {
+   "sid": "s0212",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Adverse Reaction: An adverse event when there is at least a possibility that it is causally linked to a trial drug or intervention",
+   "is_header": false,
+   "start": 27864,
+   "end": 27994
+  },
+  {
+   "sid": "s0213",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Serious Adverse Reaction (SAR): SAE that is thought to be causally linked to a trial drug or intervention",
+   "is_header": false,
+   "start": 27996,
+   "end": 28101
+  },
+  {
+   "sid": "s0214",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Suspected Unexpected Serious Adverse Reaction (SUSAR): An unexpected occurrence of a SAR; there need only be an index of suspicion that the event is a previously unreported reaction to a trial drug or a previously reported but exaggerated or unexpectedly frequent adverse drug reaction.",
+   "is_header": false,
+   "start": 28103,
+   "end": 28389
+  },
+  {
+   "sid": "s0215",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Reporting of adverse events for this trial",
+   "is_header": false,
+   "start": 28391,
+   "end": 28433
+  },
+  {
+   "sid": "s0216",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Death, life-threatening complications, and prolonged hospital stay are pre- specified outcomes to be reported in this trial and also to the independent DMC.",
+   "is_header": false,
+   "start": 28435,
+   "end": 28591
+  },
+  {
+   "sid": "s0217",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "This clinical trial is being conducted in a critical emergency condition using a drug in common use.",
+   "is_header": false,
+   "start": 28592,
+   "end": 28692
+  },
+  {
+   "sid": "s0218",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "It is important to consider the natural history of the critical medical event affecting each patient enrolled, the expected complications of this event, and the relevance of the complications to TXA.",
+   "is_header": false,
+   "start": 28693,
+   "end": 28892
+  },
+  {
+   "sid": "s0219",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Adverse events to be reported using an adverse event reporting form will be limited to those not already listed as primary or secondary outcomes, but which might reasonably occur as a consequence of the trial drug.",
+   "is_header": false,
+   "start": 28894,
+   "end": 29108
+  },
+  {
+   "sid": "s0220",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Events that are part of the natural history of the primary event of TBI or expected complications of TBI should not be reported as adverse events.",
+   "is_header": false,
+   "start": 29109,
+   "end": 29255
+  },
+  {
+   "sid": "s0221",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "If an SAE, SAR or SUSAR occurs, a written report must be submitted within 24 h.",
+   "is_header": false,
+   "start": 29257,
+   "end": 29336
+  },
+  {
+   "sid": "s0222",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "Advice for investigators on reporting of adverse events is available by calling the TCC Emergency Helpline.",
+   "is_header": false,
+   "start": 29337,
+   "end": 29444
+  },
+  {
+   "sid": "s0223",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Definitions"
+   ],
+   "text": "The TCC will coordinate the reporting of all SAEs/SARs/SUSARs to all relevant Regulatory Agencies, Ethics Committees and local investigators as per local legal requirements.",
+   "is_header": false,
+   "start": 29445,
+   "end": 29618
+  },
+  {
+   "sid": "s0224",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Unblinding"
+   ],
+   "text": "Unblinding",
+   "is_header": true,
+   "start": 29620,
+   "end": 29634
+  },
+  {
+   "sid": "s0225",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Unblinding"
+   ],
+   "text": "In general there should be no need to unblind the allocated treatment.",
+   "is_header": false,
+   "start": 29636,
+   "end": 29706
+  },
+  {
+   "sid": "s0226",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Unblinding"
+   ],
+   "text": "If some contraindication to TXA develops after randomization (for example, clinical evidence of thrombosis), the trial treatment should simply be stopped and all usual standard care given.",
+   "is_header": false,
+   "start": 29707,
+   "end": 29895
+  },
+  {
+   "sid": "s0227",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Unblinding"
+   ],
+   "text": "Unblinding should be done only in those rare cases when the clinician believes that clinical management depends importantly upon knowledge of whether the patient received TXA or placebo.",
+   "is_header": false,
+   "start": 29896,
+   "end": 30082
+  },
+  {
+   "sid": "s0228",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Unblinding"
+   ],
+   "text": "In those few cases when urgent unblinding is considered necessary, a 24-h telephone service will be available and details provided in the Investigator’s Study File and wall posters.",
+   "is_header": false,
+   "start": 30083,
+   "end": 30264
+  },
+  {
+   "sid": "s0229",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Unblinding"
+   ],
+   "text": "The caller will be told whether the patient received TXA or placebo.",
+   "is_header": false,
+   "start": 30265,
+   "end": 30333
+  },
+  {
+   "sid": "s0230",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Unblinding"
+   ],
+   "text": "An unblinding report form should be completed by the investigator and sent to the Trial Coordinating Centre within 1 working day.",
+   "is_header": false,
+   "start": 30334,
+   "end": 30463
+  },
+  {
+   "sid": "s0231",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome"
+   ],
+   "text": "Measures of outcome",
+   "is_header": true,
+   "start": 30465,
+   "end": 30488
+  },
+  {
+   "sid": "s0232",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome"
+   ],
+   "text": "After a patient has been randomized, outcome in hospital will be collected even if the trial treatment is interrupted or is not actually given.",
+   "is_header": false,
+   "start": 30490,
+   "end": 30633
+  },
+  {
+   "sid": "s0233",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome"
+   ],
+   "text": "No extra tests are required but a short Outcome Form (Additional file 2: Form 2) will be completed 28 days after randomization, or at prior death or discharge from the randomizing hospital.",
+   "is_header": false,
+   "start": 30634,
+   "end": 30823
+  },
+  {
+   "sid": "s0234",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Primary outcome"
+   ],
+   "text": "Primary outcome",
+   "is_header": true,
+   "start": 30825,
+   "end": 30845
+  },
+  {
+   "sid": "s0235",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Primary outcome"
+   ],
+   "text": "The primary outcome is death in hospital within 28 days of injury (cause- specific mortality will also be recorded).",
+   "is_header": false,
+   "start": 30847,
+   "end": 30963
+  },
+  {
+   "sid": "s0236",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Secondary outcomes"
+   ],
+   "text": "Secondary outcomes",
+   "is_header": true,
+   "start": 30965,
+   "end": 30988
+  },
+  {
+   "sid": "s0237",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Secondary outcomes"
+   ],
+   "text": "a) Vascular occlusive events (myocardial infarction (MI), pulmonary embolism (PE), clinical evidence of deep vein thrombosis (DVT))",
+   "is_header": false,
+   "start": 30990,
+   "end": 31121
+  },
+  {
+   "sid": "s0238",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Secondary outcomes"
+   ],
+   "text": "b) Stroke",
+   "is_header": false,
+   "start": 31123,
+   "end": 31132
+  },
+  {
+   "sid": "s0239",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Secondary outcomes"
+   ],
+   "text": "c) Disability assessed using the DRS and Patient Orientated Outcome measures",
+   "is_header": false,
+   "start": 31134,
+   "end": 31210
+  },
+  {
+   "sid": "s0240",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Secondary outcomes"
+   ],
+   "text": "d) Seizures",
+   "is_header": false,
+   "start": 31212,
+   "end": 31223
+  },
+  {
+   "sid": "s0241",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Secondary outcomes"
+   ],
+   "text": "e) Neurosurgical intervention",
+   "is_header": false,
+   "start": 31225,
+   "end": 31254
+  },
+  {
+   "sid": "s0242",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Secondary outcomes"
+   ],
+   "text": "f) Days in intensive care",
+   "is_header": false,
+   "start": 31256,
+   "end": 31281
+  },
+  {
+   "sid": "s0243",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Secondary outcomes"
+   ],
+   "text": "g) Other adverse events will be described",
+   "is_header": false,
+   "start": 31283,
+   "end": 31324
+  },
+  {
+   "sid": "s0244",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Cost effectiveness analysis",
+   "is_header": true,
+   "start": 31326,
+   "end": 31358
+  },
+  {
+   "sid": "s0245",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "A cost-utility analysis performed from a health care perspective will be conducted.",
+   "is_header": false,
+   "start": 31360,
+   "end": 31443
+  },
+  {
+   "sid": "s0246",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Although the constraints of a large pragmatic trial reduce the scope for a comprehensive economic evaluation, the precise estimates of treatment effects from such studies are an important advantage.",
+   "is_header": false,
+   "start": 31444,
+   "end": 31642
+  },
+  {
+   "sid": "s0247",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Data from the CRASH-3 trial will be used to populate a decision analytic model.",
+   "is_header": false,
+   "start": 31643,
+   "end": 31722
+  },
+  {
+   "sid": "s0248",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "The assessment of incremental cost effectiveness requires an estimate of health care costs and QALYs with and without administration of TXA.",
+   "is_header": false,
+   "start": 31723,
+   "end": 31863
+  },
+  {
+   "sid": "s0249",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "The incremental cost will be estimated using the data available at 28 days or discharge on ICU days, non-ICU days and health care interventions.",
+   "is_header": false,
+   "start": 31864,
+   "end": 32008
+  },
+  {
+   "sid": "s0250",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "If there are any significant differences in vascular events (PE, DVT, MI), stroke, or operative intervention, these can be used to refine the estimate of difference in cost.",
+   "is_header": false,
+   "start": 32009,
+   "end": 32182
+  },
+  {
+   "sid": "s0251",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Life years gained will be modeled using the data on death or discharge in the first 28 days.",
+   "is_header": false,
+   "start": 32183,
+   "end": 32275
+  },
+  {
+   "sid": "s0252",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Initially, it will be assumed that patients at discharge and those in hospital at 28 days have the life expectancy of their age-gender group.",
+   "is_header": false,
+   "start": 32276,
+   "end": 32417
+  },
+  {
+   "sid": "s0253",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "However, it will be important to explore alternative assumptions.",
+   "is_header": false,
+   "start": 32418,
+   "end": 32483
+  },
+  {
+   "sid": "s0254",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Any significant differences in complications between the two treatment groups could be used to improve the estimate.",
+   "is_header": false,
+   "start": 32484,
+   "end": 32600
+  },
+  {
+   "sid": "s0255",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Although CRASH-3 will not collect quality-of-life data directly, the detailed classification of the patient’s condition at discharge or 28 days can be used as the basis for a quality-of- life adjustment.",
+   "is_header": false,
+   "start": 32601,
+   "end": 32804
+  },
+  {
+   "sid": "s0256",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Separate estimates of the incremental cost effectiveness ratio will be produced for the subgroups identified in the trial protocol.",
+   "is_header": false,
+   "start": 32805,
+   "end": 32936
+  },
+  {
+   "sid": "s0257",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Measures of outcome",
+    "Cost effectiveness analysis"
+   ],
+   "text": "Some of the uncertainty surrounding the estimated cost effectiveness will be examined using deterministic and probabilistic sensitivity analysis.",
+   "is_header": false,
+   "start": 32937,
+   "end": 33082
+  },
+  {
+   "sid": "s0258",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "Data collection and management",
+   "is_header": true,
+   "start": 33084,
+   "end": 33118
+  },
+  {
+   "sid": "s0259",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "This trial will be coordinated from the TCC at the London School of Hygiene & Tropical Medicine (LSHTM) and conducted in hospitals in low-, middle- and high-income countries.",
+   "is_header": false,
+   "start": 33120,
+   "end": 33294
+  },
+  {
+   "sid": "s0260",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "Data will be collected at each site by local investigators and sent to the TCC.",
+   "is_header": false,
+   "start": 33295,
+   "end": 33374
+  },
+  {
+   "sid": "s0261",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "Only data outlined on the entry, outcome, unblinding report and adverse event forms will be collected in this trial.",
+   "is_header": false,
+   "start": 33375,
+   "end": 33491
+  },
+  {
+   "sid": "s0262",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "The entry form (Additional file 1: Form 1) will be used before randomization to confirm eligibility and collect baseline data.",
+   "is_header": false,
+   "start": 33493,
+   "end": 33619
+  },
+  {
+   "sid": "s0263",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "The outcome form (Additional file 2: Form 2) will be completed 28 days after randomization or at prior death or hospital discharge.",
+   "is_header": false,
+   "start": 33620,
+   "end": 33751
+  },
+  {
+   "sid": "s0264",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "These data will be collected from the patient’s routine medical records and no special tests will be required.",
+   "is_header": false,
+   "start": 33752,
+   "end": 33862
+  },
+  {
+   "sid": "s0265",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "If a patient or their representative withdraws a previously given informed consent or refuses to consent for continuation in the trial, or if the patient dies and no consent is available, the patient’s data will be handled as follows:",
+   "is_header": false,
+   "start": 33864,
+   "end": 34098
+  },
+  {
+   "sid": "s0266",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "· Data collected up to the point of withdrawal will be used in an intention- to-treat analysis.",
+   "is_header": false,
+   "start": 34100,
+   "end": 34195
+  },
+  {
+   "sid": "s0267",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "· All data on adverse events, including those routinely collected as outcomes, will be collected and reported as required by the relevant authorities.",
+   "is_header": false,
+   "start": 34197,
+   "end": 34347
+  },
+  {
+   "sid": "s0268",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "To allow for variation in available technology for data transfer, a variety of data collection methods will be used in the trial.",
+   "is_header": false,
+   "start": 34349,
+   "end": 34478
+  },
+  {
+   "sid": "s0269",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "Data will be collected by the investigator on paper case report forms (CRFs) and transmitted to the TCC either by fax or email or by entering the data directly into the trial database.",
+   "is_header": false,
+   "start": 34479,
+   "end": 34663
+  },
+  {
+   "sid": "s0270",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "Original paper CRFs will remain at each trial site.",
+   "is_header": false,
+   "start": 34664,
+   "end": 34715
+  },
+  {
+   "sid": "s0271",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Data collection and management"
+   ],
+   "text": "The data will be used in accordance with local law and ethics committee approval.",
+   "is_header": false,
+   "start": 34716,
+   "end": 34797
+  },
+  {
+   "sid": "s0272",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "Monitoring",
+   "is_header": true,
+   "start": 34799,
+   "end": 34813
+  },
+  {
+   "sid": "s0273",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "ICH GCP section 5.18.3 states in regard to monitoring that “the determination of the extent and nature of monitoring should be based on considerations such as the objective, purpose, design, complexity, blinding, size and endpoints of the trial.",
+   "is_header": false,
+   "start": 34815,
+   "end": 35060
+  },
+  {
+   "sid": "s0274",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "In general there is a need for on-site monitoring, before, during, and after the trial; however in exceptional circumstances the sponsor may determine that central monitoring in conjunction with procedures such as investigators training and meetings, and extensive written guidance can assure appropriate conduct of the trial in accordance with GCP.",
+   "is_header": false,
+   "start": 35061,
+   "end": 35410
+  },
+  {
+   "sid": "s0275",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "Statistically controlled sampling may be an acceptable method for selecting the data to be verified.”",
+   "is_header": false,
+   "start": 35411,
+   "end": 35512
+  },
+  {
+   "sid": "s0276",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "The CRASH-3 trial is a large, pragmatic, randomized, double-blind, placebo -controlled trial.",
+   "is_header": false,
+   "start": 35514,
+   "end": 35607
+  },
+  {
+   "sid": "s0277",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "The intervention (TXA) has marketing authorization in many countries and has been in clinical use for decades.",
+   "is_header": false,
+   "start": 35608,
+   "end": 35718
+  },
+  {
+   "sid": "s0278",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "Its safety profile is well established and no significant serious adverse events associated with its use have been identified.",
+   "is_header": false,
+   "start": 35719,
+   "end": 35845
+  },
+  {
+   "sid": "s0279",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "The trial will routinely collect data on adverse events which may theoretically be associated with this product and the condition under investigation, and these will be reviewed by the independent DMC.",
+   "is_header": false,
+   "start": 35846,
+   "end": 36047
+  },
+  {
+   "sid": "s0280",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "The trial procedures are based on routine clinical procedures and include (1) the intravenous administration of the trial drug using routine clinical use; (2) collecting routine clinical information from the medical records; and (3) informed consent.",
+   "is_header": false,
+   "start": 36048,
+   "end": 36298
+  },
+  {
+   "sid": "s0281",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "There are no complex procedures or interventions for the participants or investigators in this trial.",
+   "is_header": false,
+   "start": 36299,
+   "end": 36400
+  },
+  {
+   "sid": "s0282",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "Clinical management for underlying conditions will remain as per each hospital’s standard protocol.",
+   "is_header": false,
+   "start": 36401,
+   "end": 36500
+  },
+  {
+   "sid": "s0283",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "Based on these factors, the probability of harm or injury (physical, psychological, social or economic) occurring as a result of participation in this research study has been assessed as low in each of these categories.",
+   "is_header": false,
+   "start": 36501,
+   "end": 36720
+  },
+  {
+   "sid": "s0284",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "Based on the low risks associated with this trial, the Monitoring Procedure to assure appropriate conduct of the trial will utilize 100% central data monitoring in conjunction with procedures such as investigator training and meetings and written guidance.",
+   "is_header": false,
+   "start": 36721,
+   "end": 36977
+  },
+  {
+   "sid": "s0285",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "In addition, all data will be subject to statistical monitoring and approximately 10% of data will be subjected to on- site monitoring.",
+   "is_header": false,
+   "start": 36978,
+   "end": 37113
+  },
+  {
+   "sid": "s0286",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "Consent Forms will be monitored centrally by the TCC (where permission is given to do so).",
+   "is_header": false,
+   "start": 37114,
+   "end": 37204
+  },
+  {
+   "sid": "s0287",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "Investigators/institutions are required to provide direct access to source data/documents for trial-related monitoring, audits, ethics committee review and regulatory inspection.",
+   "is_header": false,
+   "start": 37205,
+   "end": 37383
+  },
+  {
+   "sid": "s0288",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Monitoring"
+   ],
+   "text": "All trial-related and source documents must be kept for at least 5 years after the end of the trial.",
+   "is_header": false,
+   "start": 37384,
+   "end": 37484
+  },
+  {
+   "sid": "s0289",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "End of trial for participants"
+   ],
+   "text": "End of trial for participants",
+   "is_header": true,
+   "start": 37486,
+   "end": 37519
+  },
+  {
+   "sid": "s0290",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "End of trial for participants"
+   ],
+   "text": "For the recruited patients the trial ends at death, hospital discharge or at 28 days follow-up, whichever occurs first.",
+   "is_header": false,
+   "start": 37521,
+   "end": 37640
+  },
+  {
+   "sid": "s0291",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "End of trial for participants"
+   ],
+   "text": "If during the treatment phase a patient develops an adverse event, the trial drug should be stopped, the patient treated in line with local procedures, and then followed up.",
+   "is_header": false,
+   "start": 37641,
+   "end": 37814
+  },
+  {
+   "sid": "s0292",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "End of trial for participants"
+   ],
+   "text": "The trial may be terminated early by the Trial Steering Committee (TSC).",
+   "is_header": false,
+   "start": 37815,
+   "end": 37887
+  },
+  {
+   "sid": "s0293",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "End of trial for participants"
+   ],
+   "text": "The independent DMC may give advice/recommendation for the early termination of the trial but the TSC is responsible for the final decision.",
+   "is_header": false,
+   "start": 37889,
+   "end": 38029
+  },
+  {
+   "sid": "s0294",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "Analysis",
+   "is_header": true,
+   "start": 38031,
+   "end": 38043
+  },
+  {
+   "sid": "s0295",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "The main analyses will compare all those allocated TXA versus those allocated placebo, on an ‘intention-to-treat’ basis, irrespective of whether they received the allocated treatment or not.",
+   "is_header": false,
+   "start": 38045,
+   "end": 38235
+  },
+  {
+   "sid": "s0296",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "Results will be presented as appropriate effect estimates (relative risks and absolute risks) with a measure of precision (95% CI).",
+   "is_header": false,
+   "start": 38236,
+   "end": 38367
+  },
+  {
+   "sid": "s0297",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "Subgroup analyses for the primary outcome will be based on time from injury to randomization, the severity of TBI (moderate or severe), the location of the intracranial bleeding, and baseline risk.",
+   "is_header": false,
+   "start": 38368,
+   "end": 38565
+  },
+  {
+   "sid": "s0298",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "Interaction tests will be used to test whether the effect of treatment (if any) differs across these subgroups.",
+   "is_header": false,
+   "start": 38566,
+   "end": 38677
+  },
+  {
+   "sid": "s0299",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "Unless there is strong evidence against the null hypothesis of homogeneity of effects (that is, P < 0.001), the overall relative risk will be considered as the most reliable guide to the approximate relative risks in all subgroups.",
+   "is_header": false,
+   "start": 38678,
+   "end": 38909
+  },
+  {
+   "sid": "s0300",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "Between-sites heterogeneity in effectiveness will also be explored.",
+   "is_header": false,
+   "start": 38910,
+   "end": 38977
+  },
+  {
+   "sid": "s0301",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "A secondary analysis will be conducted in which the primary outcome will be adjusted by age, pupil reactivity, blood pressure and GCS.",
+   "is_header": false,
+   "start": 38979,
+   "end": 39113
+  },
+  {
+   "sid": "s0302",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "Because all secondary outcomes are non-fatal, the effect of TXA on these outcomes could be affected by competing risk by death.",
+   "is_header": false,
+   "start": 39114,
+   "end": 39241
+  },
+  {
+   "sid": "s0303",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "We will tackle this potential problem using the principal stratification method for studies with censoring due to death as proposed by Rubin [27].",
+   "is_header": false,
+   "start": 39242,
+   "end": 39388
+  },
+  {
+   "sid": "s0304",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Analysis"
+   ],
+   "text": "A detailed Statistical Analysis Plan setting out full details of the proposed analyses will be finalized before the trial database is locked for final analysis.",
+   "is_header": false,
+   "start": 39389,
+   "end": 39549
+  },
+  {
+   "sid": "s0305",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Sponsorship and trial management"
+   ],
+   "text": "Sponsorship and trial management",
+   "is_header": true,
+   "start": 39551,
+   "end": 39587
+  },
+  {
+   "sid": "s0306",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Sponsorship and trial management"
+   ],
+   "text": "The CRASH-3 trial is sponsored by the LSHTM and its responsibilities coordinated by the TCC.",
+   "is_header": false,
+   "start": 39589,
+   "end": 39681
+  },
+  {
+   "sid": "s0307",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Sponsorship and trial management"
+   ],
+   "text": "The TCC may delegate responsibilities to third parties which will be outlined in relevant agreements.",
+   "is_header": false,
+   "start": 39682,
+   "end": 39783
+  },
+  {
+   "sid": "s0308",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Sponsorship and trial management"
+   ],
+   "text": "The responsibilities of the TCC will be overseen by the Trial Management Group (TMG).",
+   "is_header": false,
+   "start": 39784,
+   "end": 39869
+  },
+  {
+   "sid": "s0309",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Indemnity"
+   ],
+   "text": "Indemnity",
+   "is_header": true,
+   "start": 39871,
+   "end": 39884
+  },
+  {
+   "sid": "s0310",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Indemnity"
+   ],
+   "text": "LSHTM accepts responsibility attached to its sponsorship of the trial and, as such, would be responsible for claims for any non-negligent harm suffered by anyone as a result of participating in this trial.",
+   "is_header": false,
+   "start": 39886,
+   "end": 40091
+  },
+  {
+   "sid": "s0311",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Indemnity"
+   ],
+   "text": "The indemnity is renewed on an annual basis and LSHTM assures that it will continue renewal of the indemnity for the duration of this trial.",
+   "is_header": false,
+   "start": 40092,
+   "end": 40232
+  },
+  {
+   "sid": "s0312",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Protocol development"
+   ],
+   "text": "Protocol development",
+   "is_header": true,
+   "start": 40234,
+   "end": 40258
+  },
+  {
+   "sid": "s0313",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Protocol development"
+   ],
+   "text": "The Protocol Committee consists of the following investigators who are responsible for the development of, and agreeing to, the final protocol.",
+   "is_header": false,
+   "start": 40260,
+   "end": 40403
+  },
+  {
+   "sid": "s0314",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Protocol development"
+   ],
+   "text": "Subsequent changes to the final protocol will require the agreement of the TSC.",
+   "is_header": false,
+   "start": 40404,
+   "end": 40483
+  },
+  {
+   "sid": "s0315",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Protocol development"
+   ],
+   "text": "· Chief investigator: Professor Ian Roberts",
+   "is_header": false,
+   "start": 40485,
+   "end": 40528
+  },
+  {
+   "sid": "s0316",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Protocol development"
+   ],
+   "text": "· Clinical experts: Professor Yashbir Dewan, Dr Jorge H Mejía-Mantilla, Dr Edward Komolafe, Dr Pablo Perel",
+   "is_header": false,
+   "start": 40530,
+   "end": 40636
+  },
+  {
+   "sid": "s0317",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Protocol development"
+   ],
+   "text": "· Trial management: Ms Haleema Shakur",
+   "is_header": false,
+   "start": 40638,
+   "end": 40675
+  },
+  {
+   "sid": "s0318",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Protocol development"
+   ],
+   "text": "· Statistician: Dr Phil Edwards",
+   "is_header": false,
+   "start": 40677,
+   "end": 40708
+  },
+  {
+   "sid": "s0319",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "Independent Data Monitoring Committee",
+   "is_header": true,
+   "start": 40710,
+   "end": 40751
+  },
+  {
+   "sid": "s0320",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "· Dr Samuel C.",
+   "is_header": false,
+   "start": 40753,
+   "end": 40767
+  },
+  {
+   "sid": "s0321",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "Ohaegbulam, Neurosurgeon-in-Chief, Memfys Hospital for Neurosurgery, Nigeria, Neurosurgery",
+   "is_header": false,
+   "start": 40768,
+   "end": 40858
+  },
+  {
+   "sid": "s0322",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "· Professor Anthony Rodgers, George Institute, Australia, Clinical Trials",
+   "is_header": false,
+   "start": 40860,
+   "end": 40933
+  },
+  {
+   "sid": "s0323",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "· Professor Mike Clarke, University of Belfast, UK, Epidemiology and statistics",
+   "is_header": false,
+   "start": 40935,
+   "end": 41014
+  },
+  {
+   "sid": "s0324",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "To provide protection for study participants, an independent DMC has been appointed for this trial to oversee the safety monitoring.",
+   "is_header": false,
+   "start": 41016,
+   "end": 41148
+  },
+  {
+   "sid": "s0325",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "The DMC will review, on a regular basis, accumulating data from the ongoing trial and advise the TSC regarding the continuing safety of current participants and those yet to be recruited, as well as reviewing the validity and scientific merit of the trial.",
+   "is_header": false,
+   "start": 41149,
+   "end": 41405
+  },
+  {
+   "sid": "s0326",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "The DMC composition, name, title and address of the chairman and of each member, will be given in the DMC Charter.",
+   "is_header": false,
+   "start": 41407,
+   "end": 41521
+  },
+  {
+   "sid": "s0327",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "Membership includes expertise in the relevant field of study, statistics and research study design.",
+   "is_header": false,
+   "start": 41522,
+   "end": 41621
+  },
+  {
+   "sid": "s0328",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "An independent statistician will be appointed to provide the analysis service required by the DMC.",
+   "is_header": false,
+   "start": 41622,
+   "end": 41720
+  },
+  {
+   "sid": "s0329",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "The DMC Charter includes, but is not limited to, defining:",
+   "is_header": false,
+   "start": 41721,
+   "end": 41779
+  },
+  {
+   "sid": "s0330",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "a) the schedule and format of the DMC meetings",
+   "is_header": false,
+   "start": 41781,
+   "end": 41827
+  },
+  {
+   "sid": "s0331",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "b) the format for presentation of data",
+   "is_header": false,
+   "start": 41829,
+   "end": 41867
+  },
+  {
+   "sid": "s0332",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "c) the method and timing of providing interim reports",
+   "is_header": false,
+   "start": 41869,
+   "end": 41922
+  },
+  {
+   "sid": "s0333",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee"
+   ],
+   "text": "d) stopping rules",
+   "is_header": false,
+   "start": 41924,
+   "end": 41941
+  },
+  {
+   "sid": "s0334",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee",
+    "Standard operating procedures"
+   ],
+   "text": "Standard operating procedures",
+   "is_header": true,
+   "start": 41943,
+   "end": 41977
+  },
+  {
+   "sid": "s0335",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee",
+    "Standard operating procedures"
+   ],
+   "text": "The DMC has the responsibility for deciding whether, while randomization is in progress, the unblinded results (or the unblinded results for a particular subgroup), should be revealed to the TSC.",
+   "is_header": false,
+   "start": 41979,
+   "end": 42174
+  },
+  {
+   "sid": "s0336",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee",
+    "Standard operating procedures"
+   ],
+   "text": "The DMC Charter states that they will do this if, and only if, the following two conditions are satisfied: (1) the results provide proof beyond reasonable doubt that treatment is on balance either definitely harmful or definitely favourable for all, or for a particular category of participants in terms of the major outcome; and (2) the results, if revealed, would be expected to substantially change the prescribing patterns of clinicians who are already familiar with any other trial results that exist.",
+   "is_header": false,
+   "start": 42175,
+   "end": 42681
+  },
+  {
+   "sid": "s0337",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee",
+    "Standard operating procedures"
+   ],
+   "text": "Exact criteria for “proof beyond reasonable doubt” are not, and cannot be, specified by a purely mathematical stopping rule, but they are strongly influenced by such rules.",
+   "is_header": false,
+   "start": 42682,
+   "end": 42854
+  },
+  {
+   "sid": "s0338",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee",
+    "Standard operating procedures"
+   ],
+   "text": "The DMC Charter is in agreement with the Peto-Haybittle stopping rule whereby an interim analysis of a major endpoint would generally need to involve a difference between treatment and control of at least three standard errors to justify premature disclosure [28,29].",
+   "is_header": false,
+   "start": 42855,
+   "end": 43122
+  },
+  {
+   "sid": "s0339",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee",
+    "Standard operating procedures"
+   ],
+   "text": "An interim subgroup analysis would, of course, have to be even more extreme to justify disclosure.",
+   "is_header": false,
+   "start": 43123,
+   "end": 43221
+  },
+  {
+   "sid": "s0340",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee",
+    "Standard operating procedures"
+   ],
+   "text": "This rule has the advantage that the exact number and timing of interim analyses need not be pre-specified.",
+   "is_header": false,
+   "start": 43222,
+   "end": 43329
+  },
+  {
+   "sid": "s0341",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Independent Data Monitoring Committee",
+    "Standard operating procedures"
+   ],
+   "text": "In summary, the stopping rules require extreme differences to justify premature disclosure, and involve an appropriate combination of mathematical stopping rules and scientific judgment.",
+   "is_header": false,
+   "start": 43330,
+   "end": 43516
+  },
+  {
+   "sid": "s0342",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "Trial steering committee",
+   "is_header": true,
+   "start": 43518,
+   "end": 43546
+  },
+  {
+   "sid": "s0343",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "· Professor Peter Sandercock (Chair), Western General Hospital; Professor of Medical Neurology, Director, Edinburgh Neuroscience, University of Edinburgh, UK (randomized control trials, conduct of large scale international trials)",
+   "is_header": false,
+   "start": 43548,
+   "end": 43778
+  },
+  {
+   "sid": "s0344",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "· HB Hartzenberg, Tygerberg Academic Hospital, Faculty of Health Sciences, University of Stellenbosch, South Africa; Professor and Head of Neurosurgery (previous President of the Society of Neurosurgeons of South Africa)",
+   "is_header": false,
+   "start": 43780,
+   "end": 44000
+  },
+  {
+   "sid": "s0345",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "· Amy Aeron-Thomas, Executive Director, RoadPeace, the national charity for road crash victims, London, UK (Expertise includes developing national road safety action plans, costing crashes and documenting their socio-economic impact on families. Road safety pilot project in Nigeria, intended to improve compensation for road crash victims and increase awareness of the road traffic injury burden.)",
+   "is_header": false,
+   "start": 44002,
+   "end": 44400
+  },
+  {
+   "sid": "s0346",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "· Manjul Joshipura, Scientist (trauma care), World Health Organization, Geneva, Switzerland (Scientific leadership and technical support in the field of trauma care to the WHO; previous Director of Academy of Traumatology, India)",
+   "is_header": false,
+   "start": 44402,
+   "end": 44631
+  },
+  {
+   "sid": "s0347",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "· Ian Roberts, London School of Hygiene & Tropical Medicine, London, UK; Professor of Epidemiology (randomized control trials; conduct of large scale international trials)",
+   "is_header": false,
+   "start": 44633,
+   "end": 44804
+  },
+  {
+   "sid": "s0348",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "· Pablo Perel, London School of Hygiene & Tropical Medicine, London, UK; Clinical Lecturer (randomized control trials; trial methodology)",
+   "is_header": false,
+   "start": 44806,
+   "end": 44943
+  },
+  {
+   "sid": "s0349",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "· Haleema Shakur, London School of Hygiene & Tropical Medicine, London, UK; Senior Lecturer (trial methodology; randomized control trials; conduct of large scale international trials)",
+   "is_header": false,
+   "start": 44945,
+   "end": 45128
+  },
+  {
+   "sid": "s0350",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "The role of the TSC is to provide overall supervision of the trial.",
+   "is_header": false,
+   "start": 45130,
+   "end": 45197
+  },
+  {
+   "sid": "s0351",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "In particular, the TSC will concentrate on the progress of the trial, adherence to the protocol, patient safety and consideration of new information.",
+   "is_header": false,
+   "start": 45198,
+   "end": 45347
+  },
+  {
+   "sid": "s0352",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "The TSC must be in agreement with the final protocol and, throughout the trial, will take responsibility for:",
+   "is_header": false,
+   "start": 45348,
+   "end": 45457
+  },
+  {
+   "sid": "s0353",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "a) major decisions such as a need to change the protocol for any reason",
+   "is_header": false,
+   "start": 45459,
+   "end": 45530
+  },
+  {
+   "sid": "s0354",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "b) monitoring and supervising the progress of the trial",
+   "is_header": false,
+   "start": 45532,
+   "end": 45587
+  },
+  {
+   "sid": "s0355",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "c) reviewing relevant information from other sources",
+   "is_header": false,
+   "start": 45589,
+   "end": 45641
+  },
+  {
+   "sid": "s0356",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "d) considering recommendations from the DMC",
+   "is_header": false,
+   "start": 45643,
+   "end": 45686
+  },
+  {
+   "sid": "s0357",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "e) informing and advising the TMG on all aspects of the trial",
+   "is_header": false,
+   "start": 45688,
+   "end": 45749
+  },
+  {
+   "sid": "s0358",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "The Steering Committee consists of people with experience in clinical trials, traumatic brain injury research and patient representatives.",
+   "is_header": false,
+   "start": 45751,
+   "end": 45889
+  },
+  {
+   "sid": "s0359",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "Face-to-face meetings will be held at regular intervals determined by need, but no less than once a year.",
+   "is_header": false,
+   "start": 45890,
+   "end": 45995
+  },
+  {
+   "sid": "s0360",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "A TSC Charter will be agreed at the first meeting and will detail how the committee will conduct its business.",
+   "is_header": false,
+   "start": 45996,
+   "end": 46106
+  },
+  {
+   "sid": "s0361",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "When outcome data are available for 500 trial participants, the TSC will review the rate of recruitment into the trial and the overall event rates.",
+   "is_header": false,
+   "start": 46108,
+   "end": 46255
+  },
+  {
+   "sid": "s0362",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial steering committee"
+   ],
+   "text": "The TSC will consider the extent to which the rate of recruitment and the event rates correspond to those anticipated before the trial and will take whatever action is needed in light of this information.",
+   "is_header": false,
+   "start": 46256,
+   "end": 46460
+  },
+  {
+   "sid": "s0363",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "Advisory committees",
+   "is_header": true,
+   "start": 46462,
+   "end": 46485
+  },
+  {
+   "sid": "s0364",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "An ad hoc advisory group was established at the protocol development stage of the CRASH-3 trial with the responsibility of ensuring the protocol was appropriate to populations in a wide variety of settings.",
+   "is_header": false,
+   "start": 46487,
+   "end": 46693
+  },
+  {
+   "sid": "s0365",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "Clinicians and clinical trialists (including neurosurgeons and other trauma specialists) from UK, Colombia, India and Nigeria were consulted during face-to-face meetings in each country and their input was incorporated in the final protocol.",
+   "is_header": false,
+   "start": 46694,
+   "end": 46935
+  },
+  {
+   "sid": "s0366",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "The members of the advisory group are listed at the trial website (http://crash3.lshtm.ac.uk/ª ).",
+   "is_header": false,
+   "start": 46936,
+   "end": 47033
+  },
+  {
+   "sid": "s0367",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "In addition, an International Advisory Committee (IAC) will be convened to fulfil two roles:",
+   "is_header": false,
+   "start": 47035,
+   "end": 47127
+  },
+  {
+   "sid": "s0368",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "(a) to advise the TMG on matters relevant to the trial, and",
+   "is_header": false,
+   "start": 47129,
+   "end": 47188
+  },
+  {
+   "sid": "s0369",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "(b) to enable appropriate representation of each country’s views on the trial.",
+   "is_header": false,
+   "start": 47190,
+   "end": 47268
+  },
+  {
+   "sid": "s0370",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "The role of the IAC is advisory only.",
+   "is_header": false,
+   "start": 47270,
+   "end": 47307
+  },
+  {
+   "sid": "s0371",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "The IAC will constitute the National Coordinators from participating countries and other individuals with relevant expertise.",
+   "is_header": false,
+   "start": 47308,
+   "end": 47433
+  },
+  {
+   "sid": "s0372",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "The IAC will be chaired by the Chair of the TMG.",
+   "is_header": false,
+   "start": 47434,
+   "end": 47482
+  },
+  {
+   "sid": "s0373",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "New members will be added as new countries join the trial and National Coordinators are appointed.",
+   "is_header": false,
+   "start": 47483,
+   "end": 47581
+  },
+  {
+   "sid": "s0374",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "The IAC will provide advice and comments to the TMG.",
+   "is_header": false,
+   "start": 47582,
+   "end": 47634
+  },
+  {
+   "sid": "s0375",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "The TMG will inform the TSC accordingly on matters raised by the IAC that relate either to the protocol or which might have an impact on the progress of the trial.",
+   "is_header": false,
+   "start": 47635,
+   "end": 47798
+  },
+  {
+   "sid": "s0376",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "The TMG will convey any relevant comments from the IAC to the TCC on matters relating to the day-to-day management of the trial.",
+   "is_header": false,
+   "start": 47799,
+   "end": 47927
+  },
+  {
+   "sid": "s0377",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "An important function of the IAC is to facilitate the sharing of experience and best practice between its members on how best to conduct the trial efficiently within each country and how to overcome barriers to progress.",
+   "is_header": false,
+   "start": 47928,
+   "end": 48148
+  },
+  {
+   "sid": "s0378",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Advisory committees"
+   ],
+   "text": "The IAC’s chief role is therefore to report on the progress of the trial within each country and to provide advice to the TMG, TSC and TCC in order to maximize the efficiency of the trial’s conduct, and hence the chances of completing the trial on time and within budget.",
+   "is_header": false,
+   "start": 48149,
+   "end": 48420
+  },
+  {
+   "sid": "s0379",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "Collaborators’ responsibilities",
+   "is_header": true,
+   "start": 48422,
+   "end": 48457
+  },
+  {
+   "sid": "s0380",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "Coordination within each participating hospital will be through a local Principal Investigator whose responsibility will be detailed in an agreement in advance of starting the trial and will include:",
+   "is_header": false,
+   "start": 48459,
+   "end": 48658
+  },
+  {
+   "sid": "s0381",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Ensure all necessary approvals are in place prior to starting the trial",
+   "is_header": false,
+   "start": 48660,
+   "end": 48733
+  },
+  {
+   "sid": "s0382",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Delegate trial-related responsibilities only to suitably trained and qualified personnel",
+   "is_header": false,
+   "start": 48735,
+   "end": 48825
+  },
+  {
+   "sid": "s0383",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Train relevant medical and nursing staff who see TBI patients and ensure that they remain aware of the state of the current knowledge, the trial and its procedures (there are wall charts, pocket summaries and training presentations to assist with this)",
+   "is_header": false,
+   "start": 48827,
+   "end": 49081
+  },
+  {
+   "sid": "s0384",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Agree to comply with the final trial protocol and any relevant amendments",
+   "is_header": false,
+   "start": 49083,
+   "end": 49158
+  },
+  {
+   "sid": "s0385",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Ensure that all patients with TBI are considered promptly for the trial",
+   "is_header": false,
+   "start": 49160,
+   "end": 49233
+  },
+  {
+   "sid": "s0386",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Ensure consent is obtained in line with local approved procedures",
+   "is_header": false,
+   "start": 49235,
+   "end": 49302
+  },
+  {
+   "sid": "s0387",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Ensure that the patient entry and outcome data are completed and transmitted to the TCC in a timely manner",
+   "is_header": false,
+   "start": 49304,
+   "end": 49412
+  },
+  {
+   "sid": "s0388",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Ensure the Investigator’s Study File is up to date and complete",
+   "is_header": false,
+   "start": 49414,
+   "end": 49479
+  },
+  {
+   "sid": "s0389",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Ensure all adverse events are reported promptly to the TCC",
+   "is_header": false,
+   "start": 49481,
+   "end": 49541
+  },
+  {
+   "sid": "s0390",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Be accountable for trial treatments at their site",
+   "is_header": false,
+   "start": 49543,
+   "end": 49594
+  },
+  {
+   "sid": "s0391",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Ensure the trial is conducted in accordance with ICH GCP and fulfils all national and local regulatory requirements",
+   "is_header": false,
+   "start": 49596,
+   "end": 49713
+  },
+  {
+   "sid": "s0392",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Allow access to source data for monitoring, audit and inspection",
+   "is_header": false,
+   "start": 49715,
+   "end": 49781
+  },
+  {
+   "sid": "s0393",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Collaborators’ responsibilities"
+   ],
+   "text": "· Be responsible for archiving all original trial documents, including the data forms, for 5 years after the end of the trial",
+   "is_header": false,
+   "start": 49783,
+   "end": 49908
+  },
+  {
+   "sid": "s0394",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "Trial management group and Trial Coordinating Centre responsibilities",
+   "is_header": true,
+   "start": 49910,
+   "end": 49983
+  },
+  {
+   "sid": "s0395",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "The TMG will consist of at least the following members: Chief Investigator, a trial manager and a clinical expert.",
+   "is_header": false,
+   "start": 49985,
+   "end": 50099
+  },
+  {
+   "sid": "s0396",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "The TCC will act on behalf of the Sponsor and will be responsible to the TMG to ensure that all Sponsor’s responsibilities are carried out.",
+   "is_header": false,
+   "start": 50100,
+   "end": 50239
+  },
+  {
+   "sid": "s0397",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "The responsibilities will include (but are not limited to):",
+   "is_header": false,
+   "start": 50240,
+   "end": 50299
+  },
+  {
+   "sid": "s0398",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Reporting to the TSC",
+   "is_header": false,
+   "start": 50301,
+   "end": 50323
+  },
+  {
+   "sid": "s0399",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· The day-to-day management of the trial",
+   "is_header": false,
+   "start": 50325,
+   "end": 50365
+  },
+  {
+   "sid": "s0400",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Ensuring that all relevant procedures for the conduct of the trial are in place",
+   "is_header": false,
+   "start": 50367,
+   "end": 50448
+  },
+  {
+   "sid": "s0401",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Advising the TCC staff on specific aspects as required",
+   "is_header": false,
+   "start": 50450,
+   "end": 50506
+  },
+  {
+   "sid": "s0402",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Maintaining the Trial Master File",
+   "is_header": false,
+   "start": 50508,
+   "end": 50543
+  },
+  {
+   "sid": "s0403",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Identifying trial sites",
+   "is_header": false,
+   "start": 50545,
+   "end": 50570
+  },
+  {
+   "sid": "s0404",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Confirming all approvals are in place before release of trial treatment and the start of the trial at a site",
+   "is_header": false,
+   "start": 50572,
+   "end": 50682
+  },
+  {
+   "sid": "s0405",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Providing training about the trial",
+   "is_header": false,
+   "start": 50684,
+   "end": 50720
+  },
+  {
+   "sid": "s0406",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Providing study materials",
+   "is_header": false,
+   "start": 50722,
+   "end": 50749
+  },
+  {
+   "sid": "s0407",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Acting as the data management centre",
+   "is_header": false,
+   "start": 50751,
+   "end": 50789
+  },
+  {
+   "sid": "s0408",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Providing a 24-h advice and unblinding service",
+   "is_header": false,
+   "start": 50791,
+   "end": 50839
+  },
+  {
+   "sid": "s0409",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Giving collaborators regular information about the progress of the study",
+   "is_header": false,
+   "start": 50841,
+   "end": 50915
+  },
+  {
+   "sid": "s0410",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Responding to questions (for example, from collaborators) about the trial",
+   "is_header": false,
+   "start": 50917,
+   "end": 50992
+  },
+  {
+   "sid": "s0411",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Ensuring data security and quality and observe data protection laws",
+   "is_header": false,
+   "start": 50994,
+   "end": 51063
+  },
+  {
+   "sid": "s0412",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Safety reporting",
+   "is_header": false,
+   "start": 51065,
+   "end": 51083
+  },
+  {
+   "sid": "s0413",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Ensuring the trial is conducted in accordance with the ICH GCP",
+   "is_header": false,
+   "start": 51085,
+   "end": 51149
+  },
+  {
+   "sid": "s0414",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Statistical analysis",
+   "is_header": false,
+   "start": 51151,
+   "end": 51173
+  },
+  {
+   "sid": "s0415",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Trial management group and Trial Coordinating Centre responsibilities"
+   ],
+   "text": "· Publication of trial results",
+   "is_header": false,
+   "start": 51175,
+   "end": 51205
+  },
+  {
+   "sid": "s0416",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Contacting the Trial Coordinating Centre in an emergency"
+   ],
+   "text": "Contacting the Trial Coordinating Centre in an emergency",
+   "is_header": true,
+   "start": 51207,
+   "end": 51267
+  },
+  {
+   "sid": "s0417",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Contacting the Trial Coordinating Centre in an emergency"
+   ],
+   "text": "For urgent enquiries, adverse event reporting and unblinding queries, investigators can contact the 24-h telephone service provided by the TCC.",
+   "is_header": false,
+   "start": 51269,
+   "end": 51412
+  },
+  {
+   "sid": "s0418",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Contacting the Trial Coordinating Centre in an emergency"
+   ],
+   "text": "A central telephone number is given in the Investigator’s Study File and posters.",
+   "is_header": false,
+   "start": 51413,
+   "end": 51494
+  },
+  {
+   "sid": "s0419",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "Publication and dissemination of results",
+   "is_header": true,
+   "start": 51496,
+   "end": 51540
+  },
+  {
+   "sid": "s0420",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "All efforts will be made to ensure that the trial protocol and results arising from the CRASH-3 trial are published in an established peer-reviewed journal.",
+   "is_header": false,
+   "start": 51542,
+   "end": 51698
+  },
+  {
+   "sid": "s0421",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "At least one publication of the main trial results will be made.",
+   "is_header": false,
+   "start": 51699,
+   "end": 51763
+  },
+  {
+   "sid": "s0422",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "On reflection this information is not needed – too much detail.",
+   "is_header": false,
+   "start": 51764,
+   "end": 51827
+  },
+  {
+   "sid": "s0423",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "Links to the publication will be provided in all applicable trial registers.",
+   "is_header": false,
+   "start": 51828,
+   "end": 51904
+  },
+  {
+   "sid": "s0424",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "Dissemination of results to patients will take place via the media, trial website (http://crash3.Lshtm.ac.uka) and relevant patient organizations.",
+   "is_header": false,
+   "start": 51905,
+   "end": 52051
+  },
+  {
+   "sid": "s0425",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "In addition, participants and their families will be made aware of the trial results if requested.",
+   "is_header": false,
+   "start": 52052,
+   "end": 52150
+  },
+  {
+   "sid": "s0426",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "Collaborating investigators will play a vital role in disseminating the results to colleagues and patients.",
+   "is_header": false,
+   "start": 52151,
+   "end": 52258
+  },
+  {
+   "sid": "s0427",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "The success of the trial will be dependent entirely upon the collaboration of the nurses and doctors in the participating hospitals and those who hold key responsibility for the trial.",
+   "is_header": false,
+   "start": 52259,
+   "end": 52443
+  },
+  {
+   "sid": "s0428",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "Hence, the credit for the study will be assigned to the key collaborator(s) from each participating site, as it is crucial that those taking credit for the work have actually carried it out.",
+   "is_header": false,
+   "start": 52444,
+   "end": 52634
+  },
+  {
+   "sid": "s0429",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "The results of the trial will be reported first to trial collaborators.",
+   "is_header": false,
+   "start": 52635,
+   "end": 52706
+  },
+  {
+   "sid": "s0430",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "As a large number of hospitals in many countries will contribute to this trial, individual countries or sites cannot restrict the publication of the manuscript relating to the outcomes of this trial.",
+   "is_header": false,
+   "start": 52707,
+   "end": 52906
+  },
+  {
+   "sid": "s0431",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Publication and dissemination of results"
+   ],
+   "text": "Anonymous data for this trial will be made available for free use at http://freebird.lshtm.ac.uk.b",
+   "is_header": false,
+   "start": 52907,
+   "end": 53005
+  },
+  {
+   "sid": "s0432",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "Financial support",
+   "is_header": true,
+   "start": 53007,
+   "end": 53028
+  },
+  {
+   "sid": "s0433",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "The JP Moulton Charitable Trust, UK, is funding the run-in costs for this trial and up to 500 patients’ recruitment.",
+   "is_header": false,
+   "start": 53030,
+   "end": 53146
+  },
+  {
+   "sid": "s0434",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "Full funding is being sought from public funding organizations for the main trial.",
+   "is_header": false,
+   "start": 53147,
+   "end": 53229
+  },
+  {
+   "sid": "s0435",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "Funding for this trial covers meetings and central organizational costs only.",
+   "is_header": false,
+   "start": 53230,
+   "end": 53307
+  },
+  {
+   "sid": "s0436",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "The design and management of the study are entirely independent of the manufacturers of TXA or the funders.",
+   "is_header": false,
+   "start": 53308,
+   "end": 53415
+  },
+  {
+   "sid": "s0437",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "Large trials of drugs such as TXA, involving many hospitals, are important for future patients, but are practicable only if those collaborating in them do so without payment (except for recompense of any minor local costs that may arise).",
+   "is_header": false,
+   "start": 53417,
+   "end": 53655
+  },
+  {
+   "sid": "s0438",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "Agreement for repayment of local costs will be made in advance.",
+   "is_header": false,
+   "start": 53656,
+   "end": 53719
+  },
+  {
+   "sid": "s0439",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "This trial will not generate any intellectual property for the Sponsor or collaborating institutions.",
+   "is_header": false,
+   "start": 53720,
+   "end": 53821
+  },
+  {
+   "sid": "s0440",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "The trial plans to include over 250 hospitals in about 40 countries.",
+   "is_header": false,
+   "start": 53822,
+   "end": 53890
+  },
+  {
+   "sid": "s0441",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "Review by each Ethics Committee and Regulatory Agency would create a substantial financial burden which could limit the conduct of the trial.",
+   "is_header": false,
+   "start": 53891,
+   "end": 54032
+  },
+  {
+   "sid": "s0442",
+   "section": "Methods, design, discussion",
+   "section_path": [
+    "Methods, design, discussion",
+    "Financial support"
+   ],
+   "text": "We request that payment for review of the protocol by each Committee be waived or set at a reasonable rate to reflect the actual cost of reviewing the trial protocol.",
+   "is_header": false,
+   "start": 54033,
+   "end": 54199
+  },
+  {
+   "sid": "s0443",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "Trial status",
+   "is_header": true,
+   "start": 54201,
+   "end": 54216
+  },
+  {
+   "sid": "s0444",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "Ethics approval obtained from several institutions.",
+   "is_header": false,
+   "start": 54218,
+   "end": 54269
+  },
+  {
+   "sid": "s0445",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "National ethics and regulatory approvals are in progress in 10 countries.",
+   "is_header": false,
+   "start": 54270,
+   "end": 54343
+  },
+  {
+   "sid": "s0446",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "Patient recruitment is planned to take place in over 30 countries and is due to start in April 2012.",
+   "is_header": false,
+   "start": 54344,
+   "end": 54444
+  },
+  {
+   "sid": "s0447",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "End of recruitment is planned for 31 December 2016 with end of follow-up due 31 January 2017.",
+   "is_header": false,
+   "start": 54445,
+   "end": 54538
+  },
+  {
+   "sid": "s0448",
+   "section": "Trial status",
+   "section_path": [
+    "Trial status"
+   ],
+   "text": "Further information is available at http://crash3.lshtm.ac.uk/",
+   "is_header": false,
+   "start": 54539,
+   "end": 54601
+  },
+  {
+   "sid": "s0449",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 54603,
+   "end": 54619
+  },
+  {
+   "sid": "s0450",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CI, Confidence interval; CRF, Case report form; CT, Computerized tomography; DMC, Data Monitoring Committee; DRS, Disability Rating Scale; DVT, Deep vein thrombosis; GCP, Good Clinical Practice; GCS, Glasgow Coma Score; GMP, Good Manufacturing Practice; HPLC, High-performance liquid chromatography; IAC, International Advisory Committee; ICMJE, International committee for medical journal editors; LSHTM, London School of Hygiene & Tropical Medicine; MI, Myocardial infarction; PE, Pulmonary embolism; PSF, Product Specification File; QALY, Quality Adjusted Life Year; QP, Qualified person; RR, Relative Risk; SAE, Serious adverse event; SAR, Serious adverse reaction; STATA, ; SUSAR, Suspected unexpected serious adverse reaction; TCC, Trial Coordinating Centre; TBI, Traumatic brain injury; TMG, Trial Management Group; tPA, Tissue plasminogen activator; TSC, Trial Steering Committee; TXA, Tranexamic acid; WHO, World Health Organization.",
+   "is_header": false,
+   "start": 54621,
+   "end": 55563
+  },
+  {
+   "sid": "s0451",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 55565,
+   "end": 55587
+  },
+  {
+   "sid": "s0452",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 55589,
+   "end": 55647
+  },
+  {
+   "sid": "s0453",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 55649,
+   "end": 55674
+  },
+  {
+   "sid": "s0454",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "IR, HS, PP, YD, EK and JM have made substantial contributions to the concept and design of the trial.",
+   "is_header": false,
+   "start": 55676,
+   "end": 55777
+  },
+  {
+   "sid": "s0455",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "They were all involved in drafting the protocol, revising it critically for important intellectual content and have given approval of the final version to be used in this trial.",
+   "is_header": false,
+   "start": 55778,
+   "end": 55955
+  },
+  {
+   "sid": "s0456",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Supplementary Material",
+   "is_header": true,
+   "start": 55957,
+   "end": 55982
+  },
+  {
+   "sid": "s0457",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Additional file 1:",
+   "is_header": false,
+   "start": 55984,
+   "end": 56002
+  },
+  {
+   "sid": "s0458",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Form 1.",
+   "is_header": false,
+   "start": 56004,
+   "end": 56011
+  },
+  {
+   "sid": "s0459",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Entry form.",
+   "is_header": false,
+   "start": 56012,
+   "end": 56023
+  },
+  {
+   "sid": "s0460",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Additional file 2:",
+   "is_header": false,
+   "start": 56025,
+   "end": 56043
+  },
+  {
+   "sid": "s0461",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Form 2.",
+   "is_header": false,
+   "start": 56045,
+   "end": 56052
+  },
+  {
+   "sid": "s0462",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Ou form.",
+   "is_header": false,
+   "start": 56053,
+   "end": 56061
+  },
+  {
+   "sid": "s0463",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Additional file 3:",
+   "is_header": false,
+   "start": 56063,
+   "end": 56081
+  },
+  {
+   "sid": "s0464",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Form 3.",
+   "is_header": false,
+   "start": 56083,
+   "end": 56090
+  },
+  {
+   "sid": "s0465",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Brief intcomeformation leaflet for relatives.",
+   "is_header": false,
+   "start": 56091,
+   "end": 56136
+  },
+  {
+   "sid": "s0466",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Additional file 4:",
+   "is_header": false,
+   "start": 56138,
+   "end": 56156
+  },
+  {
+   "sid": "s0467",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Form 4.",
+   "is_header": false,
+   "start": 56158,
+   "end": 56165
+  },
+  {
+   "sid": "s0468",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Information sheet for the patient and representative.",
+   "is_header": false,
+   "start": 56166,
+   "end": 56219
+  },
+  {
+   "sid": "s0469",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Additional file 5:",
+   "is_header": false,
+   "start": 56221,
+   "end": 56239
+  },
+  {
+   "sid": "s0470",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Form 5.",
+   "is_header": false,
+   "start": 56241,
+   "end": 56248
+  },
+  {
+   "sid": "s0471",
+   "section": "Supplementary Material",
+   "section_path": [
+    "Supplementary Material"
+   ],
+   "text": "Consent form for the patient and representative.",
+   "is_header": false,
+   "start": 56249,
+   "end": 56297
+  },
+  {
+   "sid": "s0472",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 56299,
+   "end": 56318
+  },
+  {
+   "sid": "s0473",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Thanks to the trial coordinating staff at LSHTM CTU; Eni Balogun, Lin Barnetson, Collette Barrow, Danielle Beaumont, Catherine Gilliam, Taemi Kawahara, Katharine Ker, Maria Ramos, Lesley Vidaurre and Elizabeth Woods for their help and input to the design of the trial and assistance with the set-up of the trial.",
+   "is_header": false,
+   "start": 56320,
+   "end": 56632
+  },
+  {
+   "sid": "s0474",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "In addition, thanks to the international panel of experts who provided advice and input to the protocol:",
+   "is_header": false,
+   "start": 56633,
+   "end": 56737
+  },
+  {
+   "sid": "s0475",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Colombia: Professor Carlos Morales, Universidad de Antioquia, Dr Jorge Herrera Chaparro, Hospital Universitario San José de Popayán, Dr Liliana Caicedo, Hospital Universitario San José de Popayán, Dr Carlos Ruiz, Hospital San Vicente de Paul, Dr Pablo Hurtado, Hospital San José de Popayán.",
+   "is_header": false,
+   "start": 56739,
+   "end": 57029
+  },
+  {
+   "sid": "s0476",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Nigeria: Professor Ade Malomo, University College Hospital Ibadan, Dr A Olufemi Adeleye, University College Hospital Ibadan, Dr Augustine Adeolu, University College Hospital Ibadan, Dr Adefemi Afolabi, University College Hospital Ibadan, Dr Abiodun Azeez, University of Benin Teaching Hospital, Dr Femi Bankole, Lagos University Teaching Hospital, Dr Andrew Dongo, Irrua Specialist Hospital, Dr Jude Kennedy Emejulu, Nnamdi Azikiwe University Teaching Hospital, Dr Okezie Obasi Kanu, Lagos University Teaching Hospital, Dr Nasiru Jinjiri Ismail, Usman Danfodio Teaching Hospital, Dr Pius Iribhogbe, University of Benin Teaching Hospital, Dr Muhamaad Raji Mahmud, National Hospital Abuja, Dr Nnadi Nnanna, University of Calabar Teaching Hospital, Dr O Odebode, University of Ilorin Teaching Hospital, Dr Wole Olaomi, National Hospital Abuja, Dr Taopheeq Rabiu, Federal Medical Centre Ido Ekiti, Professor Temitayo Shokunbi, University College Hospital Ibadan, Professor L O A Thanni, Olabisi Onabanjo University Teaching Hospital, Dr Efosa Ukponmwan, Lagos University Teaching Hospital.",
+   "is_header": false,
+   "start": 57031,
+   "end": 58116
+  },
+  {
+   "sid": "s0477",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "India: Dr Kantibhai Agaja, Krishna Surgical Hospital & Trauma Care Centre, Dr Satish Goyal, Goyal Hospital Jalna, Dr Sonam Goyal, Goyal Hospital Jalna, Dr Sarvpreet Singh Grewal, Christian Medical College Ludhiana, Dr Dileep Kumar, Jeevan Jyoti Hospital, Dr Dinesh Kumar, Government Medical College & Associated Hospitals Jammu, Dr Anil P Lal, Sanjivani Hospital, Professor R Mangual, MKCG Medical College, Professor Ashok Pangi, KLE Hospital & Medical Research Centre, Dr Subodh Raju, Kamineni Hospital, Dr P V Ramana, Care Hospital, Dr Manmohan Singh, All India Institute of Medical Science.",
+   "is_header": false,
+   "start": 58118,
+   "end": 58711
+  },
+  {
+   "sid": "s0478",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "This protocol is published on behalf of the CRASH-3 trial collaborative group.",
+   "is_header": false,
+   "start": 58713,
+   "end": 58791
+  }
+ ],
+ "title": "CRASH-3 - tranexamic acid for the treatment of significant traumatic brain injury: study protocol for an international randomized, double-blind, placebo-controlled trial"
+}

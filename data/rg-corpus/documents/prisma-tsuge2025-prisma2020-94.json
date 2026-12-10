@@ -1,0 +1,1228 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-94",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "The effect of peer support in diabetes self-management education on glycemic control in patients with type 2 diabetes: a systematic review and meta-analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_94",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC8920738",
+  "doi": "10.4178/epih.e2021090",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "121df6d29a61243e46a9826b15f3c66462c24a3f62ad19e02c45be8b51ea7621",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "The effect of peer support in diabetes self-management education on glycemic control in patients with type 2 diabetes: a systematic review and meta-analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "OBJECTIVES"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Diabetes self-management education (DSME) programs are a strategy to maintain healthy behaviors."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Nevertheless, limited evidence has been reported from systematic evaluations of the effects of DSME integrated with peer support on glycemic control."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "This study aimed to review the effectiveness of DSME interventions integrated with peer support on glycemic control in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "METHODS"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "A systematic search was carried out in electronic databases, including PubMed, Cochrane Library, ProQuest, SpringerLink, ScienceDirect, Scopus, and Google Scholar, for English-language articles published from 2005 until 2020."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "The effect size was estimated as the standard mean difference (SMD)."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "The Cochrane Collaboration’s Risk of Bias tool was employed to assess the risk of bias."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "RESULTS"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Twelve studies were included in this study."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "DSME integrated with peer support effectively reduced glycated hemoglobin A1c (HbA1c) levels, with a statistically significant effect (SMD, -0.41; 95% confidence interval [CI], -0.69 to -0.13; p<0.001)."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Programs with a sample size <100 (SMD, -0.45; 95% CI, -0.79 to -0.11; p=0.009), duration of intervention ≤6 months (SMD, -0.52; 95% CI, -0.96 to -0.07; p=0.020), baseline HbA1c <8.5% (SMD, -0.42; 95% CI, -0.77 to -0.07; p=0.020), delivery by group (SMD, -0.28; 95% CI, -0.51 to -0.06; p=0.010), and high frequency of contact (SMD, -0.29; 95% CI, -0.48 to -0.10; p=0.003) had statistically significant effects on reducing HbA1c levels in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "CONCLUSIONS"
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "DSME integrated with peer support effectively enhances glycemic control in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Programs with smaller participants groups, shorter interventions, weekly meetings, and closer group sessions improved glycemic control in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "Keywords: Peer support, Randomized controlled trial, Type 2 diabetes, Meta-analysis"
+  },
+  {
+   "sid": "s0018",
+   "section": "INTRODUCTION",
+   "text": "INTRODUCTION"
+  },
+  {
+   "sid": "s0019",
+   "section": "INTRODUCTION",
+   "text": "The prevalence of diabetes has dramatically grown in all regions and countries worldwide, with increases of 2-4% per year."
+  },
+  {
+   "sid": "s0020",
+   "section": "INTRODUCTION",
+   "text": "The global prevalence of diabetes in 2019 was estimated to be 9.3% (463 million individuals), and is anticipated to grow to 10.2% (578 million) by 2030 and 10.9% (700 million) by 2045."
+  },
+  {
+   "sid": "s0021",
+   "section": "INTRODUCTION",
+   "text": "Type 2 diabetes accounts for more than 90% of patients with diabetes [1]; in addition to its high prevalence and incidence, the serious complications and increased mortality associated with type 2 diabetes have made it a major healthcare problem in all nations [2]."
+  },
+  {
+   "sid": "s0022",
+   "section": "INTRODUCTION",
+   "text": "Type 2 diabetes is a chronic disease, the major characteristic of which is hyperglycemia [3]."
+  },
+  {
+   "sid": "s0023",
+   "section": "INTRODUCTION",
+   "text": "Severe hyperglycemia in diabetes leads to chronic and acute complications [4]."
+  },
+  {
+   "sid": "s0024",
+   "section": "INTRODUCTION",
+   "text": "Acute complications include diabetic ketoacidosis and hypoglycemia, while chronic complications can be microvascular (retinopathy, nephropathy, neuropathy) or macrovascular (peripheral arterial disease, stroke, ischemic heart disease) [3]."
+  },
+  {
+   "sid": "s0025",
+   "section": "INTRODUCTION",
+   "text": "Patients with type 2 diabetes need complex care to control acute complications and reduce their risk of long-term complications."
+  },
+  {
+   "sid": "s0026",
+   "section": "INTRODUCTION",
+   "text": "Patients with type 2 diabetes require not only ongoing medical care, but also diabetes self-management, which patients must do themselves."
+  },
+  {
+   "sid": "s0027",
+   "section": "INTRODUCTION",
+   "text": "Effective glycemic control is a vital component of the management of patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0028",
+   "section": "INTRODUCTION",
+   "text": "A healthy lifestyle, appropriate diet, and medication adherence are essential factors for good glycemic control [5]."
+  },
+  {
+   "sid": "s0029",
+   "section": "INTRODUCTION",
+   "text": "The American Diabetes Association has recommended glycated hemoglobin A1c (HbA1c) as the established standard measurement for assessing glycemic control in individuals with diabetes."
+  },
+  {
+   "sid": "s0030",
+   "section": "INTRODUCTION",
+   "text": "Following the guidelines, an HbA1c level of around 7% indicates good glycemic control [2]."
+  },
+  {
+   "sid": "s0031",
+   "section": "INTRODUCTION",
+   "text": "HbA1c reflects glycemic control over the past 2 months or 3 months, and it is broadly used as a reference for the prognosis, diagnosis, and therapy in patients with diabetes mellitus (DM) [6]."
+  },
+  {
+   "sid": "s0032",
+   "section": "INTRODUCTION",
+   "text": "However, many patients with diabetes fail to reach glycemic control targets due to the complex nature of type 2 diabetes self-management."
+  },
+  {
+   "sid": "s0033",
+   "section": "INTRODUCTION",
+   "text": "Hence, patients with diabetes need self-management education to assist them in comprehending and dealing with the disease."
+  },
+  {
+   "sid": "s0034",
+   "section": "INTRODUCTION",
+   "text": "Diabetes education about health behaviors, including diet, medication adherence, blood glucose self-monitoring, and physical activity, is essential for successful diabetes management [7]."
+  },
+  {
+   "sid": "s0035",
+   "section": "INTRODUCTION",
+   "text": "Diabetes self-management education (DSME) is a strategy used to optimize glycemic control by educating people about self-management and helping people to maintain healthy behaviors."
+  },
+  {
+   "sid": "s0036",
+   "section": "INTRODUCTION",
+   "text": "DSME encourages patients to acquire the information, abilities, and capacities necessary for diabetes self-care [8]."
+  },
+  {
+   "sid": "s0037",
+   "section": "INTRODUCTION",
+   "text": "DSME programs are also effective for preventing the complications of diabetes and enhancing health outcomes in patients with diabetes."
+  },
+  {
+   "sid": "s0038",
+   "section": "INTRODUCTION",
+   "text": "Previous systematic reviews have reported that DSME programs were effective for diabetes outcomes, including glycemic control, knowledge of diabetes, self-management skills, and self-efficacy [9,10]."
+  },
+  {
+   "sid": "s0039",
+   "section": "INTRODUCTION",
+   "text": "DSME is vital for diabetes self-management, but sustaining appropriate behaviors is also required to maintain patient self-management in an ongoing program."
+  },
+  {
+   "sid": "s0040",
+   "section": "INTRODUCTION",
+   "text": "In this regard, peer support may be a critical way to provide successful diabetes self-management [11,12]."
+  },
+  {
+   "sid": "s0041",
+   "section": "INTRODUCTION",
+   "text": "Peer support in diabetes self-management allows patients to engage in mutual knowledge-sharing, collaborative problem-solving, and emotional support for the stresses of dealing with type 2 diabetes."
+  },
+  {
+   "sid": "s0042",
+   "section": "INTRODUCTION",
+   "text": "However, although the benefits of DSME have been discussed [13,14], to the best of the authors’ knowledge, few meta-analyses have explicitly investigated peer support in the literature on DSME."
+  },
+  {
+   "sid": "s0043",
+   "section": "INTRODUCTION",
+   "text": "Hence, this meta-analysis aimed to investigate DSME interventions integrated with and focused on peer support as an essential component of diabetes self-management and to examine the effect of DSME interventions integrated with peer support on enhancing glycemic control in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0044",
+   "section": "MATERIALS AND METHODS",
+   "text": "MATERIALS AND METHODS"
+  },
+  {
+   "sid": "s0045",
+   "section": "MATERIALS AND METHODS",
+   "text": "A meta-analysis was conducted of randomized controlled trials (RCTs) comparing peer support integrated with DSME with usual care or less intense self-management interventions."
+  },
+  {
+   "sid": "s0046",
+   "section": "MATERIALS AND METHODS",
+   "text": "This meta-analysis was reported in accordance with the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guideline [15]."
+  },
+  {
+   "sid": "s0047",
+   "section": "MATERIALS AND METHODS",
+   "text": "Search strategy"
+  },
+  {
+   "sid": "s0048",
+   "section": "MATERIALS AND METHODS",
+   "text": "A comprehensive search was conducted to find relevant English-language articles from electronic databases and the gray literature published between 2005 and 2020."
+  },
+  {
+   "sid": "s0049",
+   "section": "MATERIALS AND METHODS",
+   "text": "Electronic databases including PubMed, Cochrane Library, ProQuest, SpringerLink, ScienceDirect, Scopus, and Google Scholar were utilized to search for relevant articles."
+  },
+  {
+   "sid": "s0050",
+   "section": "MATERIALS AND METHODS",
+   "text": "Literature searches were carried out to identify studies investigating the effects of peer support integrated with a DSME program on enhancing glycemic control in patients with type 2 DM."
+  },
+  {
+   "sid": "s0051",
+   "section": "MATERIALS AND METHODS",
+   "text": "An initial search was performed based on the PICO (participants, comparison, intervention, and outcomes) framework and key terms."
+  },
+  {
+   "sid": "s0052",
+   "section": "MATERIALS AND METHODS",
+   "text": "The following key terms were used: “type 2 diabetes”[MeSH] OR “type 2 diabetes mellitus”[tiab] AND “diabetes self-management education”[tw] OR “DSME”[tw] AND “peer”[tiab] AND “peer support”[tiab] AND “peer group”[tw] AND “glycosylated hemoglobin”[MeSH] OR “HbA1c”[tw] AND “glycemic control”[tw]."
+  },
+  {
+   "sid": "s0053",
+   "section": "MATERIALS AND METHODS",
+   "text": "In addition, publications from non-profit organizations, such as the Centers for Disease Control and Prevention, World Health Organization, and American Diabetes Association, were employed to search the gray literature."
+  },
+  {
+   "sid": "s0054",
+   "section": "MATERIALS AND METHODS",
+   "text": "Inclusion and exclusion criteria"
+  },
+  {
+   "sid": "s0055",
+   "section": "MATERIALS AND METHODS",
+   "text": "In this study, the inclusion criteria were RCTs including individuals with type 2 diabetes that used DSME integrated with peer support as an intervention program."
+  },
+  {
+   "sid": "s0056",
+   "section": "MATERIALS AND METHODS",
+   "text": "Studies were included if they were non-RCTs, did not use DSME as intervention, did not include a peer support component, had an inappropriate population, or did not measure HbA1c as the outcome."
+  },
+  {
+   "sid": "s0057",
+   "section": "MATERIALS AND METHODS",
+   "text": "Study selection"
+  },
+  {
+   "sid": "s0058",
+   "section": "MATERIALS AND METHODS",
+   "text": "A screening process was independently conducted by 2 authors (BM and DGT)."
+  },
+  {
+   "sid": "s0059",
+   "section": "MATERIALS AND METHODS",
+   "text": "In the first stage, reviewers independently extracted information from potentially relevant titles and abstracts."
+  },
+  {
+   "sid": "s0060",
+   "section": "MATERIALS AND METHODS",
+   "text": "The screened studies were then included in the second stage for a full-text review."
+  },
+  {
+   "sid": "s0061",
+   "section": "MATERIALS AND METHODS",
+   "text": "Again, independently, the 2 authors read and evaluated the full-text articles based on predefined exclusion and inclusion criteria."
+  },
+  {
+   "sid": "s0062",
+   "section": "MATERIALS AND METHODS",
+   "text": "Finally, the 2 authors compared the results, and any differences were resolved by reaching a consensus."
+  },
+  {
+   "sid": "s0063",
+   "section": "MATERIALS AND METHODS",
+   "text": "Through this process, articles qualifying for the meta-analysis were included."
+  },
+  {
+   "sid": "s0064",
+   "section": "MATERIALS AND METHODS",
+   "text": "Extraction of data"
+  },
+  {
+   "sid": "s0065",
+   "section": "MATERIALS AND METHODS",
+   "text": "Two authors independently (AA and BM) extracted data from the included articles into a structured table."
+  },
+  {
+   "sid": "s0066",
+   "section": "MATERIALS AND METHODS",
+   "text": "The extracted data consisted of the first author, year of publication, study design, settings, country, duration of diabetes, mean participant age, sample size, and HbA1c level at baseline and end of the study."
+  },
+  {
+   "sid": "s0067",
+   "section": "MATERIALS AND METHODS",
+   "text": "Additionally, information was recorded on the intervention characteristics, including the type of enrollment criteria for peers, peer support, training for peers, frequency of contact, mode of delivery, number of contact hours per session, duration of the intervention, and definitions of the intervention and control groups."
+  },
+  {
+   "sid": "s0068",
+   "section": "MATERIALS AND METHODS",
+   "text": "Bias and quality assessment"
+  },
+  {
+   "sid": "s0069",
+   "section": "MATERIALS AND METHODS",
+   "text": "This study used the Cochrane Collaboration’s Risk of Bias tool to evaluate the risk of bias in the included studies by 2 authors independently (BM and DGT)."
+  },
+  {
+   "sid": "s0070",
+   "section": "MATERIALS AND METHODS",
+   "text": "The risk of bias was examined using the Cochrane Collaboration’s Risk of Bias tool in terms of the following criteria: allocation concealment (selection bias), random sequence generation (selection bias), blinding participants and personnel (performance bias), incomplete outcome data (attrition bias), blinding of outcome assessment (detection bias), selective reporting of outcomes (reporting bias), and other biases [16]."
+  },
+  {
+   "sid": "s0071",
+   "section": "MATERIALS AND METHODS",
+   "text": "The risk of bias for each domain was rated as high, low, or unclear."
+  },
+  {
+   "sid": "s0072",
+   "section": "MATERIALS AND METHODS",
+   "text": "Statistical analysis"
+  },
+  {
+   "sid": "s0073",
+   "section": "MATERIALS AND METHODS",
+   "text": "By utilizing Review Manager (RevMan) version 5.3 (Cochrane Collaboration, London, UK) and Stata version 16 (StataCorp., College Station, TX, USA), statistical analyses were performed to investigate the effects of interventions on glycemic control."
+  },
+  {
+   "sid": "s0074",
+   "section": "MATERIALS AND METHODS",
+   "text": "The extracted data, including the number of participants, mean, and standard deviation, were entered into RevMan."
+  },
+  {
+   "sid": "s0075",
+   "section": "MATERIALS AND METHODS",
+   "text": "The effect size was calculated as the standardized mean difference (SMD) with a confidence interval (CI) of 95%, and a 2-sided p-value less than 0.05 signifying a statistically significant difference between groups."
+  },
+  {
+   "sid": "s0076",
+   "section": "MATERIALS AND METHODS",
+   "text": "The pooled SMD was utilized to estimate the effect of peer support integrated with DSME on glycemic control in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0077",
+   "section": "MATERIALS AND METHODS",
+   "text": "The heterogeneity between studies was measured statistically by using the intuitive index (I2), which reflects the total variation across studies (described as a percentage) because of heterogeneity instead of sampling error [17]."
+  },
+  {
+   "sid": "s0078",
+   "section": "MATERIALS AND METHODS",
+   "text": "An I2 value of more than 50% indicates substantial heterogeneity [18]."
+  },
+  {
+   "sid": "s0079",
+   "section": "MATERIALS AND METHODS",
+   "text": "Random-effect analysis models are used if heterogeneity is detected by an I2 value more than 50% [19]."
+  },
+  {
+   "sid": "s0080",
+   "section": "MATERIALS AND METHODS",
+   "text": "Publication bias was assessed by the Begg and Egger tests [20,21], as well as the funnel plot asymmetry test."
+  },
+  {
+   "sid": "s0081",
+   "section": "MATERIALS AND METHODS",
+   "text": "A symmetrically distributed shape of a funnel plot indicates no potential publication bias; otherwise, an asymmetrical shape of a funnel plot signifies potential publication bias [22]."
+  },
+  {
+   "sid": "s0082",
+   "section": "MATERIALS AND METHODS",
+   "text": "Potential publication bias was identified statistically if both the Begg and Egger tests had p-values less than 0.05."
+  },
+  {
+   "sid": "s0083",
+   "section": "MATERIALS AND METHODS",
+   "text": "In order to provide more detailed results, the authors performed subgroup analyses on the basis of the studies’ characteristics."
+  },
+  {
+   "sid": "s0084",
+   "section": "MATERIALS AND METHODS",
+   "text": "The following subgroups were included: (1) sample size, divided into < 100 or ≥ 100; (2) intervention duration, divided into ≤6 months or >6 months; (3) baseline HbA1c (<8.5 or ≥8.5%); (4) the type of intervention delivery, divided into the individual, group, and combinations of individual and group interventions; and (5) the frequency of contacts, divided into low (less than 1 contact per month), moderate (1 or 2 contacts per month), and high (more than 2 contacts in a month)."
+  },
+  {
+   "sid": "s0085",
+   "section": "MATERIALS AND METHODS",
+   "text": "Ethics statement"
+  },
+  {
+   "sid": "s0086",
+   "section": "MATERIALS AND METHODS",
+   "text": "This article does not contain any studies with human participants performed by any of the authors."
+  },
+  {
+   "sid": "s0087",
+   "section": "RESULTS",
+   "text": "RESULTS"
+  },
+  {
+   "sid": "s0088",
+   "section": "RESULTS",
+   "text": "In total, 820 published articles were collected from online databases, including PubMed, ProQuest, Cochrane Library, ScienceDirect, SpringerLink, and Google Scholar."
+  },
+  {
+   "sid": "s0089",
+   "section": "RESULTS",
+   "text": "All articles were published between 2005 to 2020."
+  },
+  {
+   "sid": "s0090",
+   "section": "RESULTS",
+   "text": "After deleting duplicates, 784 abstracts were obtained."
+  },
+  {
+   "sid": "s0091",
+   "section": "RESULTS",
+   "text": "After the review of abstracts, 42 articles were chosen for full-text review."
+  },
+  {
+   "sid": "s0092",
+   "section": "RESULTS",
+   "text": "Thirty articles were excluded for various reasons, such as the intervention not meeting the established criteria for DSME, not including peer support components, having an inappropriate population (e.g., type 1 DM), not having a RCT design, and not measuring the outcome of interest."
+  },
+  {
+   "sid": "s0093",
+   "section": "RESULTS",
+   "text": "Twelve articles were selected for the qualitative synthesis, and 12 articles were eligible according to the inclusion criteria [23-34]."
+  },
+  {
+   "sid": "s0094",
+   "section": "RESULTS",
+   "text": "Figure 1 presents the PRISMA flowchart of the article selection process."
+  },
+  {
+   "sid": "s0095",
+   "section": "RESULTS",
+   "text": "PRISMA (Preferred Report ing Items for Systematic Reviews and Meta-Analyses) flowchart."
+  },
+  {
+   "sid": "s0096",
+   "section": "RESULTS",
+   "text": "DSME, diabetes self-management education; DM, diabetes mellitus; RCT, randomized controlled trial."
+  },
+  {
+   "sid": "s0097",
+   "section": "RESULTS",
+   "text": "Characteristics of the included studies"
+  },
+  {
+   "sid": "s0098",
+   "section": "RESULTS",
+   "text": "The characteristics of the included studies can be found in Table 1."
+  },
+  {
+   "sid": "s0099",
+   "section": "RESULTS",
+   "text": "Data were extracted on the author, year of publication, country, study design, setting, age, sample size, HbA1c levels, type of peer support, type of delivery, frequency of contact, and duration of intervention."
+  },
+  {
+   "sid": "s0100",
+   "section": "RESULTS",
+   "text": "Five studies were carried out in the United States and 1 each in Vietnam, China, Jamaica, the Philippines, Australia, Canada, and Hong Kong."
+  },
+  {
+   "sid": "s0101",
+   "section": "RESULTS",
+   "text": "Overall, 1,896 participants were included in this study from all articles."
+  },
+  {
+   "sid": "s0102",
+   "section": "RESULTS",
+   "text": "The sample size of studies ranged from 31 to 159."
+  },
+  {
+   "sid": "s0103",
+   "section": "RESULTS",
+   "text": "The mean HbA1c levels at baseline ranged from 6.3% to 10.5%."
+  },
+  {
+   "sid": "s0104",
+   "section": "RESULTS",
+   "text": "Meanwhile, the mean HbA1c levels after the intervention fluctuated from 6.4% to 9.7%."
+  },
+  {
+   "sid": "s0105",
+   "section": "RESULTS",
+   "text": "Characteristics of the included studies"
+  },
+  {
+   "sid": "s0106",
+   "section": "RESULTS",
+   "text": "Bias and quality of the included studies"
+  },
+  {
+   "sid": "s0107",
+   "section": "RESULTS",
+   "text": "Because of random sequence generation, 6 studies had a low risk of selection bias, while the risk of bias was unclear for 6 studies."
+  },
+  {
+   "sid": "s0108",
+   "section": "RESULTS",
+   "text": "Regarding concealment of allocation, 3 studies described a high risk of bias, 1 study had a low risk of bias, and 8 studies did not describe allocation concealment."
+  },
+  {
+   "sid": "s0109",
+   "section": "RESULTS",
+   "text": "The risk of performance bias because of blinding of personnel and participants was high for 4 studies and low for 3 studies, whereas 5 studies did not explain the blinding of personnel and participants."
+  },
+  {
+   "sid": "s0110",
+   "section": "RESULTS",
+   "text": "Two studies had a high risk of detection bias based on their description of the blinding of outcome assessment, 3 studies had a low risk of bias, and 7 studies did not describe this process."
+  },
+  {
+   "sid": "s0111",
+   "section": "RESULTS",
+   "text": "There was a low risk of attrition bias due to incomplete outcome data in 8 studies, 3 studies did not describe incomplete outcomes, and only 1 study described a high risk of bias."
+  },
+  {
+   "sid": "s0112",
+   "section": "RESULTS",
+   "text": "All 12 studies had a low risk of bias for selective reporting."
+  },
+  {
+   "sid": "s0113",
+   "section": "RESULTS",
+   "text": "In terms of other sources of bias, 4 studies had a high risk based on their descriptions, 7 studies did not contain a relevant description, and 1 study had a low risk of other bias (Supplementary Material 1)."
+  },
+  {
+   "sid": "s0114",
+   "section": "RESULTS",
+   "text": "The overall evidence was originally evaluated as highquality."
+  },
+  {
+   "sid": "s0115",
+   "section": "RESULTS",
+   "text": "However, due to the heterogeneity of the study findings, the quality of evidence was downgraded from high to moderate."
+  },
+  {
+   "sid": "s0116",
+   "section": "RESULTS",
+   "text": "Intervention effects on glycemic control"
+  },
+  {
+   "sid": "s0117",
+   "section": "RESULTS",
+   "text": "Table 2 displays the effect size and 95% CI of the included studies."
+  },
+  {
+   "sid": "s0118",
+   "section": "RESULTS",
+   "text": "The peer support programs’ impact on patients’ HbA1c was evaluated in 12 studies."
+  },
+  {
+   "sid": "s0119",
+   "section": "RESULTS",
+   "text": "Due to significant heterogeneity, a random-effect model was employed to evaluate possible HbA1c differences between the control and intervention groups."
+  },
+  {
+   "sid": "s0120",
+   "section": "RESULTS",
+   "text": "There was a decrease in HbA1c levels in the intervention group compared to the control group."
+  },
+  {
+   "sid": "s0121",
+   "section": "RESULTS",
+   "text": "The pooled effect size (SMD) was -0.41 (95% CI, -0.69 to -0.13), and it was statistically significant (p=0.004), favoring peer support over usual care."
+  },
+  {
+   "sid": "s0122",
+   "section": "RESULTS",
+   "text": "High and statistically significant heterogeneity was found among the studies in terms of changes in HbA1c (I2 = 88%, p<0.001) (Figure 2)."
+  },
+  {
+   "sid": "s0123",
+   "section": "RESULTS",
+   "text": "The results of the publication bias assessment showed no statistically publication bias according to the Begg test (p=0.410) and Egger test (p=0.519), and a symmetrical funnel plot indicated no risk of publication bias (Supplementary Material 2)."
+  },
+  {
+   "sid": "s0124",
+   "section": "RESULTS",
+   "text": "Subgroup analyses"
+  },
+  {
+   "sid": "s0125",
+   "section": "RESULTS",
+   "text": "Forest plot of the overall included studies."
+  },
+  {
+   "sid": "s0126",
+   "section": "RESULTS",
+   "text": "DSME, diabetes self-management education; SD, standard deviation; CI, confidence interval."
+  },
+  {
+   "sid": "s0127",
+   "section": "RESULTS",
+   "text": "Subgroup analysis based on sample size"
+  },
+  {
+   "sid": "s0128",
+   "section": "RESULTS",
+   "text": "A subgroup analysis was performed for sample size (< 100 vs. ≥ 100)."
+  },
+  {
+   "sid": "s0129",
+   "section": "RESULTS",
+   "text": "The effect size was larger in studies with a sample size < 100 (SMD, -0.45; 95% CI, -0.79 to -0.11) than in those with a sample size ≥ 100 (SMD, -0.33; 95% CI, -0.87 to 0.20), and the effect size was only statistically significant in the smaller studies (p=0.009 vs. p=0.220)."
+  },
+  {
+   "sid": "s0130",
+   "section": "RESULTS",
+   "text": "The heterogeneity was higher for studies with a sample size ≥ 100 (I2=94%) than in those with a sample size < 100 (I2=84%), and it was statistically significant in both groups (p<0.001 for both)."
+  },
+  {
+   "sid": "s0131",
+   "section": "RESULTS",
+   "text": "No potential publication bias was detected in studies with a sample size < 100 according to the Begg test (p=0.620) and Egger test (p=0.413) or in those with a sample size ≥ 100 according to the Egger test (p=0.988) and Begg test (p=0.496)."
+  },
+  {
+   "sid": "s0132",
+   "section": "RESULTS",
+   "text": "Subgroup analysis based on duration of intervention"
+  },
+  {
+   "sid": "s0133",
+   "section": "RESULTS",
+   "text": "A subgroup analysis was done for studies with intervention durations of ≤ 6 months and > 6 months."
+  },
+  {
+   "sid": "s0134",
+   "section": "RESULTS",
+   "text": "The effect size was larger in studies with a ≤ 6-month intervention duration (SMD, -0.52; 95% CI, -0.96 to -0.07) than in those with a > 6-month duration (SMD, -0.32; 95% CI, -0.71 to 0.08), and it was only statistically significant in the shorter group (p=0.020 vs. p=0.120)."
+  },
+  {
+   "sid": "s0135",
+   "section": "RESULTS",
+   "text": "The heterogeneity was lower in the studies with a ≤ 6-month intervention duration (I2=89%) than in those with a > 6-month duration of the intervention (I2=90%), and it was statistically significant in both groups (p<0.001 in both)."
+  },
+  {
+   "sid": "s0136",
+   "section": "RESULTS",
+   "text": "According to the Begg test (p=0.188) and the Egger test (p=0.108) for studies with a ≤ 6-month duration of intervention, no potential publication bias was detected."
+  },
+  {
+   "sid": "s0137",
+   "section": "RESULTS",
+   "text": "Likewise, no potential publication bias was detected for studies with a > 6-month duration of intervention according to the Begg test (p=0.573) and the Egger test (p=0.358)."
+  },
+  {
+   "sid": "s0138",
+   "section": "RESULTS",
+   "text": "Subgroup analysis based on the baseline HbA1c level"
+  },
+  {
+   "sid": "s0139",
+   "section": "RESULTS",
+   "text": "A subgroup analysis was conducted for according to the baseline HbA1c level (< 8.5 vs. ≥ 8.5%)."
+  },
+  {
+   "sid": "s0140",
+   "section": "RESULTS",
+   "text": "There was larger effect size in studies where the participants had a baseline HbA1c level < 8.5% (SMD, -0.42; 95% CI, -0.77 to -0.07) than in those where the participants had baseline HbA1c levels ≥ 8.5% (SMD, -0.36; 95% CI, -0.62 to -0.10); the effect size was statistically significant in both groups (p=0.020 and p=0.006, respectively)."
+  },
+  {
+   "sid": "s0141",
+   "section": "RESULTS",
+   "text": "There was high and significant heterogeneity in studies with a baseline HbA1c level < 8.5% (I2=91%, p<0.001), while heterogeneity was low and non-significant in studies with a baseline HbA1c ≥ 8.5% (I2=11%, p=0.320)."
+  },
+  {
+   "sid": "s0142",
+   "section": "RESULTS",
+   "text": "Publication bias was not detected according to the Begg test (p=0.404) or the Egger test (p=0.540) for studies with a baseline HbA1c < 8.5%."
+  },
+  {
+   "sid": "s0143",
+   "section": "RESULTS",
+   "text": "No publication bias was detected for studies with a baseline HbA1c ≥ 8.5% according to the Begg test (p=0.601) or the Egger test (p=0.692)."
+  },
+  {
+   "sid": "s0144",
+   "section": "RESULTS",
+   "text": "Subgroup analysis based on the type of intervention delivery"
+  },
+  {
+   "sid": "s0145",
+   "section": "RESULTS",
+   "text": "A subgroup analysis was carried out based on the type of intervention delivery (group or combination of individual and group)."
+  },
+  {
+   "sid": "s0146",
+   "section": "RESULTS",
+   "text": "There was no subgroup analysis for individual delivery alone because there were no programs with individual delivery alone included in the studies."
+  },
+  {
+   "sid": "s0147",
+   "section": "RESULTS",
+   "text": "There were significant differences in the HbA1c level in participants in studies with group delivery (SMD, -0.28; 95% CI, -0.51 to -0.06; p=0.010)."
+  },
+  {
+   "sid": "s0148",
+   "section": "RESULTS",
+   "text": "The effect size among participants in interventions with a combined delivery was larger than in those with group delivery, but it was not statistically significant (SMD, -0.53; 95% CI, -1.07 to 0.02; p=0.060)."
+  },
+  {
+   "sid": "s0149",
+   "section": "RESULTS",
+   "text": "The heterogeneity was higher in the studies with a combined delivery (I2=92%) than in the studies with group delivery (I2=70%), and it was statistically significant in both groups (p<0.001 and p=0.005, respectively)."
+  },
+  {
+   "sid": "s0150",
+   "section": "RESULTS",
+   "text": "Publication bias was not identified by the Begg test (p=0.188) or the Egger test (p=0.072) for the studies with group delivery, and no potential publication bias existed according to the Begg test (p=0.851) or the Egger test (p=0.780) for studies with a combined delivery."
+  },
+  {
+   "sid": "s0151",
+   "section": "RESULTS",
+   "text": "Subgroup analysis based on the frequency of contact"
+  },
+  {
+   "sid": "s0152",
+   "section": "RESULTS",
+   "text": "A subgroup analysis was conducted on the basis of the frequency of contact (low, moderate, or high)."
+  },
+  {
+   "sid": "s0153",
+   "section": "RESULTS",
+   "text": "Statistically significant differences existed in HbA1c levels in participants of interventions with high contact frequency (SMD, -0.29; 95% CI, -0.48 to -0.10; p=0.003)."
+  },
+  {
+   "sid": "s0154",
+   "section": "RESULTS",
+   "text": "In the contrary, no statistically significant differences were found in HbA1c levels in participants of interventions with both low (SMD, -0.53; 95% CI, -1.60 to 0.54; p=0.330) and moderate contact frequency (SMD, -0.65; 95% CI, -1.71 to 0.40; p=0.220)."
+  },
+  {
+   "sid": "s0155",
+   "section": "RESULTS",
+   "text": "The heterogeneity was high and statistically significant for interventions with both low (I2=98%; p<0.001) and moderate contact frequency (I2=95%; p<0.001) than for those with high contact frequency, although heterogeneity was also significant in the high contact frequency group (I2=52%; p=0.050)."
+  },
+  {
+   "sid": "s0156",
+   "section": "RESULTS",
+   "text": "There was no potential for publication bias detected in the interventions with moderate contact frequency according to the Begg test (p=0.601) and the Egger test (p=0.494) or for those with high contact frequency according to the Begg test (p=0.652) and the Egger test (p=0.933)."
+  },
+  {
+   "sid": "s0157",
+   "section": "RESULTS",
+   "text": "In the low contact frequency group, a risk for publication bias was not statistically identified by the Begg test (p=0.317), but a risk was detected by the Egger test (p<0.001)."
+  },
+  {
+   "sid": "s0158",
+   "section": "RESULTS",
+   "text": "We presented forest plot of subgroup analyses in Supplementary Material 3."
+  },
+  {
+   "sid": "s0159",
+   "section": "DISCUSSION",
+   "text": "DISCUSSION"
+  },
+  {
+   "sid": "s0160",
+   "section": "DISCUSSION",
+   "text": "This meta-analysis investigated the effect of peer support integrated with DSME on glycemic control in patients with type 2 DM."
+  },
+  {
+   "sid": "s0161",
+   "section": "DISCUSSION",
+   "text": "A systematic review was conducted of 12 RCTs."
+  },
+  {
+   "sid": "s0162",
+   "section": "DISCUSSION",
+   "text": "Only RCTs were included in this meta-analysis study to ensure high validity of the results."
+  },
+  {
+   "sid": "s0163",
+   "section": "DISCUSSION",
+   "text": "The interventions consisted of peer support integrated with DSME compared to usual or standard care in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0164",
+   "section": "DISCUSSION",
+   "text": "This study found that peer support integrated with DSME significantly reduced HbA1c levels and improved glycemic control among participants in the intervention groups."
+  },
+  {
+   "sid": "s0165",
+   "section": "DISCUSSION",
+   "text": "This meta-analysis also found a significant impact of peer support integrated with DSME on HbA1c. There was a -0.41% (95% CI, -0.69 to -0.13) reduction in HbA1c in people who received peer support integrated with DSME management treatment."
+  },
+  {
+   "sid": "s0166",
+   "section": "DISCUSSION",
+   "text": "The estimated 0.41% improvement in glycemic control indexed by HbA1c was modest."
+  },
+  {
+   "sid": "s0167",
+   "section": "DISCUSSION",
+   "text": "However, the evidence suggests that modest improvements in glycemic control are large enough to generate significant reductions in the risk of developing microvascular or macrovascular complications [35,36]."
+  },
+  {
+   "sid": "s0168",
+   "section": "DISCUSSION",
+   "text": "A similar improvement in glycemic control was seen in another RCT with an educational program for type 2 diabetes [37,38]."
+  },
+  {
+   "sid": "s0169",
+   "section": "DISCUSSION",
+   "text": "The findings of this meta-analysis align with a previous DSME meta-analysis that found a reduction in HbA1c with significant results in patients with diabetes [39]."
+  },
+  {
+   "sid": "s0170",
+   "section": "DISCUSSION",
+   "text": "This study has significant implications for clinical research and practice in diabetes or public health."
+  },
+  {
+   "sid": "s0171",
+   "section": "DISCUSSION",
+   "text": "Glycemic control, as indexed by HbA1c, provides a reliable measure of hyperglycemia."
+  },
+  {
+   "sid": "s0172",
+   "section": "DISCUSSION",
+   "text": "HbA1c is also a significant indicator for predicting future complications [35,40,41]."
+  },
+  {
+   "sid": "s0173",
+   "section": "DISCUSSION",
+   "text": "Moreover, there was significant and high heterogeneity among the included studies (I2=88%, p<0.001)."
+  },
+  {
+   "sid": "s0174",
+   "section": "DISCUSSION",
+   "text": "This high heterogeneity suggests substantial inconsistency in the effects, as reflected by variation in the intervention characteristics."
+  },
+  {
+   "sid": "s0175",
+   "section": "DISCUSSION",
+   "text": "Due to this inconsistency, the quality of evidence was downgraded from high to moderate."
+  },
+  {
+   "sid": "s0176",
+   "section": "DISCUSSION",
+   "text": "Subgroup analyses were also performed to scrutinize the effect of peer support integrated with DSME on glycemic control based on intervention characteristics, including sample size (< 100 or ≥ 100), duration of the intervention (≤ 6 or > 6 months), HbA1c at baseline (< 8.5 or ≥ 8.5%), type of intervention delivery (individual, group, or combination), and frequency of contact (low, moderate, or high)."
+  },
+  {
+   "sid": "s0177",
+   "section": "DISCUSSION",
+   "text": "The subgroup analysis based on sample size showed larger effects (SMD, -0.45) in small studies than in large studies, and the effect in smaller studies was statistically significant (p=0.009)."
+  },
+  {
+   "sid": "s0178",
+   "section": "DISCUSSION",
+   "text": "This result is in line with a previous meta-analysis stating that sample size was associated with intervention duration."
+  },
+  {
+   "sid": "s0179",
+   "section": "DISCUSSION",
+   "text": "Smaller studies had shorter interventions, indicating that compact interventions may have a more significant effect [42]."
+  },
+  {
+   "sid": "s0180",
+   "section": "DISCUSSION",
+   "text": "The analysis of the intervention duration revealed a larger and significant effect in short interventions (SMD, -0.52) than in long interventions."
+  },
+  {
+   "sid": "s0181",
+   "section": "DISCUSSION",
+   "text": "This result is in line with prior evidence."
+  },
+  {
+   "sid": "s0182",
+   "section": "DISCUSSION",
+   "text": "Thus, the evidence suggests that behavioral and educational interventions with a short duration and follow-up are more effective in improving HbA1c levels, medication adherence, healthy diet, and physical activity [43,44]."
+  },
+  {
+   "sid": "s0183",
+   "section": "DISCUSSION",
+   "text": "The subgroup analysis results based on the baseline HbA1c value showed a significant effect."
+  },
+  {
+   "sid": "s0184",
+   "section": "DISCUSSION",
+   "text": "Interventions where participants’ baseline HbA1c levels were ≤ 8.5% had a larger effect, and it was statistically significant (SMD, -0.42; p=0.020), than those where the baseline HbA1c levels were≥ 8.5%."
+  },
+  {
+   "sid": "s0185",
+   "section": "DISCUSSION",
+   "text": "The evidence suggests that mean values of HbA1c baseline less than 9% are associated with glycemic control enhancement [45]."
+  },
+  {
+   "sid": "s0186",
+   "section": "DISCUSSION",
+   "text": "A higher baseline HbA1c may be correlated with a longer duration of diabetes."
+  },
+  {
+   "sid": "s0187",
+   "section": "DISCUSSION",
+   "text": "A shorter diabetes duration may be associated with a greater effect than a longer diabetes duration, since participants with a longer duration of diabetes may find it more difficult to change."
+  },
+  {
+   "sid": "s0188",
+   "section": "DISCUSSION",
+   "text": "The analysis according to the type of intervention delivery revealed that group interventions had a statistically significant effect on HbA1c levels (SMD, -0.28; p=0.010), and this effect was higher than interventions with other types of delivery."
+  },
+  {
+   "sid": "s0189",
+   "section": "DISCUSSION",
+   "text": "This result aligns with a previous meta-analysis showing that group interventions were better at optimizing outcomes for diabetes [44,46]."
+  },
+  {
+   "sid": "s0190",
+   "section": "DISCUSSION",
+   "text": "Peer support with a high contact frequency showed a statistically significant effect in terms of glycemic control (SMD, -0.29; p=0.003), and the effect size was higher than those of interventions with a low or moderate frequency of contact."
+  },
+  {
+   "sid": "s0191",
+   "section": "DISCUSSION",
+   "text": "This outcome is consistent with those of prior meta-analyses suggesting that a higher frequency of contact or intensity effectively improved glycemic control [42,47]."
+  },
+  {
+   "sid": "s0192",
+   "section": "DISCUSSION",
+   "text": "This finding signifies that peer-support interventions with a high frequency of contact should be implemented in participants with diabetes."
+  },
+  {
+   "sid": "s0193",
+   "section": "DISCUSSION",
+   "text": "Strength"
+  },
+  {
+   "sid": "s0194",
+   "section": "DISCUSSION",
+   "text": "This study has several strengths."
+  },
+  {
+   "sid": "s0195",
+   "section": "DISCUSSION",
+   "text": "Firstly, the PRISMA method was used to conduct a meta-analysis and systematic review."
+  },
+  {
+   "sid": "s0196",
+   "section": "DISCUSSION",
+   "text": "Secondly, a broad search strategy was employed to collect all relevant articles."
+  },
+  {
+   "sid": "s0197",
+   "section": "DISCUSSION",
+   "text": "Thirdly, 2 independent reviewers conducted the review process described in this study."
+  },
+  {
+   "sid": "s0198",
+   "section": "DISCUSSION",
+   "text": "Fourthly, only RCTs were included in this study to ensure high validity."
+  },
+  {
+   "sid": "s0199",
+   "section": "DISCUSSION",
+   "text": "Fifthly, subgroup analyses based on the study characteristics were conducted to identify essential findings."
+  },
+  {
+   "sid": "s0200",
+   "section": "DISCUSSION",
+   "text": "Limitation"
+  },
+  {
+   "sid": "s0201",
+   "section": "DISCUSSION",
+   "text": "There are several limitations of this review."
+  },
+  {
+   "sid": "s0202",
+   "section": "DISCUSSION",
+   "text": "First, this study was limited to only English-language articles; therefore, publication bias may have been an issue even though it was not detected by statistical tests."
+  },
+  {
+   "sid": "s0203",
+   "section": "DISCUSSION",
+   "text": "Moreover, the researchers were not aware of any unpublished articles that fulfilled this study’s criteria."
+  },
+  {
+   "sid": "s0204",
+   "section": "DISCUSSION",
+   "text": "Third, the quality of evidence was downgraded from high to moderate quality due to the high overall heterogeneity."
+  },
+  {
+   "sid": "s0205",
+   "section": "DISCUSSION",
+   "text": "Furthermore, the subgroup analyses were limited to only 5 characteristics, although future research could explore more characteristics, such as the study setting, participants’ education levels and socioeconomic status, the duration of diabetes, and complications of diabetes."
+  },
+  {
+   "sid": "s0206",
+   "section": "DISCUSSION",
+   "text": "Finally, there was a limited number of studies on peer support with DSME programs, meaning that further research is needed for more evidence."
+  },
+  {
+   "sid": "s0207",
+   "section": "DISCUSSION",
+   "text": "In addition, we were unable to evaluate the quality of peer support and intervention programs in each study."
+  },
+  {
+   "sid": "s0208",
+   "section": "DISCUSSION",
+   "text": "Variations may have existed due to potential differences in components of the program such as peer interactions, supervision, and education."
+  },
+  {
+   "sid": "s0209",
+   "section": "CONCLUSION",
+   "text": "CONCLUSION"
+  },
+  {
+   "sid": "s0210",
+   "section": "CONCLUSION",
+   "text": "Peer support integrated with DSME effectively enhances glycemic control in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0211",
+   "section": "CONCLUSION",
+   "text": "In addition, interventions with smaller groups, shorter durations, lower HbA1c baseline levels, group sessions, and high frequencies of sessions significantly enhanced glycemic control in patients with type 2 DM."
+  },
+  {
+   "sid": "s0212",
+   "section": "CONCLUSION",
+   "text": "Further clinical trials exploring peer support components integrated with DSME in different configurations are needed to obtain more substantial evidence in clinical practice both to find the most effective regimen and to determine the most cost-effective model for patients with type 2 DM."
+  },
+  {
+   "sid": "s0213",
+   "section": "CONCLUSION",
+   "text": "Healthcare providers should design compact intervention programs, involving smaller groups, shorter durations, weekly meetings, and closer group sessions with peer support involvement in order to implement self-management practice and improve glycemic control in patients with type 2 diabetes."
+  },
+  {
+   "sid": "s0214",
+   "section": "Acknowledgments",
+   "text": "Acknowledgments"
+  },
+  {
+   "sid": "s0215",
+   "section": "Acknowledgments",
+   "text": "We thank the authors of the studies included in this meta-analysis."
+  },
+  {
+   "sid": "s0216",
+   "section": "Footnotes",
+   "text": "Footnotes"
+  },
+  {
+   "sid": "s0217",
+   "section": "Footnotes",
+   "text": "The authors have no conflicts of interest to declare for this study."
+  },
+  {
+   "sid": "s0218",
+   "section": "Footnotes",
+   "text": "FUNDING"
+  },
+  {
+   "sid": "s0219",
+   "section": "Footnotes",
+   "text": "None."
+  },
+  {
+   "sid": "s0220",
+   "section": "Footnotes",
+   "text": "AUTHOR CONTRIBUTIONS"
+  },
+  {
+   "sid": "s0221",
+   "section": "Footnotes",
+   "text": "Conceptualization: AA, BM, RPF, DGT."
+  },
+  {
+   "sid": "s0222",
+   "section": "Footnotes",
+   "text": "Data curation: AA, BM."
+  },
+  {
+   "sid": "s0223",
+   "section": "Footnotes",
+   "text": "Formal analysis: AA, BM."
+  },
+  {
+   "sid": "s0224",
+   "section": "Footnotes",
+   "text": "Funding acquisition: None."
+  },
+  {
+   "sid": "s0225",
+   "section": "Footnotes",
+   "text": "Methodology: AA, BM."
+  },
+  {
+   "sid": "s0226",
+   "section": "Footnotes",
+   "text": "Project administration: AA, BM, RPF, DGT."
+  },
+  {
+   "sid": "s0227",
+   "section": "Footnotes",
+   "text": "Writing – original draft: AA, BM, RPF, DGT."
+  },
+  {
+   "sid": "s0228",
+   "section": "Footnotes",
+   "text": "Writing – review & editing: BM, RPF, DGT."
+  },
+  {
+   "sid": "s0229",
+   "section": "SUPPLEMENTARY MATERIALS",
+   "text": "SUPPLEMENTARY MATERIALS"
+  },
+  {
+   "sid": "s0230",
+   "section": "SUPPLEMENTARY MATERIALS",
+   "text": "Supplementary materials are available at https://www.e-epih.org/."
+  },
+  {
+   "sid": "s0231",
+   "section": "SUPPLEMENTARY MATERIALS",
+   "text": "Supplementary Material 1."
+  },
+  {
+   "sid": "s0232",
+   "section": "SUPPLEMENTARY MATERIALS",
+   "text": "Supplementary Material 2."
+  },
+  {
+   "sid": "s0233",
+   "section": "SUPPLEMENTARY MATERIALS",
+   "text": "Supplementary Material 3."
+  },
+  {
+   "sid": "s0234",
+   "section": "REFERENCES",
+   "text": "REFERENCES"
+  },
+  {
+   "sid": "s0235",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0236",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0237",
+   "section": "Associated Data",
+   "text": "Supplementary Material 1."
+  },
+  {
+   "sid": "s0238",
+   "section": "Associated Data",
+   "text": "Supplementary Material 2."
+  },
+  {
+   "sid": "s0239",
+   "section": "Associated Data",
+   "text": "Supplementary Material 3."
+  }
+ ]
+}

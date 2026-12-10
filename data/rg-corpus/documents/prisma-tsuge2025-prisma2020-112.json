@@ -1,0 +1,943 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-112",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "The effect of exercise on flow-mediated dilation in people with type 2 diabetes mellitus: a systematic review and meta-analysis of randomized controlled trials",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_112",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC11002232",
+  "doi": "10.3389/fendo.2024.1347399",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "d6490fc189c7d34c2c10d4ef774a410c6cbf5354639a3099a57131fb554ca3eb",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "The effect of exercise on flow-mediated dilation in people with type 2 diabetes mellitus: a systematic review and meta-analysis of randomized controlled trials"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "An increasing number of studies have investigated the effect of exercise on flow-mediated dilation (FMD) in people with type 2 diabetes mellitus (T2DM), while the findings were controversial."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "The primary aim of this systematic review and meta-analysis was to investigate the effect of exercise on FMD in T2DM patients, and the secondary aim was to investigate the optimal type, frequency, session duration, and weekly time of exercise for T2DM patients."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "Searches were conducted in PubMed, Cochrane Library, Scopus, Web of Science, Embase and EBSCO databases."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "The Cochrane risk of bias tool (RoB2) in randomized trial and Physiotherapy Evidence Database (PEDro) scale were used to assess the methodological quality of the included studies."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Results"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "From the 3636 search records initially retrieved, 13 studies met the inclusion criteria."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "Our meta-analysis revealed that exercise had a significant effect on improving FMD in T2DM patients [WMD, 2.18 (95% CI, 1.78-2.58), p < 0.00001, I2 = 38%], with high-intensity interval training (HIIT) being the most effective intervention type [HIIT, 2.62 (1.42-3.82); p < 0.0001; aerobic exercise, 2.20 (1.29-3.11), p < 0.00001; resistance exercise, 1.91 (0.01-3.82), p = 0.05; multicomponent training, 1.49 (0.15-2.83), p = 0.03]."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "In addition, a higher frequency [> 3 times, 3.06 (1.94-4.19), p < 0.00001; ≤ 3 times, 2.02 (1.59-2.45), p < 0.00001], a shorter session duration [< 60 min, 3.39 (2.07-4.71), p < 0.00001; ≥ 60 min, 1.86 (1.32-2.40), p < 0.00001], and a shorter weekly time [≤ 180 min, 2.40 (1.63-3.17), p < 0.00001; > 180 min, 2.11 (0.82-3.40), p = 0.001] were associated with larger improvements in FMD."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "This meta-analysis provides clinicians with evidence to recommended that T2DM patients participate in exercise, especially HIIT, more than 3 times per week for less than 60 min, with a target of 180 min per week being reached by increasing the frequency of exercise."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Systematic review registration"
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "https://www.crd.york.ac.uk/prospero, identifier CRD42023466575."
+  },
+  {
+   "sid": "s0015",
+   "section": "Introduction",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0016",
+   "section": "Introduction",
+   "text": "Type 2 diabetes mellitus (T2DM) is a prevalent chronic metabolic disease usually due to defective insulin secretion from pancreatic β-cells and a blunted insulin response in insulin-sensitive tissues (1)."
+  },
+  {
+   "sid": "s0017",
+   "section": "Introduction",
+   "text": "Patients with T2DM exhibit hyperglycemia, excessive release of free fatty acids (FFAs), insulin resistance, and hyperinsulinemia (2)."
+  },
+  {
+   "sid": "s0018",
+   "section": "Introduction",
+   "text": "Endothelial dysfunction, one of the pathological features of T2DM (3), is usually defined as decreased nitric oxide (NO) bioavailability (4), which may be triggered by elevated oxidative stress, leading to increased reactive oxidative substances (ROS), thereby impairing vascular endothelial function (4, 5)."
+  },
+  {
+   "sid": "s0019",
+   "section": "Introduction",
+   "text": "In addition, endothelial dysfunction and atherosclerosis are important factors affecting vascular complications in T2DM patients (6)."
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "text": "Endothelial dysfunction leads to a significantly increased risk of chronic diseases such as cardiovascular diseases (CVDs) and its associated complications (7, 8), which is a major cause of morbidity and mortality in T2DM patients (9)."
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "text": "A previous study showed that T2DM patients had a doubled risk of developing CVDs (10)."
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "text": "Flow-mediated dilation (FMD) is the non-invasive gold standard method for assessing arterial endothelial function (11, 12)."
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "text": "Several studies have demonstrated that brachial artery FMD serves as an independent predictor of cardiovascular events (13–15)."
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "text": "Therefore, it is important to develop programs to improve endothelial function for the prevention and treatment of T2DM and its associated chronic diseases (16)."
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "text": "Exercise, diet, and medication are important tools in the treatment of T2DM (17)."
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "text": "However, exercise interventions are more cost-effective and convenient than other interventions."
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "text": "Studies have shown that exercise can improve the health of T2DM patients, including cardiovascular function (18–20), inflammation (21), cognitive function, and metabolic health (22)."
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "text": "A meta-analysis showed that exercise had a significant effect on FMD in different populations (23)."
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "text": "With the consensus on exercise as a treatment for T2DM (17), the potential benefits of exercise on FMD in T2DM patients have attracted considerable attention (24–36)."
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "text": "However, the type of intervention can have a different impact on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0031",
+   "section": "Introduction",
+   "text": "Of these, aerobic exercise is the most studied type of exercise for T2DM and usually involves exercises that mobilize whole-body muscle groups, such as running, swimming, and brisk walking (37)."
+  },
+  {
+   "sid": "s0032",
+   "section": "Introduction",
+   "text": "In addition, traditional aerobic exercise tends to use lower intensity exercise, which means that a longer duration may be required to achieve the corresponding exercise effect."
+  },
+  {
+   "sid": "s0033",
+   "section": "Introduction",
+   "text": "Unfortunately, obesity is a common complication of T2DM, with 80% of T2DM patients having obesity (38)."
+  },
+  {
+   "sid": "s0034",
+   "section": "Introduction",
+   "text": "Due to limited mobility and peripheral neuropathy (39), it may be difficult for these patients to ensure good compliance when performing prolonged whole-body exercise (40)."
+  },
+  {
+   "sid": "s0035",
+   "section": "Introduction",
+   "text": "In such cases, using resistance exercise that stimulates localized muscle groups or using shorter high-intensity interval training (HIIT) sessions may be a better option (24, 40)."
+  },
+  {
+   "sid": "s0036",
+   "section": "Introduction",
+   "text": "However, the effect of exercise and other modalities on the efficacy of FMD in T2DM patients remains unclear."
+  },
+  {
+   "sid": "s0037",
+   "section": "Introduction",
+   "text": "Therefore, the primary aim of this systematic review and meta-analysis was to investigate the effect of exercise on FMD in T2DM patients, and the secondary aim was to investigate the optimal type, frequency, session duration, and weekly time of exercise for T2DM patients."
+  },
+  {
+   "sid": "s0038",
+   "section": "Introduction",
+   "text": "We hypothesized that exercise would significantly improve FMD in T2DM patients, with HIIT being the most effective type of intervention, and that the frequency and session duration would influence the efficacy of the exercise intervention, with the optimal combination being a higher frequency (more than 3 times per week) and a shorter session duration (less than 60 min)."
+  },
+  {
+   "sid": "s0039",
+   "section": "Methods",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0040",
+   "section": "Methods",
+   "text": "This study followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines (PRISMA, 2020) (41) and was registered on PROSPERO (CRD42023466575)."
+  },
+  {
+   "sid": "s0041",
+   "section": "Methods",
+   "text": "Search strategy"
+  },
+  {
+   "sid": "s0042",
+   "section": "Methods",
+   "text": "We searched the PubMed, Web of Science, Embase, EBSCO, Scopus, and Cochrane library for randomized controlled trials (RCTs) relating to the effect of exercise on endothelial function in T2DM patients from the inception dates to 20 February, 2024 ( Supplementary Table 1 )."
+  },
+  {
+   "sid": "s0043",
+   "section": "Methods",
+   "text": "Reference lists of relevant studies, including reviews and meta-analyses, were manually searched to identify additional relevant studies."
+  },
+  {
+   "sid": "s0044",
+   "section": "Methods",
+   "text": "The procedure was performed independently by two authors (BQ and YZ), and disagreement were resolved through discussion with the third author (LY)."
+  },
+  {
+   "sid": "s0045",
+   "section": "Methods",
+   "text": "Eligibility criteria"
+  },
+  {
+   "sid": "s0046",
+   "section": "Methods",
+   "text": "Inclusion criteria were: (1) RCTs; (2) using T2DM patients as subjects; (3) including an intervention and control groups; (4) using FMD as the outcome measure and the data were present as percentage."
+  },
+  {
+   "sid": "s0047",
+   "section": "Methods",
+   "text": "Exclusion criteria were: (1) non-English articles; (2) conference abstracts; (3) animal studies; (4) reviews."
+  },
+  {
+   "sid": "s0048",
+   "section": "Methods",
+   "text": "Data extraction"
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods",
+   "text": "The data extraction was conducted by two authors (BQ and YZ), including: (1) surname of the first author, publication year, and sample size; (2) categorized variable: intervention type [aerobic exercise, HIIT, resistance exercise, and multicomponent training (a training modality that involves different physical capacities in the same exercise session) (42)] and continuous variables: duration, session duration, frequency, and weekly time; (3) participants’ age and disease duration; and (4) mean and standard deviation (SD) values reflecting changes in FMD, as described previously (43)."
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods",
+   "text": "Methodological quality assessment"
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods",
+   "text": "The version 2 of the Cochrane risk of bias tool (RoB2) in randomized trial and Physiotherapy Evidence Database (PEDro) scale were used to assess the methodological quality of included studies (44, 45)."
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods",
+   "text": "RoB2 was assessed mainly from 7 items: random sequence generation (selection bias), allocation concealment (selection bias), blinding of participants and personnel (performance bias), blinding of outcome assessment (detection bias), incomplete outcome data (attrition bias), selective reporting (reporting bias), and other biases."
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods",
+   "text": "For PEDro scale, 11 items were evaluated, where studies scoring < 4 points, 4-5 points, 6-8 points, and > 9 points are considered poor, average, good, and excellent quality, respectively (46)."
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods",
+   "text": "Statistical analysis"
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods",
+   "text": "Weighted mean differences (WMDs) and 95% confidence intervals (CIs) were used to estimate the effects of exercise on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods",
+   "text": "For included studies reporting standard error (SE) or 95% CI, SD was calculated using the previously described formula (47)."
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods",
+   "text": "Heterogeneity was assessed using the I 2 static, where I 2 < 25% indicate no significant heterogeneity, 25% < I 2 < 50% indicate low heterogeneity, 50% < I 2 < 75% indicate moderate heterogeneity, and I 2 > 75% indicate high heterogeneity (48)."
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods",
+   "text": "Data were pooled using fixed effects models or random effects models when I 2 < 50% or I 2 ≥ 50%, respectively (49)."
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods",
+   "text": "Subgroup analysis, meta-regression analysis, and sensitivity analysis were used to interpret the results if there was a high heterogeneity (I 2 > 60%) (43)."
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "text": "For subgroup analyses, we examined the effect of intervention type (aerobic exercise, HIIT, resistance exercise, and multicomponent exercise), frequency (≤ 3 times and > 3 times), session duration (< 60 min and ≥ 60 min), and weekly time (≤ 180 min and > 180 min) on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "text": "Meta-regressions were conducted based on the participants’ age, disease duration, frequency, session duration, and weekly time."
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "text": "The forest plots were generated using Review manager software (Version 5.4; Cochrane Collaboration), and sensitivity analysis, meta-regressions, and funnel plot were performed using Stata software (Version 15.0, Stata Corp, College Station, Texas)."
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "text": "Statistical significance was considered for outcomes with a p < 0.05."
+  },
+  {
+   "sid": "s0064",
+   "section": "Results",
+   "text": "Results"
+  },
+  {
+   "sid": "s0065",
+   "section": "Results",
+   "text": "Study selection"
+  },
+  {
+   "sid": "s0066",
+   "section": "Results",
+   "text": "As shown in Figure 1 , 3636 studies were identified from 6 databases."
+  },
+  {
+   "sid": "s0067",
+   "section": "Results",
+   "text": "After excluding duplicates, 2248 studies remained, and after screening titles and abstracts, 32 studies remained."
+  },
+  {
+   "sid": "s0068",
+   "section": "Results",
+   "text": "Nineteen studies were excluded for the following reasons: (1) no control group (n = 9); (2) thesis (n = 5); (3) no data (n = 4); and (4) no RCTs (n = 1)."
+  },
+  {
+   "sid": "s0069",
+   "section": "Results",
+   "text": "Finally, 13 studies (24–36) met the inclusion criteria."
+  },
+  {
+   "sid": "s0070",
+   "section": "Results",
+   "text": "PRISMA flowchart of study selection."
+  },
+  {
+   "sid": "s0071",
+   "section": "Results",
+   "text": "Study characteristics"
+  },
+  {
+   "sid": "s0072",
+   "section": "Results",
+   "text": "As shown in Supplementary Table 2 , among the included studies, there were 290 T2DM patients in the 18 intervention groups and 233 T2DM patients in the 13 control groups."
+  },
+  {
+   "sid": "s0073",
+   "section": "Results",
+   "text": "Among the included studies, 3 studies (24, 30, 34) involved only women, 1 study (29) involved only men, and 9 studies (25–28, 31–35) involved both men and women."
+  },
+  {
+   "sid": "s0074",
+   "section": "Results",
+   "text": "The mean age of the participants ranged from 15.3 to 70.5 years."
+  },
+  {
+   "sid": "s0075",
+   "section": "Results",
+   "text": "The mean age of participants in 2 studies (24, 32) was < 45 years, and 11 studies (25–31, 33–36) involved participants with mean age ≥ 45 years."
+  },
+  {
+   "sid": "s0076",
+   "section": "Results",
+   "text": "The mean time from T2DM to intervention of participants ranged from 1.43 to 21.1 years."
+  },
+  {
+   "sid": "s0077",
+   "section": "Results",
+   "text": "Most interventions specified aerobic exercise (n = 7) (26, 28–31, 34, 35), high-intensity interval training (HIIT, n = 5) (24, 26–28, 31), resistance exercise (n = 3) (27, 30, 36), and multicomponent training (n = 3) (25, 32, 33)."
+  },
+  {
+   "sid": "s0078",
+   "section": "Results",
+   "text": "For aerobic exercise, the total duration of intervention ranged from 8 to 12 weeks, with an average of 11.3 weeks, the frequency of intervention per week was 3 times, and minutes of intervention per session ranged from 30 to 62 minutes, with an average of 54 minutes."
+  },
+  {
+   "sid": "s0079",
+   "section": "Results",
+   "text": "For HIIT, the total duration of intervention was 12 weeks, the frequency of intervention per week was 3 times, the number of intervals ranged from 3 to 11 times, with an average of 7 times, the interval time ranged from 1 to 3 minutes, with an average of 2 minutes, and the number of repetitions per session ranged from 4 to 12 times, with an average of 8 times."
+  },
+  {
+   "sid": "s0080",
+   "section": "Results",
+   "text": "For resistance exercise, the total duration of intervention was 12 weeks and the frequency of intervention per week was 3 times."
+  },
+  {
+   "sid": "s0081",
+   "section": "Results",
+   "text": "For multicomponent training, the total duration of intervention ranged from 12 to 24 weeks, with an average of 16 weeks, the frequency of intervention per week ranged from 3 to 5 times, and minutes of intervention per session ranged from 60 to 75 minutes, with an average of 67.5 minutes."
+  },
+  {
+   "sid": "s0082",
+   "section": "Results",
+   "text": "The session duration ranged from 19 to 75 min, while 1 study (36) did not provide information on session duration."
+  },
+  {
+   "sid": "s0083",
+   "section": "Results",
+   "text": "The frequency ranged from 3 to 5 times per week, and we calculated the weekly time based on frequency and session duration (42), which ranged from 90 to 300 min. The results of FMD in all included studies were presented as percentages."
+  },
+  {
+   "sid": "s0084",
+   "section": "Results",
+   "text": "Risk of bias"
+  },
+  {
+   "sid": "s0085",
+   "section": "Results",
+   "text": "The RoB2 was used to assess the quality of the included studies in terms of selection bias, performance bias, detection bias, attrition bias, reporting bias, and other bias ( Figure 2 )."
+  },
+  {
+   "sid": "s0086",
+   "section": "Results",
+   "text": "The PEDro scale showed that of the 13 included studies, 1 were of excellent quality and 12 was of good quality ( Supplementary Table 3 )."
+  },
+  {
+   "sid": "s0087",
+   "section": "Results",
+   "text": "Results of Cochrane risk of bias tool."
+  },
+  {
+   "sid": "s0088",
+   "section": "Results",
+   "text": "Meta-analysis results"
+  },
+  {
+   "sid": "s0089",
+   "section": "Results",
+   "text": "Effects of exercise on FMD in T2DM patients"
+  },
+  {
+   "sid": "s0090",
+   "section": "Results",
+   "text": "Exercise had a significant effect on improving FMD in T2DM patients [WMD, 2.18 (95% CI, 1.78-2.58); p < 0.00001; I 2 = 38%; Figure 3 ]."
+  },
+  {
+   "sid": "s0091",
+   "section": "Results",
+   "text": "Meta-analysis results of the effect of exercise on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0092",
+   "section": "Results",
+   "text": "Subgroup analysis"
+  },
+  {
+   "sid": "s0093",
+   "section": "Results",
+   "text": "As shown in Figure 4 , subgroup analysis showed that HIIT [WMD, 2.62 (95% CI, 1.42-3.82; p < 0.0001; I 2 = 23%], aerobic exercise [WMD, 2.20 (95% CI, 1.29-3.11); p < 0.00001; I 2 = 61%], resistance exercise [WMD, 1.91 (95% CI, 0.01-3.82); p = 0.05; I 2 = 37%], and multicomponent training [WMD, 1.49 (95% CI, 0.15-2.83); p = 0.03; I 2 = 0%] were effective in improving FMD in T2DM patients, with HIIT being the most effective intervention type."
+  },
+  {
+   "sid": "s0094",
+   "section": "Results",
+   "text": "Meta-analysis results of the effect of different types of intervention on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0095",
+   "section": "Results",
+   "text": "In addition, subgroup analyses indicated that a higher frequency [> 3 times, WMD, 3.06 (95% CI, 1.94-4.19); p < 0.00001; I 2 = 0%; ≤ 3 times, WMD, 2.02 (95% CI, 1.59-2.45); p < 0.00001; I 2 = 45%; Figure 5 ], a shorter session duration [< 60 min, WMD, 3.39 (95% CI, 2.07-4.71); p < 0.00001; I 2 = 27%; ≥ 60 min, WMD, 1.86 (95% CI, 1.32-2.40); p < 0.00001; I 2 = 24%; Figure 6 ], and a shorter weekly time (≤ 180 min, WMD, 2.40 [95% CI, 1.63-3.17); p < 0.00001; I 2 = 0%; > 180 min, WMD, 2.11 (95% CI, 0.82-3.40); p = 0.001; I 2 = 65%; Figure 7 ] were associated with larger improvements in FMD."
+  },
+  {
+   "sid": "s0096",
+   "section": "Results",
+   "text": "Meta-analysis results of the effect of the frequency of intervention on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0097",
+   "section": "Results",
+   "text": "Meta-analysis results of the effect of the duration of intervention per session on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0098",
+   "section": "Results",
+   "text": "Meta-analysis results of the effect of the duration of intervention per week on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0099",
+   "section": "Results",
+   "text": "Meta regression"
+  },
+  {
+   "sid": "s0100",
+   "section": "Results",
+   "text": "Meta-regression analyses were performed on intervention duration, session duration, frequency, weekly time, participants’ age, and disease duration."
+  },
+  {
+   "sid": "s0101",
+   "section": "Results",
+   "text": "No significant associations were observed between intervention duration (p = 0.128, Supplementary Figure 1 ), frequency (p = 0.144, Supplementary Figure 2 ), weekly time (p = 0.636, Supplementary Figure 3 ), session duration (p = 0.297, Supplementary Figure 4 ), age (p = 0.213, Supplementary Figure 5 ), or disease duration (p = 0.569, Supplementary Figure 6 ) and FMD."
+  },
+  {
+   "sid": "s0102",
+   "section": "Results",
+   "text": "Publication bias"
+  },
+  {
+   "sid": "s0103",
+   "section": "Results",
+   "text": "Possible publication bias was evaluated by the funnel plot ( Figure 8 )."
+  },
+  {
+   "sid": "s0104",
+   "section": "Results",
+   "text": "Visual inspection of the funnel plot suggested the absence of funnel plot asymmetry."
+  },
+  {
+   "sid": "s0105",
+   "section": "Results",
+   "text": "Based on the results of egger’s test, small sample size studies were insufficient to affect the final results (p = 0.775, Supplementary Table 4 )."
+  },
+  {
+   "sid": "s0106",
+   "section": "Results",
+   "text": "Funnel plot."
+  },
+  {
+   "sid": "s0107",
+   "section": "Results",
+   "text": "Sensitivity analysis"
+  },
+  {
+   "sid": "s0108",
+   "section": "Results",
+   "text": "Sensitivity analysis showed that there is no change in the direction or level of compatibility of the overall effect of exercise on FMD in T2DM patients when any of the included studies are omitted ( Supplementary Figure 7 )."
+  },
+  {
+   "sid": "s0109",
+   "section": "Discussion",
+   "text": "Discussion"
+  },
+  {
+   "sid": "s0110",
+   "section": "Discussion",
+   "text": "Effects of exercise on FMD in T2DM patients"
+  },
+  {
+   "sid": "s0111",
+   "section": "Discussion",
+   "text": "In this study, we aimed to investigate the effect of exercise on FMD in T2DM patients and the optimal type, frequency, session duration, and weekly time of exercise for T2DM patients, and a total of 13 studies containing data from 523 patients were included."
+  },
+  {
+   "sid": "s0112",
+   "section": "Discussion",
+   "text": "Our results showed that exercise significantly improved FMD in T2DM patients, which was consistent with the results of previous studies (50–52)."
+  },
+  {
+   "sid": "s0113",
+   "section": "Discussion",
+   "text": "In terms of WMD, exercise improved FMD by 2.18% in T2DM patients, which has significant clinical implications for individuals with T2DM."
+  },
+  {
+   "sid": "s0114",
+   "section": "Discussion",
+   "text": "A previous meta-analysis showed that for every 1% increase in FMD, the risk of cardiovascular events was expected to decreased by 13% (53)."
+  },
+  {
+   "sid": "s0115",
+   "section": "Discussion",
+   "text": "Meanwhile, we noted the inclusion of studies combining exercise and dietary interventions in previous meta-analyses (50, 51), which may be due to the limited number of studies on the effect of exercise interventions alone on endothelial function in T2DM patients."
+  },
+  {
+   "sid": "s0116",
+   "section": "Discussion",
+   "text": "Notably, our meta-analysis avoided this limitation by excluding studies combining exercise and dietary interventions (54–56), and none of the 13 included studies involved dietary interventions."
+  },
+  {
+   "sid": "s0117",
+   "section": "Discussion",
+   "text": "This is because dietary interventions may have a confounding effect with exercise, thus masking the true efficacy of exercise in T2DM patients (57, 58)."
+  },
+  {
+   "sid": "s0118",
+   "section": "Discussion",
+   "text": "Although the exact mechanisms remain incompletely elucidated, it can be hypothesized that the benefits of exercise on endothelial function can be amplified through the following mechanisms."
+  },
+  {
+   "sid": "s0119",
+   "section": "Discussion",
+   "text": "First of all, shear stress plays a central role in regulating the inflammatory response of the vascular endothelium and the pathogenesis of atherosclerosis (59)."
+  },
+  {
+   "sid": "s0120",
+   "section": "Discussion",
+   "text": "Several studies have shown that exercise leads to an increase in blood flow, which in turn increases the shear stress of blood flow (60, 61), suggesting that the vascular endothelium is induced to synthesize more NO synthesis and increase the bioavailability of NO (62, 63)."
+  },
+  {
+   "sid": "s0121",
+   "section": "Discussion",
+   "text": "Secondly, both oxidative stress and inflammation are among the risk factors for vascular endothelial diseases (64, 65), and both are initiating factors for endothelial dysfunction."
+  },
+  {
+   "sid": "s0122",
+   "section": "Discussion",
+   "text": "However, exercise has been shown to have anti-inflammatory properties and to reduce oxidative stress as a non-pharmacological intervention (66, 67)."
+  },
+  {
+   "sid": "s0123",
+   "section": "Discussion",
+   "text": "On the one hand, exercise reduces low-grade inflammation biomarkers and endothelial dysfunction biomarkers in plasma (68)."
+  },
+  {
+   "sid": "s0124",
+   "section": "Discussion",
+   "text": "In addition, exercise also affects oxidative stress by increasing the availability of antioxidant enzymes, thus improving endothelial function (62, 69)."
+  },
+  {
+   "sid": "s0125",
+   "section": "Discussion",
+   "text": "Furthermore, endothelial progenitor cells (EPCs) may also server as biomarkers of cardiovascular function (70), and Ribeiro et al. (71) showed that exercise increased the number and differentiation capacity of EPCs, which may contribute to vascular regeneration and angiogenesis."
+  },
+  {
+   "sid": "s0126",
+   "section": "Discussion",
+   "text": "Thus, an increased in the number of EPCs may positively affect endothelial function (72, 73)."
+  },
+  {
+   "sid": "s0127",
+   "section": "Discussion",
+   "text": "Subgroup analysis"
+  },
+  {
+   "sid": "s0128",
+   "section": "Discussion",
+   "text": "Subgroup analysis of different types of intervention showed that HIIT, aerobic exercise, resistance exercise, and multi-component training were all effective in improving FMD in T2DM patients, with HIIT being the most effective intervention type, although aerobic exercise is widely used to improve chronic disease."
+  },
+  {
+   "sid": "s0129",
+   "section": "Discussion",
+   "text": "This may be due to the fact that intensity is an important factor in FMD (28), and HIIT tends to be higher in intensity compared to aerobic exercise or other interventions."
+  },
+  {
+   "sid": "s0130",
+   "section": "Discussion",
+   "text": "Thijssen et al. (74) showed that vascular blood flow and shear stress improved with increasing exercise intensity."
+  },
+  {
+   "sid": "s0131",
+   "section": "Discussion",
+   "text": "Elevated vascular shear stress due to HIIT would lead to potassium channel activation and increased Ca2+ entering the vascular endothelium."
+  },
+  {
+   "sid": "s0132",
+   "section": "Discussion",
+   "text": "Elevated intracellular Ca2+ concentration triggers activation of endothelial nitric oxide synthase (eNOS) (75, 76)."
+  },
+  {
+   "sid": "s0133",
+   "section": "Discussion",
+   "text": "In addition, HIIT may also lead to decreased catecholamine levels and α-adrenoceptor density (77, 78)."
+  },
+  {
+   "sid": "s0134",
+   "section": "Discussion",
+   "text": "Furthermore, adropin, as a regulator of eNOS synthase and NO release, has been implicated as a potential factor affecting endothelial function."
+  },
+  {
+   "sid": "s0135",
+   "section": "Discussion",
+   "text": "A previous study showed that elevated adropin levels increased eNOS mRNA expression (79), indicating that elevated adropin may contribute to the reduction of exercise-induced atherosclerosis (80)."
+  },
+  {
+   "sid": "s0136",
+   "section": "Discussion",
+   "text": "Thus, elevated adropin may be considered a marker of improved endothelial function (24)."
+  },
+  {
+   "sid": "s0137",
+   "section": "Discussion",
+   "text": "Although the mechanism by which exercise leads to elevated adropin levels is unknown, it was observed in one study that a 12-week HIIT intervention significantly increased adropin levels in T2DM patients (24)."
+  },
+  {
+   "sid": "s0138",
+   "section": "Discussion",
+   "text": "Meanwhile, in another clinical trial using HIIT and MICT as interventions, a greater increase in adropin was observed in the HIIT group than in the MICT group (26)."
+  },
+  {
+   "sid": "s0139",
+   "section": "Discussion",
+   "text": "Moreover, a recent study (73) has shown that HIIT is superior to MICT in mobilizing circulating EPCs."
+  },
+  {
+   "sid": "s0140",
+   "section": "Discussion",
+   "text": "All of these mechanisms appear to lead to greater NO production and increased NO bioavailability, thus well explaining the further improvement in FMD."
+  },
+  {
+   "sid": "s0141",
+   "section": "Discussion",
+   "text": "Moreover, our result was consistent with a meta-analysis conducted by Ramos et al. (81), showing that HIIT was more effective in improving FMD compared to MICT."
+  },
+  {
+   "sid": "s0142",
+   "section": "Discussion",
+   "text": "Regarding intervention frequency, our subgroup analysis showed that interventions performed more than 3 times per week had a greater improvement in FMD compared to interventions performed up to 3 times per week, which was in agreement with a previous study (30), showing that high-frequency interventions are more beneficial than low-frequency interventions for endothelial function in T2DM patients."
+  },
+  {
+   "sid": "s0143",
+   "section": "Discussion",
+   "text": "This hypothesis is also supported by a meta-analysis conducted by Fuertes-Kenneally et al. (82), showing that a higher frequency of intervention per week was associated with a better effect on endothelial function improvement."
+  },
+  {
+   "sid": "s0144",
+   "section": "Discussion",
+   "text": "However, we believe that the frequency of intervention may be influenced by other factors, such as session duration and weekly time."
+  },
+  {
+   "sid": "s0145",
+   "section": "Discussion",
+   "text": "It is reported that the effects of exercise on health have a dose-response relationship, and that it is not more exercise that is beneficial, but rather the appropriate load that determines the health benefits of exercise (83)."
+  },
+  {
+   "sid": "s0146",
+   "section": "Discussion",
+   "text": "Several studies have found that engaging in extraordinarily prolonged exercise does not seem to provide corresponding benefits to the body and can even trigger negative effects on cardiac function (84–86)."
+  },
+  {
+   "sid": "s0147",
+   "section": "Discussion",
+   "text": "The benefits of exercise on endothelial function seem to apply here as well."
+  },
+  {
+   "sid": "s0148",
+   "section": "Discussion",
+   "text": "Our subgroup analysis showed greater improvements in FMD in T2DM patients with exercise conducted less than 60 min compared to 60 min or more per session."
+  },
+  {
+   "sid": "s0149",
+   "section": "Discussion",
+   "text": "It has been shown that T2DM patients typically have lower exercise tolerance (39), which may make it difficult for them to perform prolonged exercise during each session."
+  },
+  {
+   "sid": "s0150",
+   "section": "Discussion",
+   "text": "Therefore, it can be concluded that a longer exercise duration does not contribute to more improvement in T2DM patients, and that a single session of less than 60 min may be more favorable for adherence to exercise and associated health benefits in T2DM patients."
+  },
+  {
+   "sid": "s0151",
+   "section": "Discussion",
+   "text": "However, our previous study found that the use of frequency and session duration alone did not exclude the influence of other variables (49)."
+  },
+  {
+   "sid": "s0152",
+   "section": "Discussion",
+   "text": "Therefore, we considered introducing weekly time to provide new ideas for exercise prescription."
+  },
+  {
+   "sid": "s0153",
+   "section": "Discussion",
+   "text": "The weekly time was calculated based on the frequency and session duration."
+  },
+  {
+   "sid": "s0154",
+   "section": "Discussion",
+   "text": "The World Health Organization (WHO) recommends that people perform 150-300 min of moderate-intensity aerobic exercise, 75-150 minutes of vigorous-intensity aerobic exercise, or an equal combination of moderate- and vigorous-intensity each week (87)."
+  },
+  {
+   "sid": "s0155",
+   "section": "Discussion",
+   "text": "Our subgroup analysis showed that a shorter weekly time (≤ 180 min vs. > 180 min) were associated with a larger improvement in FMD, which may also be related to the exercise tolerance of T2DM patients, for which more than 180 min per week does not seem to provide additional physical benefits."
+  },
+  {
+   "sid": "s0156",
+   "section": "Discussion",
+   "text": "Strengths and limitations of this systematic review"
+  },
+  {
+   "sid": "s0157",
+   "section": "Discussion",
+   "text": "In this systematic review and meta-analysis, we included studies on the effect of exercise interventions alone on FMD in T2DM patients, and excluded studies where exercise was combined with dietary interventions, which can better reflect the effect of exercise interventions."
+  },
+  {
+   "sid": "s0158",
+   "section": "Discussion",
+   "text": "Our findings provide an optimal combination of exercise modalities for T2DM patients."
+  },
+  {
+   "sid": "s0159",
+   "section": "Discussion",
+   "text": "Clinically, T2DM patients can improve endothelial function by engaging in exercise 3 times per week for less than 60 min each time, especially HIIT, to achieve the goal of 180 min of exercise per week."
+  },
+  {
+   "sid": "s0160",
+   "section": "Discussion",
+   "text": "However, the present study has some limitations that should be noted."
+  },
+  {
+   "sid": "s0161",
+   "section": "Discussion",
+   "text": "Although previous studies have found that improvement in FMD in T2DM patients decreases as the duration of intervention increases, it was not possible to investigate the effect of duration on the degree of improvement in FMD because the duration of the interventions in the included studies was generally focused on 12 weeks."
+  },
+  {
+   "sid": "s0162",
+   "section": "Discussion",
+   "text": "In addition, although our study found that HIIT is the most effective intervention type for improving FMD in T2DM patients."
+  },
+  {
+   "sid": "s0163",
+   "section": "Discussion",
+   "text": "However, due to the limited number of studies using HIIT in T2DM patients, we were unable to examine the optimal design of HIIT interventions."
+  },
+  {
+   "sid": "s0164",
+   "section": "Discussion",
+   "text": "Finally, the studies we included contained aerobic exercise, HIIT, resistance exercise, and multicomponent exercise, and we were unable to standardize the intensity of exercise, so we were unable to explore the effect of intensity on FMD in T2DM patients."
+  },
+  {
+   "sid": "s0165",
+   "section": "Conclusion",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0166",
+   "section": "Conclusion",
+   "text": "In this meta-analysis, exercise had beneficial effect in improving FMD in T2DM patients, with HIIT being the most effective intervention type."
+  },
+  {
+   "sid": "s0167",
+   "section": "Conclusion",
+   "text": "To improve endothelial function, this meta-analysis provides clinicians with evidence to recommended that T2DM patients participate in exercise, especially HIIT, more than 3 times per week for less than 60 min, with a target of 180 min per week being reached by increasing the frequency of exercise."
+  },
+  {
+   "sid": "s0168",
+   "section": "Data availability statement",
+   "text": "Data availability statement"
+  },
+  {
+   "sid": "s0169",
+   "section": "Data availability statement",
+   "text": "The original contributions presented in the study are included in the article/ Supplementary Material ."
+  },
+  {
+   "sid": "s0170",
+   "section": "Data availability statement",
+   "text": "Further inquiries can be directed to the corresponding author."
+  },
+  {
+   "sid": "s0171",
+   "section": "Author contributions",
+   "text": "Author contributions"
+  },
+  {
+   "sid": "s0172",
+   "section": "Author contributions",
+   "text": "BQ: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing – original draft, Writing – review & editing."
+  },
+  {
+   "sid": "s0173",
+   "section": "Author contributions",
+   "text": "YZ: Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing – original draft."
+  },
+  {
+   "sid": "s0174",
+   "section": "Author contributions",
+   "text": "XT: Data curation, Formal analysis, Writing – review & editing."
+  },
+  {
+   "sid": "s0175",
+   "section": "Author contributions",
+   "text": "XH: Data curation, Formal analysis, Writing – review & editing."
+  },
+  {
+   "sid": "s0176",
+   "section": "Author contributions",
+   "text": "LD: Data curation, Formal analysis, Writing – review & editing."
+  },
+  {
+   "sid": "s0177",
+   "section": "Author contributions",
+   "text": "YL: Data curation, Formal analysis, Writing – review & editing."
+  },
+  {
+   "sid": "s0178",
+   "section": "Author contributions",
+   "text": "LY: Conceptualization, Data curation, Funding acquisition, Methodology, Project administration, Resources, Supervision, Writing – review & editing."
+  },
+  {
+   "sid": "s0179",
+   "section": "Conflict of interest",
+   "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+  },
+  {
+   "sid": "s0180",
+   "section": "Publisher’s note",
+   "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers."
+  },
+  {
+   "sid": "s0181",
+   "section": "Publisher’s note",
+   "text": "Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher."
+  },
+  {
+   "sid": "s0182",
+   "section": "Supplementary material",
+   "text": "The Supplementary Material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fendo.2024.1347399/full#supplementary-material"
+  }
+ ]
+}

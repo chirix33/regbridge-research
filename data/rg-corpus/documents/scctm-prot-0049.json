@@ -1,0 +1,3883 @@
+{
+ "doc_id": "scctm-prot-0049",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC6935101",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 49,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0049",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/049_PMC6935101.txt",
+  "text_sha256": "8e82b4527fc401a0c0c65d0a6f6024a4c6bc6122a6e3613d1ea9a6eb9cc62460"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Psychiatric advance directives for people living with schizophrenia, bipolar I disorders, or schizoaffective disorders: Study protocol for a randomized controlled trial – DAiP study",
+   "is_header": false,
+   "start": 0,
+   "end": 181
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 183,
+   "end": 194
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 196,
+   "end": 210
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Compulsory admission to psychiatric hospital is rising despite serious ethical concerns.",
+   "is_header": false,
+   "start": 212,
+   "end": 300
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Among measures to reduce compulsory admissions, Psychiatric Advance Directives (PAD) are the most promising, with intensive PAD (i.e. facilitated and shared) being the most effective.",
+   "is_header": false,
+   "start": 301,
+   "end": 484
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The aim of the study is to experiment Psychiatric Advance Directives in France.",
+   "is_header": false,
+   "start": 485,
+   "end": 564
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 566,
+   "end": 577
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "A multicentre randomized controlled trial and qualitative approach conducted from January 2019 to January 2021 with intent-to-treat analysis.",
+   "is_header": false,
+   "start": 579,
+   "end": 720
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Setting"
+   ],
+   "text": "Setting",
+   "is_header": true,
+   "start": 722,
+   "end": 733
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Setting"
+   ],
+   "text": "Seven hospitals in three French cities: Lyon, Marseille, and Paris.",
+   "is_header": false,
+   "start": 735,
+   "end": 802
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Setting"
+   ],
+   "text": "Research assistants meet each participant at baseline, 6 months and 12 months after inclusion for face-to-face interviews.",
+   "is_header": false,
+   "start": 803,
+   "end": 925
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Participants"
+   ],
+   "text": "Participants",
+   "is_header": true,
+   "start": 927,
+   "end": 943
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Participants"
+   ],
+   "text": "400 persons with a DSM-5 diagnosis of bipolar I disorder (BP1), schizophrenia (SCZ), or schizoaffective disorders (SCZaff), compulsorily admitted to hospital within the last 12 months, with capacity to consent (MacCAT-CR), over 18 years old, and able to understand French.",
+   "is_header": false,
+   "start": 945,
+   "end": 1217
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Interventions"
+   ],
+   "text": "Interventions",
+   "is_header": true,
+   "start": 1219,
+   "end": 1236
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Interventions"
+   ],
+   "text": "The experimental group (PAD) (expected n = 200) is invited to fill in a document describing their crisis plan and their wishes in case of loss of mental capacity.",
+   "is_header": false,
+   "start": 1238,
+   "end": 1400
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Interventions"
+   ],
+   "text": "Participants meet a facilitator, who is a peer support worker specially trained to help them.",
+   "is_header": false,
+   "start": 1401,
+   "end": 1494
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Interventions"
+   ],
+   "text": "They are invited to nominate a healthcare agent, and to share the document with them, as well as with their psychiatrist.",
+   "is_header": false,
+   "start": 1495,
+   "end": 1616
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Interventions"
+   ],
+   "text": "The Usual Care (UC) group (expected n = 200) receives routine care.",
+   "is_header": false,
+   "start": 1617,
+   "end": 1684
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Main outcomes and measures"
+   ],
+   "text": "Main outcomes and measures",
+   "is_header": true,
+   "start": 1686,
+   "end": 1716
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Main outcomes and measures"
+   ],
+   "text": "The primary outcome is the rate of compulsory admissions to hospital during the 12-month follow-up.",
+   "is_header": false,
+   "start": 1718,
+   "end": 1817
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Main outcomes and measures"
+   ],
+   "text": "Secondary outcomes include quality of life (S-QoL18), satisfaction (CSQ8), therapeutic alliance (4-PAS), mental health symptoms (MCSI), awareness of disorders (SUMD), severity of disease (ICG), empowerment (ES), recovery (RAS), and overall costs.",
+   "is_header": false,
+   "start": 1818,
+   "end": 2064
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 2066,
+   "end": 2080
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Implication of peer support workers in PAD, potential barriers of supported- decision making, methodological issues of evaluating complex interventions, evidence-based policy making, and the importance of qualitative evaluation in the context of constraint are discussed.",
+   "is_header": false,
+   "start": 2082,
+   "end": 2353
+  },
+  {
+   "sid": "s0023",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2355,
+   "end": 2377
+  },
+  {
+   "sid": "s0024",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "ClinicalTrials.gov identifier:  NCT03630822.",
+   "is_header": false,
+   "start": 2379,
+   "end": 2423
+  },
+  {
+   "sid": "s0025",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Registered 14th August 2018.",
+   "is_header": false,
+   "start": 2424,
+   "end": 2452
+  },
+  {
+   "sid": "s0026",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Keywords: Facilitated psychiatric advances directives, Advance decision making, Supported decision making, Peer support workers, Compulsory admission",
+   "is_header": false,
+   "start": 2454,
+   "end": 2603
+  },
+  {
+   "sid": "s0027",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2605,
+   "end": 2618
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Persons with mental illness can experience fluctuations in their state of mental health, with their mental capacity being more or less altered [1].",
+   "is_header": false,
+   "start": 2620,
+   "end": 2767
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In cases where the person becomes incapable of making decisions and needs care, the use of compulsory care is legally possible and organized with the objective to prevent self-harm and harm to others [2].",
+   "is_header": false,
+   "start": 2768,
+   "end": 2972
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "When compulsory treatment is used, the principle of benevolence prevails over the principle of autonomy in the ethical balance of the clinician [3].",
+   "is_header": false,
+   "start": 2973,
+   "end": 3121
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "However, an increasing number of studies show the importance of autonomy and self-determination in the recovery from severe mental disorders [4–8], supported by the claims of activists and legal texts of human rights bodies [9].",
+   "is_header": false,
+   "start": 3122,
+   "end": 3350
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Furthermore, a growing number of studies show the harmful impact of compulsory treatment on the person [10–17].",
+   "is_header": false,
+   "start": 3351,
+   "end": 3462
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These two bodies of evidence complicate the assessment of the weight of each ethical argument and bring many dilemmas [18, 19], but do not systematically lead to a decrease in this type of measure.",
+   "is_header": false,
+   "start": 3463,
+   "end": 3660
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Indeed, a recent review founded an increase in involuntary admission in 11 of 18 countries surveyed, including France [20].",
+   "is_header": false,
+   "start": 3661,
+   "end": 3784
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The published rates vary with a ratio of 1 to 19.5 between comparable Western European countries (i.e. Italy and Austria) [20], and between departments within the same country (e.",
+   "is_header": false,
+   "start": 3785,
+   "end": 3964
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "g.",
+   "is_header": false,
+   "start": 3965,
+   "end": 3967
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "in France with a ratio of 1 to 6 [21].",
+   "is_header": false,
+   "start": 3968,
+   "end": 4006
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Beyond hospitalization, very wide disparities are observed throughout the field of research on coercion, that depend on culture, mental health legislation, social context (socioeconomic characteristics, urbanisation) or service configuration [20, 22].",
+   "is_header": false,
+   "start": 4007,
+   "end": 4258
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These disparities do not inhibit action, and the meta-analysis of de Jong and coll [23].",
+   "is_header": false,
+   "start": 4260,
+   "end": 4348
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "identified several robust studies on interventions to reduce compulsory hospital admission for persons with severe mental illness, with four main relevant evaluated approaches: advance statements, community treatment orders, compliance enhancement, and integrated treatment.",
+   "is_header": false,
+   "start": 4349,
+   "end": 4623
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Among these interventions, advance statements were the most promising, showing a statistically significant and clinically relevant reduction in compulsory admissions for adults in psychiatric hospital [23].",
+   "is_header": false,
+   "start": 4624,
+   "end": 4830
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In literature, terms “advance statements”; “crisis planning”, “treatment preferences” and “advance directives” are found, with advance directives being the widest spread [20].",
+   "is_header": false,
+   "start": 4832,
+   "end": 5007
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Psychiatric advance directives (PADs) are written documents that allow adults with decision-making ability to declare their care preferences in advance, in order for them to be applied in the event of an impairment of this ability [24].",
+   "is_header": false,
+   "start": 5008,
+   "end": 5244
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Specific forms of PADs are described such as crisis cards, treatment plans, Ulysses Directives, Joint Crisis Plan (JCP), facilitated psychiatric advance directives, care plan, advance care plan, advance decision-making, and the Wellness Recovery Action Plan (WRAP) [25–31].",
+   "is_header": false,
+   "start": 5245,
+   "end": 5518
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "All these forms of PAD have treatment preferences in common but differ in legal framework, the presence or not of a facilitator, the sharing conditions, and their content, in particular their integration in a self-management plan, and the designation of a health care agent to act on behalf of the person should he or she be deemed mentally incapable in the future [32–36].",
+   "is_header": false,
+   "start": 5519,
+   "end": 5892
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "PADs are considered to be a complex intervention, with a) several interacting components including the document itself, support by the facilitator, professional and family context, and b) several relevant levels of implementation including completion of the document, content of the document, access to directives by stakeholders and compliance with directives [37].",
+   "is_header": false,
+   "start": 5893,
+   "end": 6259
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Considering current literature on the effects of PADs in reducing compulsory admissions as primary outcome, five RCTs of high methodological quality were conducted [38–42].",
+   "is_header": false,
+   "start": 6261,
+   "end": 6433
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A recent meta-analysis including these five articles showed a 25% reduction in compulsory admissions for people with PADs compared to usual care (risk ratio 0.75, 95% CI 0.61–0.93, P = 0.008) [33], with a greater effectiveness of intensive PADs (i.e. facilitated by an healthcare agent and shared with caregivers) among the different models used.",
+   "is_header": false,
+   "start": 6434,
+   "end": 6780
+  },
+  {
+   "sid": "s0049",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Beyond their effectiveness on constraint, PADs have shown an improvement of empowerment and self-determination, awareness, comprehension and appropriation of symptoms and partnership [25, 26, 28, 43–48].",
+   "is_header": false,
+   "start": 6782,
+   "end": 6985
+  },
+  {
+   "sid": "s0050",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "All studies highlight the importance of one-to-one facilitation to improve drafting, understanding, and sharing of PADs [25, 28, 33].",
+   "is_header": false,
+   "start": 6987,
+   "end": 7120
+  },
+  {
+   "sid": "s0051",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In France, advance directives were created by the law of April 22, 2005 and mainly used in end-of-life healthcare [49].",
+   "is_header": false,
+   "start": 7122,
+   "end": 7241
+  },
+  {
+   "sid": "s0052",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "PADs are only marginally used by a few pioneering teams.",
+   "is_header": false,
+   "start": 7242,
+   "end": 7298
+  },
+  {
+   "sid": "s0053",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Specifically in Marseille, a group defending the rights of persons living with mental health problems has adopted an advance directive document used in a preliminary study and based on the JCP model.",
+   "is_header": false,
+   "start": 7299,
+   "end": 7498
+  },
+  {
+   "sid": "s0054",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "From there, the group has developed a peer support practice around the facilitation of PADs in order to make them more intensive.",
+   "is_header": false,
+   "start": 7499,
+   "end": 7628
+  },
+  {
+   "sid": "s0055",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Introduced in the 1990s in North American mental healthcare services, peer support practitioners have experienced mental health challenges and are trained to support others [50].",
+   "is_header": false,
+   "start": 7629,
+   "end": 7807
+  },
+  {
+   "sid": "s0056",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "They play a central role in promotion of recovery and recovery-oriented practices [51].",
+   "is_header": false,
+   "start": 7808,
+   "end": 7895
+  },
+  {
+   "sid": "s0057",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These PADs have been tested and improved in Marseille by users, peer-workers and clinicians, leading to a final version used in this study protocol.",
+   "is_header": false,
+   "start": 7896,
+   "end": 8044
+  },
+  {
+   "sid": "s0058",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "To our knowledge, no RCT on PADs has ever been carried out in France.",
+   "is_header": false,
+   "start": 8046,
+   "end": 8115
+  },
+  {
+   "sid": "s0059",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In order to rigorously evaluate this intervention, a multicentre, randomized controlled study was designed.",
+   "is_header": false,
+   "start": 8117,
+   "end": 8224
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 8226,
+   "end": 8236
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Aim"
+   ],
+   "text": "Aim",
+   "is_header": true,
+   "start": 8238,
+   "end": 8245
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Aim"
+   ],
+   "text": "The primary objective is to assess the impact of Psychiatric Advances Directives (PAD) in comparison with routine care by a psychiatrist (Usual Care - UC) on the rate of compulsory admissions to psychiatric hospital over a 12-month follow-up period.",
+   "is_header": false,
+   "start": 8247,
+   "end": 8496
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Aim"
+   ],
+   "text": "The secondary objectives are: (1) to assess the impact of PAD on care-related outcomes (number of inpatient days, therapeutic alliance), patient reported outcomes (quality of life, satisfaction), mental-health outcomes (recovery, empowerment, awareness of disorders, symptomatology, severity); (2) to measure the cost-effectiveness and cost-utility of PAD in comparison with UC; and (3) to describe changes in professional culture and practices in the different stakeholders, including users, usual professionals and facilitators.",
+   "is_header": false,
+   "start": 8498,
+   "end": 9028
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "Design and setting",
+   "is_header": true,
+   "start": 9030,
+   "end": 9052
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "A multicentre, open-label, randomized, controlled, parallel trial is used to evaluate the effectiveness of PADs.",
+   "is_header": false,
+   "start": 9054,
+   "end": 9166
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "In parallel, a qualitative study is conducted to document the recovery trajectories of individuals in the program, institutional dynamics, and professional practices (including facilitator practice) around PADs.",
+   "is_header": false,
+   "start": 9167,
+   "end": 9378
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "Subjects are referred by their psychiatrists, recruitment is performed in seven hospitals from three main cities across France: three Public Institution of Mental Health in Marseille (AP-HM, Edouard Toulouse, Valvert), two in Lyon (Le Vinatier, Saint Jean de Dieu ARHM) and two in Paris (GHU and Argenteuil).",
+   "is_header": false,
+   "start": 9380,
+   "end": 9688
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "Trained research assistants check eligibility criteria, describe the trial, answer any questions the candidates may have and obtain their written informed consent.",
+   "is_header": false,
+   "start": 9689,
+   "end": 9852
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "Participants are then randomly assigned to either Psychiatric Advance Directives (Experimental group) or Usual Care (Control group) – see Fig. 1.",
+   "is_header": false,
+   "start": 9853,
+   "end": 9998
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "The 1:1 randomization is stratified per centre and a computer-generated randomization list is created using a permuted block-design.",
+   "is_header": false,
+   "start": 9999,
+   "end": 10131
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "The statistician generated the allocation sequence, psychiatrists and research assistants enrol participants, and research assistants assign participants to the intervention groups according to the randomization list.",
+   "is_header": false,
+   "start": 10132,
+   "end": 10349
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "Fig. 1 Flow Chart of DAiP Study Design",
+   "is_header": false,
+   "start": 10353,
+   "end": 10391
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "The organization of the study and its various committees are represented in Fig. 2.",
+   "is_header": false,
+   "start": 10393,
+   "end": 10476
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design and setting"
+   ],
+   "text": "Fig. 2 DAiP Study Organizational Structure",
+   "is_header": false,
+   "start": 10480,
+   "end": 10522
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "Inclusion and exclusion criteria",
+   "is_header": true,
+   "start": 10524,
+   "end": 10560
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "Inclusion criteria are as follows: being over 18 years old; having a diagnosis of schizophrenia or bipolar I disorder or schizoaffective disorders according to Diagnostic and Statistical Manual of Mental Disorders, fifth edition (DSM-5) criteria; having been involuntarily admitted to hospital within the past 12 months; having decision-making capacity, assessed by a psychiatrist according to the four key components of a capacity evaluation: understanding, appreciation, reasoning, and choice, from the MacArthur Competence Assessment Tool for Clinical Research (MacCAT-CR) [52]; being covered by French government health insurance; and speaking French.",
+   "is_header": false,
+   "start": 10562,
+   "end": 11217
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "Exclusion criteria include the following: being considered unable to provide informed consent and being under guardianship.",
+   "is_header": false,
+   "start": 11218,
+   "end": 11341
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "Intervention groups",
+   "is_header": true,
+   "start": 11343,
+   "end": 11366
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "\\- Experimental Group: Psychiatric Advance Directives (PAD).",
+   "is_header": false,
+   "start": 11368,
+   "end": 11428
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "Each person assigned to the experimental group is invited to fill in a document describing his or her crisis plan and his or her will or preferences in case of being unable to consent,1 and to meet a facilitator specially trained to help them with this.",
+   "is_header": false,
+   "start": 11429,
+   "end": 11682
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "He or she is invited to share the document with his or her psychiatrist and the reliable person he or she has nominated (a healthcare agent).",
+   "is_header": false,
+   "start": 11683,
+   "end": 11824
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "Meetings concerning the document between the peer support worker and the participant take place as soon as the latter decides to do so, and the support offered lasts as long as necessary.",
+   "is_header": false,
+   "start": 11825,
+   "end": 12012
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "Peer support workers are recruited specifically for this study, and trained together for this protocol, on the one hand to ensure both compliance with the protocol and consistency of practice, and on the other hand to better define facilitator practice (what time is needed, what are the obstacles and enablers).",
+   "is_header": false,
+   "start": 12013,
+   "end": 12325
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "Regular exchanges are organised between them, and with the entire research team, via web conferences, and regular meetings during the study.",
+   "is_header": false,
+   "start": 12326,
+   "end": 12466
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "\\- Control Group: Usual Care (UC).",
+   "is_header": false,
+   "start": 12468,
+   "end": 12502
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "People assigned to the control group are followed as usual by their psychiatrist.",
+   "is_header": false,
+   "start": 12503,
+   "end": 12584
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Intervention groups"
+   ],
+   "text": "No concomitant care or interventions are prohibited during the trial participation.",
+   "is_header": false,
+   "start": 12586,
+   "end": 12669
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant time line"
+   ],
+   "text": "Participant time line",
+   "is_header": true,
+   "start": 12671,
+   "end": 12696
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant time line"
+   ],
+   "text": "Face-to-face interviews to collect quantitative data are planned with research assistants: inclusion and baseline interview (M0), 6-month interview (M6) and 12-month interview (M12) (see Fig. 3).",
+   "is_header": false,
+   "start": 12698,
+   "end": 12893
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant time line"
+   ],
+   "text": "Fig. 3 Schedule of enrolment, interventions and assessment.",
+   "is_header": false,
+   "start": 12896,
+   "end": 12955
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant time line"
+   ],
+   "text": "SPIRIT diagram of DAiP Study",
+   "is_header": false,
+   "start": 12956,
+   "end": 12984
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant time line"
+   ],
+   "text": "In the experimental group, research assistants invite participants to meet the facilitator as soon as possible, by proposing an immediate phone call to arrange an appointment.",
+   "is_header": false,
+   "start": 12986,
+   "end": 13161
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Participant time line"
+   ],
+   "text": "All contact information is provided.",
+   "is_header": false,
+   "start": 13162,
+   "end": 13198
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures"
+   ],
+   "text": "Outcome measures",
+   "is_header": true,
+   "start": 13200,
+   "end": 13220
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Primary outcome"
+   ],
+   "text": "Primary outcome",
+   "is_header": true,
+   "start": 13222,
+   "end": 13242
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Primary outcome"
+   ],
+   "text": "The primary outcome is the rate of involuntary admissions to psychiatric hospital at 12 months of follow-up, from local medical databases, crosschecked and completed with declarative data, in particular for admissions in other hospitals (non-local).",
+   "is_header": false,
+   "start": 13244,
+   "end": 13493
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Secondary outcomes",
+   "is_header": true,
+   "start": 13495,
+   "end": 13518
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* Care-related outcomes:",
+   "is_header": false,
+   "start": 13522,
+   "end": 13546
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Number of inpatient days measured both from local administrative databases and self-reported data",
+   "is_header": false,
+   "start": 13557,
+   "end": 13658
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Perceived coercion, in particular upon compulsory hospitalization",
+   "is_header": false,
+   "start": 13664,
+   "end": 13733
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Therapeutic alliance assessed using the 4-Point ordinal Alliance Scale (4-PAS) [53].",
+   "is_header": false,
+   "start": 13739,
+   "end": 13827
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "This self-rating scale includes two dimensions (empathy experienced and psychoeducation) and a global score.",
+   "is_header": false,
+   "start": 13828,
+   "end": 13936
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Higher scores indicate higher therapeutic alliance.",
+   "is_header": false,
+   "start": 13937,
+   "end": 13988
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Somatic and addictive comorbidity assessed at baseline by the psychiatrist.",
+   "is_header": false,
+   "start": 13994,
+   "end": 14073
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* Patient-reported outcomes:",
+   "is_header": false,
+   "start": 14077,
+   "end": 14105
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Quality of life assessed using the Schizophrenia Quality-of-Life scale (S-QoL 18 scale), which comprises 18 items evaluating eight dimensions: psychological well-being, self esteem, family relationships, relationships with friends, resilience, physical well-being, autonomy, and sentimental life [54].",
+   "is_header": false,
+   "start": 14116,
+   "end": 14421
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Dimension and index scores range from 0, indicating the lowest quality of life, to 100, the highest quality of life.",
+   "is_header": false,
+   "start": 14422,
+   "end": 14538
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "S-QoL-18 has been validated in bipolar disorders [55].",
+   "is_header": false,
+   "start": 14539,
+   "end": 14593
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Satisfaction of program users evaluated using the CSQ-8, which is the most frequently used questionnaire in mental health services [56].",
+   "is_header": false,
+   "start": 14599,
+   "end": 14739
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "The range is from 8 to 32, with higher scores indicating higher satisfaction.",
+   "is_header": false,
+   "start": 14740,
+   "end": 14817
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Satisfaction of caregivers involved (psychiatrists) is also assessed using an adaptation of the CSQ-8.",
+   "is_header": false,
+   "start": 14818,
+   "end": 14920
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* Mental-health outcomes:      i",
+   "is_header": false,
+   "start": 14924,
+   "end": 14956
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Recovery assessed using the Recovery Assessment Scale (RAS), which measures various aspects of recovery from the consumer’s point of view, with a particular emphasis on hope and self-determination [57, 58].",
+   "is_header": false,
+   "start": 14961,
+   "end": 15171
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "This self-administered instrument comprises 24 items, exploring five domains: personal confidence and hope, willingness to ask for help, goal and success orientation, reliance on others, and not being dominated by symptoms.",
+   "is_header": false,
+   "start": 15172,
+   "end": 15395
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "A higher score indicates better recovery.",
+   "is_header": false,
+   "start": 15396,
+   "end": 15437
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Mental health symptomatology assessed using the self-report Modified Colorado Symptom Index (MCSI) [59].",
+   "is_header": false,
+   "start": 15443,
+   "end": 15551
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "This 14-item tool evaluates how often in the past month an individual has experienced a variety of mental health symptoms, including loneliness, depression, anxiety, and paranoia.",
+   "is_header": false,
+   "start": 15552,
+   "end": 15731
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Higher scores indicate a greater likelihood of mental health problems.",
+   "is_header": false,
+   "start": 15732,
+   "end": 15802
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Empowerment assessed using the Empowerment Scale (ES) [60] which is a specific tool for mental health.",
+   "is_header": false,
+   "start": 15808,
+   "end": 15914
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "It comprises five dimensions: self-esteem, optimism, power, activism, and legitimate anger.",
+   "is_header": false,
+   "start": 15915,
+   "end": 16006
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Higher scores correspond to higher empowerment.",
+   "is_header": false,
+   "start": 16007,
+   "end": 16054
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Awareness of disorders assessed by the psychiatrist at M0 and M12, using an abbreviated version of the Scale to Assess Unawareness of Mental Disorder (SUMD), with nine items describing three dimensions: awareness of the disease, consequences and need for treatment, awareness of positive symptoms, awareness of negative symptoms [61, 62].",
+   "is_header": false,
+   "start": 16060,
+   "end": 16402
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Overall severity assessed using Clinical Global Impression (CGI) [63], where the psychiatrist rates on a scale from 1 (healthy, not ill) to 7 (severely ill) at M0 and M12.",
+   "is_header": false,
+   "start": 16408,
+   "end": 16583
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* Social outcomes:",
+   "is_header": false,
+   "start": 16587,
+   "end": 16605
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Gender, age, education level, nationality, social benefits, wages, employment status, and housing conditions assessed using ad hoc questionnaires.",
+   "is_header": false,
+   "start": 16616,
+   "end": 16766
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Deprivation assessed at baseline using the EPICES score (Evaluation of Deprivation and Inequalities in Health Examination Centres).",
+   "is_header": false,
+   "start": 16772,
+   "end": 16907
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "This composite index is commonly used to measure the social and material dimensions of deprivation [64].",
+   "is_header": false,
+   "start": 16908,
+   "end": 17012
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "The 11-item version has been validated on a large cohort [65].",
+   "is_header": false,
+   "start": 17013,
+   "end": 17075
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "EPICES score is related to all causes of death, most of the specific causes of death and to premature and avoidable deaths.",
+   "is_header": false,
+   "start": 17076,
+   "end": 17199
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "The higher the score, the more deprived the person is.",
+   "is_header": false,
+   "start": 17200,
+   "end": 17254
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Authors defined a cutoff value of 30.7 for the threshold defining deprivation.",
+   "is_header": false,
+   "start": 17255,
+   "end": 17333
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* Costs:",
+   "is_header": false,
+   "start": 17337,
+   "end": 17345
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Direct and indirect costs are measured during the 12-month follow-up period.",
+   "is_header": false,
+   "start": 17356,
+   "end": 17436
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Direct costs cover the costs related to medical/health services, including days in hospital, emergency department visits, and outpatient visits, and indirect costs mainly related to loss of productivity.",
+   "is_header": false,
+   "start": 17437,
+   "end": 17640
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "Several sources of data will be used: local medical databases (Department of medical information from each centre); medical records; structured interviews with participants, as well as the standardized Short Form-Health and Labor questionnaire (SF-H&L) [66].",
+   "is_header": false,
+   "start": 17641,
+   "end": 17899
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "The SF-H&L measures productivity losses caused by health problems in general: absenteeism from paid work, production losses without absenteeism from paid work and hindrance in the performance of paid and unpaid work.",
+   "is_header": false,
+   "start": 17900,
+   "end": 18116
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Outcome measures",
+    "Secondary outcomes"
+   ],
+   "text": "* ◦ Cost-utility analysis, measured in quality-adjusted life years (QALYs), using the EQ5D scale that applies utility values to each state of health [67].",
+   "is_header": false,
+   "start": 18122,
+   "end": 18276
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Process measurements"
+   ],
+   "text": "Process measurements",
+   "is_header": true,
+   "start": 18278,
+   "end": 18302
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Process measurements"
+   ],
+   "text": "Evaluation of the allocation in PAD group (i.e. whether or not participants have completed the PAD document, shared them and with whom, met with the facilitator, and the time spent with the facilitator) is also recorded in both groups at 6 and 12 months.",
+   "is_header": false,
+   "start": 18304,
+   "end": 18558
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Process measurements"
+   ],
+   "text": "In addition, the sociologist will compare the dynamics between the centres for the different levels of implementation identified by Nicaise: completion, content, access and honoring [37].",
+   "is_header": false,
+   "start": 18559,
+   "end": 18746
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "Sample size",
+   "is_header": true,
+   "start": 18748,
+   "end": 18763
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "Sample size was calculated to detect a reduction of 30% in the rate of compulsory admissions to psychiatric hospital during the follow-up period of 12 months between the two groups (consistent with similar RCTs: 29, 39, 40), with a reference point of 42.6% [68].",
+   "is_header": false,
+   "start": 18765,
+   "end": 19027
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "To obtain a significance level of 2.5% and power of 80% with equal allocation to two arms, each arm of the trial would require 182 people.",
+   "is_header": false,
+   "start": 19028,
+   "end": 19166
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "To allow for a potential 10% of people being lost to follow-up, 200 will be recruited per arm, i.e. 400 in total.",
+   "is_header": false,
+   "start": 19167,
+   "end": 19280
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "Considering the inclusion potential of each participating centre, inclusion is planned to last for a 12-month period.",
+   "is_header": false,
+   "start": 19281,
+   "end": 19398
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "The expected period of participation for each included individual is 12 months.",
+   "is_header": false,
+   "start": 19399,
+   "end": 19478
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "To promote participant retention, research assistants were recruited for their interpersonal skills.",
+   "is_header": false,
+   "start": 19480,
+   "end": 19580
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "In addition, participants will receive €20 for each interview.",
+   "is_header": false,
+   "start": 19581,
+   "end": 19643
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Sample size"
+   ],
+   "text": "For people lost to follow-up, the primary outcome will be collected from local medical databases.",
+   "is_header": false,
+   "start": 19644,
+   "end": 19741
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Statistical analysis",
+   "is_header": true,
+   "start": 19743,
+   "end": 19767
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "The data will be summarized using the mean, median, standard deviation and range for quantitative data, and frequencies for categorical data.",
+   "is_header": false,
+   "start": 19769,
+   "end": 19910
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Analysis of the primary and secondary criteria will be performed on the intent-to-treat population.",
+   "is_header": false,
+   "start": 19911,
+   "end": 20010
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "In addition, complementary per protocol analyses will be performed.",
+   "is_header": false,
+   "start": 20011,
+   "end": 20078
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Comparisons between the two groups for each outcome will be performed using Student’s t-tests or Mann-Whitney-Wilcoxon tests for quantitative variables, and chi-squared or Fisher’s exact tests for proportions.",
+   "is_header": false,
+   "start": 20080,
+   "end": 20289
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Non-parametric tests will be used for data that is not normally distributed.",
+   "is_header": false,
+   "start": 20290,
+   "end": 20366
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Multivariate analyses will be performed primarily using negative binomial or Poisson regression models (for overdispersed data) for the number of involuntary admissions and a gamma distribution for the number of inpatient days, adjusting for the lengths of follow-up.",
+   "is_header": false,
+   "start": 20367,
+   "end": 20634
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Explanatory variables will be selected among those for which the P-value is below or equal to 0.20 in univariate analysis.",
+   "is_header": false,
+   "start": 20635,
+   "end": 20757
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "The results will be presented in the form of standardized beta coefficients.",
+   "is_header": false,
+   "start": 20758,
+   "end": 20834
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "We will use a GEE approach with an exchangeable correlation matrix, which assumes that patient outcomes from the same centre are correlated but are independent from patient outcomes in different centres.",
+   "is_header": false,
+   "start": 20836,
+   "end": 21039
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Statistical significance is defined as P < 0.05.",
+   "is_header": false,
+   "start": 21041,
+   "end": 21089
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Statistical analyses will be performed using SPSS Statistics for Windows, Version 20.0 (SPSS Inc.",
+   "is_header": false,
+   "start": 21090,
+   "end": 21187
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Chicago, IL, USA) or STATA 16 (StataCorp.",
+   "is_header": false,
+   "start": 21188,
+   "end": 21229
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "2019.",
+   "is_header": false,
+   "start": 21230,
+   "end": 21235
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Stata Statistical Software: Release 16.",
+   "is_header": false,
+   "start": 21236,
+   "end": 21275
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "College Station, TX: StataCorp) LLC.",
+   "is_header": false,
+   "start": 21276,
+   "end": 21312
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Cost utility analysis",
+   "is_header": true,
+   "start": 21314,
+   "end": 21339
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Health benefits and healthcare costs related to interventions targeted to prevent persons with severe mental illness from involuntary hospital admissions should be analysed in order to inform decision makers, psychiatrists, judges, and relatives of their efficiency [67].",
+   "is_header": false,
+   "start": 21341,
+   "end": 21612
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Balancing patient safety with health-related quality of life, hospital length-of-stay (LOS) and associated costs is vital [69].",
+   "is_header": false,
+   "start": 21613,
+   "end": 21740
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "The aim of the economic analysis is therefore to investigate whether intensive Psychiatric Advance Directives with the peer support would result in significant improved health-related quality of life and healthcare savings compared to usual care.",
+   "is_header": false,
+   "start": 21741,
+   "end": 21987
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "To quantify the efficiency of PAD from society’s point of view, we propose to calculate the incremental cost-utility ratio (ICUR) of the intervention compared to Usual Care.",
+   "is_header": false,
+   "start": 21989,
+   "end": 22162
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Incremental benefits will be measured in quality- adjusted life years (QALYs), which is particularly relevant here since an expected reduction in involuntary admission rate associated with enhanced autonomy and self-determination would have rapid positive impacts on the patient’s QoL.",
+   "is_header": false,
+   "start": 22163,
+   "end": 22448
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "The time horizon will be 12 months after randomization.",
+   "is_header": false,
+   "start": 22449,
+   "end": 22504
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "QALYs is calculated by multiplying the number of years of life gained by a health-state associated utility value (corresponding to patient’s quality of life) during the period under consideration.",
+   "is_header": false,
+   "start": 22506,
+   "end": 22702
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Preference-based utility scores will be calculated using the three-level version of the EuroQol five- dimensional questionnaire (EQ-5D-3 L).",
+   "is_header": false,
+   "start": 22703,
+   "end": 22843
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "This is a validated questionnaire that assesses a participant’s health status in terms of 5 dimensions (mobility, self-care, routine occupations, pain and discomfort, and anxiety and depression) [70].",
+   "is_header": false,
+   "start": 22844,
+   "end": 23044
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "All healthcare resources will be observed, quantified and value added throughout the period between baseline and the end of the RCT follow-up.",
+   "is_header": false,
+   "start": 23046,
+   "end": 23188
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "These healthcare costs will include resources for PAD intervention (including professional time and training), in-patient resources (including compulsory and non-compulsory hospital admissions), outpatient and home care, and pharmacy claims over the 12-month follow-up period.",
+   "is_header": false,
+   "start": 23189,
+   "end": 23465
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Cost resources will be valued using data from the French National Health system and hospital databases, databases for medical and paramedical acts, French National official list prices for drugs and registers of pharmaceutical specialities.",
+   "is_header": false,
+   "start": 23466,
+   "end": 23706
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Indirect costs will be estimated using the SF-H&L questionnaire but not value added as recommended by the French Health Authority [71].",
+   "is_header": false,
+   "start": 23707,
+   "end": 23842
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Sensitivity analysis will be carried out to test the robustness of the results.",
+   "is_header": false,
+   "start": 23844,
+   "end": 23923
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "One-way sensitivity analysis and tornado diagrams will be used to identify thresholds for factors influencing the ICUR.",
+   "is_header": false,
+   "start": 23924,
+   "end": 24043
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "Probabilistic sensitivity analysis, using the non-parametric bootstrap method, will be carried out to generate mean expected ICURs and to determine whether uncertainty or variation in the data affect ICURs [72].",
+   "is_header": false,
+   "start": 24044,
+   "end": 24255
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Cost utility analysis"
+   ],
+   "text": "In addition, cost- effectiveness acceptability curves will be drawn to represent decision uncertainty surrounding cost-effectiveness estimates [73].",
+   "is_header": false,
+   "start": 24256,
+   "end": 24404
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "Qualitative analysis",
+   "is_header": true,
+   "start": 24406,
+   "end": 24430
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "The qualitative evaluation of the PAD program is carried out by a sociologist for three groups of stakeholders: care users, health professionals and institutions.",
+   "is_header": false,
+   "start": 24432,
+   "end": 24594
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "It aims to understand, from a recovery perspective, the effects of the program on these different actors.",
+   "is_header": false,
+   "start": 24595,
+   "end": 24700
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "Focus groups and semi-structured interviews with intervention group participants will be done at each site to identify the organizational and institutional dynamics that are specific to each centre.",
+   "is_header": false,
+   "start": 24701,
+   "end": 24899
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "There will also be individual interviews with psychiatrists, care coordinators, peer support workers and participants.",
+   "is_header": false,
+   "start": 24900,
+   "end": 25018
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "At least 28 care users (4 per centre) will be interviewed twice using the life story method to describe how the PAD program fits into their trajectory.",
+   "is_header": false,
+   "start": 25019,
+   "end": 25170
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "This evaluation process is combined with a participatory approach.",
+   "is_header": false,
+   "start": 25171,
+   "end": 25237
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "The various stakeholders are invited to participate in the reflection on the implementation of the program and its generalization.",
+   "is_header": false,
+   "start": 25238,
+   "end": 25368
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Qualitative analysis"
+   ],
+   "text": "Inductive thematic analysis, including constant comparison methods [73], will be used to analyse data specifically related to explaining the trial outcomes.",
+   "is_header": false,
+   "start": 25369,
+   "end": 25525
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "Data management",
+   "is_header": true,
+   "start": 25527,
+   "end": 25546
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "The data entry is done through an e-CRF (electronic Case Report Form) developed using the open source web application REDCap.",
+   "is_header": false,
+   "start": 25548,
+   "end": 25673
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "The access to this application is secure and is done with a user id and a password.",
+   "is_header": false,
+   "start": 25674,
+   "end": 25757
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "Each user, and its role in the study, is clearly defined.",
+   "is_header": false,
+   "start": 25758,
+   "end": 25815
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "Data captured through the software is backed up daily on a secure network.",
+   "is_header": false,
+   "start": 25816,
+   "end": 25890
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "The database of the study is stored on a specific directory of the server, administered by the Digital Services Direction of the sponsor.",
+   "is_header": false,
+   "start": 25891,
+   "end": 26028
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "Data quality is detailed in data-management and data-validation plans, approved by the principal investigator of the study.",
+   "is_header": false,
+   "start": 26029,
+   "end": 26152
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "Data managers structure the data of the included-patients, and check their coherence and reliability.",
+   "is_header": false,
+   "start": 26153,
+   "end": 26254
+  },
+  {
+   "sid": "s0201",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "The data-manager provides the database to the biostatistician once it is cleaned and frozen.",
+   "is_header": false,
+   "start": 26255,
+   "end": 26347
+  },
+  {
+   "sid": "s0202",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "The data management and monitoring team will oversee the intra-study data sharing process.",
+   "is_header": false,
+   "start": 26349,
+   "end": 26439
+  },
+  {
+   "sid": "s0203",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "Principal Investigator will be given access to the cleaned data sets.",
+   "is_header": false,
+   "start": 26440,
+   "end": 26509
+  },
+  {
+   "sid": "s0204",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data management"
+   ],
+   "text": "To ensure confidentiality, data dispersed to project team members will be blinded of any identifying participant information.",
+   "is_header": false,
+   "start": 26510,
+   "end": 26635
+  },
+  {
+   "sid": "s0205",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "text": "Monitoring",
+   "is_header": true,
+   "start": 26637,
+   "end": 26651
+  },
+  {
+   "sid": "s0206",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "text": "In the event of interim analysis or definitive discontinuation of the study, the National coordinating team will obtain competent authorities the authorisation.",
+   "is_header": false,
+   "start": 26653,
+   "end": 26813
+  },
+  {
+   "sid": "s0207",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "text": "As this research is part of the research involving the human “at risk and minimal constraints” (categorie 2 in Jardé Law), and in accordance with the regulations in force, it will be up to the investigator to declare any serious adverse event that occurred during the investigations according to the internal procedure of declaration of a serious adverse event associated with the care of his institution.",
+   "is_header": false,
+   "start": 26814,
+   "end": 27219
+  },
+  {
+   "sid": "s0208",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "text": "The sponsor will conduct study quality monitoring.",
+   "is_header": false,
+   "start": 27221,
+   "end": 27271
+  },
+  {
+   "sid": "s0209",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Monitoring"
+   ],
+   "text": "The project can be audited by the French competent authority in case of non-respect of the safety or the rights of the participant.",
+   "is_header": false,
+   "start": 27272,
+   "end": 27403
+  },
+  {
+   "sid": "s0210",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Dissemination policy"
+   ],
+   "text": "Dissemination policy",
+   "is_header": true,
+   "start": 27405,
+   "end": 27429
+  },
+  {
+   "sid": "s0211",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Dissemination policy"
+   ],
+   "text": "The national coordinating team and the steering committee will review all presentations and publications before their publication.",
+   "is_header": false,
+   "start": 27431,
+   "end": 27561
+  },
+  {
+   "sid": "s0212",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Dissemination policy"
+   ],
+   "text": "All presentations and publications are expected to protect the integrity of the major objective of the study.",
+   "is_header": false,
+   "start": 27562,
+   "end": 27671
+  },
+  {
+   "sid": "s0213",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Dissemination policy"
+   ],
+   "text": "The study results will be released to the participating psychiatrists, professionals, participants, relevant policymakers, and the community through users’ associations.",
+   "is_header": false,
+   "start": 27673,
+   "end": 27842
+  },
+  {
+   "sid": "s0214",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 27844,
+   "end": 27857
+  },
+  {
+   "sid": "s0215",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Advance directives are popular among care users [74], and seem promising in guiding the mental healthcare system towards more shared decision-making and more active participation of care users.",
+   "is_header": false,
+   "start": 27859,
+   "end": 28052
+  },
+  {
+   "sid": "s0216",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We expect that our study will bring some discussions in France around these ideas.",
+   "is_header": false,
+   "start": 28053,
+   "end": 28135
+  },
+  {
+   "sid": "s0217",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The role of facilitator has been highlighted to ensure the intensity of the PADs, which leads to greater effectiveness in reducing hospital admissions.",
+   "is_header": false,
+   "start": 28136,
+   "end": 28287
+  },
+  {
+   "sid": "s0218",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Article 12 of the United Nations (UN) Convention on the Rights of Persons with Disabilities (CRPD) clearly highlights the risk of “undue influence” and the need of protection in supported decision-making, to fully respect rights, will and preferences [75].",
+   "is_header": false,
+   "start": 28288,
+   "end": 28544
+  },
+  {
+   "sid": "s0219",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Indeed, coercion in psychiatry includes compulsion, but also pressure, persuasion, interpersonal leverage, inducement and threats (“if you refuse the medication, you will go back to hospital”) [76].",
+   "is_header": false,
+   "start": 28545,
+   "end": 28743
+  },
+  {
+   "sid": "s0220",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Classical healthcare professionals or family can easily influence choices, more or less significantly, and more or less voluntarily [77, 78].",
+   "is_header": false,
+   "start": 28744,
+   "end": 28885
+  },
+  {
+   "sid": "s0221",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "By employing peer support workers with own life experience to support the drafting of PADs, we assume that there is less risk of putting pressure on the person during this exercise with someone who has personally suffered from coercion and has personally experienced the importance of personal choice and responsibility in recovery [79], as is emphasised in literature on support with decision-making [80].",
+   "is_header": false,
+   "start": 28886,
+   "end": 29292
+  },
+  {
+   "sid": "s0222",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Potential barriers to PADs include the physician’s attitude, lack of time of professionals, lack of people’s engagement, lack of access to the document during a crisis or follow-up, inappropriate requests, lack of communication between carers, or potential conflict of interest between the physician and the person [81–84].",
+   "is_header": false,
+   "start": 29294,
+   "end": 29617
+  },
+  {
+   "sid": "s0223",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The recruitment of a trained facilitator dedicated to this mission could mediate and overcome a number of these obstacles.",
+   "is_header": false,
+   "start": 29618,
+   "end": 29740
+  },
+  {
+   "sid": "s0224",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "However this may be not sufficient because shared decision-making is described as a process of enabling clients to participate actively and meaningfully in their treatment.",
+   "is_header": false,
+   "start": 29741,
+   "end": 29913
+  },
+  {
+   "sid": "s0225",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This requires accessible information, choices and integration of care, and therefore the full cooperation of healthcare professionals.",
+   "is_header": false,
+   "start": 29914,
+   "end": 30048
+  },
+  {
+   "sid": "s0226",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In our study, participating psychiatrists are voluntary and theoretically aware, but are not required to undergo any significant training or comply with the document.",
+   "is_header": false,
+   "start": 30049,
+   "end": 30215
+  },
+  {
+   "sid": "s0227",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The preliminary implementation in Marseille enrolled volunteers from a peer support group, followed by recovery-oriented psychiatrists, and the transfer of this towards a usual setting could be more challenging than expected.",
+   "is_header": false,
+   "start": 30216,
+   "end": 30441
+  },
+  {
+   "sid": "s0228",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "A sensitive question in this study is linked to the evaluation of mental capacity, because psychosis and involuntary admission were showed to be the strongest risk factors for decision-making incapacity [1].",
+   "is_header": false,
+   "start": 30443,
+   "end": 30650
+  },
+  {
+   "sid": "s0229",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "However, literature shows that mental capacity can be reliably assessed, even if no gold standard exists as yet [85].",
+   "is_header": false,
+   "start": 30651,
+   "end": 30768
+  },
+  {
+   "sid": "s0230",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In this DAiP study, evaluation of competence by a psychiatrist with the help of MacCAT-CR is an inclusion criterion.",
+   "is_header": false,
+   "start": 30769,
+   "end": 30885
+  },
+  {
+   "sid": "s0231",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Beyond the baseline assessment, this issue of decision-making competence is of particular interest and will be investigated in semi-structured interviews and focus groups.",
+   "is_header": false,
+   "start": 30886,
+   "end": 31057
+  },
+  {
+   "sid": "s0232",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Indeed, other moral dilemmas may arise in cases where a person rejects support and/or intimates a wish to place himself or herself in a situation of danger, exploitation, abuse or undue influence [86].",
+   "is_header": false,
+   "start": 31058,
+   "end": 31259
+  },
+  {
+   "sid": "s0233",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The experimental intervention is defined as being a “complex intervention” [37] i.e. an intervention that involves a number of separate but interacting components that are likely to be important to the success of the intervention.",
+   "is_header": false,
+   "start": 31261,
+   "end": 31491
+  },
+  {
+   "sid": "s0234",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "If RCTs have been described as being a reliable method to evaluate complex interventions [87], their evaluation raises methodological questions [88].",
+   "is_header": false,
+   "start": 31492,
+   "end": 31641
+  },
+  {
+   "sid": "s0235",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In our study, we address this challenge by collecting data from qualitative and quantitative approaches.",
+   "is_header": false,
+   "start": 31642,
+   "end": 31746
+  },
+  {
+   "sid": "s0236",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "A qualitative approach is also particularly interesting to supplement the quantitative approach because, as mentioned above, constraint is highly influenced by context.",
+   "is_header": false,
+   "start": 31748,
+   "end": 31916
+  },
+  {
+   "sid": "s0237",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The combination of methods and their triangulation throughout the research process ensures a more detailed understanding of the conditions under which PADs can be deployed in a non-binding legislative context.",
+   "is_header": false,
+   "start": 31917,
+   "end": 32126
+  },
+  {
+   "sid": "s0238",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Furthermore, this type of research will assess the potential for generalisation of PADs from a public policy point of view.",
+   "is_header": false,
+   "start": 32128,
+   "end": 32251
+  },
+  {
+   "sid": "s0239",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Indeed, the choice of experimental design was guided by establishing the highest level of evidence in order to influence policy decisions (evidence-based policy making), but RCTs have many blind spots that can be enlightened by a qualitative approach, e.g. transformation of practices, facilitators and obstacles perceived by the stakeholders.",
+   "is_header": false,
+   "start": 32252,
+   "end": 32595
+  },
+  {
+   "sid": "s0240",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The question arises of whether such research is necessary since this type of intervention does not basically require scientific evidence to be implemented.",
+   "is_header": false,
+   "start": 32597,
+   "end": 32752
+  },
+  {
+   "sid": "s0241",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Moreover, it is already public policy in several countries, such as in England and Wales (Mental Health Act) or in India (Indian Mental Healthcare Act) without being evidence-based.",
+   "is_header": false,
+   "start": 32753,
+   "end": 32934
+  },
+  {
+   "sid": "s0242",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This highlights the position of this topic at the crossroads of human rights, science and justice.",
+   "is_header": false,
+   "start": 32935,
+   "end": 33033
+  },
+  {
+   "sid": "s0243",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Strengths of our research protocol include firstly the number of participating centres and the number of psychiatrists involved (at least 40) from different backgrounds, reflecting the diversity of practices in France; secondly the complementarity of quantitative and qualitative approaches with strong collaboration between researchers; thirdly the involvement of care users at several levels of the study: conception of the document, construction of the protocol, and peer support work to help participants from the experimental group.",
+   "is_header": false,
+   "start": 33035,
+   "end": 33572
+  },
+  {
+   "sid": "s0244",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Limits of the study include firstly the lack of blinding, which only concerns the primary outcome for participants; secondly the implementation in hospitals in large cities, which may not be representative of smaller hospitals in smaller cities; thirdly the restriction to 3 types of diagnosis, which do, however, represent half of the inpatient psychiatric treatment in France [13].",
+   "is_header": false,
+   "start": 33574,
+   "end": 33957
+  },
+  {
+   "sid": "s0245",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "To conclude, reducing coercion in mental healthcare requires urgent mobilization.",
+   "is_header": false,
+   "start": 33959,
+   "end": 34040
+  },
+  {
+   "sid": "s0246",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Psychiatric Advance Directives drafted with support of a peer- worker could contribute to the necessary cultural change that is needed to enhance autonomy and self-determination, as international (UN CRPD) and local human rights defenders strongly advocate.",
+   "is_header": false,
+   "start": 34041,
+   "end": 34298
+  },
+  {
+   "sid": "s0247",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Research on interventions to reduce constraint is highly contextual, influenced by different service configurations, different mental health laws, different social policies, and culture [75].",
+   "is_header": false,
+   "start": 34300,
+   "end": 34491
+  },
+  {
+   "sid": "s0248",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "More research on PADs in different contexts and cultures like the present trial is therefore needed.",
+   "is_header": false,
+   "start": 34492,
+   "end": 34592
+  },
+  {
+   "sid": "s0249",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information",
+   "is_header": true,
+   "start": 34594,
+   "end": 34622
+  },
+  {
+   "sid": "s0250",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Additional file 1.",
+   "is_header": false,
+   "start": 34624,
+   "end": 34642
+  },
+  {
+   "sid": "s0251",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Directives Anticipées incitatives en Psychiatrie (DAiP).",
+   "is_header": false,
+   "start": 34643,
+   "end": 34699
+  },
+  {
+   "sid": "s0252",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Document of Psychiatric Advance Directives used in DAiP Study.",
+   "is_header": false,
+   "start": 34700,
+   "end": 34762
+  },
+  {
+   "sid": "s0253",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Four pages in French.(170K, pdf)",
+   "is_header": false,
+   "start": 34763,
+   "end": 34795
+  },
+  {
+   "sid": "s0254",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Additional file 2.",
+   "is_header": false,
+   "start": 34797,
+   "end": 34815
+  },
+  {
+   "sid": "s0255",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Notice d’information destinée à la personne participant à l’étude.",
+   "is_header": false,
+   "start": 34816,
+   "end": 34882
+  },
+  {
+   "sid": "s0256",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Description: Informed consent form used in DAiP Study.",
+   "is_header": false,
+   "start": 34883,
+   "end": 34937
+  },
+  {
+   "sid": "s0257",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Seven pages in French.(212K, pdf)",
+   "is_header": false,
+   "start": 34938,
+   "end": 34971
+  },
+  {
+   "sid": "s0258",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 34973,
+   "end": 34992
+  },
+  {
+   "sid": "s0259",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "The authors would first like to thank Julien Grard, Céline Letailleur, Nicolas Ordener, EUTOPIA, MARSS team and the CoFoR Recovery College for their help and advice in developing the tool and facilitator practice.",
+   "is_header": false,
+   "start": 34994,
+   "end": 35207
+  },
+  {
+   "sid": "s0260",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "We would like to warmly thank the collaborators of DAiP for their daily involvement: Nicholas Armstrong, Lee Antoine, Oriane Beynel, Iannis Mc Cluskey, Camille Niard, Juliette Robert, Antoine Simon, Aurélien Troisoeufs and Bastien Vincent, and finally Mrs.",
+   "is_header": false,
+   "start": 35209,
+   "end": 35465
+  },
+  {
+   "sid": "s0261",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Justine Buand who performed English proofreading.",
+   "is_header": false,
+   "start": 35466,
+   "end": 35515
+  },
+  {
+   "sid": "s0262",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "We also thank CONFCAP/CONTRAST group, in particular Benoît Eyraud, and all the investigators: Pr Jean Naudin, Dr. Edouard Leaune, Dr., Sophie Cervello, Dr. Jacques Glikman, Dr. Nathalie Christodoulou, Dr. Christophe Lamisse, Dr. Pierre Giordano, Dr. Yves Guillermain, Dr. Pierre Morcellet, Dr. Emma Beetlestone, Dr. René Diouaba, Dr. Marie Degrandi, Dr. Catherine Faget, Dr. Raoul Belzeaux, Dr. Michel Cermolacce, Dr. Sandrine Limousin, Dr. Marie Degrandi, Dr. Laura Brandejsky, Dr. Julien Testard, Dr. Marion Dubois, Dr. Xavier Zendjidjian, Dr. Lucie-Oriane Plazat, Dr. Héloïse Da Costa, Dr. Maxence Bras, Dr. Christian Vedie, Dr. Hélène Pigeon, Dr. Nicole Beer, Dr. Gabrielle Durand, Dr. Caroline Peiffer, Dr. Emma Wieviorka, Dr. Mohamed Ali Ben Mustapha, Dr. Santiago Riascos-Henao, Dr. Isabelle Blondiaux, Dr. Julie Meudal, Dr. Alexis Van Der Elst, Dr. Olivia Vergely, Dr. Dina Sakh, Dr. Annie Msellati, Dr. Laurène Beherec, Dr. Sophiane Chafaï.",
+   "is_header": false,
+   "start": 35517,
+   "end": 36466
+  },
+  {
+   "sid": "s0263",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Finally, we are grateful to the participants and future participants.",
+   "is_header": false,
+   "start": 36468,
+   "end": 36537
+  },
+  {
+   "sid": "s0264",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "Abbreviation",
+   "is_header": true,
+   "start": 36539,
+   "end": 36554
+  },
+  {
+   "sid": "s0265",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "4-PAS| 4-Point ordinal Alliance Scale",
+   "is_header": false,
+   "start": 36555,
+   "end": 36592
+  },
+  {
+   "sid": "s0266",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 36593,
+   "end": 36600
+  },
+  {
+   "sid": "s0267",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "BP1| Bipolar I Disorder",
+   "is_header": false,
+   "start": 36601,
+   "end": 36624
+  },
+  {
+   "sid": "s0268",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "CSQ-8| Consumer Satisfaction Questionnaire-8",
+   "is_header": false,
+   "start": 36625,
+   "end": 36669
+  },
+  {
+   "sid": "s0269",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "DSM V| Diagnostic and Statistical Manual of Mental Disorders Vth edition",
+   "is_header": false,
+   "start": 36670,
+   "end": 36742
+  },
+  {
+   "sid": "s0270",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "EPICES| Evaluation of Deprivation and Inequalities in Health Examination Centres",
+   "is_header": false,
+   "start": 36743,
+   "end": 36823
+  },
+  {
+   "sid": "s0271",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "EQ-5D-3 L| EuroQol Five-Dimensional Three-Level version",
+   "is_header": false,
+   "start": 36824,
+   "end": 36879
+  },
+  {
+   "sid": "s0272",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "ES| Empowerment Scale",
+   "is_header": false,
+   "start": 36880,
+   "end": 36901
+  },
+  {
+   "sid": "s0273",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "ICER| Incremental Cost-Effectiveness Ratio",
+   "is_header": false,
+   "start": 36902,
+   "end": 36944
+  },
+  {
+   "sid": "s0274",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "ICG| Clinical Global Impression",
+   "is_header": false,
+   "start": 36945,
+   "end": 36976
+  },
+  {
+   "sid": "s0275",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "ICUR| Incremental Cost-Utility Ratio",
+   "is_header": false,
+   "start": 36977,
+   "end": 37013
+  },
+  {
+   "sid": "s0276",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "JCP| Joint Crisis Plan",
+   "is_header": false,
+   "start": 37014,
+   "end": 37036
+  },
+  {
+   "sid": "s0277",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "LOS| Hospital Length-Of-Stay",
+   "is_header": false,
+   "start": 37037,
+   "end": 37065
+  },
+  {
+   "sid": "s0278",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "MacCAT-CR| MacArthur Competence Assessment Tool for Clinical Research",
+   "is_header": false,
+   "start": 37066,
+   "end": 37135
+  },
+  {
+   "sid": "s0279",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "MCSI| Modified Colorado Symptom Index",
+   "is_header": false,
+   "start": 37136,
+   "end": 37173
+  },
+  {
+   "sid": "s0280",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "PAD| Psychiatric Advance Directive",
+   "is_header": false,
+   "start": 37174,
+   "end": 37208
+  },
+  {
+   "sid": "s0281",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "QALY| Quality-Adjusted Life Years",
+   "is_header": false,
+   "start": 37209,
+   "end": 37242
+  },
+  {
+   "sid": "s0282",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "QoL | Quality Of Life",
+   "is_header": false,
+   "start": 37243,
+   "end": 37264
+  },
+  {
+   "sid": "s0283",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "RAS | Recovery Assessment Scale",
+   "is_header": false,
+   "start": 37265,
+   "end": 37296
+  },
+  {
+   "sid": "s0284",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "RCT| Randomised Controlled Trial",
+   "is_header": false,
+   "start": 37297,
+   "end": 37329
+  },
+  {
+   "sid": "s0285",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "SCZ | Schizophrenia",
+   "is_header": false,
+   "start": 37330,
+   "end": 37349
+  },
+  {
+   "sid": "s0286",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "SCZaff | Schizoaffective Disorders",
+   "is_header": false,
+   "start": 37350,
+   "end": 37384
+  },
+  {
+   "sid": "s0287",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "SF-H&L| Short Form-Health and Labor questionnaire",
+   "is_header": false,
+   "start": 37385,
+   "end": 37434
+  },
+  {
+   "sid": "s0288",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "S-QoL 18| Schizophrenia Quality-of-Life scale – 18 items",
+   "is_header": false,
+   "start": 37435,
+   "end": 37491
+  },
+  {
+   "sid": "s0289",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "SUMD| Scale to Assess Unawareness in Mental Disorder",
+   "is_header": false,
+   "start": 37492,
+   "end": 37544
+  },
+  {
+   "sid": "s0290",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "UC| Usual Care",
+   "is_header": false,
+   "start": 37545,
+   "end": 37559
+  },
+  {
+   "sid": "s0291",
+   "section": "Abbreviation",
+   "section_path": [
+    "Abbreviation"
+   ],
+   "text": "UN-CRPD| United Nation - Convention on the Rights of Persons with Disabilities",
+   "is_header": false,
+   "start": 37560,
+   "end": 37638
+  },
+  {
+   "sid": "s0292",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 37640,
+   "end": 37665
+  },
+  {
+   "sid": "s0293",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "MP conducted the preliminary study.",
+   "is_header": false,
+   "start": 37667,
+   "end": 37702
+  },
+  {
+   "sid": "s0294",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "AT, FM, SL, MB and PA conceived and designed the study, including the statistical elements and power calculation, and obtained funding for the project.",
+   "is_header": false,
+   "start": 37703,
+   "end": 37854
+  },
+  {
+   "sid": "s0295",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "AT is the principal investigator.",
+   "is_header": false,
+   "start": 37855,
+   "end": 37888
+  },
+  {
+   "sid": "s0296",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "The study protocol and manuscript were drafted by AT, LL, FM, SL and PA.",
+   "is_header": false,
+   "start": 37889,
+   "end": 37961
+  },
+  {
+   "sid": "s0297",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "The study protocol and manuscript were critically reviewed by AT, LL, TG, NF, FM, SL, MB, MP, CL and PA.",
+   "is_header": false,
+   "start": 37962,
+   "end": 38066
+  },
+  {
+   "sid": "s0298",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors read and approved the final manuscript, which follows the guidelines by the European Medical Writers Association.",
+   "is_header": false,
+   "start": 38067,
+   "end": 38192
+  },
+  {
+   "sid": "s0299",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 38194,
+   "end": 38204
+  },
+  {
+   "sid": "s0300",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "This work is supported by an institutional grant from the French 2017 National Program of Health Services Research (Programme de Recherche sur la Performance du système de Soins, PREPS-17-0575, FINESS number 130786049).",
+   "is_header": false,
+   "start": 38206,
+   "end": 38425
+  },
+  {
+   "sid": "s0301",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "The funding body has peer-reviewed the protocol as part of the grant award process.",
+   "is_header": false,
+   "start": 38426,
+   "end": 38509
+  },
+  {
+   "sid": "s0302",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "The Clinical Research Direction of Assistance Publique Hôpitaux de Marseille is the sponsor of this trial.",
+   "is_header": false,
+   "start": 38511,
+   "end": 38617
+  },
+  {
+   "sid": "s0303",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "Its role is to ensure legal and administrative responsibility: to guarantee compliance with the legal framework, in particular ethical legal framework, to transmit protocol amendments to ethics committees, to perform quality control of the trial, to report to the funder, to sign agreements with hospitals.",
+   "is_header": false,
+   "start": 38618,
+   "end": 38924
+  },
+  {
+   "sid": "s0304",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "The list of study sites is available from this service.",
+   "is_header": false,
+   "start": 38925,
+   "end": 38980
+  },
+  {
+   "sid": "s0305",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "The funding sources had no role in the design or conduct of the study, collection, analysis or interpretation of the data, preparation, review or approval of the manuscript or the decision to submit the manuscript for publication.",
+   "is_header": false,
+   "start": 38982,
+   "end": 39212
+  },
+  {
+   "sid": "s0306",
+   "section": "Availability of data and materials",
+   "section_path": [
+    "Availability of data and materials"
+   ],
+   "text": "Availability of data and materials",
+   "is_header": true,
+   "start": 39214,
+   "end": 39251
+  },
+  {
+   "sid": "s0307",
+   "section": "Availability of data and materials",
+   "section_path": [
+    "Availability of data and materials"
+   ],
+   "text": "Materials are available upon reasonable request from the author.",
+   "is_header": false,
+   "start": 39253,
+   "end": 39317
+  },
+  {
+   "sid": "s0308",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval and consent to participate",
+   "is_header": true,
+   "start": 39319,
+   "end": 39364
+  },
+  {
+   "sid": "s0309",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "The study is designed and carried out in accordance with the principles of the Declaration of Helsinki, sixth revision.",
+   "is_header": false,
+   "start": 39366,
+   "end": 39485
+  },
+  {
+   "sid": "s0310",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "A psychiatrist has to rule for each participant if he is ethically and medically capable of consenting for his participation.",
+   "is_header": false,
+   "start": 39486,
+   "end": 39611
+  },
+  {
+   "sid": "s0311",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "People under guardianship are not included in the study.",
+   "is_header": false,
+   "start": 39612,
+   "end": 39668
+  },
+  {
+   "sid": "s0312",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "The participants provide both oral and written consent Additional file 2.",
+   "is_header": false,
+   "start": 39669,
+   "end": 39742
+  },
+  {
+   "sid": "s0313",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "The Institutional Review Board (Comité de Protection des Personnes Sud-Ouest et Outre-mer 4) approved the study protocol and the informed consent form with number 2018-A00146–49 for seven centres: ARHM and Vinatier in Lyon; APHM, Edouard Toulouse and Valvert in Marseille; GHU and Argenteuil in Paris.",
+   "is_header": false,
+   "start": 39743,
+   "end": 40044
+  },
+  {
+   "sid": "s0314",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "The trial is registered with the international standard randomised control trial number  NCT03630822.",
+   "is_header": false,
+   "start": 40045,
+   "end": 40146
+  },
+  {
+   "sid": "s0315",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Any modifications to the protocol that may impact on the conduct of the study, including changes of study objectives, study design, patient population, sample sizes, study procedures, or significant administrative aspects will require a formal amendment to the protocol.",
+   "is_header": false,
+   "start": 40148,
+   "end": 40418
+  },
+  {
+   "sid": "s0316",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Such amendment will be agreed upon by the Steering Committee, and approved by the Institutional Review Board (CPP) prior to implementation and notified to the health authorities in accordance with local regulations.",
+   "is_header": false,
+   "start": 40419,
+   "end": 40634
+  },
+  {
+   "sid": "s0317",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "The project complies with the general regulation on data protection.",
+   "is_header": false,
+   "start": 40636,
+   "end": 40704
+  },
+  {
+   "sid": "s0318",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "It conforms to the CNIL reference methodology (French authority on computing and freedom), which ensures that research respect the confidentiality of patient data.",
+   "is_header": false,
+   "start": 40705,
+   "end": 40868
+  },
+  {
+   "sid": "s0319",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Consent for publication",
+   "is_header": true,
+   "start": 40870,
+   "end": 40896
+  },
+  {
+   "sid": "s0320",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 40898,
+   "end": 40913
+  },
+  {
+   "sid": "s0321",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 40915,
+   "end": 40937
+  },
+  {
+   "sid": "s0322",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 40939,
+   "end": 40997
+  },
+  {
+   "sid": "s0323",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Footnotes",
+   "is_header": true,
+   "start": 40999,
+   "end": 41011
+  },
+  {
+   "sid": "s0324",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "1The document figures in Additional file 1 (in French).",
+   "is_header": false,
+   "start": 41013,
+   "end": 41068
+  },
+  {
+   "sid": "s0325",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "It contains the name and contact of the healthcare agent –the participant’s “reliable person”, the name of the people to be contacted or not in case of a crisis, the triggering signs and what helps or does not help at this stage, what helps in case of a crisis and what does not, the procedure to be followed in the event of danger, the treatments and others things accepted during a crisis and those to be avoided, and the choice of patient care facilities.",
+   "is_header": false,
+   "start": 41069,
+   "end": 41527
+  },
+  {
+   "sid": "s0326",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Objections, values, and principles can also be stipulated in the document.",
+   "is_header": false,
+   "start": 41528,
+   "end": 41602
+  },
+  {
+   "sid": "s0327",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Publisher’s Note",
+   "is_header": false,
+   "start": 41604,
+   "end": 41620
+  },
+  {
+   "sid": "s0328",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 41622,
+   "end": 41740
+  },
+  {
+   "sid": "s0329",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information",
+   "is_header": true,
+   "start": 41742,
+   "end": 41770
+  },
+  {
+   "sid": "s0330",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information accompanies this paper at 10.1186/s12888-019-2416-9.",
+   "is_header": false,
+   "start": 41772,
+   "end": 41850
+  }
+ ],
+ "title": "Psychiatric advance directives for people living with schizophrenia, bipolar I disorders, or schizoaffective disorders: Study protocol for a randomized controlled trial – DAiP study"
+}

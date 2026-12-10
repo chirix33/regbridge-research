@@ -1,0 +1,963 @@
+{
+ "doc_id": "prisma-tsuge2025-others-51",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Selective serotonin reuptake inhibitors for functional independence and depression prevention in early stage of post-stroke",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_others_51",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC7015581",
+  "doi": "10.1097/md.0000000000019062",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "305ea49eab448107186b1a0360c73491644ed94e5088679ca602acdda7f76e64",
+  "prisma_ai_release": "prisma-ai-share-others",
+  "prisma_ai_release_note": "PRISMA-AI-Share repository only (Tsuge 'others' cohort; not in the Zenodo release)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "MIT (repository licence)",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2009",
+  "prisma_era_basis": "cites or mentions PRISMA 2009 and not PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Selective serotonin reuptake inhibitors for functional independence and depression prevention in early stage of post-stroke"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Background:"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "The efficacy and safety of selective serotonin reuptake inhibitors (SSRIs) for functional independence and depression prevention in early stage of post-stroke (within 1 month after stroke onset) are still unclear."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Methods:"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "Relevant randomized controlled trials (RCTs) comparing early SSRIs therapy with placebo were sought from PubMed, Cochrane Library, Medline, and Embase."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Primary outcomes were functional independence and depression occurrence."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Secondary outcomes contained the improvement of Fugl-Meyer motor scale (FMMS) score and adverse events."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "We used fixed or random effects model to pooled effect estimates."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "And we chose risk ratio (RR) or mean differences (MDs) with the 95% confidence intervals (CIs) for data analysis."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "Results:"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "We included 10 RCTs with total 5370 patients."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "The outcome of functional independence showed no significant difference between SSRIs and placebo group (RR, 1.28; 95% CI, 0.96–1.72; P = .10; I2 = 92%)."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "However, depression occurrence differed significantly between these 2 groups, which favored SSRIs group (RR, 0.78; 95% CI, 0.67–0.90; P = .001; I2 = 23%)."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "In addition, we observed that the side effects of SSRIs were seizure and nausea."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "Except psychiatric disorders/insanity rate was less in SSRIs group than placebo group (RR, 0.66; 95% CI, 0.48–0.90; P = .009) (I2 = 0%), other adverse events were revealed non-significant in our meta-analysis."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Conclusions:"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "Our meta-analysis revealed that early SSRIs therapy were effective to prevent post-stroke depression."
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "text": "However, SSRIs did not improve patient's post-stroke functional independence."
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "text": "In addition to increase the occurrence of seizure and nausea, SSRIs were relatively safe."
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "text": "With an increasing and aging population, the incidence of stroke grows rapidly."
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "text": "Stroke affects 43 million people of the world's population in 2015, and nearly 6.5 million of them have long-term disability.[1] One-thirds of patients develop any kind of depression from 2 days to 7 years after stroke.[2,3] When the benefits of intravenous thrombolysis and endovascular treatment for the prognosis of stroke are highly concerned and have been proved,[4–6] a medical therapy for neurological functional recovery after stroke is also important and urgent to be resolved."
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "text": "Selective serotonin reuptake inhibitors (SSRIs) are a kind of drug for treating post-stroke depression,[7] anger proneness and emotional incontinence.[8,9] Their efficacy to alleviate post-stroke depression are well detected while the efficacy for post-stroke depression prevention are unclear.[10] SSRIs are also observed to improve neurological functional recovery after stroke in animal model.[11,12] Previous trials also showed that SSRIs can promote and redistribute the activation of motor cortex in post-stroke patients, which was associated with the improvement of motor performance.[13,14] These findings enlightened a deep insight into the potential efficacy of SSRIs in the post-stroke population."
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "text": "Previously, the efficacy and safety of SSRIs in post-stroke population had been studied in many relevant randomized controlled trials (RCTs)."
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "text": "And a Cochrane review, written by Mead, concluded that SSRIs seemed likely to improve functional independence and prevent post-stroke depression.[10] A trial examining the efficacy between early and late SSRIs therapy discovered that a better recovery of post-stroke impairment in the early SSRIs group."
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "text": "This trial indicated a better neurological functional recovery if SSRIs was administered early.[15] In the past 2 decades, several RCTs, with small sample sizes, revealed various results on the efficacy of early SSRIs therapy.[16–23] And a recent meta-analysis, written by Gu, affirmed that early SSRIs therapy was effective for ameliorating the modified Rankin Scale (mRS) score and the National Institutes of Health Stroke Scale (NIHSS) score after stroke, without efficacy for reducing the depression occurrence.[24] However, opposite results were found in other new trials (FOCUS and TALOS) with larger sample sizes.[25,26] Therefore, the potential efficacy of early SSRIs therapy for post-stroke functional independence and post-stroke depression prevention are still unclear."
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "text": "We aimed to perform a meta-analysis of the latest RCTs to assess the efficacy and safety of early SSRIs therapy for post-stroke functional independence and post-stroke depression prevention."
+  },
+  {
+   "sid": "s0028",
+   "section": "Materials and methods",
+   "text": "Materials and methods"
+  },
+  {
+   "sid": "s0029",
+   "section": "Materials and methods",
+   "text": "We performed a meta-analysis according to the Cochrane Handbook for Systematic Reviews of Interventions.[27] The detailed protocol of this meta-analysis was based on the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) standards (dx.doi.org/10.17504/protocols.io.9qnh5ve [PROTOCOL DOI]).[28] Supplemental table, demonstrates the PRISMA Checklist."
+  },
+  {
+   "sid": "s0030",
+   "section": "Materials and methods",
+   "text": "We obtained ethical approval from the ethics committee of first affiliated hospital of Shantou University Medical College."
+  },
+  {
+   "sid": "s0031",
+   "section": "Materials and methods",
+   "text": "Literature search"
+  },
+  {
+   "sid": "s0032",
+   "section": "Materials and methods",
+   "text": "Two authors systematically and independently searched literature published in English using 4 electronic databases (PubMed, Medline, Cochrane Library, and Embase) from inception to March 18, 2019."
+  },
+  {
+   "sid": "s0033",
+   "section": "Materials and methods",
+   "text": "The keywords were as follows: ((((((stroke) OR cerebrovascular accident∗) OR cerebrovascular disorder∗) OR brain vascular accident∗) OR brain ischemi∗) OR brain hemorrhag∗) AND ((((((((((((((((serotonin uptake inhibitor) OR serotonin uptake inhibitor∗) OR citalopram) OR celexa) OR escitalopram) OR lexapro) OR fluoxetine) OR prozac) OR paroxetine) OR paxil) OR pexeva) OR sertraline) OR zoloft) OR vilazodone) OR viibryd) OR fluvoxamine)."
+  },
+  {
+   "sid": "s0034",
+   "section": "Materials and methods",
+   "text": "No other limitation of search was applied."
+  },
+  {
+   "sid": "s0035",
+   "section": "Materials and methods",
+   "text": "Study selection"
+  },
+  {
+   "sid": "s0036",
+   "section": "Materials and methods",
+   "text": "The inclusion criteria were as following:"
+  },
+  {
+   "sid": "s0037",
+   "section": "Materials and methods",
+   "text": "recruitment of stroke patients (≥18 years old; onset <1 month), who were diagnosed ischemic stroke or intracerebral hemorrhage in accordance with brain imaging features;"
+  },
+  {
+   "sid": "s0038",
+   "section": "Materials and methods",
+   "text": "administration of SSRIs within 1 month after stroke onset;"
+  },
+  {
+   "sid": "s0039",
+   "section": "Materials and methods",
+   "text": "placebo treatment as comparison group;"
+  },
+  {
+   "sid": "s0040",
+   "section": "Materials and methods",
+   "text": "including one or more of the following outcomes: the mRS score for functional independence[29]; depression occurrence; the Fugl-Meyer motor scale (FMMS) score for motor recovery after stroke[30]; adverse events including insomnia, nausea, abdominal pain/stomachache, drowsiness/somnolence, sweating, dizziness, sexual dysfunction, psychiatric disorders/insanity, seizure, cardiovascular events, bleeding events and death;"
+  },
+  {
+   "sid": "s0041",
+   "section": "Materials and methods",
+   "text": "RCTs."
+  },
+  {
+   "sid": "s0042",
+   "section": "Materials and methods",
+   "text": "Two authors independently removed duplicated reports and manually identified irrelevant articles by titles and abstracts."
+  },
+  {
+   "sid": "s0043",
+   "section": "Materials and methods",
+   "text": "Potentially relevant articles were evaluated by reading the full text."
+  },
+  {
+   "sid": "s0044",
+   "section": "Materials and methods",
+   "text": "Any disagreement was resolved by consensus."
+  },
+  {
+   "sid": "s0045",
+   "section": "Materials and methods",
+   "text": "Finally, the articles according with the inclusion criteria were remained for data extraction."
+  },
+  {
+   "sid": "s0046",
+   "section": "Materials and methods",
+   "text": "Data extraction"
+  },
+  {
+   "sid": "s0047",
+   "section": "Materials and methods",
+   "text": "Two independent reviewers extracted data and entered them into standardized spreadsheets."
+  },
+  {
+   "sid": "s0048",
+   "section": "Materials and methods",
+   "text": "The following study characteristics were collected from each included RCT: trial name, publication year, number of patients, mean age, gender, classification of stroke, the initiation time of intervention, detail of treatment, relevant outcomes/criteria, period of follow-up and results."
+  },
+  {
+   "sid": "s0049",
+   "section": "Materials and methods",
+   "text": "Any data discrepancy was resolved by consensus."
+  },
+  {
+   "sid": "s0050",
+   "section": "Materials and methods",
+   "text": "Definition of outcomes"
+  },
+  {
+   "sid": "s0051",
+   "section": "Materials and methods",
+   "text": "The primary outcomes were the rate of functional independence (mRS Score 0–2) and depression occurrence."
+  },
+  {
+   "sid": "s0052",
+   "section": "Materials and methods",
+   "text": "Secondary outcomes included the improvement of FMMS score for motor functional recovery."
+  },
+  {
+   "sid": "s0053",
+   "section": "Materials and methods",
+   "text": "And adverse events including insomnia, nausea, abdominal pain/stomachache, drowsiness/somnolence, sweating, dizziness, sexual dysfunction, psychiatric disorders/insanity, seizure, cardiovascular events, bleeding events and death."
+  },
+  {
+   "sid": "s0054",
+   "section": "Materials and methods",
+   "text": "Quantitative data synthesis and analysis"
+  },
+  {
+   "sid": "s0055",
+   "section": "Materials and methods",
+   "text": "The process of data analysis was conducted by Review Manager 5.3.3 and Stata 12 software."
+  },
+  {
+   "sid": "s0056",
+   "section": "Materials and methods",
+   "text": "The functional independence, depression occurrence, and adverse events were treated as dichotomous data."
+  },
+  {
+   "sid": "s0057",
+   "section": "Materials and methods",
+   "text": "We calculated the risk ratio (RR) with the 95% confidence intervals (CIs) between SSRIs group and placebo group."
+  },
+  {
+   "sid": "s0058",
+   "section": "Materials and methods",
+   "text": "The motor functional recovery was represented as continuous variables, and we calculated the mean differences (MDs) with 95% CIs."
+  },
+  {
+   "sid": "s0059",
+   "section": "Materials and methods",
+   "text": "The heterogeneity between trials was analyzed using the I2 statistics and chi-squared (Q) according to Cochrane handbook."
+  },
+  {
+   "sid": "s0060",
+   "section": "Materials and methods",
+   "text": "I2 < 40% indicates no heterogeneity, while I2 > 75% indicates considerable heterogeneity."
+  },
+  {
+   "sid": "s0061",
+   "section": "Materials and methods",
+   "text": "30%≤I2 ≤ 60% indicates moderate heterogeneity while 50%≤I2≤90% indicates substantial heterogeneity.[27] The fixed-effects model was performed when I2 < 40%."
+  },
+  {
+   "sid": "s0062",
+   "section": "Materials and methods",
+   "text": "When I2≥40%, sensitivity analyses were performed to reduce heterogeneity."
+  },
+  {
+   "sid": "s0063",
+   "section": "Materials and methods",
+   "text": "If heterogeneity still existed, we chose the random effects model for data analysis."
+  },
+  {
+   "sid": "s0064",
+   "section": "Materials and methods",
+   "text": "Subgroup analyses were performed based on the publication years (≥2018 vs <2018), sample sizes (≥200 vs <200), type of SSRIs (fluoxetine vs sertraline) and type of stroke (ischemic vs unspecified) to evaluate the various factors of the functional independence outcome."
+  },
+  {
+   "sid": "s0065",
+   "section": "Materials and methods",
+   "text": "We also performed subgroup analyses by the outcome of depression occurrence based on the type of SSRIs (sertraline vs others), sample sizes (≥200 vs <200) and intervention course (>3 months vs ≤3 months)."
+  },
+  {
+   "sid": "s0066",
+   "section": "Materials and methods",
+   "text": "A P value <.05 was considered as significantly statistical difference."
+  },
+  {
+   "sid": "s0067",
+   "section": "Materials and methods",
+   "text": "Publication bias assessment was completed by Begg test and Egger test.[31,32]"
+  },
+  {
+   "sid": "s0068",
+   "section": "Result",
+   "text": "Result"
+  },
+  {
+   "sid": "s0069",
+   "section": "Result",
+   "text": "Search result"
+  },
+  {
+   "sid": "s0070",
+   "section": "Result",
+   "text": "A total of 2324 articles were found after initial electronic search."
+  },
+  {
+   "sid": "s0071",
+   "section": "Result",
+   "text": "After removed duplicates and irrelevant articles according to the titles and abstracts, 45 articles remained."
+  },
+  {
+   "sid": "s0072",
+   "section": "Result",
+   "text": "After reviewing the full texts, ten RCTs met the inclusion criteria.[17–23,25,26,33] The process of literature search and selection was summarized in a flow diagram (Fig. 1)."
+  },
+  {
+   "sid": "s0073",
+   "section": "Result",
+   "text": "Flow diagram of literature search and study selection."
+  },
+  {
+   "sid": "s0074",
+   "section": "Result",
+   "text": "Characteristics of included studies"
+  },
+  {
+   "sid": "s0075",
+   "section": "Result",
+   "text": "The characteristics of included studies were detailed in Table 1."
+  },
+  {
+   "sid": "s0076",
+   "section": "Result",
+   "text": "The included studies contained a total of 5370 patients, among whom 2755 patients were randomized in the SSRIs group and 2615 patients in the placebo group."
+  },
+  {
+   "sid": "s0077",
+   "section": "Result",
+   "text": "The trials were published from 2003 to 2018."
+  },
+  {
+   "sid": "s0078",
+   "section": "Result",
+   "text": "The trials sample sizes ranged from 90 to 3127."
+  },
+  {
+   "sid": "s0079",
+   "section": "Result",
+   "text": "The mean age and gender proportion were similar in each group."
+  },
+  {
+   "sid": "s0080",
+   "section": "Result",
+   "text": "Among these trials, 3 trials included both ischemic stroke and hemorrhagic stroke patients, 1 trial did not specify the type of stroke, others only included ischemic stroke patients."
+  },
+  {
+   "sid": "s0081",
+   "section": "Result",
+   "text": "In addition, 4 trials compared fluoxetine with placebo, 2 trials compared citalopram with placebo, 2 trials compared sertraline with placebo, 1 trial compared escitalopram with placebo, and 1 trial compared fluoxetine and citalopram with placebo."
+  },
+  {
+   "sid": "s0082",
+   "section": "Result",
+   "text": "The end points of functional independence and depression occurrence were analyzed in 4 trials respectively."
+  },
+  {
+   "sid": "s0083",
+   "section": "Result",
+   "text": "Characteristics of included studies."
+  },
+  {
+   "sid": "s0084",
+   "section": "Result",
+   "text": "Risk of bias"
+  },
+  {
+   "sid": "s0085",
+   "section": "Result",
+   "text": "According to Cochrane Handbook for Systematic Reviews of Interventions, 2 reviewers independently assessed the risk of bias: random sequence generation, allocation concealment, blinding of participants and personnel, blinding of outcome assessment, incomplete outcome data, selective reporting."
+  },
+  {
+   "sid": "s0086",
+   "section": "Result",
+   "text": "Any disagreement was resolved by consensus."
+  },
+  {
+   "sid": "s0087",
+   "section": "Result",
+   "text": "Overall, 2 of included trials did not demonstrate the blinding of participants and personnel clearly,[20,21] which indicated unclear risk."
+  },
+  {
+   "sid": "s0088",
+   "section": "Result",
+   "text": "Another trial, which indicated high risk of bias, did not detailed the random sequence generation, the allocation concealment and the incomplete outcome data."
+  },
+  {
+   "sid": "s0089",
+   "section": "Result",
+   "text": "Details are shown in Figure 2."
+  },
+  {
+   "sid": "s0090",
+   "section": "Result",
+   "text": "Risk of bias summary."
+  },
+  {
+   "sid": "s0091",
+   "section": "Result",
+   "text": "Green indicates low risk; yellow indicates unclear risk; red indicates high risk."
+  },
+  {
+   "sid": "s0092",
+   "section": "Result",
+   "text": "Primary outcomes"
+  },
+  {
+   "sid": "s0093",
+   "section": "Result",
+   "text": "The data of functional independence (mRS score 0–2), which indicated good functional outcome,[3,29] was offered in 4 trials, including 3983 patients."
+  },
+  {
+   "sid": "s0094",
+   "section": "Result",
+   "text": "No significant difference was observed between SSRIs group and placebo group (RR, 1.28; 95% CI, 0.96–1.72; P = .10) (Fig. 3A)."
+  },
+  {
+   "sid": "s0095",
+   "section": "Result",
+   "text": "Due to the existing high heterogeneity (I2 = 92%), we conducted sensitivity and subgroup analyses."
+  },
+  {
+   "sid": "s0096",
+   "section": "Result",
+   "text": "Sensitivity analyses showed the consistent outcome."
+  },
+  {
+   "sid": "s0097",
+   "section": "Result",
+   "text": "As for subgroup analyses, significant difference was detected in the trials having smaller sample (n < 200) and publishing before 2018 (RR, 2.51; 95% CI, 1.81–3.47; P < .001; I2 = 0%)."
+  },
+  {
+   "sid": "s0098",
+   "section": "Result",
+   "text": "And the considerable subgroup differences (I2 = 96.9%) was observed."
+  },
+  {
+   "sid": "s0099",
+   "section": "Result",
+   "text": "Other subgroup analyses (fluoxetine vs citalopram; ischemic stroke versus unspecified) revealed the similar statistic outcomes."
+  },
+  {
+   "sid": "s0100",
+   "section": "Result",
+   "text": "Table 2 showed the details."
+  },
+  {
+   "sid": "s0101",
+   "section": "Result",
+   "text": "Forest plot of outcomes of early SSRIs therapy compared with placebo therapy."
+  },
+  {
+   "sid": "s0102",
+   "section": "Result",
+   "text": "[A] Functional independence (the modified Rankin scale Score 0-2) from the baseline to the end of follow-up (90 days,[18,19] 6 months[25,26])."
+  },
+  {
+   "sid": "s0103",
+   "section": "Result",
+   "text": "The modified Rankin scale measures functional independence outcome on a 7-point ordinal scale: 0, no symptoms at all; 1, no significant disability despite symptoms; 2, slight disability; 3, moderate disability; 4, moderately severe disability; 5, severe disability; 6, death."
+  },
+  {
+   "sid": "s0104",
+   "section": "Result",
+   "text": "[B] Depression occurrence from the baseline to the end of follow-up (3 months,[17] 24 weeks,[22] 6 months,[26] 52 weeks[23])."
+  },
+  {
+   "sid": "s0105",
+   "section": "Result",
+   "text": "[C] The improvement of Fugl-Meyer motor scale score from the baseline to the end of follow-up (90 days[18,33])."
+  },
+  {
+   "sid": "s0106",
+   "section": "Result",
+   "text": "SD = standard deviation, CI = confidence interval, SSRIs = selective serotonin reuptake inhibitors."
+  },
+  {
+   "sid": "s0107",
+   "section": "Result",
+   "text": "Subgroup analysis for functional independence."
+  },
+  {
+   "sid": "s0108",
+   "section": "Result",
+   "text": "Four trials, including 3768 patients, provided data of depression occurrence."
+  },
+  {
+   "sid": "s0109",
+   "section": "Result",
+   "text": "The occurrence of depression differed significantly between SSRIs group and placebo group, which favored SSRIs group (RR, 0.78; 95% CI, 0.67–0.90; P = .001) with low heterogeneity (I2 = 23%) (Fig. 3B)."
+  },
+  {
+   "sid": "s0110",
+   "section": "Result",
+   "text": "Inconsistent result was found in subgroup with a shorter course of treatment (≤3 months) (RR, 1.00; 95% CI, 0.60–1.67; P < .99; Subgroup differences: I2 = 8.2%)."
+  },
+  {
+   "sid": "s0111",
+   "section": "Result",
+   "text": "Table 3 showed the details."
+  },
+  {
+   "sid": "s0112",
+   "section": "Result",
+   "text": "Subgroup analysis for depression occurrence."
+  },
+  {
+   "sid": "s0113",
+   "section": "Result",
+   "text": "Secondary outcomes"
+  },
+  {
+   "sid": "s0114",
+   "section": "Result",
+   "text": "The patients allocated SSRIs had a greater improvement of FMMS score (MD, 15.05; 95% CI, 8.22–21.88; P < .001) (I2 = 0%) than those allocated placebo (Fig. 3C)."
+  },
+  {
+   "sid": "s0115",
+   "section": "Result",
+   "text": "In addition, adverse events about seizure (RR, 1.47; 95% CI, 1.05–2.06; P = .03) (I2 = 0%) and nausea (RR, 3.07; 95% CI, 1.52–6.18; P = .002) (I2 = 0%) had significant difference between these 2 groups (Fig. 4A, B)."
+  },
+  {
+   "sid": "s0116",
+   "section": "Result",
+   "text": "The patients allocated SSRIs were less likely to have psychiatric disorders/insanity (RR, 0.66; 95% CI, 0.48–0.90; P = .009) (I2 = 0%) than those allocated placebo (Fig. 4C)."
+  },
+  {
+   "sid": "s0117",
+   "section": "Result",
+   "text": "Other adverse events, including insomnia, abdominal pain/stomachache, drowsiness/somnolence, sweating, dizziness, sexual dysfunction, cardiovascular events, bleeding events, and death, showed no significant difference between SSRIs group and placebo group (see Supplemental figure."
+  },
+  {
+   "sid": "s0118",
+   "section": "Result",
+   "text": "Figure shows other adverse events of SSRIs therapy compared with placebo therapy)."
+  },
+  {
+   "sid": "s0119",
+   "section": "Result",
+   "text": "Forest plot of adverse events of SSRIs therapy compared with placebo therapy."
+  },
+  {
+   "sid": "s0120",
+   "section": "Result",
+   "text": "[A] Seizure."
+  },
+  {
+   "sid": "s0121",
+   "section": "Result",
+   "text": "[B] Nausea."
+  },
+  {
+   "sid": "s0122",
+   "section": "Result",
+   "text": "[C] Psychiatric disorders/insanity."
+  },
+  {
+   "sid": "s0123",
+   "section": "Result",
+   "text": "CI = confidence interval, SSRIs = selective serotonin reuptake inhibitors."
+  },
+  {
+   "sid": "s0124",
+   "section": "Result",
+   "text": "Publication bias"
+  },
+  {
+   "sid": "s0125",
+   "section": "Result",
+   "text": "For functional independence, no evidence of publication bias was revealed (Egger test, 0.129; Begg test, 0.308)."
+  },
+  {
+   "sid": "s0126",
+   "section": "Result",
+   "text": "And the same result was observed in the outcome of depression occurrence (Egger test, 0.715; Begg test, 0.734) (Fig. 5)."
+  },
+  {
+   "sid": "s0127",
+   "section": "Result",
+   "text": "Publication bias plot of primary outcomes."
+  },
+  {
+   "sid": "s0128",
+   "section": "Result",
+   "text": "[A] Functional independence."
+  },
+  {
+   "sid": "s0129",
+   "section": "Result",
+   "text": "[B] Depression occurrence."
+  },
+  {
+   "sid": "s0130",
+   "section": "Discussion",
+   "text": "Discussion"
+  },
+  {
+   "sid": "s0131",
+   "section": "Discussion",
+   "text": "We performed a meta-analysis of ten trials to evaluate the efficacy and safety of early SSRIs therapy for post-stroke functional independence and post-stroke depression prevention."
+  },
+  {
+   "sid": "s0132",
+   "section": "Discussion",
+   "text": "Firstly, the outcome of functional independence did not differ significantly between SSRIs group and placebo group."
+  },
+  {
+   "sid": "s0133",
+   "section": "Discussion",
+   "text": "And a part of subgroup analyses (fluoxetine vs citalopram; ischemic stroke vs unspecified) revealed the similar statistic outcomes."
+  },
+  {
+   "sid": "s0134",
+   "section": "Discussion",
+   "text": "On the contrary, other subgroup analyses (publication years ≥2018 vs <2018; sample sizes ≥200 vs <200) showed significant statistic difference."
+  },
+  {
+   "sid": "s0135",
+   "section": "Discussion",
+   "text": "And a considerable subgroup differences was also detected."
+  },
+  {
+   "sid": "s0136",
+   "section": "Discussion",
+   "text": "Secondly, early SSRIs therapy was associated with the lower occurrence of post-stroke depression and the improvement of FMMS score."
+  },
+  {
+   "sid": "s0137",
+   "section": "Discussion",
+   "text": "In addition, the assessment of adverse events showed a significantly higher rate of seizure and nausea in patients treated with SSRIs than those treated with placebo."
+  },
+  {
+   "sid": "s0138",
+   "section": "Discussion",
+   "text": "And we found that SSRIs was also related to a lower occurrence of psychiatric disorders/insanity after stroke."
+  },
+  {
+   "sid": "s0139",
+   "section": "Discussion",
+   "text": "The mRS score, as a valid and practical criteria of post-stoke functional outcome, provides a reliable method to assess the functional independence after stroke.[34,35] The primary outcome of our meta-analysis showed that early SSRIs therapy did not significantly improve patient's functional independence, which was opposite to the result of a meta-analysis written by Gu.[24] Our meta-analysis was the first 1 primarily to analyze the efficacy of early SSRIs therapy compared with placebo for functional independence and obtained a negative result."
+  },
+  {
+   "sid": "s0140",
+   "section": "Discussion",
+   "text": "We included two latest RCTs (FOCUS and TALOS),[25,26] which had much larger sample sizes and longer period of follow-up."
+  },
+  {
+   "sid": "s0141",
+   "section": "Discussion",
+   "text": "So we believe that our result is more reliable than the previous meta-analysis."
+  },
+  {
+   "sid": "s0142",
+   "section": "Discussion",
+   "text": "According to the result of depression occurrence and adverse events, we determined that early SSRIs therapy can effectively reduce the occurrence of post-stroke depression and increase seizure and nausea events, which indicated SSRIs was an effective prophylactic treatment for post-stroke depression but had adverse effects of seizure and nausea."
+  },
+  {
+   "sid": "s0143",
+   "section": "Discussion",
+   "text": "These results were also opposite to the results of the meta-analysis written by Gu and consistent with another previous meta-analysis written by Yi.[24,36] More trials with a much larger number of patients were included in our meta-analysis and a great homogeneity (depression occurrence: I2 = 23%; seizure event: I2 = 0%; nausea event: I2 = 0%) was observed."
+  },
+  {
+   "sid": "s0144",
+   "section": "Discussion",
+   "text": "Therefore, we believe that our findings are much more reliable."
+  },
+  {
+   "sid": "s0145",
+   "section": "Discussion",
+   "text": "In addition, our meta-analysis was the first 1 to find that early SSRIs therapy was related to a lower occurrence of psychiatric disorders/insanity after stroke."
+  },
+  {
+   "sid": "s0146",
+   "section": "Discussion",
+   "text": "It might indicate that SSRIs is an effective medicine for post-stroke psychiatric disorders/insanity."
+  },
+  {
+   "sid": "s0147",
+   "section": "Discussion",
+   "text": "We think SSRIs is relatively safe in post-stroke population except the side effect like seizure and nausea."
+  },
+  {
+   "sid": "s0148",
+   "section": "Discussion",
+   "text": "A comprehensive assessment needs to be considered by physician in clinical practice."
+  },
+  {
+   "sid": "s0149",
+   "section": "Discussion",
+   "text": "Early SSRIs therapy also improved FMMS score, which indicated the recovery of motor performance."
+  },
+  {
+   "sid": "s0150",
+   "section": "Discussion",
+   "text": "Similarly, the part of motor function in NIHSS was also statistically significant between SSRIs and placebo group in the FLAME trial,[18] while no difference was observed in other parts of NIHSS."
+  },
+  {
+   "sid": "s0151",
+   "section": "Discussion",
+   "text": "Besides, as we mentioned above, previous trials also showed that SSRIs improve motor performance in post-stroke patients based on the mechanisms of promoting and redistributing the activation of motor cortex.[13,14] Therefore, Early SSRIs therapy do not improve post-stroke functional independence, but it seems that Early SSRIs therapy can specifically improve post-stroke motor performance."
+  },
+  {
+   "sid": "s0152",
+   "section": "Discussion",
+   "text": "More reliable studies were required to testify."
+  },
+  {
+   "sid": "s0153",
+   "section": "Discussion",
+   "text": "Some limitations, including the limited participants number (<200 in each trial), short follow-up (<90 days mostly) was addressed and reported in the meta-analysis written by Gu.[24] Two latest trials (FOCUS and TALOS) included in our meta-analysis contained much larger number of participants and longer follow-up time, which enhanced the statistical power in our meta-analysis."
+  },
+  {
+   "sid": "s0154",
+   "section": "Discussion",
+   "text": "And the longer follow-up time (6 months) was more reliable for the long-term assessment of stroke recovery and post-stroke functional independence."
+  },
+  {
+   "sid": "s0155",
+   "section": "Discussion",
+   "text": "Differences between previous meta-analyses and ours are showed in Table 4."
+  },
+  {
+   "sid": "s0156",
+   "section": "Discussion",
+   "text": "Comparison with previous meta-analyses."
+  },
+  {
+   "sid": "s0157",
+   "section": "Discussion",
+   "text": "Our meta-analysis had several limitations."
+  },
+  {
+   "sid": "s0158",
+   "section": "Discussion",
+   "text": "On the one hand, it was unable to accurately detect the safety of SSRIs due to the limited data of adverse events, especially cardiovascular events, bleeding events and death."
+  },
+  {
+   "sid": "s0159",
+   "section": "Discussion",
+   "text": "On the other hand, the trial FOCUS included a few proportions of depression patients."
+  },
+  {
+   "sid": "s0160",
+   "section": "Discussion",
+   "text": "It was not very reasonable to analyze the outcome of post-stroke depression occurrence, although it had an undifferentiated baseline and we only extracted the data of new depression patients after intervention."
+  },
+  {
+   "sid": "s0161",
+   "section": "Discussion",
+   "text": "In conclusion, early SSRIs therapy could not improve patient's post-stroke functional independence."
+  },
+  {
+   "sid": "s0162",
+   "section": "Discussion",
+   "text": "But it can effectively reduce post-stroke depression occurrence, indicating its efficacy of preventing post-stroke depression."
+  },
+  {
+   "sid": "s0163",
+   "section": "Discussion",
+   "text": "In addition to increase the occurrence of seizure and nausea, SSRIs are relatively safe and effective to reduce post-stroke depression and psychiatric disorders/insanity."
+  },
+  {
+   "sid": "s0164",
+   "section": "Discussion",
+   "text": "Most of previous studies made a conclusion that SSRIs was effective for stroke recovery.[10,18,19,24] However, the negative result for post-stroke functional independence in our meta-analysis enlightens our suspect of the efficacy of early SSRIs therapy for neurological functional recovery."
+  },
+  {
+   "sid": "s0165",
+   "section": "Discussion",
+   "text": "With the improving recognition of the negative impact of post-stroke depression, our findings can provide physician a valuable proof of post-stroke depression prophylactic treatment and even might update present clinical guideline, although the opinion of routinely initiate SSRIs therapy as early as we can to prevent post-stroke depression is not well accepted now."
+  },
+  {
+   "sid": "s0166",
+   "section": "Discussion",
+   "text": "The results of ongoing trials are greatly concerned to provide more reliable evidence for the efficacy and safety of early SSRIs therapy.[37]"
+  },
+  {
+   "sid": "s0167",
+   "section": "Author contributions",
+   "text": "Author contributions"
+  },
+  {
+   "sid": "s0168",
+   "section": "Author contributions",
+   "text": "Conceptualization: Weiduan Zhuang."
+  },
+  {
+   "sid": "s0169",
+   "section": "Author contributions",
+   "text": "Data curation: Shaojiong Zhou, Shuo Liu."
+  },
+  {
+   "sid": "s0170",
+   "section": "Author contributions",
+   "text": "Formal analysis: Shaojiong Zhou."
+  },
+  {
+   "sid": "s0171",
+   "section": "Author contributions",
+   "text": "Methodology: Shaojiong Zhou, Shuo Liu, Xiaoqiang Liu."
+  },
+  {
+   "sid": "s0172",
+   "section": "Author contributions",
+   "text": "Project administration: Xiaoqiang Liu, Weiduan Zhuang."
+  },
+  {
+   "sid": "s0173",
+   "section": "Author contributions",
+   "text": "Software: Shaojiong Zhou, Shuo Liu."
+  },
+  {
+   "sid": "s0174",
+   "section": "Author contributions",
+   "text": "Supervision: Xiaoqiang Liu, Weiduan Zhuang."
+  },
+  {
+   "sid": "s0175",
+   "section": "Author contributions",
+   "text": "Writing – original draft: Shaojiong Zhou, Shuo Liu."
+  },
+  {
+   "sid": "s0176",
+   "section": "Author contributions",
+   "text": "Writing – review & editing: Shaojiong Zhou, Shuo Liu, Weiduan Zhuang."
+  },
+  {
+   "sid": "s0177",
+   "section": "Supplementary Material",
+   "text": "Supplementary Material"
+  },
+  {
+   "sid": "s0178",
+   "section": "Supplementary Material",
+   "text": "Supplemental Digital Content"
+  },
+  {
+   "sid": "s0179",
+   "section": "Supplementary Material",
+   "text": "Supplementary Material"
+  },
+  {
+   "sid": "s0180",
+   "section": "Supplementary Material",
+   "text": "Supplemental Digital Content"
+  },
+  {
+   "sid": "s0181",
+   "section": "Back matter",
+   "text": "Abbreviations: CIs = confidence intervals, FMMS = Fugl-Meyer motor scale, MDs = mean differences, mRS = modified Rankin Scale, NIHSS = National Institutes of Health Stroke Scale, PRISMA = Preferred Reporting Items for Systematic Reviews and Meta-Analyses, RCTs = relevant randomized controlled trials, RR = risk ratio, SSRIs = selective serotonin reuptake inhibitors."
+  },
+  {
+   "sid": "s0182",
+   "section": "Back matter",
+   "text": "How to cite this article: Zhou S, Liu S, Liu X, Zhuang W. Selective serotonin reuptake inhibitors for functional independence and depression prevention in early stage of post-stroke: A meta-analysis."
+  },
+  {
+   "sid": "s0183",
+   "section": "Back matter",
+   "text": "Medicine."
+  },
+  {
+   "sid": "s0184",
+   "section": "Back matter",
+   "text": "2020;99:6(e19062)."
+  },
+  {
+   "sid": "s0185",
+   "section": "Back matter",
+   "text": "The authors have no funding and conflicts of interests to disclose."
+  },
+  {
+   "sid": "s0186",
+   "section": "Back matter",
+   "text": "Supplemental Digital Content is available for this article."
+  }
+ ]
+}

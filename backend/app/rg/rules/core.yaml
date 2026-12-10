@@ -1,0 +1,513 @@
+# RegBridge reporting-guideline rules (declarative). Evaluated by app/rg/rules_engine.py.
+#
+# Every predicate is [fact, op, value]. Facts come from graph queries (see rules_engine.unit_facts);
+# no rule names a guideline item. Ops: eq, ne, in, intersects, not_intersects, gte, lte.
+#
+# enforcement:
+#   from_edges      effective mode of the crosswalk edges that define the unit (hard only when every
+#                   edge is a declared-hard direct encoding or mechanical derivation, reviewed as
+#                   source_verified or author_adjudicated_for_demo, with no conflict group;
+#                   otherwise advisory)
+#   from_patterns   effective mode of the matched stale patterns
+#   advisory | semantic_signal | gate | default
+# group: structural | metadata | semantic | gate | model_only | default (switched by AnalyzeOptions)
+# abstention: true marks rules that exist only to abstain; they are off when use_abstention=false.
+#
+# Precedence (AGENTS.md): hard > gate > advisory > semantic_signal > default; ties by `precedence`.
+# A semantic_signal rule may only *escalate* (strictly higher severity) and never beats a gate.
+# Non-hard DO_NOT_REUSE / BREAK_LINEAGE_AND_REAUTHOR outcomes escalate to HUMAN_EXPERT_REVIEW.
+
+ruleset: rg-core
+version: 1.0.0
+rules:
+  # ------------------------------------------------------------------ structural (crosswalk)
+  - id: RG-XW-UNCHANGED-REUSE
+    group: structural
+    description: Unchanged item with tagged legacy text is reusable as is.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [UNCHANGED]]
+      - [change_types, not_intersects, [MERGED_INTO, SPLIT_INTO, REVISED]]
+      - [has_text, eq, true]
+    enforcement: from_edges
+    precedence: 10
+    effect:
+      decision: REUSE_AS_IS
+      severity: informational
+      confidence: 0.9
+      repair: {action_code: NO_CHANGE, description: "No change needed; keep the legacy text under {target_label}."}
+      rationale: "{target_label} is unchanged from {legacy_labels} in the official alignment table; the legacy text ({n_sids} sentence(s)) can be reused."
+
+  - id: RG-XW-RENUMBERED-RELOCATE
+    group: structural
+    description: Renumbered item with tagged text is reusable in its new checklist location.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [RENUMBERED]]
+      - [change_types, not_intersects, [MERGED_INTO, SPLIT_INTO, REVISED]]
+      - [has_text, eq, true]
+    enforcement: from_edges
+    precedence: 20
+    effect:
+      decision: REUSE_WITH_NEW_CONTEXT
+      severity: low
+      confidence: 0.85
+      repair: {action_code: RELOCATE_TO_NEW_ITEM, description: "Report this text against {target_label} (was {legacy_labels}) and update any checklist page references."}
+      rationale: "The official alignment maps {legacy_labels} to {target_label} with a new number or location; the content can be reused in its new place."
+
+  - id: RG-XW-MERGED-RESTRUCTURE
+    group: structural
+    description: Several old items merged into one new item; legacy text must be restructured.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [MERGED_INTO]]
+      - [has_text, eq, true]
+    enforcement: from_edges
+    precedence: 40
+    effect:
+      decision: BREAK_LINEAGE_AND_REAUTHOR
+      severity: medium
+      confidence: 0.8
+      repair: {action_code: RESTRUCTURE_MERGED_ITEM, description: "Combine the text reported for {legacy_labels} into one passage that answers {target_label}."}
+      rationale: "{target_label} merges {legacy_labels}; the legacy passages were written to separate items and must be re-authored as one."
+
+  - id: RG-XW-SPLIT-RESTRUCTURE
+    group: structural
+    description: An old item split into several new items; legacy text must be divided.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [SPLIT_INTO]]
+      - [has_text, eq, true]
+    enforcement: from_edges
+    precedence: 40
+    effect:
+      decision: BREAK_LINEAGE_AND_REAUTHOR
+      severity: medium
+      confidence: 0.8
+      repair: {action_code: RESTRUCTURE_SPLIT_ITEM, description: "Split the text written for {legacy_labels} and keep only the part that answers {target_label}."}
+      rationale: "{legacy_labels} was split; {target_label} covers only part of it, so the legacy passage must be divided."
+
+  - id: RG-XW-REMOVED-DO-NOT-REUSE
+    group: structural
+    description: Text written for a removed item has no target item.
+    when:
+      - [unit_kind, eq, removed_legacy]
+      - [has_text, eq, true]
+    enforcement: from_edges
+    precedence: 50
+    effect:
+      decision: DO_NOT_REUSE
+      severity: medium
+      confidence: 0.85
+      repair: {action_code: DROP_FROM_CHECKLIST, description: "Do not report this text against the new checklist; {legacy_labels} was removed. Keep it only if another item needs it."}
+      rationale: "The official change removes {legacy_labels}; the legacy text has no target item."
+
+  - id: RG-XW-REMOVED-NO-TEXT
+    group: structural
+    description: Removed item with no legacy text; nothing to carry over.
+    when:
+      - [unit_kind, eq, removed_legacy]
+      - [has_text, eq, false]
+    enforcement: from_edges
+    precedence: 5
+    effect:
+      decision: DO_NOT_REUSE
+      severity: informational
+      confidence: 0.7
+      repair: {action_code: NO_CHANGE, description: "Nothing to carry over for {legacy_labels}."}
+      rationale: "{legacy_labels} was removed and no legacy sentence was tagged to it."
+
+  - id: RG-XW-CARRIED-ITEM-NO-TEXT
+    group: structural
+    description: A carried-over item has no legacy text, so the gap persists under the new version.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [UNCHANGED, RENUMBERED, MERGED_INTO, SPLIT_INTO]]
+      - [change_types, not_intersects, [REVISED, ADDED]]
+      - [has_text, eq, false]
+      - [tagging_complete, eq, true]
+    enforcement: from_edges
+    precedence: 30
+    effect:
+      decision: ADD_REQUIRED_CONTENT
+      severity: high
+      confidence: 0.7
+      repair: {action_code: AUTHOR_MISSING_CONTENT, description: "Write content for {target_label}; the legacy document has nothing for {legacy_labels}."}
+      rationale: "{target_label} carries over {legacy_labels}, but no legacy sentence was tagged to it."
+
+  - id: RG-XW-REVISED-NO-TEXT
+    group: structural
+    description: A revised item with no legacy text needs new content.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [REVISED]]
+      - [has_text, eq, false]
+      - [tagging_complete, eq, true]
+    enforcement: from_edges
+    precedence: 30
+    effect:
+      decision: ADD_REQUIRED_CONTENT
+      severity: high
+      confidence: 0.75
+      repair: {action_code: AUTHOR_MISSING_CONTENT, description: "Write content that answers the revised wording of {target_label}."}
+      rationale: "{target_label} revises {legacy_labels}, and no legacy sentence was tagged to the old item."
+
+  - id: RG-XW-REVISED-UNCHECKED
+    group: structural
+    description: Without a semantic check, a revised item with text needs review against the new wording.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [REVISED]]
+      - [substantive_revision, eq, true]
+      - [has_text, eq, true]
+      - [semantic, eq, not_run]
+    enforcement: advisory
+    precedence: 35  # above the metadata repair: unchecked revised wording is not safe to reuse
+    effect:
+      decision: HUMAN_EXPERT_REVIEW
+      severity: medium
+      confidence: 0.5
+      human_review: true
+      repair: {action_code: REVIEW_AGAINST_NEW_WORDING, description: "Check the legacy text against the revised wording of {target_label}."}
+      rationale: "{target_label} revises {legacy_labels}; whether the legacy text meets the new wording was not checked."
+
+  - id: RG-XW-ADDED-NO-CONTENT
+    group: structural
+    description: An added item with no adequate legacy content needs new content.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [ADDED]]
+      - [semantic, in, [not_run, partial, absent]]
+    enforcement: from_edges
+    precedence: 30
+    effect:
+      decision: ADD_REQUIRED_CONTENT
+      severity: high
+      confidence: 0.75
+      repair: {action_code: AUTHOR_NEW_ITEM, description: "Add content for the new item {target_label}."}
+      rationale: "{target_label} is new in {new_version}; no legacy item maps to it{semantic_clause}."
+
+  - id: RG-XW-REVISED-WORDING-SAME-NUMBER
+    group: structural
+    description: >-
+      A revision not named in the statement's change box is treated as wording alignment (W1 note);
+      reuse under the same number. Interpretive, so advisory.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [REVISED]]
+      - [change_types, not_intersects, [MERGED_INTO, SPLIT_INTO]]
+      - [substantive_revision, eq, false]
+      - [number_changed, eq, false]
+      - [has_text, eq, true]
+    enforcement: advisory
+    precedence: 12
+    effect:
+      decision: REUSE_AS_IS
+      severity: informational
+      confidence: 0.7
+      repair: {action_code: NO_CHANGE, description: "No change expected; check the text against the updated wording of {target_label}."}
+      rationale: "{target_label} rewords {legacy_labels}; the change is not listed as substantive in the official change summary, so the legacy text is expected to remain adequate."
+
+  - id: RG-XW-REVISED-WORDING-NEW-NUMBER
+    group: structural
+    description: Wording-alignment revision with a new item number; reuse in the new location.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [REVISED]]
+      - [change_types, not_intersects, [MERGED_INTO, SPLIT_INTO]]
+      - [substantive_revision, eq, false]
+      - [number_changed, eq, true]
+      - [has_text, eq, true]
+    enforcement: advisory
+    precedence: 20
+    effect:
+      decision: REUSE_WITH_NEW_CONTEXT
+      severity: low
+      confidence: 0.7
+      repair: {action_code: RELOCATE_TO_NEW_ITEM, description: "Report this text against {target_label} (was {legacy_labels}) and check it against the updated wording."}
+      rationale: "{target_label} rewords and renumbers {legacy_labels}; the change is not listed as substantive in the official change summary."
+
+  - id: RG-GATE-CONFLICTING-ALIGNMENT
+    group: gate
+    description: Official sources disagree about where the legacy item goes.
+    when:
+      - [has_conflict, eq, true]
+      - [has_text, eq, true]
+    enforcement: gate
+    precedence: 88
+    effect:
+      decision: HUMAN_EXPERT_REVIEW
+      severity: unresolved
+      confidence: 0.3
+      human_review: true
+      repair: {action_code: RESOLVE_CONFLICTING_ALIGNMENT, description: "Decide where the text for {legacy_labels} belongs; official sources disagree ({conflict_groups})."}
+      rationale: "The official alignment sources disagree about {legacy_labels} ({conflict_groups}), so the target of this legacy text is uncertain."
+
+  # ------------------------------------------------------------------ metadata (stale patterns)
+  - id: RG-META-STALE-REFERENCE
+    group: metadata
+    description: Reusable text that contains stale version references needs a metadata repair.
+    when:
+      - [unit_kind, eq, target]
+      - [has_text, eq, true]
+      - [has_stale, eq, true]
+    enforcement: from_patterns
+    precedence: 25
+    effect:
+      decision: REUSE_AFTER_METADATA_REPAIR
+      severity: low
+      confidence: 0.85
+      repair: {action_code: UPDATE_STALE_REFERENCES, description: "Update stale references ({stale_matches}) in sentence(s) {stale_sids}. {stale_repair}"}
+      rationale: "The legacy text for {target_label} contains references to the superseded version ({stale_patterns})."
+
+  # ------------------------------------------------------------------ semantic (REVISED / ADDED)
+  - id: RG-SEM-REVISED-ADEQUATE-SAME-NUMBER
+    group: semantic
+    description: Legacy text satisfies the revised wording; item number unchanged.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [REVISED]]
+      - [substantive_revision, eq, true]
+      - [has_text, eq, true]
+      - [number_changed, eq, false]
+      - [semantic, eq, adequate]
+    enforcement: semantic_signal
+    precedence: 10
+    effect:
+      decision: REUSE_AS_IS
+      severity: informational
+      confidence: 0.8
+      repair: {action_code: NO_CHANGE, description: "No change needed; the text already meets the revised wording of {target_label}."}
+      rationale: "{target_label} was revised, and the model check found the legacy text adequate under the new wording."
+
+  - id: RG-SEM-REVISED-ADEQUATE-NEW-NUMBER
+    group: semantic
+    description: Legacy text satisfies the revised wording; item moved.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [REVISED]]
+      - [substantive_revision, eq, true]
+      - [has_text, eq, true]
+      - [number_changed, eq, true]
+      - [semantic, eq, adequate]
+    enforcement: semantic_signal
+    precedence: 10
+    effect:
+      decision: REUSE_WITH_NEW_CONTEXT
+      severity: low
+      confidence: 0.8
+      repair: {action_code: RELOCATE_TO_NEW_ITEM, description: "Report this text against {target_label} (was {legacy_labels})."}
+      rationale: "{target_label} revises {legacy_labels}; the model check found the legacy text adequate under the new wording."
+
+  - id: RG-SEM-REVISED-INADEQUATE
+    group: semantic
+    description: Legacy text does not fully satisfy the revised wording.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [REVISED]]
+      - [substantive_revision, eq, true]
+      - [has_text, eq, true]
+      - [semantic, in, [partial, absent]]
+    enforcement: semantic_signal
+    precedence: 20
+    effect:
+      decision: ADD_REQUIRED_CONTENT
+      severity: medium
+      confidence: 0.75
+      repair: {action_code: EXTEND_FOR_REVISED_ITEM, description: "Extend the legacy text so it covers the revised wording of {target_label}: {semantic_missing}"}
+      rationale: "{target_label} revises {legacy_labels}; the model check judged the legacy text {semantic} under the new wording."
+
+  - id: RG-SEM-ADDED-FOUND
+    group: semantic
+    description: Content for an added item already exists elsewhere in the legacy document.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [ADDED]]
+      - [semantic, eq, adequate]
+    enforcement: semantic_signal
+    precedence: 10
+    effect:
+      decision: REUSE_WITH_NEW_CONTEXT
+      severity: low
+      confidence: 0.7
+      repair: {action_code: RELOCATE_TO_NEW_ITEM, description: "Report sentence(s) {semantic_sids} against the new item {target_label}."}
+      rationale: "{target_label} is new in {new_version}; the model check found existing legacy text that addresses it."
+
+  # ------------------------------------------------------------------ gates
+  - id: RG-GATE-UNMAPPED-ITEM
+    group: gate
+    description: A new item with no official alignment row cannot be decided.
+    when:
+      - [unit_kind, eq, target]
+      - [change_types, intersects, [UNMAPPED]]
+    enforcement: gate
+    precedence: 90
+    effect:
+      decision: HUMAN_EXPERT_REVIEW
+      severity: unresolved
+      confidence: 0.3
+      human_review: true
+      repair: {action_code: ESCALATE_MISSING_ALIGNMENT, description: "Check the official alignment table for {target_label}; no crosswalk row was encoded."}
+      rationale: "{target_label} has no encoded alignment row, so its lineage is unknown."
+
+  - id: RG-GATE-TAGGING-INCOMPLETE
+    group: gate
+    abstention: true
+    abstention_basis: tagging
+    description: Absence of legacy text cannot be claimed when tagging did not cover the document.
+    when:
+      - [unit_kind, eq, target]
+      - [has_text, eq, false]
+      - [tagging_complete, eq, false]
+      - [change_types, not_intersects, [ADDED, UNMAPPED, UNKNOWN]]
+    enforcement: gate
+    precedence: 80
+    effect:
+      decision: HUMAN_EXPERT_REVIEW
+      severity: unresolved
+      confidence: 0.3
+      human_review: true
+      abstain: "tagging did not complete for every sentence, so the absence of legacy text is unconfirmed"
+      repair: {action_code: REVIEW_COVERAGE, description: "Check whether the document contains text for {legacy_labels}."}
+      rationale: "Tagging was incomplete; no tagged legacy text was found for {legacy_labels}, but absence is not confirmed."
+
+  - id: RG-GATE-LOW-CONFIDENCE-TAGS
+    group: gate
+    abstention: true
+    abstention_basis: tag_confidence
+    description: Only low-confidence tags support the unit.
+    when:
+      - [unit_kind, eq, target]
+      - [has_text, eq, false]
+      - [has_low_conf_text, eq, true]
+    enforcement: gate
+    precedence: 85
+    effect:
+      decision: HUMAN_EXPERT_REVIEW
+      severity: unresolved
+      confidence: 0.35
+      human_review: true
+      abstain: "only low-confidence tags link legacy sentences to this item"
+      repair: {action_code: REVIEW_TAGGING, description: "Confirm whether sentence(s) {low_conf_sids} report {legacy_labels}."}
+      rationale: "Legacy sentences were linked to {legacy_labels} only with low confidence."
+
+  - id: RG-GATE-SEMANTIC-ABSTAINED
+    group: gate
+    abstention: true
+    abstention_basis: semantic
+    description: The semantic check abstained for a revised or added item.
+    when:
+      - [unit_kind, eq, target]
+      - [semantic, eq, abstained]
+    enforcement: gate
+    precedence: 70
+    effect:
+      decision: HUMAN_EXPERT_REVIEW
+      severity: unresolved
+      confidence: 0.3
+      human_review: true
+      abstain: "semantic check abstained: {semantic_abstain_reason}"
+      repair: {action_code: REVIEW_AGAINST_NEW_WORDING, description: "Check the legacy text against the wording of {target_label}."}
+      rationale: "The model check could not decide whether the legacy text meets {target_label}."
+
+  # ------------------------------------------------------------------ model only (no graph / no rules)
+  - id: RG-MO-ADEQUATE
+    group: model_only
+    description: Ablations without the version graph or without constraints decide from the model check.
+    when:
+      - [mode, in, [no_graph, no_rules]]
+      - [unit_kind, eq, target]
+      - [semantic, eq, adequate]
+    enforcement: semantic_signal
+    precedence: 10
+    effect:
+      decision: REUSE_AS_IS
+      severity: informational
+      confidence: 0.6
+      repair: {action_code: NO_CHANGE, description: "No change suggested for {target_label}."}
+      rationale: "The model check found legacy text adequate for {target_label}."
+
+  - id: RG-MO-INADEQUATE
+    group: model_only
+    description: Model check found missing or partial content.
+    when:
+      - [mode, in, [no_graph, no_rules]]
+      - [unit_kind, eq, target]
+      - [semantic, in, [partial, absent]]
+    enforcement: semantic_signal
+    precedence: 20
+    effect:
+      decision: ADD_REQUIRED_CONTENT
+      severity: medium
+      confidence: 0.6
+      repair: {action_code: AUTHOR_MISSING_CONTENT, description: "Add or extend content for {target_label}: {semantic_missing}"}
+      rationale: "The model check judged the legacy text {semantic} for {target_label}."
+
+  - id: RG-MO-ABSTAINED
+    group: model_only
+    abstention: true
+    abstention_basis: semantic
+    description: Model check abstained in a model-only ablation.
+    when:
+      - [mode, in, [no_graph, no_rules]]
+      - [unit_kind, eq, target]
+      - [semantic, eq, abstained]
+    enforcement: gate
+    precedence: 70
+    effect:
+      decision: HUMAN_EXPERT_REVIEW
+      severity: unresolved
+      confidence: 0.3
+      human_review: true
+      abstain: "semantic check abstained: {semantic_abstain_reason}"
+      repair: {action_code: REVIEW_AGAINST_NEW_WORDING, description: "Check the legacy text against {target_label}."}
+      rationale: "The model check could not decide {target_label}."
+
+  - id: RG-MO-NO-SEMANTIC-TEXT
+    group: model_only
+    description: No-graph ablation without a semantic check; text present.
+    when:
+      - [mode, eq, no_graph]
+      - [unit_kind, eq, target]
+      - [semantic, eq, not_run]
+      - [has_text, eq, true]
+    enforcement: advisory
+    precedence: 5
+    effect:
+      decision: REUSE_AS_IS
+      severity: informational
+      confidence: 0.5
+      repair: {action_code: NO_CHANGE, description: "No change suggested for {target_label}."}
+      rationale: "Legacy sentences were tagged directly to {target_label}."
+
+  - id: RG-MO-NO-SEMANTIC-NO-TEXT
+    group: model_only
+    description: No-graph ablation without a semantic check; no text.
+    when:
+      - [mode, eq, no_graph]
+      - [unit_kind, eq, target]
+      - [semantic, eq, not_run]
+      - [has_text, eq, false]
+    enforcement: advisory
+    precedence: 5
+    effect:
+      decision: ADD_REQUIRED_CONTENT
+      severity: high
+      confidence: 0.5
+      repair: {action_code: AUTHOR_MISSING_CONTENT, description: "Add content for {target_label}."}
+      rationale: "No legacy sentence was tagged to {target_label}."
+
+  # ------------------------------------------------------------------ default
+  - id: RG-DEFAULT-UNRESOLVED
+    group: default
+    description: No rule matched; the outcome is unresolved.
+    when: []
+    enforcement: default
+    precedence: 0
+    effect:
+      decision: HUMAN_EXPERT_REVIEW
+      severity: unresolved
+      confidence: 0.2
+      human_review: true
+      repair: {action_code: ESCALATE_UNRESOLVED, description: "Review {target_label} manually; no rule produced a decision."}
+      rationale: "No rule matched the evidence for {target_label}."

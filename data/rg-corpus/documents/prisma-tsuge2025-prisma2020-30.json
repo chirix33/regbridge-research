@@ -1,0 +1,933 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-30",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Efficacy of Hip Strengthening on Pain Intensity, Disability, and Strength in Musculoskeletal Conditions of the Trunk and Lower Limbs: A Systematic Review with Meta-Analysis and Grade Recommendations",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_30",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9776732",
+  "doi": "10.3390/diagnostics12122910",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "50d28873e46f4be021bce2dc5752f0101e4c0698a26a77eba84eaf8312633630",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Efficacy of Hip Strengthening on Pain Intensity, Disability, and Strength in Musculoskeletal Conditions of the Trunk and Lower Limbs: A Systematic Review with Meta-Analysis and Grade Recommendations"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "To investigate the efficacy of hip strengthening on pain, disability, and hip abductor strength in musculoskeletal conditions of the trunk and lower limbs, we searched eight databases for randomized controlled trials up to 8 March 2022 with no date or language restrictions."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Random-effect models estimated mean differences (MDs) with 95% confidence intervals (CIs), and the quality of evidence was assessed using the GRADE approach."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Very low quality evidence suggested short-term effects (≤3 months) of hip strengthening on pain intensity (MD of 4.1, 95% CI: 2.1 to 6.2; two trials, n = 48 participants) and on hip strength (MD = 3.9 N, 95% CI: 2.8 to 5.1; two trials, n = 48 participants) in patellofemoral pain when compared with no intervention."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "Uncertain evidence suggested that hip strengthening enhances the short-term effect of the other active interventions on pain intensity and disability in low back pain (MD = −0.6 points, 95% CI: 0.1 to 1.2; five trials, n = 349 participants; MD = 6.2 points, 95% CI: 2.6 to 9.8; six trials, n = 389 participants, respectively)."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Scarce evidence does not provide reliable evidence of the efficacy of hip strengthening in musculoskeletal conditions of the trunk and lower limbs."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Keywords: hip strengthening, rehabilitation, musculoskeletal conditions, pain intensity, disability, hip strength"
+  },
+  {
+   "sid": "s0008",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0009",
+   "section": "1. Introduction",
+   "text": "The stability of the lumbopelvic complex is often claimed to depend on gluteal muscle efficiency in the sagittal, transverse, and frontal planes [1,2,3]."
+  },
+  {
+   "sid": "s0010",
+   "section": "1. Introduction",
+   "text": "Weakness of the gluteal muscles was previously described to be responsible for changes in the kinetics and kinematics of the trunk, hips, and/or lower limbs, leading to instability [4,5]."
+  },
+  {
+   "sid": "s0011",
+   "section": "1. Introduction",
+   "text": "Moreover, their weakness and inadequate neuromuscular function have been reported to be a potential risk factor [5] for the occurrence of musculoskeletal health conditions in the trunk and lower limbs (e.g., patellofemoral and low back pain) associated with patients’ pain intensity, disability, and reduced hip strength [6,7]."
+  },
+  {
+   "sid": "s0012",
+   "section": "1. Introduction",
+   "text": "In this context, the strengthening of the gluteus muscles (hip strengthening) is often recommended in clinical practice to improve function in musculoskeletal conditions of the trunk and lower limbs [2]."
+  },
+  {
+   "sid": "s0013",
+   "section": "1. Introduction",
+   "text": "Preliminary basic and clinical research have suggested effects of exercise focusing on hip strengthening [2,6,7]."
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction",
+   "text": "However, its efficacy in improving pain intensity, disability, and/or hip strength in different musculoskeletal conditions of the trunk and lower limbs and the certainty of the evidence is still unclear because of limited evidence [8,9,10]."
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "For instance, previous systematic reviews, including nonrandomized controlled trials and/or case studies, suggested that hip strengthening enhances the effects of other conventional therapies on pain intensity and disability in chronic conditions (i.e., patellofemoral and low back pain) [9,11,12]."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "Therefore, this systematic review of randomized controlled trials aimed to investigate the efficacy and quality of the evidence of hip strengthening on pain intensity, disability, and gluteus strength in people with musculoskeletal health conditions of the trunk and lower limbs compared with placebo, sham, waiting list, or no intervention (control)."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "Furthermore, we investigated whether hip strengthening combined with other active interventions enhances the effects of the other active interventions."
+  },
+  {
+   "sid": "s0018",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0019",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0020",
+   "section": "2. Materials and Methods",
+   "text": "Search Strategy and Inclusion Criteria"
+  },
+  {
+   "sid": "s0021",
+   "section": "2. Materials and Methods",
+   "text": "This systematic review of randomized controlled trials followed the Cochrane Handbook for Systematic Reviews of Interventions [13]."
+  },
+  {
+   "sid": "s0022",
+   "section": "2. Materials and Methods",
+   "text": "Furthermore, this systematic review is reported based on the Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) checklist (Supplement File S1) [14]."
+  },
+  {
+   "sid": "s0023",
+   "section": "2. Materials and Methods",
+   "text": "The protocol was registered at PROSPERO (CRD42021227725) and at the Open Science Framework (DOI 10.17605/OSF.IO/3MCW8)."
+  },
+  {
+   "sid": "s0024",
+   "section": "2. Materials and Methods",
+   "text": "The search strategy was conducted in the MEDLINE, COCHRANE (Central Register of Controlled Trials and Database of Systematic Reviews), AMED, EMBASE, CINAHL, SPORTDISCUS, and PEDRO databases up to 8 March 2022 without date or language restrictions."
+  },
+  {
+   "sid": "s0025",
+   "section": "2. Materials and Methods",
+   "text": "The detailed search strategy is presented in Supplement File S2 in the Addenda, and the descriptors were related to ‘randomized controlled trial’ and ‘hip exercise’."
+  },
+  {
+   "sid": "s0026",
+   "section": "2. Materials and Methods",
+   "text": "In addition, we hand-searched previous systematic reviews identified in the field for potentially relevant full texts."
+  },
+  {
+   "sid": "s0027",
+   "section": "2. Materials and Methods",
+   "text": "To be included, randomized controlled trials had to investigate the efficacy of any hip strength exercise training, defined according to the American College of Sports Medicine (ACSM) [14]."
+  },
+  {
+   "sid": "s0028",
+   "section": "2. Materials and Methods",
+   "text": "The population of interest was patients with any nontraumatic musculoskeletal health conditions of the trunk and/or lower limbs."
+  },
+  {
+   "sid": "s0029",
+   "section": "2. Materials and Methods",
+   "text": "Trials investigating pathological conditions (e.g., neurological disorders, rheumatoid arthritis, and tumors) were excluded."
+  },
+  {
+   "sid": "s0030",
+   "section": "2. Materials and Methods",
+   "text": "The comparator of interest (control) was placebo, sham, waiting list, or no intervention to investigate the isolated effects of the intervention."
+  },
+  {
+   "sid": "s0031",
+   "section": "2. Materials and Methods",
+   "text": "In addition, we included trials investigating whether hip strengthening combined with other active interventions enhances the effects of the other active interventions."
+  },
+  {
+   "sid": "s0032",
+   "section": "2. Materials and Methods",
+   "text": "The outcomes of interest were neuromuscular function (e.g., muscle strength, power, and muscle activation of the gluteus muscle), pain intensity (evaluated by any numerical perception rating scale (NPRS) or visual analog scale (VAS)), and disability (evaluated by any valid instrument) [15,16,17]."
+  },
+  {
+   "sid": "s0033",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0034",
+   "section": "2. Materials and Methods",
+   "text": "Trial Selection and Methodological Quality Assessment"
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Materials and Methods",
+   "text": "After the search strategy, the identified references were exported to an Endnote® file, and duplicates were removed."
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Materials and Methods",
+   "text": "Then, two independent reviewers (AFS and JMS) screened the titles and abstracts and assessed potential full texts considering our eligibility criteria."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Materials and Methods",
+   "text": "The eligible full texts were included in the systematic review."
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Materials and Methods",
+   "text": "A third reviewer (LBM) resolved between-reviewer discrepancies."
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Materials and Methods",
+   "text": "The methodological quality of the included trials was assessed independently by two reviewers (AFS and JMS) using the 0–10 Physiotherapy Evidence Database (PEDRO) scale [18,19]."
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Materials and Methods",
+   "text": "The PEDRO scale is widely used to evaluate the risk of bias of trials in physiotherapy [18] and is valid and reliable [20]."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Materials and Methods",
+   "text": "When possible, we used scores that were already available at the PEDRO database (https://www.pedro.org.au/ accessed on 31 March 2020) [18,19]."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Materials and Methods",
+   "text": "Data Extraction"
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Materials and Methods",
+   "text": "Two independent reviewers (AFS and JMS) extracted characteristics and outcome data from the included trials."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Materials and Methods",
+   "text": "A third reviewer (LBM) resolved between-reviewer discrepancies."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Materials and Methods",
+   "text": "The extracted characteristics included: participants (i.e., gender, age, and setting); a description of the intervention of interest (i.e., types and dosages) and comparators; outcomes; instrument measures; and follow-ups."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Materials and Methods",
+   "text": "Outcome data extracted at short, medium, and long terms included sample sizes, means, and standard deviations (SDs) for all groups of interest."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Materials and Methods",
+   "text": "Postintervention scores were preferably used [4,21]."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Materials and Methods",
+   "text": "The short-term effect was considered a follow-up up to three months after the baseline, the medium-term effect was considered a follow-up over three months and less than twelve months after the baseline, and the long-term effect was considered a follow-up of at least 12 months after the baseline."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Materials and Methods",
+   "text": "When more than one time point was available at the short, medium, or long terms, the point closer to the end of the intervention was considered [22,23]."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Materials and Methods",
+   "text": "All outcome data were imputed from means and/or SDs following the Cochrane recommendations [24,25]."
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Materials and Methods",
+   "text": "Moreover, when the same outcome was measured with different scales, we converted them to a similar scale before pooling (i.e., an 11-point pain intensity scale and a 101-point disability scale) [24]."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Materials and Methods",
+   "text": "Data Analysis"
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Materials and Methods",
+   "text": "When possible, the meta-analysis was conducted using a random-effects model (DerSimonian and Laird method), and the weighted mean difference (MD) with a 95% confidence interval (CI) is presented for each specific health condition in forest plots."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "Adjusted means were compared by Z test, and the effects were considered significant if the p-value ≤ 0.05."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "We interpreted the clinical relevance by comparing the estimated effect sizes and 95% CIs with the minimal clinically important differences (MCID) [25] of ≥10% for the pain intensity and disability scales [3]."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "Data from individual trials were reported when pooling was not possible."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "Two independent reviewers (AFS and JMS) assessed the quality of the evidence using the GRADE methodology [26,27], and a third reviewer (LBM) solved the between-reviewer discrepancies."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "The four-level quality of the evidence ranged from high to very low quality, with very low quality evidence meaning that the estimate is very uncertain [26,27]."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "The quality of the evidence in the review began with high-quality evidence, and it was downgraded by one level based on four domains: (1) risk of bias (downgraded if greater than 25% of the analyzed participants were from trials with a high risk of bias, which we defined as a median PEDRO score < 6 out of 10) [28]; (2) inconsistency of results (downgraded if significant heterogeneity was present on visual inspection or the I2 value was >50%); (3) imprecision (downgraded if <400 participants were analyzed; <200 was considered very serious imprecision and the quality was downgraded by two levels) [29]; and (4) publication bias (we planned to evaluate publication bias using the visual inspection of funnel plots and the Egger’s test, adopting α = 0.1; however, this was not possible because of the small number of included trials; i.e., <10 trials were analyzed) [23,25]."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "We planned sensitivity analyses to investigate sources of heterogeneity such as poor methodological quality (trials scored < 6 on the 0−10 PEDRO scale) [25]."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "All analyses were conducted using the Comprehensive Metanalysis software, version 2.2.04 (Biostat, Englewood, NJ, USA)."
+  },
+  {
+   "sid": "s0064",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0065",
+   "section": "3. Results",
+   "text": "A total of 2028 titles and abstracts were screened, and 172 potential full texts were evaluated for our eligibility criteria."
+  },
+  {
+   "sid": "s0066",
+   "section": "3. Results",
+   "text": "Nine original trials (n = 503 participants) met the inclusion criteria and were included in the review."
+  },
+  {
+   "sid": "s0067",
+   "section": "3. Results",
+   "text": "The main reasons for excluding potential full texts were because they were not randomized controlled trials (n = 10), they did not study the condition of interest (n = 123), and they did not report the comparison of interest (n = 30) (Figure 1)."
+  },
+  {
+   "sid": "s0068",
+   "section": "3. Results",
+   "text": "Detailed reports of the excluded texts are presented in Supplement File S3."
+  },
+  {
+   "sid": "s0069",
+   "section": "3. Results",
+   "text": "Flow of studies through the review."
+  },
+  {
+   "sid": "s0070",
+   "section": "3. Results",
+   "text": "RCT: randomized clinical trial."
+  },
+  {
+   "sid": "s0071",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0072",
+   "section": "3. Results",
+   "text": "Study Characteristics"
+  },
+  {
+   "sid": "s0073",
+   "section": "3. Results",
+   "text": "The nine original trials were published between 2010 and 2021: two from Europe; four from South America; two from Asia; and one multicenter trial."
+  },
+  {
+   "sid": "s0074",
+   "section": "3. Results",
+   "text": "All trials investigated nontraumatic musculoskeletal health conditions: patellofemoral pain [30,31,32] and low back pain [33,34,35,36,37,38]."
+  },
+  {
+   "sid": "s0075",
+   "section": "3. Results",
+   "text": "The sample sizes of the included trials ranged from 20 to 90 participants and consisted of participants aged between 22 and 61 years old."
+  },
+  {
+   "sid": "s0076",
+   "section": "3. Results",
+   "text": "Five trials included only females [30,31,32,34,35], two trials included both sexes [33,38], and two trials did not present sex distributions [36,37]."
+  },
+  {
+   "sid": "s0077",
+   "section": "3. Results",
+   "text": "Three trials investigated the efficacy of hip strengthening compared with control (no intervention), and six trials investigated whether hip strengthening combined with other active interventions enhanced the effects of the other active interventions."
+  },
+  {
+   "sid": "s0078",
+   "section": "3. Results",
+   "text": "The outcomes included NPRS [16,17,18,30,33,38], VAS [31,32,35,36,37], and measured pain intensity [32]."
+  },
+  {
+   "sid": "s0079",
+   "section": "3. Results",
+   "text": "Self-reported disability was assessed by the Oswestry Disability Index (ODI) [33,34,35,36,38], the Lower Extremity Functional Scale (LEFS), the Anterior Knee Pain Scale (AKPS) [30], the Roland–Morris questionnaire [37], and the Western Ontario and McMaster Universities osteoarthritis index (WOMAC) [31]."
+  },
+  {
+   "sid": "s0080",
+   "section": "3. Results",
+   "text": "Hip strength was assessed by a handheld isometric dynamometer and a force dynamometer [32,35,37]."
+  },
+  {
+   "sid": "s0081",
+   "section": "3. Results",
+   "text": "Only short-term effects (i.e., ≤3 months) were investigated."
+  },
+  {
+   "sid": "s0082",
+   "section": "3. Results",
+   "text": "Hip-strengthening programs differed in the duration of the program (ranging from 2 to 8 weeks), the duration of the session (ranging from 20 to 50 min per session), and the frequency per week (ranging from 2 to 3 times per week)."
+  },
+  {
+   "sid": "s0083",
+   "section": "3. Results",
+   "text": "Two trials [35,38] did not report the frequency or the duration of the sessions."
+  },
+  {
+   "sid": "s0084",
+   "section": "3. Results",
+   "text": "The detailed characteristics of the nine trials are presented in Table 1."
+  },
+  {
+   "sid": "s0085",
+   "section": "3. Results",
+   "text": "Characteristics of the included trials (n = 9)."
+  },
+  {
+   "sid": "s0086",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0087",
+   "section": "3. Results",
+   "text": "Methodological Quality of the Included Trials"
+  },
+  {
+   "sid": "s0088",
+   "section": "3. Results",
+   "text": "The PEDRO scores of the included trials ranged from 4 to 9 points, with a median of 6 points out of 10."
+  },
+  {
+   "sid": "s0089",
+   "section": "3. Results",
+   "text": "Four of the nine trials scored at least 6 points on the 0–10 PEDRO scale."
+  },
+  {
+   "sid": "s0090",
+   "section": "3. Results",
+   "text": "The main issues were a lack of participant blinding (n = 9; 100%), a lack of therapist blinding (n = 3; 33.3%), a lack of assessor blinding (n = 3; 33.3%), and the absence of intention-to-treat analysis (n = 4, 44.4%)."
+  },
+  {
+   "sid": "s0091",
+   "section": "3. Results",
+   "text": "The detailed methodological quality of the included trials is presented in Table 2."
+  },
+  {
+   "sid": "s0092",
+   "section": "3. Results",
+   "text": "PEDro Scale Scores for individual trials * (n = 9)."
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "Summary of Evidence for the Short-Term Effects of Hip Strengthening on Pain Intensity, Disability, and Hip Strength in People with Musculoskeletal Health Conditions of the Trunk and Lower Limbs"
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "The nine included trials investigating short-term effects (i.e., ≤3 months) provided very low quality evidence for pain intensity, disability, and hip strength."
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "The main reasons for downgrading the quality of the evidence were imprecision (three times), inconsistency (three times), and risk of bias (three times)."
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Results",
+   "text": "It was not possible to conduct planned sensitivity analyses because of the small number of included trials."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "Pain Intensity"
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "For pain intensity (11-point pain scale), we found very low quality evidence suggesting a clinically relevant effect of hip strengthening on patellofemoral pain when compared with control groups (MD = 4.1 points, 95% CI: 2.1 to 6.2; two trials, n = 48 participants)."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "Very low quality evidence also suggested that hip strengthening did not enhance the effects of other active interventions for patellofemoral pain (MD = 0.4 points, 95% CI: 0.9 to 1.7; one trial, n = 41 participants)."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "For low back pain, we found very low quality evidence suggesting a clinically relevant effect of hip strengthening plus other active therapy (MD = −0.6 points, 95% CI: 0.1 to 1.2; five trials, n = 349 participants) (Figure 2)."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "Summary of evidence of effect of hip strengthening on pain."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Results",
+   "text": "Control: sham, placebo, no intervention, or waiting list. (a) Downgraded owing to imprecision: less than 400 participants included in the meta-analysis (sample of less than 200 was considered serious imprecision, and the evidence was downgraded by two levels); (b) Downgraded owing to inconsistency: I2 statistic was higher than 50% or pooling was not possible (poor overlap between the confidence intervals of the effects of the studies included in the meta-analysis was considered serious inconsistency, and the evidence was downgraded by two levels); (c) Downgraded owing to risk of bias: more than 25% of the participants in the meta-analysis were from trials with a high risk of bias (i.e., PEDro score < 6 of 10) [30,31,32,33,35,36,37,38]."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Results",
+   "text": "3.5."
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Results",
+   "text": "Disability"
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Results",
+   "text": "For disability (101-point disability scale), we found very low quality evidence suggesting no effect of hip strengthening on patellofemoral pain when compared with control groups (MD = 29.3 points, 95% CI: 9.2 to 67.8; two trials, n = 48 participants)."
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Results",
+   "text": "Very low quality evidence also suggested that hip strengthening may enhance the clinically relevant effects of other active interventions on disability in low back pain (MD = 6.2 points, 95% CI: 2,6 to 9,8; six trials, n = 389 participants) but not in patellofemoral pain (95% CI: 10.7 to 10.7; one trial, n = 41 participants; Figure 3)."
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Results",
+   "text": "Summary of evidence of the effect of hip strengthening on disability."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Results",
+   "text": "Control: sham, placebo, no intervention, or waiting list. (a) Downgraded owing to imprecision: less than 400 participants included in the meta-analysis (sample of less than 200 was considered serious imprecision, and the evidence was downgraded by two levels); (b) Downgraded owing to inconsistency: I2 statistic was higher than 50% or pooling was not possible (poor overlap between the confidence intervals of the effects of the studies included in the meta-analysis was considered serious inconsistency, and the evidence was downgraded by two levels); (c) Downgraded owing to risk of bias: more than 25% of the participants in the meta-analysis were from trials with a high risk of bias (i.e., PEDro score < 6 of 10) [30,31,32,33,34,35,36,37,38]."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Results",
+   "text": "3.6."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Results",
+   "text": "Hip Strength"
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Results",
+   "text": "Very low quality evidence suggested an effect of hip strengthening on hip strength compared with control in patellofemoral pain (MD = 3.9 N, 95% CI: 2.8 to 5.1; two trials, n = 48 participants) and low back pain (MD = −1.1 points, 95% CI: 4.7 to 6.8; one trial, n = 70 participants) (Figure 4)."
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Results",
+   "text": "Summary of evidence of the effect of hip strengthening on strength."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Results",
+   "text": "Control: sham, placebo, no intervention, or waiting list. (a) Downgraded owing to imprecision: less than 400 participants included in the meta-analysis (sample of less than 200 was considered serious imprecision, and the evidence was downgraded by two levels); (b) Downgraded owing to inconsistency: I2 statistic was higher than 50% or pooling was not possible (poor overlap between the confidence intervals of the effects of the studies included in the meta-analysis was considered serious inconsistency, and the evidence was downgraded in two levels); (c) Downgraded owing to risk of bias: more than 25% of the participants in the meta-analysis were from trials with a high risk of bias (i.e., PEDro score < 6 of 10) [31,32,37]."
+  },
+  {
+   "sid": "s0116",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0117",
+   "section": "4. Discussion",
+   "text": "This systematic review investigated the effectiveness of hip strengthening on pain intensity, disability, and hip strength in musculoskeletal conditions of the trunk and lower limbs (low back pain and patellofemoral pain)."
+  },
+  {
+   "sid": "s0118",
+   "section": "4. Discussion",
+   "text": "We found very low quality evidence supporting hip strengthening in musculoskeletal conditions for the short term."
+  },
+  {
+   "sid": "s0119",
+   "section": "4. Discussion",
+   "text": "The results suggested a promising short-term isolated effect of hip strengthening on pain intensity for patellofemoral pain and an additional effect of the intervention on pain intensity and disability when combined with another active interventions for low back pain."
+  },
+  {
+   "sid": "s0120",
+   "section": "4. Discussion",
+   "text": "Although uncertain, the evidence also suggested a short-term isolated effect of hip strengthening on hip strength in patellofemoral pain and low back pain."
+  },
+  {
+   "sid": "s0121",
+   "section": "4. Discussion",
+   "text": "Our findings imply the need for high-quality randomized controlled trials to improve the certainty of estimates, particularly in the long term."
+  },
+  {
+   "sid": "s0122",
+   "section": "4. Discussion",
+   "text": "Despite extensive research to address all possible interventions aimed at strengthening the hip in different musculoskeletal health conditions and different populations, the literature presents a lack of evidence."
+  },
+  {
+   "sid": "s0123",
+   "section": "4. Discussion",
+   "text": "For all investigated outcomes (i.e., pain intensity, disability, and hip strength) the included trials were classified as having a low methodological quality and a very low quality for the level of evidence due to imprecision, risk of bias, and inconsistency when being carefully evaluated by GRADE [27,29]."
+  },
+  {
+   "sid": "s0124",
+   "section": "4. Discussion",
+   "text": "Of note, we sought the best methodology to adopt and strictly followed the protocol, with high precision and reliability in the search, extraction, and interpretation of data by reviewers, and updated the literature with more recent studies."
+  },
+  {
+   "sid": "s0125",
+   "section": "4. Discussion",
+   "text": "The hip strength exercise modalities adopted here, classified into resistance or strength, strictly followed the ACSM criteria [14]."
+  },
+  {
+   "sid": "s0126",
+   "section": "4. Discussion",
+   "text": "Of note, a previous review [39] included trials with different hip exercise modalities (e.g., stretching) not specifically for strength gain and used another active intervention as a comparator."
+  },
+  {
+   "sid": "s0127",
+   "section": "4. Discussion",
+   "text": "Thus, our data analysis and inclusion criteria may have led to the lower between-study heterogeneity observed in our estimates compared with the previous reviews."
+  },
+  {
+   "sid": "s0128",
+   "section": "4. Discussion",
+   "text": "Furthermore, previous systematic reviews included nonrandomized controlled trials [12,40] and diverged from the scope of the study population [19,39]."
+  },
+  {
+   "sid": "s0129",
+   "section": "4. Discussion",
+   "text": "Previous reviews [39,40] only assessed the influence of hip strengthening on improving pain intensity and disability and did not assess postintervention hip strength gain, although the literature makes it clear that muscle weakness and inadequate neuromuscular function are the main risk factors for the occurrence of musculoskeletal health conditions in the trunk and lower limbs [5]."
+  },
+  {
+   "sid": "s0130",
+   "section": "4. Discussion",
+   "text": "Notably, even in a very short-term strength training program, we expected increases in hip strength because of neuromuscular changes."
+  },
+  {
+   "sid": "s0131",
+   "section": "4. Discussion",
+   "text": "Thus, despite the studies showing a positive short-term effect, the methodologies used to assess hip strength did not use a gold standard device, such as an isokinetic dynamometer (i.e., the most recommended device compared to the portable isometric dynamometer) [41]."
+  },
+  {
+   "sid": "s0132",
+   "section": "4. Discussion",
+   "text": "In addition, the studies failed to report on load prescription, including the type, duration, frequency, intensity, and progression of load, and only two studies mentioned the use of a maximum repetition test for load prescription [11]."
+  },
+  {
+   "sid": "s0133",
+   "section": "4. Discussion",
+   "text": "The minimal clinically important change in pain intensity using the visual analogue scale for musculoskeletal conditions of the lower limbs has been reported to be at least 1.3 points [42]."
+  },
+  {
+   "sid": "s0134",
+   "section": "4. Discussion",
+   "text": "When analyzing the trial results, on average the isolated short-term effect of hip strengthening for patellofemoral pain was effective in reducing pain by around 4.1 points for the evaluated studies."
+  },
+  {
+   "sid": "s0135",
+   "section": "4. Discussion",
+   "text": "Similarly, the addition of hip-strengthening exercises to another intervention on disability for low back pain resulted, on average, in a 15 point decrease in the Oswestry disability index."
+  },
+  {
+   "sid": "s0136",
+   "section": "4. Discussion",
+   "text": "Of note, the minimal clinically important change using the Oswestry disability index for disability in low back pain has been reported to be at least 12.88 points [43]."
+  },
+  {
+   "sid": "s0137",
+   "section": "4. Discussion",
+   "text": "Only two of the nine included studies [31,32] assessed isolated hip strengthening."
+  },
+  {
+   "sid": "s0138",
+   "section": "4. Discussion",
+   "text": "Our results showed that the short-term isolated effect of hip strengthening for patellofemoral pain was effective in increasing hip strength by around 4.1%."
+  },
+  {
+   "sid": "s0139",
+   "section": "4. Discussion",
+   "text": "In this regard, the minimal clinically important change for abductor muscle strength obtained by handheld isometric dynamometer has been reported to be at least 5.3% [44]."
+  },
+  {
+   "sid": "s0140",
+   "section": "4. Discussion",
+   "text": "In brief, our analysis showed that the short-term effects were also clinically important, in addition to statistically significant, for the outcomes and instruments that were assessed."
+  },
+  {
+   "sid": "s0141",
+   "section": "4. Discussion",
+   "text": "This review followed strict Cochrane recommendations and analyzed the strength of the evidence using the GRADE methodology [27]."
+  },
+  {
+   "sid": "s0142",
+   "section": "4. Discussion",
+   "text": "Our systematic review is endorsed by the fact that we used a larger number of databases, recent data extraction, and the inclusion of different chronic musculoskeletal conditions, e.g., patellofemoral pain, low back pain, and the addition of hip strength results."
+  },
+  {
+   "sid": "s0143",
+   "section": "4. Discussion",
+   "text": "This approach increased the accuracy of our estimates but had a potential limitation in increasing the heterogeneity in our meta-analysis."
+  },
+  {
+   "sid": "s0144",
+   "section": "4. Discussion",
+   "text": "Thus, other high-quality studies may increase our certainty regarding the effectiveness of hip strengthening in chronic musculoskeletal conditions."
+  },
+  {
+   "sid": "s0145",
+   "section": "4. Discussion",
+   "text": "This systematic review has some strengths, including the high methodological quality [25]; however, there are some limitations: it was not possible to explore the sources of heterogeneity."
+  },
+  {
+   "sid": "s0146",
+   "section": "4. Discussion",
+   "text": "In this context, future high-quality randomized controlled trials are needed, which may change our estimated effects."
+  },
+  {
+   "sid": "s0147",
+   "section": "4. Discussion",
+   "text": "In addition, the search was not carried out in the most internationally recognized scientific document platforms (Web of Science and Scopus) or in the gray literature."
+  },
+  {
+   "sid": "s0148",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0149",
+   "section": "5. Conclusions",
+   "text": "Our results show that hip strengthening is an autonomous active intervention to reduce the intensity of pain and/or the strength of patellofemoral pain."
+  },
+  {
+   "sid": "s0150",
+   "section": "5. Conclusions",
+   "text": "In addition, hip strengthening added to another active interventions can be beneficial in reducing pain intensity and disability in patients with low back pain."
+  },
+  {
+   "sid": "s0151",
+   "section": "5. Conclusions",
+   "text": "Finally, the evidence suggested a short-term isolated effect of hip strengthening on hip strength in patellofemoral pain and low back pain."
+  },
+  {
+   "sid": "s0152",
+   "section": "5. Conclusions",
+   "text": "Although uncertain, even with a tendency to recommend hip-strengthening exercise, the very low quality evidence indicates a greater need for more studies with high methodological quality."
+  },
+  {
+   "sid": "s0153",
+   "section": "5. Conclusions",
+   "text": "Surprisingly, the efficacy of hip strengthening at medium and long terms is still unknown in musculoskeletal conditions."
+  },
+  {
+   "sid": "s0154",
+   "section": "5. Conclusions",
+   "text": "This conclusion is likely to change with the publication of new high-quality randomized controlled trials."
+  },
+  {
+   "sid": "s0155",
+   "section": "Acknowledgments",
+   "text": "Acknowledgments"
+  },
+  {
+   "sid": "s0156",
+   "section": "Acknowledgments",
+   "text": "We thank the Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM) for institutional support and the CNPq, CAPES (Finance Code 001), and FAPEMIG for support and scholarships."
+  },
+  {
+   "sid": "s0157",
+   "section": "Supplementary Materials",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0158",
+   "section": "Supplementary Materials",
+   "text": "The following supporting information can be downloaded at: https://www.mdpi.com/article/10.3390/diagnostics12122910/s1, Supplement File S1—PRISMA checklist, Supplement File S2—search strategy, Supplement File S3—excluded texts."
+  },
+  {
+   "sid": "s0159",
+   "section": "Supplementary Materials",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0160",
+   "section": "Author Contributions",
+   "text": "Author Contributions"
+  },
+  {
+   "sid": "s0161",
+   "section": "Author Contributions",
+   "text": "Conceptualization, A.C.R.L., A.d.F.S., V.C.O., R.T. and V.A.M.; methodology, A.d.F.S., J.M.d.S., L.B.M., V.C.O., A.C.C.-O. and A.C.R.L.; formal analysis and investigation, A.d.F.S., L.B.M., J.M.d.S., R.d.O.M. and A.R.; data curation, A.d.F.S.; writing—original draft preparation, A.d.F.S., A.C.R.L., V.C.O., J.M.d.S. and L.B.M.; writing—review and editing, R.T., V.A.M., J.N.V.S., L.L.V.M., A.C.C.-O., R.d.O.M., G.T.G. and L.A.C.T.; supervision, A.C.R.L.; project administration, R.T., V.A.M., V.C.O., A.C.R.L. and A.R."
+  },
+  {
+   "sid": "s0162",
+   "section": "Author Contributions",
+   "text": "All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0163",
+   "section": "Institutional Review Board Statement",
+   "text": "Institutional Review Board Statement"
+  },
+  {
+   "sid": "s0164",
+   "section": "Institutional Review Board Statement",
+   "text": "The protocol of the systematic review was registered at PROSPERO (CRD42021227725) and at the Open Science Framework (DOI 10.17605/OSF.IO/3MCW8)."
+  },
+  {
+   "sid": "s0165",
+   "section": "Informed Consent Statement",
+   "text": "Informed Consent Statement"
+  },
+  {
+   "sid": "s0166",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0167",
+   "section": "Data Availability Statement",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0168",
+   "section": "Data Availability Statement",
+   "text": "The data presented in this study are available on request from the corresponding author."
+  },
+  {
+   "sid": "s0169",
+   "section": "Conflicts of Interest",
+   "text": "Conflicts of Interest"
+  },
+  {
+   "sid": "s0170",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflict of interest."
+  },
+  {
+   "sid": "s0171",
+   "section": "Funding Statement",
+   "text": "Funding Statement"
+  },
+  {
+   "sid": "s0172",
+   "section": "Funding Statement",
+   "text": "This research received no external funding."
+  },
+  {
+   "sid": "s0173",
+   "section": "Footnotes",
+   "text": "Footnotes"
+  },
+  {
+   "sid": "s0174",
+   "section": "Footnotes",
+   "text": "Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+  },
+  {
+   "sid": "s0175",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0176",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0177",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0178",
+   "section": "Associated Data",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0179",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0180",
+   "section": "Associated Data",
+   "text": "The data presented in this study are available on request from the corresponding author."
+  }
+ ]
+}

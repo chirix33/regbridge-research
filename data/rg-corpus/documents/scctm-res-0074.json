@@ -1,0 +1,2859 @@
+{
+ "doc_id": "scctm-res-0074",
+ "pair_id": "consort-2010-2025",
+ "doc_type": "results_report",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC7242434",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 74,
+  "scctm_split": "test",
+  "paired_doc_id": "scctm-prot-0074",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Results/074_PMC7242434.txt",
+  "text_sha256": "c052266fb34231159ab9280f57a6f06965ed3b482960e6e8583c8d98e28d6bba"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "A randomized trial evaluating virus-specific effects of a combination probiotic in children with acute gastroenteritis",
+   "is_header": false,
+   "start": 0,
+   "end": 118
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 120,
+   "end": 131
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Gastroenteritis accounts for nearly 500,000 deaths in children younger than 5 years annually.",
+   "is_header": false,
+   "start": 133,
+   "end": 226
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Although probiotics have been touted as having the potential to expedite diarrhea resolution, recent clinical trials question their effectiveness.",
+   "is_header": false,
+   "start": 227,
+   "end": 373
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "A potential explanation is a shift in pathogens following the introduction of a rotavirus vaccine.",
+   "is_header": false,
+   "start": 374,
+   "end": 472
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Here, we report the results of a multi- center, double-blind trial of 816 children with acute gastroenteritis who completed follow-up and provided multiple stool specimens.",
+   "is_header": false,
+   "start": 473,
+   "end": 645
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Participants were randomized to receive a probiotic containing Lactobacillus rhamnosus and Lactobacillus helveticus or placebo.",
+   "is_header": false,
+   "start": 646,
+   "end": 773
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "We report no virus-specific beneficial effects attributable to the probiotic, either in reducing clinical symptoms or viral nucleic acid clearance from stool specimens collected up to 28 days following enrollment.",
+   "is_header": false,
+   "start": 774,
+   "end": 987
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "We provide pathophysiological and microbiologic evidence to support the clinical findings and conclude that our data do not support routine probiotic administration to children with acute gastroenteritis, regardless of the infecting virus.",
+   "is_header": false,
+   "start": 988,
+   "end": 1227
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Subject terms: Clinical microbiology, Viral infection, Outcomes research, Paediatric research",
+   "is_header": false,
+   "start": 1229,
+   "end": 1322
+  },
+  {
+   "sid": "s0010",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Introduction",
+   "is_header": true,
+   "start": 1324,
+   "end": 1339
+  },
+  {
+   "sid": "s0011",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "It is estimated that 0.57 acute gastroenteritis (AGE) episodes per person-year occur in Canada, amounting to nearly 19.5 million episodes annually1, while in the United States, over 48 million episodes occur each year2,3.",
+   "is_header": false,
+   "start": 1341,
+   "end": 1562
+  },
+  {
+   "sid": "s0012",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Despite the availability of a vaccine against rotavirus4, which has led to precipitous decreases in hospitalizations5 and emergency department (ED) visits6 attributable to rotavirus gastroenteritis, coverage remains far from universal; on the global scale, rotavirus remains the leading etiology of diarrhea-associated mortality7.",
+   "is_header": false,
+   "start": 1563,
+   "end": 1893
+  },
+  {
+   "sid": "s0013",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Other viruses also contribute significantly to the burden of disease in North America, where norovirus now represents the leading etiology of medically-attended AGE8,9.",
+   "is_header": false,
+   "start": 1894,
+   "end": 2062
+  },
+  {
+   "sid": "s0014",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Because there are no widely accepted effective treatment options available beyond supportive care, health care providers and affected individuals continue to explore a variety of options, including probiotics10.",
+   "is_header": false,
+   "start": 2063,
+   "end": 2274
+  },
+  {
+   "sid": "s0015",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Although the administration of probiotic agents to children with AGE and diarrhea has been recommended by international clinical guidelines11–13, we recently conducted one of the largest randomized clinical trials to date, and found no benefits associated with probiotic administration.",
+   "is_header": false,
+   "start": 2276,
+   "end": 2562
+  },
+  {
+   "sid": "s0016",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "The trial, which included 886 children with AGE (816 of whom completed provided a stool specimen and completed follow-up), reported that those who received a 5-day course of L. helveticus/L. rhamnosus did not have significantly different odds of experiencing moderate-to-severe AGE following randomization compared with those administered a placebo [OR: 1.06 (95% CI, 0.77 to 1.46)]14.",
+   "is_header": false,
+   "start": 2563,
+   "end": 2948
+  },
+  {
+   "sid": "s0017",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "These findings were supported by a simultaneously conducted trial in the United States, which evaluated a different probiotic product, containing L. rhamnosus GG15.",
+   "is_header": false,
+   "start": 2949,
+   "end": 3113
+  },
+  {
+   "sid": "s0018",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "A potential explanation for the lack of benefit associated with probiotic administration in these studies is that the benefits may be pathogen specific (e.g., beneficial in rotavirus infection but not norovirus)16.",
+   "is_header": false,
+   "start": 3114,
+   "end": 3328
+  },
+  {
+   "sid": "s0019",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "This explanation is supported by the diverse underlying pathophysiologic processes induced by different etiologic pathogens17 and the multiple proposed mechanisms of action of probiotics18.",
+   "is_header": false,
+   "start": 3329,
+   "end": 3518
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Understanding pathogen-specific effects is increasingly important since rotavirus vaccination programs have substantially altered the target pathogen population.",
+   "is_header": false,
+   "start": 3520,
+   "end": 3681
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Advances in molecular diagnostics have also enabled the identification of enteropathogens in more than 75% of stool specimens submitted by children with AGE19, revealing a shift from rotavirus to norovirus as the most common identified pathogen among individuals with AGE seeking medical care in the United States8,20.",
+   "is_header": false,
+   "start": 3682,
+   "end": 4000
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Moreover, real-time reverse transcription-polymerase chain reaction testing has identified a wide range of viral loads in norovirus-associated AGE cases21 with high loads being associated with more severe symptoms22–24, prolonged hospitalization and viremia23,25.",
+   "is_header": false,
+   "start": 4001,
+   "end": 4264
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "After attaining a peak level during an AGE episode, stool viral loads decrease in a time-dependent manner; the higher the initial viral load, the longer the time required for clearance from stool26.",
+   "is_header": false,
+   "start": 4265,
+   "end": 4463
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "As such, the ability to reduce the intestinal viral load more rapidly would represent an objective, pathogen-specific method of how probiotics could modulate AGE infections.",
+   "is_header": false,
+   "start": 4464,
+   "end": 4637
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "The aforementioned shift in etiologic pathogens, the ability to identify pathogens in real-time27, the huge market share and concerns regarding money spent on probiotics28 and the recent publication of two studies that question the benefits commonly touted for probiotics14,15, highlight the importance of understanding the pathophysiologic pathogen-specific potential benefits of probiotic administration.",
+   "is_header": false,
+   "start": 4639,
+   "end": 5045
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "Because the aforementioned clinical trials relied on caregiver report of clinical symptoms, they did not explore potential therapeutic effects at individual patient and pathogen levels.",
+   "is_header": false,
+   "start": 5046,
+   "end": 5231
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "To address this point, as an integral part of the aforementioned placebo- controlled, randomized, parallel-arm, clinical trial14, we identify pathogens in collected stool specimens to enable an evaluation of the ability of an orally administered probiotic to reduce symptom severity at a pathogen- specific level.",
+   "is_header": false,
+   "start": 5233,
+   "end": 5546
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "We also assess the changes, from baseline, in viral loads in stool specimens at the end of the probiotic course (on day 5 of treatment) and 4 weeks after randomization (on day 28), relative to placebo.",
+   "is_header": false,
+   "start": 5547,
+   "end": 5748
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "We determine that the probiotic has no pathogen-specific beneficial effects compared to placebo, either in reducing clinical symptoms or clearance of viral nucleic acid from stool specimens collected up to 28 days following enrollment.",
+   "is_header": false,
+   "start": 5749,
+   "end": 5984
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "text": "We provide pathophysiological and microbiologic evidence to support the clinical findings, and conclude that our data do not support routine probiotic administration to children with AGE.",
+   "is_header": false,
+   "start": 5985,
+   "end": 6172
+  },
+  {
+   "sid": "s0031",
+   "section": "Results",
+   "section_path": [
+    "Results"
+   ],
+   "text": "Results",
+   "is_header": true,
+   "start": 6174,
+   "end": 6184
+  },
+  {
+   "sid": "s0032",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Participants"
+   ],
+   "text": "Participants",
+   "is_header": true,
+   "start": 6186,
+   "end": 6202
+  },
+  {
+   "sid": "s0033",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Participants"
+   ],
+   "text": "Of the 886 children who were enrolled into the clinical trial between November 5, 2013, and April 7, 2017, 816 (92.1%) provided a baseline stool specimen and completed follow-up; Fig. 1.",
+   "is_header": false,
+   "start": 6204,
+   "end": 6390
+  },
+  {
+   "sid": "s0034",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Participants"
+   ],
+   "text": "Demographic and clinical characteristics of the probiotic and placebo groups are summarized in Table 1; there were no meaningful differences in index visit clinical parameters.",
+   "is_header": false,
+   "start": 6391,
+   "end": 6567
+  },
+  {
+   "sid": "s0035",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Participants"
+   ],
+   "text": "A virus was only detected in 451 (55.3%) children, bacteria only in 37 (4.5%), virus/bacteria co-detection in 19 (2.3%), parasite-viral/parasite co-detection in 10 (1.2%), and no pathogen was identified in 299 (36.6%) participants; Supplementary Table 2.",
+   "is_header": false,
+   "start": 6568,
+   "end": 6822
+  },
+  {
+   "sid": "s0036",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Participants"
+   ],
+   "text": "There were differences noted regarding the distribution of pathogens among patient groups with respect to age, rotavirus vaccination status, presence of vomiting, and number of diarrhea episodes; supplementary Table 3.",
+   "is_header": false,
+   "start": 6823,
+   "end": 7041
+  },
+  {
+   "sid": "s0037",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Participants"
+   ],
+   "text": "Fig. 1 Flow diagram of patient cohort.",
+   "is_header": false,
+   "start": 7043,
+   "end": 7081
+  },
+  {
+   "sid": "s0038",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Participants"
+   ],
+   "text": "IBD inflammatory bowel disease; †Patients may have met more than one criterion.",
+   "is_header": false,
+   "start": 7082,
+   "end": 7161
+  },
+  {
+   "sid": "s0039",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Participants"
+   ],
+   "text": "Table 1 Clinical characteristics by treatment groups.",
+   "is_header": false,
+   "start": 7163,
+   "end": 7220
+  },
+  {
+   "sid": "s0040",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "Primary outcome",
+   "is_header": true,
+   "start": 7222,
+   "end": 7241
+  },
+  {
+   "sid": "s0041",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "No differences were detected in the mean post-randomization modified Vesikari scale (MVS) scores between probiotic and placebo groups for any of the five categories of pathogens analyzed; Table 2 and Fig. 2.",
+   "is_header": false,
+   "start": 7243,
+   "end": 7450
+  },
+  {
+   "sid": "s0042",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "The weighted linear regression model fitted with interaction terms and covariates revealed no significant associations between post-randomization MVS scores and treatment allocation; supplementary Table 4.",
+   "is_header": false,
+   "start": 7451,
+   "end": 7656
+  },
+  {
+   "sid": "s0043",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "The interaction terms were removed from the regression model as they were not significant; after removal, the findings were unchanged; supplementary Table 5.",
+   "is_header": false,
+   "start": 7657,
+   "end": 7814
+  },
+  {
+   "sid": "s0044",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "Statistically significant associations with the post-randomization MVS score were identified for age (−0.054; 95%CI: −0.083, −0.025 per 1month increase) and baseline MVS score (0.339; 95%CI: 0.198, 0.480 per 1 point increase).",
+   "is_header": false,
+   "start": 7815,
+   "end": 8041
+  },
+  {
+   "sid": "s0045",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "In our linear regression models that included a priori identified covariates and only individual pathogen groups and pathogens, no significant association between the post-randomization MVS score and treatment allocation were identified for the following groups: test negative, isolated bacteria, isolated virus, virus/bacteria co-detection, parasite and parasite/virus co-detection, adenovirus, norovirus, rotavirus, and Campylobacter spp.; Supplementary Tables 6–17.",
+   "is_header": false,
+   "start": 8042,
+   "end": 8510
+  },
+  {
+   "sid": "s0046",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "Table 2 Primary outcome–modified Vesikari scale score by treatment and pathogen groups.",
+   "is_header": false,
+   "start": 8512,
+   "end": 8603
+  },
+  {
+   "sid": "s0047",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "Fig. 2 Post randomization disease severity (Modified Vesikari Scale scores) based on pathogen identified, compared between probiotic and placebo groups.",
+   "is_header": false,
+   "start": 8605,
+   "end": 8757
+  },
+  {
+   "sid": "s0048",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "Boxplots of post-randomization modified Vesikari scale cores by treatment and pathogen groups (Tested negative: placebo n = 160, probiotics n = 139; virus only: placebo n = 219, probiotics n = 232; bacteria only: placebo n = 20, probiotics n = 17; virus/bacteria co-detection: placebo n = 6; probiotics n = 13; Other type detected including parasite only and virus/parasite co- detection: placebo n = 3, probiotics n = 7).",
+   "is_header": false,
+   "start": 8758,
+   "end": 9180
+  },
+  {
+   "sid": "s0049",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "In the box plot, the line that divides the box into two parts represents the median of the data; the upper and lower bounds of the box represent the 25% and 75 percentiles, respectively.",
+   "is_header": false,
+   "start": 9181,
+   "end": 9367
+  },
+  {
+   "sid": "s0050",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "The lower whiskers represent the 25%ile-(1.5× IQR) and the upper whiskers represent the 75%ile-(1.5× IQR).",
+   "is_header": false,
+   "start": 9368,
+   "end": 9474
+  },
+  {
+   "sid": "s0051",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "The dots beyond the whisker represents outliers of values within the dataset.",
+   "is_header": false,
+   "start": 9475,
+   "end": 9552
+  },
+  {
+   "sid": "s0052",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Primary outcome"
+   ],
+   "text": "Source data are provided as a Source Data file.",
+   "is_header": false,
+   "start": 9553,
+   "end": 9600
+  },
+  {
+   "sid": "s0053",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Secondary outcomes",
+   "is_header": true,
+   "start": 9602,
+   "end": 9624
+  },
+  {
+   "sid": "s0054",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "There were no clinically significant differences between the 148 children who provided all three stool samples and those who provided only one or two samples; Supplementary Table 18.",
+   "is_header": false,
+   "start": 9626,
+   "end": 9808
+  },
+  {
+   "sid": "s0055",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "An insufficient number of participants had bacterial infections to enable a statistically robust analysis of bacterial pathogen load reduction.",
+   "is_header": false,
+   "start": 9809,
+   "end": 9952
+  },
+  {
+   "sid": "s0056",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Comparing the pathogen load reductions among participants with adenovirus, norovirus, or rotavirus, there were no significant differences between participants administered probiotic or placebo between days 0 to 5, and 5 to 28; Table 3.",
+   "is_header": false,
+   "start": 9953,
+   "end": 10188
+  },
+  {
+   "sid": "s0057",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Probiotic administration was not associated with pathogen load reduction in any of the 9 linear regression models constructed for the 3 viruses (i.e., adenovirus, norovirus, rotavirus) and 2 time intervals (i.e., 0 to 5 or 5 to 28 days).",
+   "is_header": false,
+   "start": 10189,
+   "end": 10426
+  },
+  {
+   "sid": "s0058",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Table 3 Stool pathogen reduction, follow-up stool specimens, probiotic versus placebo, log10 transformed copies/gm stool*.",
+   "is_header": false,
+   "start": 10428,
+   "end": 10554
+  },
+  {
+   "sid": "s0059",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "We found associations between the Day 0 pathogen (per 1.0 increase in Log10 nucleic acid/gm stool) load and mean reductions of adenovirus pathogen loads between Day 0 to 5 [0.33",
+   "is_header": false,
+   "start": 10556,
+   "end": 10733
+  },
+  {
+   "sid": "s0060",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Log10 nucleic acid/gm stool (95%CI: 0.17, 0.49)].",
+   "is_header": false,
+   "start": 10734,
+   "end": 10783
+  },
+  {
+   "sid": "s0061",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Similarly, we found associations between Day 0 rotavirus pathogen load and the Day 0 to 5 reduction [1.05 Log10 nucleic acid/gm stool (95%CI: 0.84, 1.25)].",
+   "is_header": false,
+   "start": 10784,
+   "end": 10939
+  },
+  {
+   "sid": "s0062",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "However, for norovirus, no significant associations were identified.",
+   "is_header": false,
+   "start": 10940,
+   "end": 11008
+  },
+  {
+   "sid": "s0063",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Older children experienced a greater mean norovirus pathogen load reduction [Day 5 to 28, 0.08 Log10 nucleic acid/g stool (95%CI: 0.02, 0.15) per 1 month increase] compared to their younger counterparts.",
+   "is_header": false,
+   "start": 11009,
+   "end": 11212
+  },
+  {
+   "sid": "s0064",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Although the raw baseline MVS score was associated with the rotavirus Log10 transformed stool Day 0 viral load (P = 0.05) in the linear regression model, the associations for norovirus (P = 0.11) and adenovirus (P = 0.75) were not significant.",
+   "is_header": false,
+   "start": 11214,
+   "end": 11457
+  },
+  {
+   "sid": "s0065",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Similarly, only the Day 5 rotavirus Log10 transformed stool viral load was significantly associated with the follow-up MVS score (P = 0.03).",
+   "is_header": false,
+   "start": 11458,
+   "end": 11598
+  },
+  {
+   "sid": "s0066",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "The overall similarities of the declines in the Log10 transformed pathogen loads between the probiotic and placebo groups are displayed in Figs. 3–5.",
+   "is_header": false,
+   "start": 11599,
+   "end": 11748
+  },
+  {
+   "sid": "s0067",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Fig. 4 Change in norovirus viral load quantity in stool over time, compared between probiotic and placebo groups.",
+   "is_header": false,
+   "start": 11750,
+   "end": 11863
+  },
+  {
+   "sid": "s0068",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Stool Log10 transformed copies of norovirus by treatment group [probiotic (N = 34) vs. placebo (N = 47)] across time (in days) following randomization on the x-axis.",
+   "is_header": false,
+   "start": 11864,
+   "end": 12029
+  },
+  {
+   "sid": "s0069",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Thin light gray lines refer to patients provided placebo, this red lines refer to those provided probiotic; thick black and red lines to locally weighted smoothing lines respectively The two-sided P-value represents the result of a linear mixed effect model with random intercepts (subjects random effect) comparing placebo (reference group) vs. probiotic on viral load, including time and treatment group variables, and an interaction term for the latter two.",
+   "is_header": false,
+   "start": 12030,
+   "end": 12490
+  },
+  {
+   "sid": "s0070",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Source data are provided as a Source Data file.",
+   "is_header": false,
+   "start": 12491,
+   "end": 12538
+  },
+  {
+   "sid": "s0071",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Norovirus (mean difference: 0.16; 95% CI: −0.81, 1.14; P = 0.74).",
+   "is_header": false,
+   "start": 12539,
+   "end": 12604
+  },
+  {
+   "sid": "s0072",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Fig. 3 Change in adenovirus viral load quantity in stool over time, compared between probiotic and placebo groups.",
+   "is_header": false,
+   "start": 12606,
+   "end": 12720
+  },
+  {
+   "sid": "s0073",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Stool Log10 transformed copies of adenovirus by treatment group [probiotic (N = 25) vs. placebo (N = 20)] across time (in days) following randomization on the x-axis.",
+   "is_header": false,
+   "start": 12721,
+   "end": 12887
+  },
+  {
+   "sid": "s0074",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Thin light gray lines refer to patients provided placebo, this red lines refer to those provided probiotic; thick black and red lines to locally weighted smoothing lines respectively.",
+   "is_header": false,
+   "start": 12888,
+   "end": 13071
+  },
+  {
+   "sid": "s0075",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "The two-sided P-value represents the result of a linear mixed effect model with random intercepts (subjects random effect) comparing placebo (reference group) vs. probiotic on viral load including time and treatment group variables, and an interaction term for the latter two.",
+   "is_header": false,
+   "start": 13072,
+   "end": 13348
+  },
+  {
+   "sid": "s0076",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Source data are provided as a Source Data file.",
+   "is_header": false,
+   "start": 13349,
+   "end": 13396
+  },
+  {
+   "sid": "s0077",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Adenovirus (mean difference: −0.12; 95% CI: −1.94, 1.70; P = 0.90).",
+   "is_header": false,
+   "start": 13397,
+   "end": 13464
+  },
+  {
+   "sid": "s0078",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Fig. 5 Change in rotavirus viral load quantity in stool over time, compared between probiotic and placebo groups.",
+   "is_header": false,
+   "start": 13466,
+   "end": 13579
+  },
+  {
+   "sid": "s0079",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Stool Log10 transformed copies of rotavirus by treatment group [probiotic (N = 30) vs. placebo (N = 24)] across time (in days) following randomization on the x-axis.",
+   "is_header": false,
+   "start": 13580,
+   "end": 13745
+  },
+  {
+   "sid": "s0080",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Thin light gray lines refer to patients provided placebo, this red lines refer to those provided probiotic; thick black and red lines to locally weighted smoothing lines respectively.",
+   "is_header": false,
+   "start": 13746,
+   "end": 13929
+  },
+  {
+   "sid": "s0081",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "The two-sided P-value represents the result of a linear mixed effect model with random intercepts (subjects random effect) comparing placebo (reference group) vs. probiotic on viral load, including time and treatment group variables, and an interaction term for the latter two.",
+   "is_header": false,
+   "start": 13930,
+   "end": 14207
+  },
+  {
+   "sid": "s0082",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Source data are provided as a Source Data file.",
+   "is_header": false,
+   "start": 14208,
+   "end": 14255
+  },
+  {
+   "sid": "s0083",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Secondary outcomes"
+   ],
+   "text": "Rotavirus (mean difference: 0.74; 95% CI: −0.45, 1.93; P = 0.22).",
+   "is_header": false,
+   "start": 14256,
+   "end": 14321
+  },
+  {
+   "sid": "s0084",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Exploratory outcomes"
+   ],
+   "text": "Exploratory outcomes",
+   "is_header": true,
+   "start": 14323,
+   "end": 14347
+  },
+  {
+   "sid": "s0085",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Exploratory outcomes"
+   ],
+   "text": "Sub-group analyses were conducted based on participant age and pathogen detected.",
+   "is_header": false,
+   "start": 14349,
+   "end": 14430
+  },
+  {
+   "sid": "s0086",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Exploratory outcomes"
+   ],
+   "text": "In these models, the interaction between treatment assignment and age was not statistically significant when the MVS score was set as the dependent variable and the models were adjusted for other relevant covariates.",
+   "is_header": false,
+   "start": 14431,
+   "end": 14647
+  },
+  {
+   "sid": "s0087",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Exploratory outcomes"
+   ],
+   "text": "Similarly, we analyzed the primary outcome, MVS score, based on breast-feeding status and found no evidence of interaction with treatment assignment; Supplementary Table 20.",
+   "is_header": false,
+   "start": 14648,
+   "end": 14821
+  },
+  {
+   "sid": "s0088",
+   "section": "Results",
+   "section_path": [
+    "Results",
+    "Exploratory outcomes"
+   ],
+   "text": "Adverse events did not differ between groups, as previously reported14.",
+   "is_header": false,
+   "start": 14822,
+   "end": 14893
+  },
+  {
+   "sid": "s0089",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 14895,
+   "end": 14908
+  },
+  {
+   "sid": "s0090",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This study expands our knowledge by conducting several unique and novel virus- specific evaluations of the effectiveness of a combination probiotic in children with AGE.",
+   "is_header": false,
+   "start": 14910,
+   "end": 15079
+  },
+  {
+   "sid": "s0091",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We found no indication that probiotic administration lessens the burden of disease, quantified by the MVS score, regardless of the etiologic pathogen group (i.e., virus, bacteria or parasite) or specific viral etiologies (i.e., adenovirus, norovirus or rotavirus).",
+   "is_header": false,
+   "start": 15080,
+   "end": 15344
+  },
+  {
+   "sid": "s0092",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In addition, we found no evidence that children administered the probiotic agent experienced a more rapid clearance of pathogen from stool, compared to those administered placebo, either during the treatment course or over the subsequent weeks.",
+   "is_header": false,
+   "start": 15345,
+   "end": 15589
+  },
+  {
+   "sid": "s0093",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Earlier reports suggested that there may be pathogen-specific benefits associated with probiotic use29, with the greatest benefits seen in children with rotavirus diarrhea and limited benefit in children infected with bacterial pathogens30.",
+   "is_header": false,
+   "start": 15591,
+   "end": 15831
+  },
+  {
+   "sid": "s0094",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Following the routine administration of a rotavirus vaccine31, norovirus has replaced rotavirus as the most common pathogen8.",
+   "is_header": false,
+   "start": 15832,
+   "end": 15957
+  },
+  {
+   "sid": "s0095",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This pathogen shift may in part explain the lack of probiotics benefit in viral AGE in our study.",
+   "is_header": false,
+   "start": 15958,
+   "end": 16055
+  },
+  {
+   "sid": "s0096",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "While earlier studies and meta-analyses focused on evaluating the benefit of probiotics in the context of rotavirus infection, none have been sufficiently large to analyze groups of pathogens or specific viral pathogens other than rotavirus32.",
+   "is_header": false,
+   "start": 16056,
+   "end": 16299
+  },
+  {
+   "sid": "s0097",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In this report, we clarify that no pathogen subgroups or specific viral subgroups were found to benefit from probiotic administration.",
+   "is_header": false,
+   "start": 16300,
+   "end": 16434
+  },
+  {
+   "sid": "s0098",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Adjustment for the duration of illness at the time of the initiation of probiotic therapy33 did not alter our findings.",
+   "is_header": false,
+   "start": 16435,
+   "end": 16554
+  },
+  {
+   "sid": "s0099",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Our stool pathogen load analysis constitutes a unique approach to evaluating the effect of probiotic therapy and is based on evidence that a higher stool viral load is associated with more severe disease and reflects a greater degree of intestinal epithelium damage22,23,34.",
+   "is_header": false,
+   "start": 16556,
+   "end": 16830
+  },
+  {
+   "sid": "s0100",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The latter scenario can lead to viral spread beyond the intestines into the bloodstream35,36.",
+   "is_header": false,
+   "start": 16831,
+   "end": 16924
+  },
+  {
+   "sid": "s0101",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Although we hypothesized that probiotic administration may more rapidly reduce the stool pathogen load, we did not identify significant associations to support this notion.",
+   "is_header": false,
+   "start": 16925,
+   "end": 17097
+  },
+  {
+   "sid": "s0102",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Our study has several limitations.",
+   "is_header": false,
+   "start": 17099,
+   "end": 17133
+  },
+  {
+   "sid": "s0103",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Only 18% of participants provided specimens at all three study time points.",
+   "is_header": false,
+   "start": 17134,
+   "end": 17209
+  },
+  {
+   "sid": "s0104",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Consequently, we had fewer participants than was anticipated and thus several secondary analyses were potentially underpowered.",
+   "is_header": false,
+   "start": 17210,
+   "end": 17337
+  },
+  {
+   "sid": "s0105",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "While participants who submitted all three specimens could have differed from those who did not, there is no reason to assume a related systematic bias.",
+   "is_header": false,
+   "start": 17338,
+   "end": 17490
+  },
+  {
+   "sid": "s0106",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Indeed, Supplementary Table 18 demonstrates that the two groups of children were clinically similar.",
+   "is_header": false,
+   "start": 17491,
+   "end": 17591
+  },
+  {
+   "sid": "s0107",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "However, because of the small number of participants with bacterial and parasitic infections, we were unable to conduct robust pathogen load analyses related to bacteria and parasite clearance.",
+   "is_header": false,
+   "start": 17592,
+   "end": 17785
+  },
+  {
+   "sid": "s0108",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In conclusion, we observed no beneficial virus-specific clinical effects associated with the administration of a 5-day course of a L. helveticus/L. rhamnosus combination probiotic, for children with AGE.",
+   "is_header": false,
+   "start": 17787,
+   "end": 17990
+  },
+  {
+   "sid": "s0109",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Similarly, probiotic administration did not result in more rapid clearance of viral pathogens from stool specimens, compared with placebo.",
+   "is_header": false,
+   "start": 17991,
+   "end": 18129
+  },
+  {
+   "sid": "s0110",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "These findings strengthen the conclusion that in children who present to an ED with viral-induced AGE, twice-daily administration of a combined L. rhamnosus/L. helveticus probiotic does not reduce the severity of AGE, or expedite the clearance of viruses in stool.",
+   "is_header": false,
+   "start": 18130,
+   "end": 18394
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 18396,
+   "end": 18406
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "Study design and oversight",
+   "is_header": true,
+   "start": 18408,
+   "end": 18438
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "The clinical trial design and methods have been published and the trial has been registered at www.clinicaltrials.gov:  NCT0185312437.",
+   "is_header": false,
+   "start": 18440,
+   "end": 18574
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "The protocol was approved by the research ethics boards at each of the six participating Canadian tertiary care pediatric centers located in Calgary (Conjoint Health Research Ethics Board), London (Western University Health Sciences Research Ethics Board), Toronto (SickKids Research Ethics Board), Ottawa (Children’s Hospital of Eastern Ontario Research Ethics Board), Montreal (Comité d'éthique de la recherche du CHU Sainte-Justine) and Halifax (IWK Research Ethics Board), in Canada; the caregivers of all participants provided written informed consent.",
+   "is_header": false,
+   "start": 18575,
+   "end": 19132
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "In brief, in this double-blind, placebo controlled trial, patients aged 3 to 48 months with AGE presenting for ED care, were randomly assigned, in a 1:1 ratio, to receive 4.0 × 109 colony forming units of a L. rhamnosus R0011 and L. helveticus R0052 (95:5 ratio) probiotic preparation or matching placebo twice daily for 5 days, in addition to usual care.",
+   "is_header": false,
+   "start": 19133,
+   "end": 19488
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "Eligible children had ≥3 episodes of diarrhea in a 24-h period, and had vomiting or diarrhea for <72 h.",
+   "is_header": false,
+   "start": 19489,
+   "end": 19592
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "All children were evaluated by a physician who assigned a diagnosis of AGE.",
+   "is_header": false,
+   "start": 19593,
+   "end": 19668
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "Children were excluded if they or a person living in their household had a central venous line, structural heart disease, were immunocompromised, or were receiving immunosuppressive therapy.",
+   "is_header": false,
+   "start": 19669,
+   "end": 19859
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "Children who presented with a history of oral or gastrointestinal surgery within the preceding 7 days, blood in their vomit or stool, bilious vomiting, a chronic intestinal disorder, pancreatic insufficiency, probiotic use in the preceding 14 days, soy allergy, and an inability to complete follow-up were also excluded.",
+   "is_header": false,
+   "start": 19860,
+   "end": 20180
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "A total of 816 participants completed 14 day follow-up and provided symptom outcome data.",
+   "is_header": false,
+   "start": 20182,
+   "end": 20271
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "Attempts were made to collect stool specimens from all participants on Day 0 (ED enrollment), Day 5 (last day of probiotic/placebo administration), and Day 28 after enrollment.",
+   "is_header": false,
+   "start": 20272,
+   "end": 20448
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design and oversight"
+   ],
+   "text": "Only participants who tested positive for an enteropathogen and provided stool specimens at multiple time points, were included in the current study.",
+   "is_header": false,
+   "start": 20449,
+   "end": 20598
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives"
+   ],
+   "text": "Objectives",
+   "is_header": true,
+   "start": 20600,
+   "end": 20614
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives"
+   ],
+   "text": "The primary objective was to determine if a 5-day probiotic treatment course administered to children with AGE resulted in pathogen-specific clinical benefits quantified using the validated and widely-used38 MVS score39,40.",
+   "is_header": false,
+   "start": 20616,
+   "end": 20839
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives"
+   ],
+   "text": "Secondary objectives identified a priori included (1) assessing if probiotic administration resulted in a greater reduction in stool pathogen load compared with placebo; and determining the relationship between (2) correlating baseline (Day 0) stool pathogen load and baseline MVS score, and (3) Day 5 stool pathogen load and the follow-up MVS score.",
+   "is_header": false,
+   "start": 20840,
+   "end": 21190
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Modified Vesikari scale score"
+   ],
+   "text": "Modified Vesikari scale score",
+   "is_header": true,
+   "start": 21192,
+   "end": 21225
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Modified Vesikari scale score"
+   ],
+   "text": "MVS scores range from 0 to 20, with higher scores indicating more severe disease39,40.",
+   "is_header": false,
+   "start": 21227,
+   "end": 21313
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Modified Vesikari scale score"
+   ],
+   "text": "The MVS score quantifies severity over a broad range of symptoms and interventions among outpatients.",
+   "is_header": false,
+   "start": 21314,
+   "end": 21415
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Modified Vesikari scale score"
+   ],
+   "text": "This measurement tool was validated in two prospective cohort studies in similar patient populations39,40 and has been employed in several clinical trials14,15,41.",
+   "is_header": false,
+   "start": 21416,
+   "end": 21579
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Modified Vesikari scale score"
+   ],
+   "text": "Baseline symptoms that occurred prior to the index ED visit were not included in the follow-up MVS score calculation.",
+   "is_header": false,
+   "start": 21580,
+   "end": 21697
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization"
+   ],
+   "text": "Randomization",
+   "is_header": true,
+   "start": 21699,
+   "end": 21716
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization"
+   ],
+   "text": "To sequentially assign children to probiotic or placebo, we employed a random- number–generating software, accessed through www.randomize.net, which was programed to use block sizes of 4 and 6, stratified according to site.",
+   "is_header": false,
+   "start": 21718,
+   "end": 21941
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization"
+   ],
+   "text": "The random allocation sequence was generated by the research pharmacy at the coordinating center.",
+   "is_header": false,
+   "start": 21942,
+   "end": 22039
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization"
+   ],
+   "text": "Participants were enrolled by research nurses or assistants at each site who provided caregiver with the allocation assignment.",
+   "is_header": false,
+   "start": 22040,
+   "end": 22167
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization"
+   ],
+   "text": "Participants and their parents or guardians, trial and clinical staff, and specimen and data analysts remained blinded to treatment assignment through the use of a placebo that was identical in appearance, smell, and weight to the intervention agent (i.e., probiotic).",
+   "is_header": false,
+   "start": 22168,
+   "end": 22436
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "Specimen collection",
+   "is_header": true,
+   "start": 22438,
+   "end": 22461
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "We attempted to collect a stool sample from all participants prior to ED discharge.",
+   "is_header": false,
+   "start": 22463,
+   "end": 22546
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "If a specimen was not provided prior to ED discharge, caregivers were instructed to collect a stool sample at home, which was retrieved by a study-funded courier service.",
+   "is_header": false,
+   "start": 22547,
+   "end": 22717
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "A rectal swab was performed with a flocked tipped sterile swab (FLOQSwabs™ Flocked Swabs, Copan) prior to ED discharge on all children not providing a stool specimen19.",
+   "is_header": false,
+   "start": 22719,
+   "end": 22887
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "This approach allowed us to obtain a specimen for molecular pathogen identification prior to probiotic administration from all study participants.",
+   "is_header": false,
+   "start": 22888,
+   "end": 23034
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "The swab was only tested if an ED stool specimen was not obtained.",
+   "is_header": false,
+   "start": 23035,
+   "end": 23101
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "Day 5 and Day 28 stool samples were requested from all study participants who provided a Day 0 stool sample, either while in the ED or at home.",
+   "is_header": false,
+   "start": 23103,
+   "end": 23246
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "Caregivers were provided with collection instructions along with containers.",
+   "is_header": false,
+   "start": 23247,
+   "end": 23323
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "Specimens were labeled with the date and time of collection and the subject’s study identification number.",
+   "is_header": false,
+   "start": 23324,
+   "end": 23430
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "They were returned to the research team by a study- funded courier service within 12 h of collection.",
+   "is_header": false,
+   "start": 23431,
+   "end": 23532
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "All specimens were placed in coolers with ice packs while in transit to the laboratory.",
+   "is_header": false,
+   "start": 23533,
+   "end": 23620
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "Upon receipt, each sample was split and frozen for future testing42–44.",
+   "is_header": false,
+   "start": 23621,
+   "end": 23692
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "Sites then batch-shipped all frozen stool samples to the Alberta Public Laboratories-ProvLab (Edmonton, Alberta, Canada) bi-annually to enable interim laboratory analyses to verify collection and processing procedures.",
+   "is_header": false,
+   "start": 23693,
+   "end": 23911
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Specimen collection"
+   ],
+   "text": "All stool tests were conducted blinded to treatment allocation and clinical symptoms.",
+   "is_header": false,
+   "start": 23912,
+   "end": 23997
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen detection"
+   ],
+   "text": "Pathogen detection",
+   "is_header": true,
+   "start": 23999,
+   "end": 24021
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen detection"
+   ],
+   "text": "All Day 0 specimens obtained in the ED underwent bacterial culture locally.",
+   "is_header": false,
+   "start": 24023,
+   "end": 24098
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen detection"
+   ],
+   "text": "A multiplex nucleic acid panel that detects 15 pathogens: enteric viruses, bacteria and parasites (Luminex xTAG Gastrointestinal Pathogen Panel) was later performed at the Provincial Laboratory for Public Health–Alberta Public Laboratorie-ProvLab45.",
+   "is_header": false,
+   "start": 24099,
+   "end": 24348
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen detection"
+   ],
+   "text": "To ensure that negative rectal swab test results were not due to insufficient stool obtained on the rectal swab, all patients with a Day 0 ED rectal swab that tested negative for all enteropathogens had testing repeated using the Day 0 stool specimen collected at home.",
+   "is_header": false,
+   "start": 24349,
+   "end": 24618
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen detection"
+   ],
+   "text": "Day 5 and 28 specimens were tested only if the Day 0 specimen tested positive for an enteropathogen.",
+   "is_header": false,
+   "start": 24619,
+   "end": 24719
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "Pathogen load quantification",
+   "is_header": true,
+   "start": 24721,
+   "end": 24753
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "Quantification procedures were standardized to ensure that the homogeneity and proportion of stool included in each analysis was consistent between samples (intra-patient and inter-patient) and hence per reporting unit (g).",
+   "is_header": false,
+   "start": 24755,
+   "end": 24978
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "To achieve this degree of standardization, a 10% (weight/volume) suspension of stool specimen was prepared with phosphate-buffered saline (PBS) and clarified by centrifugation.",
+   "is_header": false,
+   "start": 24979,
+   "end": 25155
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "Testing of the Day 0, 5, and 28 specimens from the same patient were performed in the same test run to eliminate inter-run variation.",
+   "is_header": false,
+   "start": 25156,
+   "end": 25289
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "Viral loads were quantified as previously described46.",
+   "is_header": false,
+   "start": 25291,
+   "end": 25345
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "In brief, samples were thawed, then mixed by vortexing to prepare a 10% stool specimen suspension after centrifugation.",
+   "is_header": false,
+   "start": 25346,
+   "end": 25465
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "Total nucleic acid was then extracted and eluted using the MagaZorb® total RNA Prep kit (Promega, Madison, WI).",
+   "is_header": false,
+   "start": 25466,
+   "end": 25577
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "Nucleic acid extracted from non-study stool samples testing positive for well-characterized enteric viruses (i.e., adenovirus 40/41, norovirus, and rotavirus) were used as positive controls.",
+   "is_header": false,
+   "start": 25578,
+   "end": 25768
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "The primers and probes for the detection of adenovirus, norovirus, and rotavirus47–51 were labeled with Fam detector and Tamara quencher dyes (Applied Biosystems).",
+   "is_header": false,
+   "start": 25769,
+   "end": 25932
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "Individual real-time PCR reactions for each virus were performed.",
+   "is_header": false,
+   "start": 25933,
+   "end": 25998
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "After denaturing, PCR amplification was performed and profiles were collected and analyzed using Sequence Detection Software version 1.0.",
+   "is_header": false,
+   "start": 25999,
+   "end": 26136
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "To quantify the three viruses, an external standard curve for each virus was established using 10-fold dilutions from 100 copies to 1.0 × 106 viral cDNA copies/PCR52.",
+   "is_header": false,
+   "start": 26137,
+   "end": 26303
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "We employed similar methodology to quantify bacterial loads which were determined for stool samples positive for bacteria using singleplex real-time PCR assays for each respective bacteria (Campylobacter, E. coli, Salmonella, Shigella).",
+   "is_header": false,
+   "start": 26305,
+   "end": 26541
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Pathogen load quantification"
+   ],
+   "text": "Standard curves demonstrating the relationship between colony forming units (CFU) and crossing point of the real-time PCR assay for each organism were created by performing real-time PCR on 10-fold dilutions of standardized bacterial suspensions that were plated onto sheep blood agar plate to determine the CFU count.",
+   "is_header": false,
+   "start": 26542,
+   "end": 26860
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Statistical analysis",
+   "is_header": true,
+   "start": 26862,
+   "end": 26886
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "For the primary outcome we a priori anticipated that follow-up would be complete for 90% of clinical trial participants (N = 797) and all of these participants would thus have follow-up MVS scores.",
+   "is_header": false,
+   "start": 26888,
+   "end": 27085
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Based on North American19,53,54 data, we assumed the following pathogen distributions: ~50% viral (N = 399), ~40% unidentified (N = 318), and ~10% bacterial (N = 80).",
+   "is_header": false,
+   "start": 27086,
+   "end": 27252
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Given our 1:1 probiotic:placebo allocation ratio, we anticipated a minimum of 40 participants per arm in the smallest group55.",
+   "is_header": false,
+   "start": 27253,
+   "end": 27379
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "The proposed minimum clinically important pathogen-group and pathogen-specific MVS difference of means were based on the natural history of disease40, and the proposed benefits associated with probiotic administration (Supplementary Table 1).",
+   "is_header": false,
+   "start": 27380,
+   "end": 27622
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Power calculations assumed 40 subjects in each study arm pathogen group (i.e., probiotic and placebo virus, bacteria, and unidentified) and a standard deviation (SD) of 3.140 around the MVS score point estimates.",
+   "is_header": false,
+   "start": 27623,
+   "end": 27835
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Based on our proposed effect sizes and assuming a minimum of 40 paired specimens for each pathogen group comparison, power was greater than 80%.",
+   "is_header": false,
+   "start": 27836,
+   "end": 27980
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Similar power was present when the analysis was repeated with specific viral etiologies (smallest cell = 39).",
+   "is_header": false,
+   "start": 27981,
+   "end": 28090
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "For the primary outcome, clinical benefits were evaluated by comparing the mean post-randomization MVS scores between children who received probiotics versus placebo.",
+   "is_header": false,
+   "start": 28092,
+   "end": 28258
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "The difference in means was explored in relation to pathogen- group (i.e., negative, virus only, bacteria only, virus/bacteria co-detection, and other co-detection including parasite only and parasite/virus co- detection), viral (i.e., rotavirus, norovirus, adenovirus), and bacterial agents (i.e., Campylobacter and Salmonella spp.).",
+   "is_header": false,
+   "start": 28259,
+   "end": 28593
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "For co-detections (i.e., multiple enteropathogens detected), we first included all cases with the specific pathogen, then repeated the analysis using only single pathogen detection cases.",
+   "is_header": false,
+   "start": 28594,
+   "end": 28781
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Children under two years of age from whom only Clostridioides difficile was detected, were counted as test-negative as young children are often colonized with this agent53,56.",
+   "is_header": false,
+   "start": 28782,
+   "end": 28957
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "To assess for main effects, the analysis employed a weighted linear regression model that included treatment, pathogen, interaction terms for treatment assignment and pathogen groups along with other key covariates (i.e., age, sex, MVS score at enrollment, pre-index visit or index visit hospitalization, and pre-index visit antibiotic use).",
+   "is_header": false,
+   "start": 28958,
+   "end": 29299
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Stool pathogen load quantification values were log10 transformed in keeping with standards approaches to reporting nucleic acid concentrations in human body fluids.",
+   "is_header": false,
+   "start": 29301,
+   "end": 29465
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "The secondary outcome of stool pathogen load reduction was quantified as the difference in the number of copies of pathogen-specific NA/gm between Days 0 and 5 (i.e., Day 0–Day 5 = stool pathogen load reduction) and Day 5 and 28.",
+   "is_header": false,
+   "start": 29466,
+   "end": 29695
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Multivariable regression models including treatment, pathogen and other key covariates (e.g., day of illness, age, sex, MVS score at enrollment, hospitalization, antibiotic use, baseline pathogen load) were constructed.",
+   "is_header": false,
+   "start": 29696,
+   "end": 29915
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Locally weighted smoothing lines were constructed and compared between groups.",
+   "is_header": false,
+   "start": 29916,
+   "end": 29994
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Correlations between (1) the baseline (Day 0) stool pathogen load and the baseline MVS score and (2) the Day 5 stool pathogen load with the follow-up MVS score, were performed employing within pathogen-group and within pathogen (virus) linear regression analyses.",
+   "is_header": false,
+   "start": 29996,
+   "end": 30259
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "All regression models were adjusted for a priori identified variables as described for the primary outcome.",
+   "is_header": false,
+   "start": 30260,
+   "end": 30367
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "All reported regression models employed variable transformations when model residuals were non-normally distributed and the transformations, if performed, are reported.",
+   "is_header": false,
+   "start": 30369,
+   "end": 30537
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Models were only constructed to evaluate pathogens identified in a minimum of 10 participants.",
+   "is_header": false,
+   "start": 30538,
+   "end": 30632
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Multiple imputation was used to account for individual missing elements of the 7-item MVS score.",
+   "is_header": false,
+   "start": 30633,
+   "end": 30729
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "Time, but not date, of the first or last vomit or diarrheal episodes, were the most commonly missing variable, absent in a maximum of 24% of participants.",
+   "is_header": false,
+   "start": 30730,
+   "end": 30884
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "The imputation model, based on inspection, assumed that data were missing at random and included key baseline characteristics, trial group, and all efficacy outcomes14.",
+   "is_header": false,
+   "start": 30885,
+   "end": 31053
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Statistical analysis"
+   ],
+   "text": "All statistical tests were two-sided; overall statistical tests of significance for the primary outcomes was set at 0.005 using the Bonferroni approach to correct for the 10 comparisons performed.",
+   "is_header": false,
+   "start": 31054,
+   "end": 31250
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting summary"
+   ],
+   "text": "Reporting summary",
+   "is_header": true,
+   "start": 31252,
+   "end": 31273
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Reporting summary"
+   ],
+   "text": "Further information on research design is available in the Nature Research Reporting Summary linked to this article.",
+   "is_header": false,
+   "start": 31275,
+   "end": 31391
+  },
+  {
+   "sid": "s0196",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information",
+   "is_header": true,
+   "start": 31393,
+   "end": 31421
+  },
+  {
+   "sid": "s0197",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary Information(636K, pdf)",
+   "is_header": false,
+   "start": 31423,
+   "end": 31459
+  },
+  {
+   "sid": "s0198",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Peer Review File(492K, pdf)",
+   "is_header": false,
+   "start": 31461,
+   "end": 31488
+  },
+  {
+   "sid": "s0199",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Reporting Summary(279K, pdf)",
+   "is_header": false,
+   "start": 31490,
+   "end": 31518
+  },
+  {
+   "sid": "s0200",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 31520,
+   "end": 31539
+  },
+  {
+   "sid": "s0201",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "We thank the participants and their families for trusting us to conduct this trial; the trial investigators and support staff across all sites for their commitment to the successful and diligent conduct of the trial; the site coordinators, including Marie-Christine Auclair, R.N., B.Sc.N., Zach Cantor, B.A., Kamary Coriolano Da Silva, Ph.D., Dale Dalgleish, B.H.Sc.N., Eleanor Fitzpatrick, M.N., Kelly Kim, B.Sc., B.A., Maggie Rumantir, M.D., Judy Sweeney, R.N., B.Sc.N., and Avery Yandt, B.Sc., B.A., for trial coordination; the staff of Lallemand Health Solutions, Calgary Laboratory Services, Alberta Health Services, Research Pharmacy, Provincial Laboratory for Public Health, Edmonton and Calgary, Alberta, for supporting the conduct of this trial; the emergency department physicians, nurses, and ancillary staff at all trial sites; the Pediatric Emergency Medicine Research Associates’ Program at Alberta Children’s Hospital, the Students Undertaking a Pediatric Program of Research Training program at the Children’s Hospital of Eastern Ontario, and the staff of the Pediatric Research Academic Initiative in SickKids Emergency program at the Hospital for Sick Children, for identifying potentially eligible trial participants; and Dr. Marie Louie (Calgary) for building the connections that made the microbiologic investigations possible.",
+   "is_header": false,
+   "start": 31541,
+   "end": 32889
+  },
+  {
+   "sid": "s0202",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "No compensation for the assistance provided by any aforementioned persons was provided.",
+   "is_header": false,
+   "start": 32890,
+   "end": 32977
+  },
+  {
+   "sid": "s0203",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "This study was supported by the Canadian Institutes of Health Research (grants 286384 and 325412), the Alberta Children’s Hospital Foundation Professorship in Child Health and Wellness (to Dr. Freedman), a grant from the Alberta Children’s Hospital Foundation to the Pediatric Emergency Medicine Research Associates’ Program, Calgary Laboratory Services (in kind), Provincial Laboratory for Public Health–Alberta Public Laboratories, Luminex, and Copan Italia.",
+   "is_header": false,
+   "start": 32978,
+   "end": 33438
+  },
+  {
+   "sid": "s0204",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "P.M.S. is the recipient of a Canada Research Chair in Gastrointestinal Disease.",
+   "is_header": false,
+   "start": 33439,
+   "end": 33518
+  },
+  {
+   "sid": "s0205",
+   "section": "",
+   "section_path": [
+    ""
+   ],
+   "text": "",
+   "is_header": true,
+   "start": 33520,
+   "end": 33522
+  },
+  {
+   "sid": "s0206",
+   "section": "",
+   "section_path": [
+    "",
+    "Source data"
+   ],
+   "text": "Source data",
+   "is_header": true,
+   "start": 33524,
+   "end": 33539
+  },
+  {
+   "sid": "s0207",
+   "section": "",
+   "section_path": [
+    "",
+    "Source data"
+   ],
+   "text": "Source Data(26K, xlsx)",
+   "is_header": false,
+   "start": 33541,
+   "end": 33563
+  },
+  {
+   "sid": "s0208",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "Author contributions",
+   "is_header": true,
+   "start": 33565,
+   "end": 33588
+  },
+  {
+   "sid": "s0209",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "S.F. and Y.F. conceived the study, obtained funding, and S.F. wrote the first draft.",
+   "is_header": false,
+   "start": 33590,
+   "end": 33674
+  },
+  {
+   "sid": "s0210",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "S.F., X.P., L.C., B.L., P.S., D.S., and Y.F. designed the study with help from the other authors.",
+   "is_header": false,
+   "start": 33675,
+   "end": 33772
+  },
+  {
+   "sid": "s0211",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "S.W., S.S., S.G.",
+   "is_header": false,
+   "start": 33773,
+   "end": 33789
+  },
+  {
+   "sid": "s0212",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "K.F., N.P., and K.H. were responsible for clinical operations.",
+   "is_header": false,
+   "start": 33790,
+   "end": 33852
+  },
+  {
+   "sid": "s0213",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "S.W. oversaw all study activities.",
+   "is_header": false,
+   "start": 33853,
+   "end": 33887
+  },
+  {
+   "sid": "s0214",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "X.P., L.C., B.L. were in charge of developing microbiology protocols and standard operating procedures.",
+   "is_header": false,
+   "start": 33888,
+   "end": 33991
+  },
+  {
+   "sid": "s0215",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "Y.Q., B.G., C.L. was in charge of conducting all laboratory analyses and managed microbiology quality assurance.",
+   "is_header": false,
+   "start": 33992,
+   "end": 34104
+  },
+  {
+   "sid": "s0216",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "J.X. and A.N. conducted the data management and statistical analyses.",
+   "is_header": false,
+   "start": 34105,
+   "end": 34174
+  },
+  {
+   "sid": "s0217",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "S.W. ensured adherence to the protocol and handled data acquisition and institutional review board matters.",
+   "is_header": false,
+   "start": 34175,
+   "end": 34282
+  },
+  {
+   "sid": "s0218",
+   "section": "Author contributions",
+   "section_path": [
+    "Author contributions"
+   ],
+   "text": "All authors contributed in writing different sections of the manuscripts.",
+   "is_header": false,
+   "start": 34283,
+   "end": 34356
+  },
+  {
+   "sid": "s0219",
+   "section": "Data availability",
+   "section_path": [
+    "Data availability"
+   ],
+   "text": "Data availability",
+   "is_header": true,
+   "start": 34358,
+   "end": 34378
+  },
+  {
+   "sid": "s0220",
+   "section": "Data availability",
+   "section_path": [
+    "Data availability"
+   ],
+   "text": "The full study protocol and the datasets, which includes all data fields reported in this study, are available, following manuscript publication, upon request from the corresponding author (Dr. Stephen Freedman, Stephen.Freedman@AlbertaHealthServices.ca), following the provision of ethics approval.",
+   "is_header": false,
+   "start": 34380,
+   "end": 34679
+  },
+  {
+   "sid": "s0221",
+   "section": "Data availability",
+   "section_path": [
+    "Data availability"
+   ],
+   "text": "The source data underlying Figs. 2 and 3a–c are provided as a Source Data file.",
+   "is_header": false,
+   "start": 34680,
+   "end": 34759
+  },
+  {
+   "sid": "s0222",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 34761,
+   "end": 34783
+  },
+  {
+   "sid": "s0223",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "None of the authors have any potential or perceived conflicts of interest to declare.",
+   "is_header": false,
+   "start": 34785,
+   "end": 34870
+  },
+  {
+   "sid": "s0224",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The study sponsors played no role in study design, conduct, data acquisition, analysis, manuscript preparation or the decision to submit the manuscript for publication.",
+   "is_header": false,
+   "start": 34871,
+   "end": 35039
+  },
+  {
+   "sid": "s0225",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Dr. Stephen Freedman provides consulting services to Takeda Pharmaceuticals Inc. and was an invited speaker at the 10th Probiotics, Prebiotics and New Foods, Nutraceuticals and Botanicals for Nutrition and Human and Microbiota Health.",
+   "is_header": false,
+   "start": 35040,
+   "end": 35274
+  },
+  {
+   "sid": "s0226",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "PMS serves on advisory boards for Antibe Therapeutics, Cargill and Nestle-Gerber.",
+   "is_header": false,
+   "start": 35275,
+   "end": 35356
+  },
+  {
+   "sid": "s0227",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "He has received honoraria from Abbott Nutrition for speaking at continuing medical education activities and received research support from Lallemand Human Nutrition for a postdoctoral fellow award through a Mitacs Accelerates Internship.",
+   "is_header": false,
+   "start": 35357,
+   "end": 35594
+  },
+  {
+   "sid": "s0228",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Footnotes",
+   "is_header": true,
+   "start": 35596,
+   "end": 35608
+  },
+  {
+   "sid": "s0229",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Peer review information Nature Communications thanks the anonymous reviewers for their contribution to the peer review of this work.",
+   "is_header": false,
+   "start": 35610,
+   "end": 35742
+  },
+  {
+   "sid": "s0230",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Peer reviewer reports are available.",
+   "is_header": false,
+   "start": 35743,
+   "end": 35779
+  },
+  {
+   "sid": "s0231",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 35781,
+   "end": 35916
+  },
+  {
+   "sid": "s0232",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "A list of authors and their affiliations appears at the end of the paper.",
+   "is_header": false,
+   "start": 35918,
+   "end": 35991
+  },
+  {
+   "sid": "s0233",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 35993,
+   "end": 36019
+  },
+  {
+   "sid": "s0234",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "the Pediatric Emergency Research Canada Probiotic (PERC) Regimen for Outpatient Gastroenteritis Utility of Treatment (PROGUT) Trial Group:",
+   "is_header": false,
+   "start": 36021,
+   "end": 36159
+  },
+  {
+   "sid": "s0235",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Stephen B.",
+   "is_header": false,
+   "start": 36163,
+   "end": 36173
+  },
+  {
+   "sid": "s0236",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Freedman,1 Jianling Xie,1 Alberto Nettel-Aguirre,1 Xiao-Li Pang,2 Linda Chui,2 Sarah Williamson-Urquhart,1 David Schnadower,3 Suzanne Schuh,4 Philip M.",
+   "is_header": false,
+   "start": 36174,
+   "end": 36325
+  },
+  {
+   "sid": "s0237",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Sherman,4 Bonita Lee,2 Serge Gouin,5 Ken J.",
+   "is_header": false,
+   "start": 36326,
+   "end": 36369
+  },
+  {
+   "sid": "s0238",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Farion,6 Naveen Poonai,7 Katrina F.",
+   "is_header": false,
+   "start": 36370,
+   "end": 36405
+  },
+  {
+   "sid": "s0239",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Hurley,8 Yuanyuan Qiu,2 Binal Ghandi,2 Colin Lloyd,2 Yaron Finkelstein,4 Andrew R.",
+   "is_header": false,
+   "start": 36406,
+   "end": 36488
+  },
+  {
+   "sid": "s0240",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Willan,4 Ron Goeree,9 David W.",
+   "is_header": false,
+   "start": 36489,
+   "end": 36519
+  },
+  {
+   "sid": "s0241",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Johnson,1 Karen Black,10 and Marc H.",
+   "is_header": false,
+   "start": 36520,
+   "end": 36556
+  },
+  {
+   "sid": "s0242",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Gorelick11",
+   "is_header": false,
+   "start": 36557,
+   "end": 36567
+  },
+  {
+   "sid": "s0243",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information",
+   "is_header": true,
+   "start": 36569,
+   "end": 36597
+  },
+  {
+   "sid": "s0244",
+   "section": "Supplementary information",
+   "section_path": [
+    "Supplementary information"
+   ],
+   "text": "Supplementary information is available for this paper at 10.1038/s41467-020-16308-3.",
+   "is_header": false,
+   "start": 36599,
+   "end": 36683
+  }
+ ],
+ "title": "A randomized trial evaluating virus-specific effects of a combination probiotic in children with acute gastroenteritis"
+}

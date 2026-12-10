@@ -1,0 +1,1173 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-9",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Effect of Pulmonary Rehabilitation on Postoperative Clinical Status in Patients with Lung Cancer and Chronic Obstructive Pulmonary Disease: A Systematic Review and Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_9",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9122671",
+  "doi": "10.1155/2022/4133237",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "bf2a406bb20fb9866e02e1d4fd8a35bb9fcd40ef1f94b3fa40b328957dffe39c",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Effect of Pulmonary Rehabilitation on Postoperative Clinical Status in Patients with Lung Cancer and Chronic Obstructive Pulmonary Disease: A Systematic Review and Meta-Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Pulmonary rehabilitation (PR) has a curative effect in patients undergoing pneumonectomy for lung cancer."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Nevertheless, the contribution of PR to the clinical status of patients with chronic obstructive pulmonary disease (COPD) undergoing lung resection has not been adequately elucidated."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "The aim of this systematic review of randomized and nonrandomized controlled trials was to appraise the impact of PR compared to conventional treatment based on postoperative clinical status in patients with lung cancer and COPD."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "Literature in English from PubMed, Cochrane Library, Science Citation Index, and Embase databases and in Chinese from the Chinese National Knowledge Infrastructure and the WANFANG Database was retrieved from inception to November 2021, employing the keywords “Pulmonary Neoplasms,” “Chronic Obstructive Pulmonary Diseases,” “Physical Therapy Modalities,” and “pulmonary rehabilitation.” Only studies that reported PR results were included."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "This review was registered in the International Prospective Register of Systematic Reviews (number: CRD42021224343)."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "A total of nine controlled trials with 651 patients were included."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Postoperative pulmonary complications (PPCs) were the primary outcome measure."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "PR decreased the risk of complications after surgery compared to regular treatment (odds ratio (OR) 0.21, 95% confidence interval (CI) 0.12–0.37, P < 0.01)."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "PR reduced the risk of pneumonia after surgery compared to regular treatment (OR 0.36, 95% CI 0.15–0.86, P=0.02)."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "There was a significant difference in the postoperative length of stay (mean difference −2.13 days, 95% CI −2.65 to −1.61 days, P < 0.05)."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "PR was an effective intervention that decreased PPCs in patients suffering from lung cancer and COPD."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "However, due to the limitations of the available data, the results should be interpreted with caution."
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "Many patients with non-small-cell lung cancer (NSCLC) have chronic obstructive pulmonary disease (COPD), which increases the risk of postoperative complications and mortality [1]."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "The incidence of lung cancer in COPD patients is higher than that in the general population [2]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "Moreover, lung cancer is an important cause of morbidity and mortality in patients with COPD [3]."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "Moreover, COPD has been shown to be a leading cause of complications and postoperative recurrence of NSCLC [4]."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "The co-occurrence of lung cancer with COPD results in a poor prognosis."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "Therefore, patients with concurrent COPD and lung cancer should be paid special attention."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "Surgery is the standard and most effective therapeutic approach for early-stage NSCLC [5]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "The postoperative outcome of COPD patients with lung cancer is influenced by several complex factors."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "The decreased functional area in the lungs following resection may impose additional requirements on the organ."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "Most COPD patients have poor lung function and exercise capacity."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "Even if pneumonectomy is theoretically possible, some local functional differences may make surgery unfeasible for COPD patients [6], even at early-stage lung cancer."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "The American Thoracic Society/European Respiratory Society Statement (2013) defines pulmonary rehabilitation (PR) as “a comprehensive intervention based on a thorough patient assessment followed by patient-tailored therapies, which include but are not limited to exercise training, education, and behavior change designed to improve the physical and psychological condition of people with chronic respiratory disease and to promote the long-term adherence of health-enhancing behaviors.” Pulmonary rehabilitation (PR) can reduce COPD-related dyspnea, enhance the quality of life, and shorten the hospitalization duration [7–9]."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "Patients with lung cancer often experience muscle weakness, deconditioning, fatigue, and anxiety, to which the negative influences of underlying COPD are added [10, 11]."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "Low exercise tolerance is associated with poor thoracic surgical outcomes and reduced survival among individuals with lung disease."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "PR has been shown to improve exercise tolerance and to be effective against dyspnea and fatigue [10, 12]."
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "Nevertheless, the advantage of PR for the clinical status of postpneumonectomy COPD patients is unclear."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "A recent meta-analysis [13] showed that preoperative exercise training may decrease postoperative pulmonary complications (PPCs) in patients with lung cancer."
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "text": "However, the influence of exercise training in patients with COPD undergoing lung cancer resection has not been determined."
+  },
+  {
+   "sid": "s0033",
+   "section": "1. Introduction",
+   "text": "Although PR is recommended for COPD, it is rarely used in clinical practice."
+  },
+  {
+   "sid": "s0034",
+   "section": "1. Introduction",
+   "text": "At present, no high-quality studies have been conducted among patients with lung cancer who develop postoperative COPD."
+  },
+  {
+   "sid": "s0035",
+   "section": "1. Introduction",
+   "text": "Thus, there is no clinical recommendation for patients with both COPD and lung cancer."
+  },
+  {
+   "sid": "s0036",
+   "section": "1. Introduction",
+   "text": "We conducted this meta-analysis with the aim of determining whether PR improves the postoperative clinical status in patients with both lung cancer and COPD."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Materials and Methods",
+   "text": "Guideline Adherence"
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Materials and Methods",
+   "text": "The present study adhered to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020) guidelines."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Materials and Methods",
+   "text": "The review was registered in the International Prospective Register of Systematic Reviews/PROSPERO (registration number: CRD42021224343)."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Materials and Methods",
+   "text": "Eligibility Criteria"
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Materials and Methods",
+   "text": "The participants, intervention, comparison, and outcome (PICO) framework was used to determine the inclusion criteria."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Materials and Methods",
+   "text": "Therefore, studies which conformed to the following criteria were included in this review: (i) studies focused on COPD patients, diagnosed according to the Global Initiative for Obstructive Lung Disease diagnostic criteria, suffering from lung cancer and who underwent pulmonary lobectomy; (ii) studies with patients that received PR involving exercise therapy (e.g., breathing techniques, walking, and strength) with or without any form of education and/or self-management strategy; (iii) studies in which the control group received standard care (e.g., routine medicine and daily health guidance) without PR; and (iv) studies that reported at least one of the following parameters: PPCs summarized by type (pneumonia, atelectasis, pulmonary embolism, respiratory failure, dyspnea, hemorrhagic drainage, empyema, interstitial pneumonia, and bronchial fistula), cardiopulmonary exercise test results (VO2 peak), pulmonary function test (PFT) results (forced expiratory volume (FEV1), FEV1%, FEV1/forced vital capacity (FVC)), 6-min walking distance (6MWD), length of stay (LOS), adverse events, or health-related quality of life (i.e., St. George's Respiratory Questionnaire)."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Materials and Methods",
+   "text": "PPCs were the primary outcome measure, as they are associated with higher mortality rates, higher hospital costs, and prolonged hospitalization length."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Materials and Methods",
+   "text": "Both randomized (RCT) and nonrandomized (non-RCT) studies were included to gain an overall understanding of the research field."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Materials and Methods",
+   "text": "Search Methods"
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Materials and Methods",
+   "text": "Studies published in English in PubMed, Cochrane Library, Science Citation Index, and Embase databases and in Chinese in the Chinese National Knowledge Infrastructure, and WANFANG database from inception to November 1, 2021, were retrieved without any limitation on country of origin or article type."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Materials and Methods",
+   "text": "The following combinations of search queries were used to retrieve the articles: (Lung cancer OR Lung neoplasms OR Pulmonary Neoplasms), (Pulmonary Disease, Chronic Obstructive OR Airflow Obstruction, Chronic OR COAD OR Chronic Obstructive Airway Disease OR Chronic Obstructive Pulmonary Diseases OR Chronic Obstructive Lung Disease), (Physical Therapy Modalities OR Physiotherapy OR Neurological Physiotherapy OR Neurophysiotherapy OR Physical Therapy OR Physical Therapy Techniques OR Physiotherapy), and (rehabilitation OR pulmonary rehabilitation OR respiratory rehabilitation OR lung rehabilitation OR lung therapy OR pulmonary treatment OR rehabilitation program)."
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Materials and Methods",
+   "text": "Search strategy details are provided in the Supplemental Materials-Search strategy."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Materials and Methods",
+   "text": "Data Extraction"
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Materials and Methods",
+   "text": "Two reviewers (LW and YFM) abstracted the characteristics of the retrieved studies."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "One reviewer extracted the following research features from the studies, while the other reviewer verified the accuracy of these features."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "The data extraction form comprised the following information: (i) methods, including study design, total duration of study, location, study setting, withdrawals, and date of the study; (ii) participants, including their number (recruited and completed), mean age, age range, sex, severity of condition, diagnostic criteria, and inclusion and exclusion criteria; (iii) intervention and comparison; (iv) primary and secondary outcomes specified and collected and time points reported; and (v) funding for studies and noticeable conflicts of interest of the authors who reported the studies."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "Differences were resolved by consensus or discussion involving a third reviewer (XMW)."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "The data were transferred into Review Manager (RevMan version 5.3, The Cochrane Collaboration, London, UK)."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "We compared the data in the systematic review with the studies and re-checked the data for accuracy."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "Quality Assessment"
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "Two reviewers (MWY and RT) assessed the risk of bias using the criteria outlined in the Cochrane Handbook for Systematic Reviews of Interventions."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Materials and Methods",
+   "text": "Disagreements, if any, were resolved by discussion or by involving another reviewer."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Materials and Methods",
+   "text": "The Cochrane Collaboration's risk-of-bias tool and the Newcastle–Ottawa Scale were used to assess the risk of bias in the evaluated randomized and nonrandomized studies."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Materials and Methods",
+   "text": "2.6."
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Materials and Methods",
+   "text": "Data Synthesis and Statistical Analysis"
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Materials and Methods",
+   "text": "The meta-analysis was implemented by computing the effect size and 95% confidence intervals (CI) using the RevMan software."
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Materials and Methods",
+   "text": "The research included RCT and non-RCT studies but only RCT studies were included on the meta-analysis."
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Materials and Methods",
+   "text": "The effect estimate was presented as odds ratios (ORs) for the dichotomous outcomes (PPCs)."
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Materials and Methods",
+   "text": "The mean difference (MD) was employed for continuous data (VO2 peak, PFT, 6MWD, and LOS) when results were measured identically between studies."
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Materials and Methods",
+   "text": "The standardized mean difference (SMD) was used for combining trials measuring the same outcome but applying different methods."
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Materials and Methods",
+   "text": "PPCs were evaluated using pooled ORs with corresponding 95% CIs, and a fixed-effect model was used to interpret potential clinical heterogeneity [14]."
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Materials and Methods",
+   "text": "Statistical heterogeneity was estimated using the I2 statistic."
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Materials and Methods",
+   "text": "High heterogeneity was defined as I2 >50%."
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Materials and Methods",
+   "text": "Fixed- and random-effects models were used when I2 <50% or I2 >50%, respectively."
+  },
+  {
+   "sid": "s0077",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0078",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0079",
+   "section": "3. Results",
+   "text": "Reports Identified"
+  },
+  {
+   "sid": "s0080",
+   "section": "3. Results",
+   "text": "A total of 1335 records were initially identified."
+  },
+  {
+   "sid": "s0081",
+   "section": "3. Results",
+   "text": "Twenty-nine articles were chosen for full-text review based on an initial review of the titles and abstracts of the identified articles."
+  },
+  {
+   "sid": "s0082",
+   "section": "3. Results",
+   "text": "A total of nine articles [6, 15–22] were finally included in the study based on this full-text review."
+  },
+  {
+   "sid": "s0083",
+   "section": "3. Results",
+   "text": "The flow diagram describing the literature search is presented in Figure 1."
+  },
+  {
+   "sid": "s0084",
+   "section": "3. Results",
+   "text": "Flow diagram of study selection."
+  },
+  {
+   "sid": "s0085",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0086",
+   "section": "3. Results",
+   "text": "Characteristics of the Included Studies"
+  },
+  {
+   "sid": "s0087",
+   "section": "3. Results",
+   "text": "The characteristics of the included studies are shown in Table 1."
+  },
+  {
+   "sid": "s0088",
+   "section": "3. Results",
+   "text": "All studies were published between 2005 and 2018."
+  },
+  {
+   "sid": "s0089",
+   "section": "3. Results",
+   "text": "The countries of origin were Italy (n = 40) [16], China (n = 345) [15, 18–20], the USA (n = 19) [17], Japan (n = 144) [6, 20], and Serbia (n = 103) [21]."
+  },
+  {
+   "sid": "s0090",
+   "section": "3. Results",
+   "text": "Characteristics of included studies."
+  },
+  {
+   "sid": "s0091",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0092",
+   "section": "3. Results",
+   "text": "Participants"
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Results",
+   "text": "The included studies involved a total of 651 patients with lung cancer and COPD (age range: 50–81 years)."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "The sample size of the controlled trials ranged from 19 to 110."
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "Intervention"
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Results",
+   "text": "The interventional designs are summarized in Table 2."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "The optimal form of exercise training for patients with lung disease has not been determined and may vary among individuals."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "However, the vast majority of studies and programs have used endurance training."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "Interval training and resistance/strength training have also shown benefits and could be utilized in combination with, or as a substitute for, endurance training."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "The protocol of all of the included studies included respiratory exercises and endurance training and the PR took place either daily [15, 17–20, 22] or for at least 5 days a week [6, 16, 21]."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "However, the length of intervention, duration and type of session, and intensity differed between studies."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "The length of intervention ranged from 1 to 4 weeks."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Results",
+   "text": "Five research programs [16–20] mentioned training intensity."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Results",
+   "text": "Summary of interventions."
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Results",
+   "text": "3.5."
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Results",
+   "text": "Postoperative Pulmonary Complications"
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Results",
+   "text": "Four RCT studies [17–20] reported PPCs."
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Results",
+   "text": "PR decreased the risk of postoperative complications (OR 0.21, 95% CI 0.12–0.37; Figure 2(a)), with acceptable heterogeneity (I2 = 10%, P < 0.01)."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Results",
+   "text": "PR reduced the risk of postoperative pneumonia (OR 0.36, 95% CI 0.15–0.86; Figure 2(b)), with acceptable heterogeneity (I2 = 0%, P=0.02)."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Results",
+   "text": "Three CT studies [6, 15, 22] reported PPCs."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Results",
+   "text": "PR again decreased the risk of postoperative complications (OR 0.5, 95% CI 0.27–0.96; Figure 2(c)), with acceptable heterogeneity (I2 = 0%, P=0.04), but failed to reduce the risk of postoperative pneumonia (OR 0.41, 95% CI 0.12 1.44; Figure 2(d))."
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Results",
+   "text": "The difference was not statistically significant despite acceptable heterogeneity (I2 = 0%, P=0.17)."
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Results",
+   "text": "Since it was unclear whether the researchers were blind to patient allocation to each group on this second set of studies, the potential for bias should be taken into account."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Results",
+   "text": "Forest plots comparing intervention and control groups in patients with lung cancer and chronic obstructive pulmonary disease (COPD) who were surgically treated. (a) Risk of postoperative pulmonary complications in randomized controlled trial (RCT). (b) Incidence of postoperative pneumonia in RCT. (c) Risk of postoperative pulmonary complications in computed tomography (CT) studies. (d) Incidence of postoperative pneumonia in CT studies."
+  },
+  {
+   "sid": "s0116",
+   "section": "3. Results",
+   "text": "GRADE: the overall quality of this evidence is judged to be moderately downgraded, once for risk of bias and once for imprecision."
+  },
+  {
+   "sid": "s0117",
+   "section": "3. Results",
+   "text": "3.6."
+  },
+  {
+   "sid": "s0118",
+   "section": "3. Results",
+   "text": "Cardiopulmonary Exercise Testing and Pulmonary Function Testing"
+  },
+  {
+   "sid": "s0119",
+   "section": "3. Results",
+   "text": "Two RCT studies reported cardiopulmonary exercise test (CPET) and PFT results [16, 20]."
+  },
+  {
+   "sid": "s0120",
+   "section": "3. Results",
+   "text": "Stefanelli et al. [16] compared CPET and PFT results after PR and 60 days after surgery."
+  },
+  {
+   "sid": "s0121",
+   "section": "3. Results",
+   "text": "The other RCT study [20] compared postoperative CPET and PFT results."
+  },
+  {
+   "sid": "s0122",
+   "section": "3. Results",
+   "text": "Since the test results were obtained at different time points, they could not be directly compared."
+  },
+  {
+   "sid": "s0123",
+   "section": "3. Results",
+   "text": "Four CT studies [6, 15, 21, 22] reported results of PFT, but only in the study by Meng et al. [15], PFT results in the PR group before and after lung rehabilitation were compared."
+  },
+  {
+   "sid": "s0124",
+   "section": "3. Results",
+   "text": "There were no significant differences in FEV1 (MD −0.04, 95% CI −0.15 to 0.07; Figure 3), and the heterogeneity of this result was acceptable (I2 = 39%, P=0.45)."
+  },
+  {
+   "sid": "s0125",
+   "section": "3. Results",
+   "text": "Forest plots of effect estimates of pulmonary rehabilitation (PR) versus controls on FEV1 (L)."
+  },
+  {
+   "sid": "s0126",
+   "section": "3. Results",
+   "text": "GRADE: the overall quality of this evidence is judged to be very low, downgraded for risk of bias, imprecision, and the scarcity of data provided by the included studies."
+  },
+  {
+   "sid": "s0127",
+   "section": "3. Results",
+   "text": "3.7."
+  },
+  {
+   "sid": "s0128",
+   "section": "3. Results",
+   "text": "Length of Stay"
+  },
+  {
+   "sid": "s0129",
+   "section": "3. Results",
+   "text": "Four RCT studies [17–20] reported LOS results."
+  },
+  {
+   "sid": "s0130",
+   "section": "3. Results",
+   "text": "There were significant differences in postoperative LOS (MD −2.13 days, 95% CI −2.65 to −1.61 days; Figure 4(a)), and the heterogeneity of this result was acceptable (I2 = 0%, P < 0.05)."
+  },
+  {
+   "sid": "s0131",
+   "section": "3. Results",
+   "text": "Four CT studies [6, 15, 21, 22] also reported LOS results, but there were no significant differences in postoperative LOS (MD −1.15 days, 95% CI −5.09 to 2.79 days; Figure 4(b)), and the heterogeneity of this result was unacceptable (I2 = 86%, P=0.57)."
+  },
+  {
+   "sid": "s0132",
+   "section": "3. Results",
+   "text": "Forest plots of effect estimates of pulmonary rehabilitation (PR) versus controls on postoperative length of stay (LOS). (a) RCT studies that reported postoperative LOS. (b) CT studies that reported postoperative LOS."
+  },
+  {
+   "sid": "s0133",
+   "section": "3. Results",
+   "text": "GRADE: the overall quality of this evidence is judged to be low, downgraded once for risk of bias and once for imprecision."
+  },
+  {
+   "sid": "s0134",
+   "section": "3. Results",
+   "text": "3.8."
+  },
+  {
+   "sid": "s0135",
+   "section": "3. Results",
+   "text": "Other Outcomes"
+  },
+  {
+   "sid": "s0136",
+   "section": "3. Results",
+   "text": "Two RCT studies [18, 19] reported results for the 6-MWD test and only one RCT study [19] reported the result of health-related quality (no significant difference after PR)."
+  },
+  {
+   "sid": "s0137",
+   "section": "3. Results",
+   "text": "Only one CT study [21] reported the result of the 6-MWD test."
+  },
+  {
+   "sid": "s0138",
+   "section": "3. Results",
+   "text": "One RCT study [17] reported on adverse events (no adverse effects were observed)."
+  },
+  {
+   "sid": "s0139",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0140",
+   "section": "4. Discussion",
+   "text": "The incidence of lung cancer is high, and COPD has been shown to worsen the prognosis for patients affected by this disease."
+  },
+  {
+   "sid": "s0141",
+   "section": "4. Discussion",
+   "text": "The British Thoracic Society guidelines [23] recommend that COPD patients with lung cancer should undergo preoperative PR."
+  },
+  {
+   "sid": "s0142",
+   "section": "4. Discussion",
+   "text": "It is unclear, however, whether PR can improve the postoperative condition of COPD patients with lung cancer."
+  },
+  {
+   "sid": "s0143",
+   "section": "4. Discussion",
+   "text": "This meta-analysis included five RCTs and four CTs, totaling 651 participants in order to evaluate the evidence for an effect of PR in patients suffering from lung cancer and COPD."
+  },
+  {
+   "sid": "s0144",
+   "section": "4. Discussion",
+   "text": "The results of this meta-analysis suggested that, when compared to conventional treatment, PR may lower the incidence of PPCs in these patients."
+  },
+  {
+   "sid": "s0145",
+   "section": "4. Discussion",
+   "text": "Our results are inconsistent with those of a previous meta-analysis [13]."
+  },
+  {
+   "sid": "s0146",
+   "section": "4. Discussion",
+   "text": "Our meta-analysis included three studies [16, 18, 20] which were not included in the former meta-analysis, resulting in a larger sample size."
+  },
+  {
+   "sid": "s0147",
+   "section": "4. Discussion",
+   "text": "The mechanisms by which PR improves PPCs remain unknown."
+  },
+  {
+   "sid": "s0148",
+   "section": "4. Discussion",
+   "text": "However, muscle weakness and physical inactivity may participate in disease progression and may affect health-related quality of life, the frequency of pulmonary exacerbations, and the ability for mobilizing sputum [24]."
+  },
+  {
+   "sid": "s0149",
+   "section": "4. Discussion",
+   "text": "Pehlivan et al. [25] have suggested that coughing, deep breathing, walking, and performing similar exercises might be conducive to a decreased incidence of pneumonia."
+  },
+  {
+   "sid": "s0150",
+   "section": "4. Discussion",
+   "text": "Furthermore, differences in the definitions of complications between studies may have resulted in a bias when the PPCs were reported."
+  },
+  {
+   "sid": "s0151",
+   "section": "4. Discussion",
+   "text": "To decrease this selection bias, we selected studies that precisely defined pneumonia as a normal complication, and we found that PR reduced the risk of postoperative pneumonia."
+  },
+  {
+   "sid": "s0152",
+   "section": "4. Discussion",
+   "text": "Moreover, the postoperative LOS was reduced after PR."
+  },
+  {
+   "sid": "s0153",
+   "section": "4. Discussion",
+   "text": "LOS data from three studies [18–20] were not analyzed in the previous meta-analysis [13]."
+  },
+  {
+   "sid": "s0154",
+   "section": "4. Discussion",
+   "text": "We failed to observe an improvement in lung function after PR, which is in accordance with the findings of the former meta-analysis [13]."
+  },
+  {
+   "sid": "s0155",
+   "section": "4. Discussion",
+   "text": "Athletic ability and quality of life are two different areas of interest in rehabilitation research [26]."
+  },
+  {
+   "sid": "s0156",
+   "section": "4. Discussion",
+   "text": "In patients with lung cancer, the improvement of exercise ability and quality of life may be more beneficial."
+  },
+  {
+   "sid": "s0157",
+   "section": "4. Discussion",
+   "text": "Patients with chronic lung disease have been confirmed to benefit from PR."
+  },
+  {
+   "sid": "s0158",
+   "section": "4. Discussion",
+   "text": "Theoretically, PR is presumed to improve pulmonary function and quality of life."
+  },
+  {
+   "sid": "s0159",
+   "section": "4. Discussion",
+   "text": "A meta-analysis of 65 RCTs deduced that PR was more efficacious than normal community-based care in enhancing functional exercise capacity [9]."
+  },
+  {
+   "sid": "s0160",
+   "section": "4. Discussion",
+   "text": "However, we found that there was less of difference in lung function between the PR and standard care groups."
+  },
+  {
+   "sid": "s0161",
+   "section": "4. Discussion",
+   "text": "Three studies [18, 19, 21] in our meta-analysis reported 6MWD results, but due to differences in the research methods and the control groups, this variable could not be directly studied on the present meta-analysis."
+  },
+  {
+   "sid": "s0162",
+   "section": "4. Discussion",
+   "text": "Some studies have demonstrated that PR improves the patient's quality of life [27, 28], but Lai et al. [19] reported no improvement after PR in their study."
+  },
+  {
+   "sid": "s0163",
+   "section": "4. Discussion",
+   "text": "Few studies have drawn a clear conclusion regarding the subject, and future research should concentrate on exercise ability and quality of life in these patients."
+  },
+  {
+   "sid": "s0164",
+   "section": "4. Discussion",
+   "text": "Many researchers have corroborated the benefits of PR."
+  },
+  {
+   "sid": "s0165",
+   "section": "4. Discussion",
+   "text": "It was believed that longer programs (e.g., 8 to 12 weeks) confer more enduring benefits and that they need to persist for at least 8 weeks to achieve a substantial effect [10, 29, 30]."
+  },
+  {
+   "sid": "s0166",
+   "section": "4. Discussion",
+   "text": "However, impactful short-term preoperative PR projects are also relevant because patients with lung cancer often need to undergo surgery without delay."
+  },
+  {
+   "sid": "s0167",
+   "section": "4. Discussion",
+   "text": "In nine studies, the PR duration was between 1 and 4 weeks."
+  },
+  {
+   "sid": "s0168",
+   "section": "4. Discussion",
+   "text": "Some studies [31–33] demonstrated that postoperative PR improved exercise endurance and strength and reduced dyspnea in lung cancers."
+  },
+  {
+   "sid": "s0169",
+   "section": "4. Discussion",
+   "text": "Saito et al. [6] designed a protocol for postoperative PR, whereas other studies did not include postoperative PR."
+  },
+  {
+   "sid": "s0170",
+   "section": "4. Discussion",
+   "text": "Saito et al. [6] found that the FEV1 recovery rate one month after surgery was noticeably better in the PR group than in the control group."
+  },
+  {
+   "sid": "s0171",
+   "section": "4. Discussion",
+   "text": "Thus, increasing the duration of a postoperative PR regimen may improve exercise capacity."
+  },
+  {
+   "sid": "s0172",
+   "section": "4. Discussion",
+   "text": "PR involves a combination of practices, including accurate diagnosis, therapy, emotional support, and education [34]."
+  },
+  {
+   "sid": "s0173",
+   "section": "4. Discussion",
+   "text": "The protocols of the nine studies analyzed here included both respiratory exercises and endurance training."
+  },
+  {
+   "sid": "s0174",
+   "section": "4. Discussion",
+   "text": "These protocols were adjusted according to the health status of the participants."
+  },
+  {
+   "sid": "s0175",
+   "section": "4. Discussion",
+   "text": "Therefore, there is no consistent protocol for PR."
+  },
+  {
+   "sid": "s0176",
+   "section": "4. Discussion",
+   "text": "Furthermore, the exercise and education components of PR are not always included in the protocols."
+  },
+  {
+   "sid": "s0177",
+   "section": "4. Discussion",
+   "text": "Some studies [35–37] indicated that transcutaneous neuromuscular electrical stimulation or tai chi may be beneficial in PR."
+  },
+  {
+   "sid": "s0178",
+   "section": "4. Discussion",
+   "text": "Tai chi and qi gong have been shown to be good substitutes for routine exercises during rehabilitation therapy [38]."
+  },
+  {
+   "sid": "s0179",
+   "section": "4. Discussion",
+   "text": "Lu et al. [39] found that the combination of tai chi with traditional PR for lung cancer survivors was safe."
+  },
+  {
+   "sid": "s0180",
+   "section": "4. Discussion",
+   "text": "It is therefore necessary to explore more effective rehabilitation treatments."
+  },
+  {
+   "sid": "s0181",
+   "section": "4. Discussion",
+   "text": "4.1."
+  },
+  {
+   "sid": "s0182",
+   "section": "4. Discussion",
+   "text": "Limitations"
+  },
+  {
+   "sid": "s0183",
+   "section": "4. Discussion",
+   "text": "There are some limitations to this study."
+  },
+  {
+   "sid": "s0184",
+   "section": "4. Discussion",
+   "text": "First, significant heterogeneity was observed between studies."
+  },
+  {
+   "sid": "s0185",
+   "section": "4. Discussion",
+   "text": "At present, there is no standard PR program."
+  },
+  {
+   "sid": "s0186",
+   "section": "4. Discussion",
+   "text": "PR consists of exercise training, promotion of healthy behaviors, and psychological support."
+  },
+  {
+   "sid": "s0187",
+   "section": "4. Discussion",
+   "text": "The protocols adopted by the nine included studies included exercise, but no one study involved promotion of healthy behaviors."
+  },
+  {
+   "sid": "s0188",
+   "section": "4. Discussion",
+   "text": "Moreover, the length of intervention, duration of sessions, and exercise type and intensity differed."
+  },
+  {
+   "sid": "s0189",
+   "section": "4. Discussion",
+   "text": "This could cause significant difficulties for the application of PR in a clinical setting, and highlights the need for a protocol with standard components, methods, intensity, and duration."
+  },
+  {
+   "sid": "s0190",
+   "section": "4. Discussion",
+   "text": "Second, our meta-analysis included four non-RCT studies, which may have caused bias."
+  },
+  {
+   "sid": "s0191",
+   "section": "4. Discussion",
+   "text": "Because of the particulars of PR, it is extremely difficult to perform a high-quality RCT to compare patients with lung cancer and COPD undergoing pneumonectomy."
+  },
+  {
+   "sid": "s0192",
+   "section": "4. Discussion",
+   "text": "Since the implementation of a blind method is difficult to achieve, there was a high risk of bias in the five RCTs [16–20]."
+  },
+  {
+   "sid": "s0193",
+   "section": "4. Discussion",
+   "text": "Finally, there is no objective index to evaluate the postoperative state, which affects the objective evaluation of PR."
+  },
+  {
+   "sid": "s0194",
+   "section": "4. Discussion",
+   "text": "In addition, the criteria for evaluation of the postoperative state differ among studies."
+  },
+  {
+   "sid": "s0195",
+   "section": "4. Discussion",
+   "text": "4.2."
+  },
+  {
+   "sid": "s0196",
+   "section": "4. Discussion",
+   "text": "Summary"
+  },
+  {
+   "sid": "s0197",
+   "section": "4. Discussion",
+   "text": "In summary, patients with COPD and lung cancer are less likely to undergo surgery and tend to have a poorer postoperative status."
+  },
+  {
+   "sid": "s0198",
+   "section": "4. Discussion",
+   "text": "PR was demonstrated to be an effective intervention that may reduce PPCs for patients with lung cancer and COPD."
+  },
+  {
+   "sid": "s0199",
+   "section": "4. Discussion",
+   "text": "Clinicians may consider PR as a part of their treatment strategy according to their own clinical experience."
+  },
+  {
+   "sid": "s0200",
+   "section": "Acknowledgments",
+   "text": "Acknowledgments"
+  },
+  {
+   "sid": "s0201",
+   "section": "Acknowledgments",
+   "text": "We would like to thank Editage (https://www.editage.com) for English language editing."
+  },
+  {
+   "sid": "s0202",
+   "section": "Acknowledgments",
+   "text": "This work was supported by the Beijing Municipal Science and Technology Commission (grant number Z191100008319006) and Beijing Municipal Administration of Hospitals Incubating Program, Code: PZ2020033."
+  },
+  {
+   "sid": "s0203",
+   "section": "Data Availability",
+   "text": "Data Availability"
+  },
+  {
+   "sid": "s0204",
+   "section": "Data Availability",
+   "text": "The datasets used and analyzed during the study can be obtained from the corresponding author upon reasonable request."
+  },
+  {
+   "sid": "s0205",
+   "section": "Conflicts of Interest",
+   "text": "Conflicts of Interest"
+  },
+  {
+   "sid": "s0206",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare that there are no conflicts of interest with regard to the publication of this article."
+  },
+  {
+   "sid": "s0207",
+   "section": "Supplementary Materials",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0208",
+   "section": "Supplementary Materials",
+   "text": "Appendix 1: MEDLINE (via PubMed) search strategy."
+  },
+  {
+   "sid": "s0209",
+   "section": "Supplementary Materials",
+   "text": "Appendix 2: Cochrane Library search strategy."
+  },
+  {
+   "sid": "s0210",
+   "section": "Supplementary Materials",
+   "text": "Appendix 3: Embase search strategy."
+  },
+  {
+   "sid": "s0211",
+   "section": "Supplementary Materials",
+   "text": "Appendix 4: Science Citation Index search strategy."
+  },
+  {
+   "sid": "s0212",
+   "section": "Supplementary Materials",
+   "text": "Appendix 5: Chinese National Knowledge Infrastructure search strategy."
+  },
+  {
+   "sid": "s0213",
+   "section": "Supplementary Materials",
+   "text": "Appendix 6: WANFANG Database search strategy."
+  },
+  {
+   "sid": "s0214",
+   "section": "Supplementary Materials",
+   "text": "Appendix 7: risk of bias."
+  },
+  {
+   "sid": "s0215",
+   "section": "Supplementary Materials",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0216",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0217",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0218",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0219",
+   "section": "Associated Data",
+   "text": "Appendix 1: MEDLINE (via PubMed) search strategy."
+  },
+  {
+   "sid": "s0220",
+   "section": "Associated Data",
+   "text": "Appendix 2: Cochrane Library search strategy."
+  },
+  {
+   "sid": "s0221",
+   "section": "Associated Data",
+   "text": "Appendix 3: Embase search strategy."
+  },
+  {
+   "sid": "s0222",
+   "section": "Associated Data",
+   "text": "Appendix 4: Science Citation Index search strategy."
+  },
+  {
+   "sid": "s0223",
+   "section": "Associated Data",
+   "text": "Appendix 5: Chinese National Knowledge Infrastructure search strategy."
+  },
+  {
+   "sid": "s0224",
+   "section": "Associated Data",
+   "text": "Appendix 6: WANFANG Database search strategy."
+  },
+  {
+   "sid": "s0225",
+   "section": "Associated Data",
+   "text": "Appendix 7: risk of bias."
+  },
+  {
+   "sid": "s0226",
+   "section": "Associated Data",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0227",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0228",
+   "section": "Associated Data",
+   "text": "The datasets used and analyzed during the study can be obtained from the corresponding author upon reasonable request."
+  }
+ ]
+}

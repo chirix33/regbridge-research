@@ -1,0 +1,872 @@
+{
+ "rule": "Tier H item rule (docs/annotation/guideline.md §1): a 2025 item is labelled by annotators if it has\n- an ADDED edge, or\n- a REVISED edge with listed_in_change_summary: true (named in the statement's Box 1).\nItems reachable only through advisory edges are excluded (no official item-level mapping to judge against).",
+ "pairs": {
+  "spirit-2013-2025": {
+   "items": [
+    {
+     "target_item": "SPIRIT-2025:4",
+     "number": "4",
+     "item_type": "REVISED",
+     "text": "Name of trial registry, identifying number (with URL), and date of registration. If not yet registered, name of intended registry",
+     "section": "Open science",
+     "topic": "Trial registration",
+     "old_items": [
+      {
+       "id": "SPIRIT-2013:2a",
+       "number": "2a",
+       "text": "Trial identifier and registry name. If not yet registered, name of intended registry"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-spirit-0008",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "SPIRIT-2013:2a"
+      }
+     ],
+     "elements": [
+      "Name of registry",
+      "Trial registry identifying number",
+      "URL to registry record",
+      "Date of registration"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 4"
+     }
+    },
+    {
+     "target_item": "SPIRIT-2025:7b",
+     "number": "7b",
+     "item_type": "REVISED",
+     "text": "Financial and other conflicts of interest for principal investigators and steering committee members",
+     "section": "Open science",
+     "topic": "Funding and conflicts of interest",
+     "old_items": [
+      {
+       "id": "SPIRIT-2013:28",
+       "number": "28",
+       "text": "Financial and other competing interests for principal investigators for the overall trial and each study site"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-spirit-0014",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "SPIRIT-2013:28"
+      }
+     ],
+     "elements": [
+      "Conflicts of interests for principal trial investigators and members of key committees involved in the trial (e.g. steering and data monitoring committees), including any of the following support received:",
+      "Financial: Salary support or grants; ownership of stock or options; honoraria (e.g., for advice, authorship, or public speaking); paid consultancy or service on advisory boards; and holders of patents or patents pending",
+      "Non-financial: academic commitments; personal or professional relationships; and other affiliations with special interests or advocacy positions",
+      "Any procedures planned to reduce the potential influence of conflicts of interest on the trial’s design, conduct, analysis, or reporting",
+      "If no conflicts of interest, this should be clearly stated"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 7b"
+     }
+    },
+    {
+     "target_item": "SPIRIT-2025:10",
+     "number": "10",
+     "item_type": "REVISED",
+     "text": "Specific objectives related to benefits and harms",
+     "section": "Introduction",
+     "topic": "Objectives",
+     "old_items": [
+      {
+       "id": "SPIRIT-2013:7",
+       "number": "7",
+       "text": "Specific objectives or hypotheses"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-spirit-0019",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "SPIRIT-2013:7"
+      }
+     ],
+     "elements": [
+      "Trial objectives related to benefits and harms including:",
+      "Participants",
+      "Intervention",
+      "Comparator",
+      "Primary outcome(s)",
+      "Time point of main interest",
+      "Description of trial estimand(s), as appropriate"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 10"
+     }
+    },
+    {
+     "target_item": "SPIRIT-2025:11",
+     "number": "11",
+     "item_type": "ADDED",
+     "text": "Details of, or plans for, patient or public involvement in the design, conduct, and reporting of the trial",
+     "section": "Methods: Patient and public involvement, trial design",
+     "topic": "Patient and public involvement",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-spirit-0020",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "Planned methods of patients and public involvement at different trial stages (e.g., design, conduct, reporting)",
+      "Who is involved (e.g., patients, carers, members of the public)",
+      "If no patient or public involvement planned, this should be stated"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 11"
+     }
+    },
+    {
+     "target_item": "SPIRIT-2025:15a",
+     "number": "15a",
+     "item_type": "REVISED",
+     "text": "Intervention and comparator with sufficient details to allow replication including how, when, and by whom they will be administered. If relevant, where additional materials describing the intervention and comparator (e.g., intervention manual) can be accessed",
+     "section": "Methods: Participants, interventions, and outcomes",
+     "topic": "Intervention and comparator",
+     "old_items": [
+      {
+       "id": "SPIRIT-2013:11a",
+       "number": "11a",
+       "text": "Interventions for each group with sufficient detail to allow replication, including how and when they will be administered"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-spirit-0025",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "SPIRIT-2013:11a"
+      }
+     ],
+     "elements": [
+      "Details of each intervention and comparator to allow replication, including:",
+      "Components of the intervention and comparator",
+      "How they will be administered",
+      "When and for how long they will be administered",
+      "Any procedure for tailoring the intervention to individual participants",
+      "Any physical or informational materials to be used as part of the intervention/comparator (e.g., instruction manual) and where the materials will be made accessible",
+      "When comparator group is “usual care”:",
+      "Description of usual care and any plans to track and measure it during the trial",
+      "Whether the intervention group will also receive usual care"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 15a"
+     }
+    },
+    {
+     "target_item": "SPIRIT-2025:17",
+     "number": "17",
+     "item_type": "REVISED",
+     "text": "How harms are defined and will be assessed (e.g., systematically, non-systematically)",
+     "section": "Methods: Participants, interventions, and outcomes",
+     "topic": "Harms",
+     "old_items": [
+      {
+       "id": "SPIRIT-2013:22",
+       "number": "22",
+       "text": "Plans for collecting, assessing, reporting, and managing solicited and spontaneously reported adverse events and other unintended effects of trial interventions or trial conduct"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-spirit-0030",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "SPIRIT-2013:22"
+      }
+     ],
+     "elements": [
+      "For each systematically assessed harm (active/targeted surveillance):",
+      "Definition and measurement (e.g., name of validated questionnaire)",
+      "Where appropriate, the metrics, method of aggregation, and time point of interest for analysis",
+      "Procedures for harms assessment, including:",
+      "Who will do the assessment, and whether they will be blinded to the allocated trial group",
+      "Assessment time points and overall time period for recording harms",
+      "For each non-systematically assessed harm (passive surveillance):",
+      "How data will be collected",
+      "Assessment time points and overall time period for recording harms",
+      "Process for coding each adverse event and grading its severity, including:",
+      "Who will do the coding and severity grading, and whether they will be blinded to the allocated trial group",
+      "Which coding and severity grading systems will be used, if any",
+      "For grouping of harms by seriousness, severity, body system, discontinuation of intervention (due to harms), and causality:",
+      "Definitions of grouping categories",
+      "Who will do the grouping, and whether they will be blinded to the allocated trial group",
+      "If relevant:",
+      "Process of reporting important adverse events to applicable groups (e.g, sponsor, regulator, data monitoring committee)"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 17"
+     }
+    },
+    {
+     "target_item": "SPIRIT-2025:26",
+     "number": "26",
+     "item_type": "REVISED",
+     "text": "Plans for data entry, coding, security, and storage, including any related processes to promote data quality (e.g., double data entry; range checks for data values). Reference to where details of data management procedures can be accessed, if not in the protocol",
+     "section": "Methods: Data collection, management, and analysis",
+     "topic": "Data management",
+     "old_items": [
+      {
+       "id": "SPIRIT-2013:19",
+       "number": "19",
+       "text": "Plans for data entry, coding, security, and storage, including any related processes to promote data quality (e.g., double data entry; range checks for data values). Reference to where details of data management procedures can be found, if not in the protocol"
+      },
+      {
+       "id": "SPIRIT-2013:29",
+       "number": "29",
+       "text": "Statement of who will have access to the final trial dataset, and disclosure of contractual agreements that limit such access for investigators"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-spirit-0044",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "SPIRIT-2013:19"
+      },
+      {
+       "id": "xw-spirit-0045",
+       "change_type": "MERGED_INTO",
+       "enforcement_mode": "advisory",
+       "old_item": "SPIRIT-2013:29"
+      }
+     ],
+     "elements": [
+      "Processes for data management, including:",
+      "Data entry and coding, including measures to reduce errors (e.g., double data entry; range checks for data values):",
+      "Data security",
+      "Data storage, including time frame",
+      "Reference to where full information can be found (e.g., Data Management Plan), if not in the protocol"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 26"
+     }
+    },
+    {
+     "target_item": "SPIRIT-2025:27d",
+     "number": "27d",
+     "item_type": "REVISED",
+     "text": "Methods for any additional analyses (e.g., subgroup and sensitivity analyses)",
+     "section": "Methods: Data collection, management, and analysis",
+     "topic": "Statistical methods",
+     "old_items": [
+      {
+       "id": "SPIRIT-2013:20b",
+       "number": "20b",
+       "text": "Methods for any additional analyses (e.g., subgroup and adjusted analyses)"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-spirit-0049",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "SPIRIT-2013:20b"
+      }
+     ],
+     "elements": [
+      "For any planned subgroup analyses:",
+      "Baseline variables to be explored",
+      "Rationale",
+      "Statistical methods (e.g., test of interaction)",
+      "Cut-points and rationale for categorization of continuous baseline variables (if applicable)",
+      "For any planned sensitivity analyses:",
+      "Rationale"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 27d"
+     }
+    },
+    {
+     "target_item": "SPIRIT-2025:29",
+     "number": "29",
+     "item_type": "REVISED",
+     "text": "Frequency and procedures for monitoring trial conduct. If there is no monitoring, give explanation",
+     "section": "Methods: Monitoring",
+     "topic": "Trial monitoring",
+     "old_items": [
+      {
+       "id": "SPIRIT-2013:23",
+       "number": "23",
+       "text": "Frequency and procedures for auditing trial conduct, if any, and whether the process will be independent from investigators and the sponsor"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-spirit-0052",
+       "change_type": "REVISED",
+       "enforcement_mode": "advisory",
+       "old_item": "SPIRIT-2013:23"
+      }
+     ],
+     "elements": [
+      "Approach for monitoring (e.g., central, remote, on-site, risk-based)",
+      "Scope of monitoring activities (e.g., type and amount of data at each site)",
+      "Anticipated frequency of monitoring activities",
+      "Who will be involved in monitoring",
+      "Reference where further details can be found (e.g., monitoring plan)",
+      "If no monitoring is planned, this should be stated with reasons"
+     ],
+     "elements_source": {
+      "source_id": "spirit2025-plosmed-s1",
+      "title": "SPIRIT 2025 expanded checklist (S1 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 29"
+     }
+    }
+   ],
+   "n_added": 1,
+   "n_revised": 8,
+   "elements_missing_for": [],
+   "crosswalk_sha256": "8b3e7894fa00f3c9afc219b466985281790428e38d9280b275655aee76c1bb19",
+   "items_new_sha256": "10a59e99173e29f44546f956d6445d1b59e2d76aa74490f8dc627e8624794416"
+  },
+  "consort-2010-2025": {
+   "items": [
+    {
+     "target_item": "CONSORT-2025:3",
+     "number": "3",
+     "item_type": "REVISED",
+     "text": "Where the trial protocol and statistical analysis plan can be accessed",
+     "section": "Open science",
+     "topic": "Protocol and statistical analysis plan",
+     "old_items": [
+      {
+       "id": "CONSORT-2010:24",
+       "number": "24",
+       "text": "Where the full trial protocol can be accessed, if available"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-consort-0004",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "CONSORT-2010:24"
+      }
+     ],
+     "elements": [
+      "Where the protocol can be accessed with URL to its location (e.g., publication with DOI, repository such as Open Science Framework (OSF), trial registry, supplement to the trial report)",
+      "Where the full statistical analysis plan can be accessed with URL to its location (e.g., publication with DOI, repository such as Open Science Framework, trial registry, supplement to the trial report)"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 3"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:4",
+     "number": "4",
+     "item_type": "ADDED",
+     "text": "Where and how the individual de-identified participant data (including data dictionary), statistical code and any other materials can be accessed",
+     "section": "Open science",
+     "topic": "Data sharing",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0005",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "What data and materials are shared, for example:",
+      "De-identified participant data, data dictionary, analytical code used to process the data",
+      "Materials associated with the intervention (e.g., handbook or video for non-pharmacological interventions)",
+      "Where the data and materials are accessible (e.g., upon request, through a data sharing platform)",
+      "How the data and materials are shared (e.g., application process to access the data)",
+      "If no sharing is planned, this should be clearly stated with an explanation"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 4"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:5b",
+     "number": "5b",
+     "item_type": "ADDED",
+     "text": "Financial and other conflicts of interest of the manuscript authors",
+     "section": "Open science",
+     "topic": "Funding and conflicts of interest",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0007",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "Conflicts of interests of the trial manuscript authors, including:",
+      "Financial: salary support or grants; ownership of stock or options; honoraria (e.g., for advice, authorship, or public speaking); paid consultancy or service on advisory boards; and holders of patents or patents pending",
+      "Non-financial: academic commitments; personal or professional relationships; other affiliations with special interests or advocacy positions",
+      "Any procedures to reduce the influence of conflicts of interest on the trial’s design, conduct, analysis, or reporting",
+      "If no conflicts of interest, this should be clearly stated"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 5b"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:7",
+     "number": "7",
+     "item_type": "REVISED",
+     "text": "Specific objectives related to benefits and harms",
+     "section": "Introduction",
+     "topic": "Objectives",
+     "old_items": [
+      {
+       "id": "CONSORT-2010:2b",
+       "number": "2b",
+       "text": "Specific objectives or hypotheses"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-consort-0009",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "CONSORT-2010:2b"
+      }
+     ],
+     "elements": [
+      "Trial objective(s) related to benefits and harms including:",
+      "Participants",
+      "Intervention(s)",
+      "Comparator(s)",
+      "Primary outcome(s)",
+      "Timepoint of primary outcome",
+      "If the trial was designed using the estimands framework, the objectives should be defined in terms of this framework"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 7"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:8",
+     "number": "8",
+     "item_type": "ADDED",
+     "text": "Details of patient or public involvement in the design, conduct and reporting of the trial",
+     "section": "Methods",
+     "topic": "Patient and public involvement",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0010",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "How patients and the public were involved at different trial stages (e.g., design, conduct, reporting)",
+      "Who was involved (e.g., patients, carers, or members of the public)",
+      "If no patient or public involvement, this should be stated"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 8"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:12b",
+     "number": "12b",
+     "item_type": "ADDED",
+     "text": "If applicable, eligibility criteria for sites and for individuals delivering the interventions (e.g., surgeons, physiotherapists)",
+     "section": "Methods",
+     "topic": "Eligibility criteria",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0016",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "If applicable:",
+      "Eligibility criteria for sites, for example the sites volume for the procedure",
+      "Eligibility criteria for individuals delivering the interventions (e.g., surgeons, physiotherapists), such as professional qualifications, years in practice, skills, validation of specific training before trial initiation"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 12b"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:14",
+     "number": "14",
+     "item_type": "REVISED",
+     "text": "Prespecified primary and secondary outcomes, including the specific measurement variable (e.g., systolic blood pressure), analysis metric (e.g., change from baseline, final value, time to event), method of aggregation (e.g., median, proportion), and time point for each outcome",
+     "section": "Methods",
+     "topic": "Outcomes",
+     "old_items": [
+      {
+       "id": "CONSORT-2010:6a",
+       "number": "6a",
+       "text": "Completely defined pre-specified primary and secondary outcome measures, including how and when they were assessed"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-consort-0018",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "CONSORT-2010:6a"
+      }
+     ],
+     "elements": [
+      "Which outcomes are primary and secondary as prespecified in the protocol",
+      "Rationale for the choice of trial outcomes and whether they are part of a core outcome set",
+      "For each outcome:",
+      "Specific variable measured (e.g., Beck Depression Inventory score) with definition where relevant (e.g., major bleeding was defined as fatal bleeding or symptomatic bleeding in a critical area or organ; all-cause mortality as per hospital database)",
+      "Analysis metric for each participant (e.g., change from baseline, end value, time-to-event)",
+      "Method of aggregation for each trial group (e.g., median, proportion with score > 2)",
+      "Timepoint of interest for analysis (e.g., 3 months)",
+      "Who assessed outcomes (patient, doctor, nurse, caregiver, other)"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 14"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:15",
+     "number": "15",
+     "item_type": "ADDED",
+     "text": "How harms were defined and assessed (e.g., systematically, non-systematically)",
+     "section": "Methods",
+     "topic": "Harms",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0019",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "For each systematically assessed harm (active/targeted surveillance):",
+      "Definition and measurement (e.g., name of a validated questionnaire)",
+      "Where appropriate, the metrics, method of aggregation and time point of interest for analysis (see item 14)",
+      "Procedures for harms assessment, including:",
+      "Who did the assessment, and whether they were blinded to the allocated trial group",
+      "Assessment time points and the overall time period for recording harms",
+      "For each non-systematically assessed harm (passive surveillance):",
+      "How data were collected",
+      "Assessment time points and overall time period for recording harms",
+      "Process for coding each harm and grading its severity, including:",
+      "Who did the coding and severity grading, and whether they were blinded to the allocated trial group",
+      "Which coding and severity grading systems were used, if any",
+      "For grouping of harms by seriousness, severity, body system, withdrawals (due to harms), and causality:",
+      "Definitions of grouping categories",
+      "Who did the grouping, and whether they were blinded to the allocated trial group"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 15"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:21a",
+     "number": "21a",
+     "item_type": "REVISED",
+     "text": "Statistical methods used to compare groups for primary and secondary outcomes, including harms",
+     "section": "Methods",
+     "topic": "Statistical methods",
+     "old_items": [
+      {
+       "id": "CONSORT-2010:12a",
+       "number": "12a",
+       "text": "Statistical methods used to compare groups for primary and secondary outcomes"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-consort-0029",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "CONSORT-2010:12a"
+      }
+     ],
+     "elements": [
+      "Statistical methods for each analysis:",
+      "Main analysis methods for statistical comparison",
+      "Any deviation from the statistical analysis plan",
+      "Distinction between prespecified and post-hoc analyses",
+      "Effect measure (e.g., absolute risk) with confidence intervals",
+      "Statistical significance level",
+      "For Bayesian analysis: choices of priors, computational choices, details of any modelling, effect measure with credible intervals",
+      "For adjusted analyses (if applicable):",
+      "Rationale for adjusted analyses",
+      "Whether adjusted analyses were pre-specified or post hoc",
+      "Choice of covariates adjusted for",
+      "Statistical methods (including how continuous covariates were handled)",
+      "Methods to account for multiplicity, if applicable",
+      "Software used for analyses"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 21a"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:21b",
+     "number": "21b",
+     "item_type": "ADDED",
+     "text": "Definition of who is included in each analysis (e.g., all randomised participants), and in which group",
+     "section": "Methods",
+     "topic": "Statistical methods",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0030",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "Who was included in the primary and other analyses (e.g., all randomised participants with either observed or imputed outcome data):",
+      "Any exclusions due to missing data or other reasons",
+      "Trial group in which participants were analysed (e.g., as-randomised)"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 21b"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:21c",
+     "number": "21c",
+     "item_type": "ADDED",
+     "text": "How missing data were handled in the analysis",
+     "section": "Methods",
+     "topic": "Statistical methods",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0031",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "For each analysis:",
+      "Assumption about the missing data mechanism (e.g., missing at random) with justification",
+      "How missing data were handled (e.g., multiple imputation, model-based approaches), with justification",
+      "Whether sensitivity analyses were conducted"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 21c"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:23a",
+     "number": "23a",
+     "item_type": "REVISED",
+     "text": "Dates defining the periods of recruitment and follow-up for outcomes of benefits and harms",
+     "section": "Results",
+     "topic": "Recruitment",
+     "old_items": [
+      {
+       "id": "CONSORT-2010:14a",
+       "number": "14a",
+       "text": "Dates defining the periods of recruitment and follow-up"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-consort-0035",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "CONSORT-2010:14a"
+      }
+     ],
+     "elements": [
+      "Start and completion date of participant recruitment",
+      "Date when follow up ended",
+      "Duration of follow-up (e.g., median, interquartile range, minimum, maximum)"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 23a"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:24a",
+     "number": "24a",
+     "item_type": "ADDED",
+     "text": "Intervention and comparator as they were actually administered (e.g., where appropriate, who delivered the intervention/comparator, how participants adhered, whether they were delivered as intended (fidelity))",
+     "section": "Results",
+     "topic": "Intervention and comparator delivery",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0037",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "Who actually delivered the intervention/comparator (number and expertise)",
+      "How the intervention/comparator was actually administered",
+      "What intervention/comparator was actually administered",
+      "Participants’ adherence to the intervention/ comparator",
+      "Whether the intervention/comparator was delivered as intended (i.e., care provider’s fidelity), where appropriate"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 24a"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:24b",
+     "number": "24b",
+     "item_type": "ADDED",
+     "text": "Concomitant care received during the trial for each group",
+     "section": "Results",
+     "topic": "Intervention and comparator delivery",
+     "old_items": [],
+     "edges": [
+      {
+       "id": "xw-consort-0038",
+       "change_type": "ADDED",
+       "enforcement_mode": "hard",
+       "old_item": null
+      }
+     ],
+     "elements": [
+      "In each trial group:",
+      "Number and percentage of participants receiving the different relevant concomitant interventions (i.e., interventions that could have affected the outcome)",
+      "Where relevant, the cumulative or average for each concomitant intervention taken over the trial period"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 24b"
+     }
+    },
+    {
+     "target_item": "CONSORT-2025:27",
+     "number": "27",
+     "item_type": "REVISED",
+     "text": "All harms or unintended events in each group",
+     "section": "Results",
+     "topic": "Harms",
+     "old_items": [
+      {
+       "id": "CONSORT-2010:19",
+       "number": "19",
+       "text": "All important harms or unintended effects in each group (for specific guidance see CONSORT for harms)"
+      }
+     ],
+     "edges": [
+      {
+       "id": "xw-consort-0043",
+       "change_type": "REVISED",
+       "enforcement_mode": "hard",
+       "old_item": "CONSORT-2010:19"
+      }
+     ],
+     "elements": [
+      "For each group preferably in a table with the number of participants at risk:",
+      "Number of deaths",
+      "Number of participants withdrawn due to harms",
+      "For the systematically assessed harms, non-systematically assessed harms, and serious harms in each group preferably in a table with the number of participants at risk:",
+      "Number of participants with at least one harm event",
+      "Number of events, if appropriate",
+      "If no adverse events were identified, this should be stated.",
+      "Where appropriate",
+      "The estimated effect size and its precision (95% confidence interval)",
+      "For binary outcomes/time-to-event outcomes, both absolute and relative effects"
+     ],
+     "elements_source": {
+      "source_id": "consort2025-plosmed-s2",
+      "title": "CONSORT 2025 expanded checklist (S2 Appendix)",
+      "license": "CC-BY-4.0",
+      "locator": "row for item 27"
+     }
+    }
+   ],
+   "n_added": 9,
+   "n_revised": 6,
+   "elements_missing_for": [],
+   "crosswalk_sha256": "b77a8adbbeafb68abc067d90a4e9f21b1202eb1e7bdd3acaf3a9375a83c04cf9",
+   "items_new_sha256": "192ee46b0ed62f0e545b53de2aaa4006c8c24820eb864415531bf6303c3e2b9e"
+  }
+ }
+}

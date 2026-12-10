@@ -1,0 +1,9 @@
+# SYNTHETIC TEST FIXTURE.
+patterns:
+  - id: stale-guideline-year
+    regex: "SPIRIT\\s*2013"
+    description: Reference to the superseded guideline version
+    evidence: {source_id: toy-alignment, locator: "row 10"}
+    verification_basis: direct_standard_encoding
+    enforcement_mode: hard
+    review_status: candidate

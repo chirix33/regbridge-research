@@ -1,0 +1,813 @@
+{
+ "doc_id": "prisma-suda2025-151",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Norepinephrine in Septic Shock: A Systematic Review and Meta-analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Suda2025_151",
+  "cohort": "suda2025",
+  "pmcid": "PMC7972398",
+  "doi": "10.5811/westjem.2020.10.47825",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "38c8fd5f88cf75d26054881a93348ad90ea02ea1acb243752f98f6033af61dfd",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/suda2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Suda et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2009",
+  "prisma_era_basis": "cites or mentions PRISMA 2009 and not PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Norepinephrine in Septic Shock: A Systematic Review and Meta-analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Most experts recommend norepinephrine as the first-line agent in septic shock."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Our objective was to determine the effectiveness and safety of norepinephrine in patients with septic shock."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "We searched the Cochrane Central Register of Controlled Trials and Epistemonikos, as well as MEDLINE from 1966 till August 2019."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Screening of full texts, evaluation for eligibility, and data extraction were done by four independent reviewers."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "We estimated risk ratios (RR) and mean differences (MD) using a random-effects model with 95% confidence intervals (CI)."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "The primary outcomes included the number of participants who achieved the target mean arterial pressure (MAP), time to achieve the target MAP, and number of participants with all-cause 28-day mortality."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "The secondary outcomes included the length of stay in the intensive care unit, length of hospital stay, incidence of arrhythmia and myocardial infarction, vasopressor-free days, and number of participants with all-cause 90-day mortality."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Results"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "We identified 11 randomized controlled trials with a total of 4,803 participants."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "There was no difference in the number of participants who achieved the target MAP between those patients receiving norepinephrine and other vasopressors (RR 1.44; 95% CI, 0.32 to 6.54; P = 0.640; I2 = 94%; two trials, 116 participants)."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "There was no significant difference in time to achieve the target MAP (MD −0.05; 95%, CI, −0.32 to 0.21; P = 0.690; I2 = 26%; two trials, 1763 participants) and all-cause 28-day mortality (RR 0.95; 95% CI, 0.89 to 1.02; P = 0.160; I2 = 0%; seven trials, 4,139 participants)."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "Regarding the secondary outcome, norepinephrine may significantly reduce the incidence of arrhythmia as compared to other vasopressors (RR 0.64; 95% CI, 0.42 to 0.97; P = 0.030; I2 = 64%; six trials, 3974 participants)."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "There was no difference in the incidence of myocardial infarction (RR 1.28; 95% CI, 0.79 to 2.09), vasopressor-free day (RR 0.46; 95% CI, −1.82 to 2.74) and all-cause 90-day mortality (RR 1.08; 95% CI, 0.96 to 1.21) between norepinephrine and vasopressors."
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "text": "In minimizing the occurrence of an arrhythmia, norepinephrine is superior to other vasopressors, making it safe to be used in septic shock."
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "text": "However, there was insufficient evidence concerning mortality and achievement of the target MAP outcomes."
+  },
+  {
+   "sid": "s0020",
+   "section": "INTRODUCTION",
+   "text": "INTRODUCTION"
+  },
+  {
+   "sid": "s0021",
+   "section": "INTRODUCTION",
+   "text": "Sepsis remains one of the significant causes of morbidity and mortality in critically ill patients worldwide despite the use of broad-spectrum antibiotics, advanced intensive care unit (ICU) management, and resuscitation strategies and protocols.1 More than 19 million sepsis cases and 5 million sepsis-related deaths are reported to occur annually, especially in low- and middle-income countries.2 According to the most recent report from the US Centers for Disease Control and Prevention, sepsis affects approximately 1.5 million people in the United States annually, resulting in 250,000 deaths, or one of every three hospital deaths.3 The incidence is increasing, mostly influenced by an aging population with multiple comorbidities, increased use of immunosuppressive therapy, and high-risk interventions.4"
+  },
+  {
+   "sid": "s0022",
+   "section": "INTRODUCTION",
+   "text": "Definitions of sepsis and septic shock were revised in 2001 to incorporate the threshold values for organ damage."
+  },
+  {
+   "sid": "s0023",
+   "section": "INTRODUCTION",
+   "text": "In 2016 there was a dramatic change in the definitions of sepsis and septic shock.5 Sepsis is now defined as life-threatening organ dysfunction caused by a dysregulated host response to infection."
+  },
+  {
+   "sid": "s0024",
+   "section": "INTRODUCTION",
+   "text": "Organ dysfunction is characterized by an increase in the Sequential Organ Failure Assessment score of two points or more, which is associated with an in-hospital mortality greater than 10%."
+  },
+  {
+   "sid": "s0025",
+   "section": "INTRODUCTION",
+   "text": "Patients with septic shock require vasopressor to maintain a mean arterial pressure (MAP) of 65 millimeters mercury (mm Hg) or greater and serum lactate level greater than 2 millimoles per liter (>18 milligrams per deciliter) in the absence of hypovolemia."
+  },
+  {
+   "sid": "s0026",
+   "section": "INTRODUCTION",
+   "text": "This combination is associated with hospital mortality rates greater than 40%.6"
+  },
+  {
+   "sid": "s0027",
+   "section": "INTRODUCTION",
+   "text": "The therapeutic goals in the management of sepsis are to improve tissue oxygenation and perfusion and to provide antimicrobial therapy with appropriate cover against the causative organism."
+  },
+  {
+   "sid": "s0028",
+   "section": "INTRODUCTION",
+   "text": "The recent 2016 key recommendations include the following: 1) Intravenous (IV) antibiotics should be started within one hour of sepsis recognition; 2) patients with hypoperfusion should receive at least 30 milliliters per kilogram (mL/kg) of IV crystalloid within three hours and should be reassessed frequently; 3) for patients who require vasopressors, the initial target MAP should be 65 mm Hg; and 4) norepinephrine is the first choice for patients who need vasopressors, followed by vasopressin or epinephrine.4"
+  },
+  {
+   "sid": "s0029",
+   "section": "INTRODUCTION",
+   "text": "The main pharmacological effect of norepinephrine is to increase organ perfusion by increasing vascular tone."
+  },
+  {
+   "sid": "s0030",
+   "section": "INTRODUCTION",
+   "text": "Several studies comparing norepinephrine with dopamine favored the former in terms of overall improvements in oxygen delivery, organ perfusion, oxygen consumption, and less risk of arrhythmic effect.7 In this regard, norepinephrine is used primarily as a vasopressor to manage low systemic vascular resistance caused by vasodilation, which occurs in septic shock.8"
+  },
+  {
+   "sid": "s0031",
+   "section": "INTRODUCTION",
+   "text": "A previous meta-analysis, which included trials up to January 2017, assessed outcomes such as mortality, oxygen delivery, oxygen consumption, cardiac index, heart ratio, MAP, mean pulmonary arterial pressure, central venous pressure, and systemic vascular resistance index.9 The current review evaluates other important outcomes and includes the latest trials, which may affect the findings of previous reviews."
+  },
+  {
+   "sid": "s0032",
+   "section": "INTRODUCTION",
+   "text": "We performed a systematic review and meta-analysis to assess the effectiveness and safety of norepinephrine compared with other vasoactive agents and placebo in patients with septic shock."
+  },
+  {
+   "sid": "s0033",
+   "section": "INTRODUCTION",
+   "text": "The primary outcomes included the number of participants who achieved the target MAP, time to achieve the target MAP, and all-cause 28-day mortality."
+  },
+  {
+   "sid": "s0034",
+   "section": "METHODS",
+   "text": "METHODS"
+  },
+  {
+   "sid": "s0035",
+   "section": "METHODS",
+   "text": "This systematic review was executed according to the protocol formerly published in the PROSPERO register."
+  },
+  {
+   "sid": "s0036",
+   "section": "METHODS",
+   "text": "The methodology and reporting were constructed grounded on references from the Cochrane collaboration,10 and the preferred reporting items for systematic reviews and meta-analyses (PRISMA) statement.11 The appraisal was done according to the Grading of Recommendations, Assessment, Development and Evaluations (GRADE) approach.12"
+  },
+  {
+   "sid": "s0037",
+   "section": "METHODS",
+   "text": "Literature Search and Selection of Studies"
+  },
+  {
+   "sid": "s0038",
+   "section": "METHODS",
+   "text": "We searched the Cochrane Central Register of Controlled Trials (Issue 8 of 12, August 2019), Epistemonikos, and MEDLINE (1966 to August 2019), using the text words “norepinephrine” and “septic shock” as well as Boolean operators such as “AND,” “OR,” truncation, and wildcards for variations in words."
+  },
+  {
+   "sid": "s0039",
+   "section": "METHODS",
+   "text": "We restricted our search to English language publications."
+  },
+  {
+   "sid": "s0040",
+   "section": "METHODS",
+   "text": "The reference list of identified randomized controlled trials (RCT) and articles were examined to find any unpublished or unidentified trials."
+  },
+  {
+   "sid": "s0041",
+   "section": "METHODS",
+   "text": "Ongoing trials were also searched through the World Health Organization International Clinical Trials Registry Platform and ClinicalTrials.gov."
+  },
+  {
+   "sid": "s0042",
+   "section": "METHODS",
+   "text": "Four authors (MAR, MBY, AR, AY) selected the RCTs for inclusion, using these search strategies."
+  },
+  {
+   "sid": "s0043",
+   "section": "METHODS",
+   "text": "Titles and abstracts were screened, and full-text copies of those that appeared relevant were obtained to determine whether they met the inclusion criteria."
+  },
+  {
+   "sid": "s0044",
+   "section": "METHODS",
+   "text": "We contacted authors of trials, if necessary, to clarify study eligibility."
+  },
+  {
+   "sid": "s0045",
+   "section": "METHODS",
+   "text": "Any disagreements between the review authors were resolved by discussion."
+  },
+  {
+   "sid": "s0046",
+   "section": "METHODS",
+   "text": "We included RCTs comparing norepinephrine with other inotropes and vasopressors (dopamine, epinephrine, vasopressin, phenylephrine, terlipressin) or placebo administered intravenously."
+  },
+  {
+   "sid": "s0047",
+   "section": "METHODS",
+   "text": "We excluded cross-over studies and those that did not report the outcomes of interest."
+  },
+  {
+   "sid": "s0048",
+   "section": "METHODS",
+   "text": "The population of interest was comprised of patients, regardless of age, who were diagnosed with septic shock by clinicians."
+  },
+  {
+   "sid": "s0049",
+   "section": "METHODS",
+   "text": "Data Extraction"
+  },
+  {
+   "sid": "s0050",
+   "section": "METHODS",
+   "text": "Using a data extraction form, the review authors (MAR, MBY, AR, AY) independently extracted data on characteristics of the trials, participants’ characteristics, methodology, intervention, and outcomes."
+  },
+  {
+   "sid": "s0051",
+   "section": "METHODS",
+   "text": "We attempted to contact the corresponding authors of trials if the information was missing or inadequately reported."
+  },
+  {
+   "sid": "s0052",
+   "section": "METHODS",
+   "text": "Discordances at all stages were resolved through discussion."
+  },
+  {
+   "sid": "s0053",
+   "section": "METHODS",
+   "text": "Outcome Measures"
+  },
+  {
+   "sid": "s0054",
+   "section": "METHODS",
+   "text": "The primary outcomes of interest included the number of participants who achieved the target MAP, time to achieve the target MAP, and number of participants with all-cause 28-day mortality."
+  },
+  {
+   "sid": "s0055",
+   "section": "METHODS",
+   "text": "Length of stay in the intensive care unit (ICU), length of hospital stay, incidence of arrhythmia, incidence of myocardial infarction, vasopressor-free days, and number of participants with all-cause 90-day mortality were considered as secondary outcomes."
+  },
+  {
+   "sid": "s0056",
+   "section": "METHODS",
+   "text": "Assessment of Risk of Bias in Included Studies"
+  },
+  {
+   "sid": "s0057",
+   "section": "METHODS",
+   "text": "We assessed the risk of bias based on random sequence generation, allocation concealment, blinding of participants and personnel, blinding of outcome assessors, completeness of outcome data, the selectivity of outcome reporting, and other bias."
+  },
+  {
+   "sid": "s0058",
+   "section": "METHODS",
+   "text": "The Cochrane Collaboration tool for assessing the risk of bias was used to appraise the trials and is reported in the risk of bias table.10 We categorized risk of bias as low, high, or unclear."
+  },
+  {
+   "sid": "s0059",
+   "section": "METHODS",
+   "text": "Any disagreements between the review authors were resolved by discussion."
+  },
+  {
+   "sid": "s0060",
+   "section": "METHODS",
+   "text": "Primary Data Analysis"
+  },
+  {
+   "sid": "s0061",
+   "section": "METHODS",
+   "text": "Review Manager (RevMan) version 5.3.5 (Nordic Cochrane Centre, Cochrane Collaboration, Copenhagen, Denmark) was used to perform the statistical analyses."
+  },
+  {
+   "sid": "s0062",
+   "section": "METHODS",
+   "text": "For all the included trials with categorical outcomes, we calculated the risk ratios (RR) and 95% confidence intervals (CI)."
+  },
+  {
+   "sid": "s0063",
+   "section": "METHODS",
+   "text": "For numerical outcomes, the mean differences (MD), standardized mean differences (SMD), and 95% CIs were calculated."
+  },
+  {
+   "sid": "s0064",
+   "section": "METHODS",
+   "text": "If data from two or more trials were included in an analysis of an outcome, we reported the results of the random-effects model."
+  },
+  {
+   "sid": "s0065",
+   "section": "METHODS",
+   "text": "We pooled these measures in meta-analyses and drew forest plots."
+  },
+  {
+   "sid": "s0066",
+   "section": "METHODS",
+   "text": "The presence of heterogeneity was assessed via two steps."
+  },
+  {
+   "sid": "s0067",
+   "section": "METHODS",
+   "text": "First, we evaluated obvious heterogeneity at face value by comparing populations, settings, interventions, and outcomes."
+  },
+  {
+   "sid": "s0068",
+   "section": "METHODS",
+   "text": "Second, we assessed statistical heterogeneity using the I2 statistic.10 We used the following guide to interpret heterogeneity: 0–40% may not be important; 30–60% may represent moderate heterogeneity; 50–90% may represent substantial heterogeneity; and 75–100% would represent considerable heterogeneity.10 Our goal was to conduct subgroup analyses based on time intervals for the primary outcomes if there were adequate trials present for each group."
+  },
+  {
+   "sid": "s0069",
+   "section": "METHODS",
+   "text": "Grading Quality of Evidence"
+  },
+  {
+   "sid": "s0070",
+   "section": "METHODS",
+   "text": "We used the principles of the GRADE approach for evaluating the quality of evidence in this review.12,13 For each outcome, four review authors independently assessed the quality of evidence."
+  },
+  {
+   "sid": "s0071",
+   "section": "METHODS",
+   "text": "This approach detailed four levels of quality – high, moderate, low, and very low – depending on the existence of the following five parameters: 1) risk of bias of included trials; 2) indirectness of evidence; 3) unexplained heterogeneity; 4) imprecision of results; and 5) study design."
+  },
+  {
+   "sid": "s0072",
+   "section": "METHODS",
+   "text": "The GRADEpro GDT software (Evidence Prime, Inc., Hamilton, Ontario, Canada) was used to reflect the quality of evidence for each outcome."
+  },
+  {
+   "sid": "s0073",
+   "section": "RESULTS",
+   "text": "RESULTS"
+  },
+  {
+   "sid": "s0074",
+   "section": "RESULTS",
+   "text": "The preliminary search yielded 613 trials from the electronic databases according to the search strategy (Supplementary file, Figure 1)."
+  },
+  {
+   "sid": "s0075",
+   "section": "RESULTS",
+   "text": "From these, 45 records were removed due to duplication."
+  },
+  {
+   "sid": "s0076",
+   "section": "RESULTS",
+   "text": "A total of 549 trials were excluded because their abstracts did not meet the inclusion criteria."
+  },
+  {
+   "sid": "s0077",
+   "section": "RESULTS",
+   "text": "We reviewed 19 full texts for eligibility, and excluded eight publications because one of them was a cross-over study14 and the remaining did not report the outcome of interest.15–21 Therefore, 11 trials with a total of 4,803 participants were included for systematic review and meta-analysis (Figure 1).22–32 Five trials were single-center studies,23,27,28,30,31 while six were multicenter studies.22,24–26,32"
+  },
+  {
+   "sid": "s0078",
+   "section": "RESULTS",
+   "text": "PRISMA flow chart of study selection for metanalysis of norepinephrine use in septic shock."
+  },
+  {
+   "sid": "s0079",
+   "section": "RESULTS",
+   "text": "From a total of 4,803 participants, 2,368 were in the intervention group while 2,435 were in the control group."
+  },
+  {
+   "sid": "s0080",
+   "section": "RESULTS",
+   "text": "The study with the largest sample size had 1679 participants.24 All trials included participants older than 16 years of age."
+  },
+  {
+   "sid": "s0081",
+   "section": "RESULTS",
+   "text": "The diagnostic criteria for septic shock varied among the studies with the majority of trials using MAP less than 65–70 mm Hg after adequate fluid resuscitation as reference."
+  },
+  {
+   "sid": "s0082",
+   "section": "RESULTS",
+   "text": "All studies recruited participants from the ICU, except for one study that recruited from the emergency department.31 All trials used IV norepinephrine comparing with other agents such as dopamine, epinephrine, vasopressin, phenylephrine, terlipressin, and placebo, except for one study that used either norepinephrine alone or in combination with dobutamine.22 Three trials compared norepinephrine with dopamine,24,27,30 two trials compared norepinephrine with epinephrine,22,29 two trials compared norepinephrine with vasopressin,25,32 and two trials compared norepinephrine with terlipressin.23,26 Only one trial used placebo as a control.31 The dosage of drugs for both intervention and control groups varied among studies."
+  },
+  {
+   "sid": "s0083",
+   "section": "RESULTS",
+   "text": "Characteristics of the included trials are summarized in the Table."
+  },
+  {
+   "sid": "s0084",
+   "section": "RESULTS",
+   "text": "In this review, we formed two comparisons between 1) norepinephrine and vasopressors and 2) norepinephrine and placebo."
+  },
+  {
+   "sid": "s0085",
+   "section": "RESULTS",
+   "text": "We evaluated included studies as having low, high, or unclear risk of bias for each domain (Supplementary file, Figure 2)."
+  },
+  {
+   "sid": "s0086",
+   "section": "RESULTS",
+   "text": "Generally, the risk of bias in each domain was reported to be low or unclear among the included studies."
+  },
+  {
+   "sid": "s0087",
+   "section": "RESULTS",
+   "text": "Risk of bias for individual studies is described in Supplementary file, Figure 3."
+  },
+  {
+   "sid": "s0088",
+   "section": "RESULTS",
+   "text": "All trials reported methods of randomization used."
+  },
+  {
+   "sid": "s0089",
+   "section": "RESULTS",
+   "text": "Eight trials used computer-generated randomization, and one trial used quasi-randomization based on odd or even day of the month.30 Two trials used block randomization.23,26 Three trials did not describe methods of allocation concealment used.27,28,30 All trials reported blinding of participants, personnel, and outcome assessor except in two trials, which were open-label studies.23,30 Nine trials carried out an intention-to-treat analysis.22–26,29–32 Ten trials reported the outcomes as specified in their protocols.22–26,28–32 Only one trial did not report any protocol.27"
+  },
+  {
+   "sid": "s0090",
+   "section": "RESULTS",
+   "text": "Summary of included studies."
+  },
+  {
+   "sid": "s0091",
+   "section": "RESULTS",
+   "text": "Primary Outcomes"
+  },
+  {
+   "sid": "s0092",
+   "section": "RESULTS",
+   "text": "For comparison between norepinephrine and vasopressors, the outcome for the number of participants who achieve the target MAP was reported in two trials.23,27 There was no significant difference in the number of participants who achieved the target MAP between those patients receiving norepinephrine and vasopressors (RR 1.44; 95% CI, 0.32 to 6.54; P = 0.640; I2 = 94%; two trials, 116 participants: low quality of evidence) (Figure 2)."
+  },
+  {
+   "sid": "s0093",
+   "section": "RESULTS",
+   "text": "Two studies that reported time to achieve the target MAP 23,24 were analysed and revealed no significant difference between both groups (MD −0.05; 95% CI, −0.32 to 0.21; P = 0.690; I2 = 26%; two trials, 1,763 participants: high quality of evidence) (Supplementary file, Figure 4)."
+  },
+  {
+   "sid": "s0094",
+   "section": "RESULTS",
+   "text": "For outcome of all-cause 28-day mortality, there was no significant difference between the norepinephrine and vasopressors groups (RR 0.95; 95% CI, 0.89 to 1.02; P = 0.160; I2 = 0%; seven trials, 4,139 participants: high quality of evidence) (Figure 3)."
+  },
+  {
+   "sid": "s0095",
+   "section": "RESULTS",
+   "text": "For comparison between norepinephrine and placebo, the outcomes for the number of participants who achieved the target MAP and all-cause 28-day mortality were reported in one trial.31 Norepinephrine was superior to placebo in the number of participants who achieved the target MAP (RR 1.57;95% CI, 1.31 to 1.89; P < 0.001; one trial, 310 participants)."
+  },
+  {
+   "sid": "s0096",
+   "section": "RESULTS",
+   "text": "There was no significant difference in the number of patients with all-cause 28-day-mortality between both groups (RR 0.71; 95% CI, 0.44 to 1.13; P = 0.150; one trial, 310 participants)."
+  },
+  {
+   "sid": "s0097",
+   "section": "RESULTS",
+   "text": "Comparison between norepinephrine and vasopressors for the outcome of the number of participants who achieved the target mean arterial pressure.M-H, Mantel-Haenszel method; CI, confidence interval."
+  },
+  {
+   "sid": "s0098",
+   "section": "RESULTS",
+   "text": "Comparison between norepinephrine and vasopressors for the outcome of the number of participants with all-cause 28-day mortality.M-H, Mantel-Haenszel method; CI, confidence interval."
+  },
+  {
+   "sid": "s0099",
+   "section": "RESULTS",
+   "text": "Secondary Outcomes"
+  },
+  {
+   "sid": "s0100",
+   "section": "RESULTS",
+   "text": "We included all secondary outcomes in the meta-analysis except for length of ICU and hospital stay."
+  },
+  {
+   "sid": "s0101",
+   "section": "RESULTS",
+   "text": "Only one study reported length of hospital stay in mean number of days30 while the remaining reported in median."
+  },
+  {
+   "sid": "s0102",
+   "section": "RESULTS",
+   "text": "Norepinephrine was superior to other vasopressors in reducing the incidence of arrhythmia (RR 0.64; 95% CI, 0.42 to 0.97; P = 0.030; I2 = 64%; six trials, 3,974 participants: moderate quality of evidence) (Figure 4)."
+  },
+  {
+   "sid": "s0103",
+   "section": "RESULTS",
+   "text": "There was a non-significant difference in incidence of myocardial infarction (RR 1.28; 95% CI, 0.79 to 2.09; P = 0.310; I2 = 0%; three trials, 2983 participants: high quality of evidence) (Supplementary file, Figure 5), vasopressor-free day (RR 0.46; 95% CI, 1.82 to 2.74; P = 0.690; I2 = 76%; two trials, 2,205 participants: moderate quality of evidence) (Supplementary file, Figure 6) and all-cause 90-day mortality (RR 1.08; 95% CI, 0.96 to 1.21; P = 0.440; I2 = 0%; three trials, 1,257 participants: high quality of evidence) (Supplementary file, Figure 7) between norepinephrine and vasopressors groups."
+  },
+  {
+   "sid": "s0104",
+   "section": "RESULTS",
+   "text": "For comparisons between norepinephrine and placebo, one trial31 reported the outcome of the incidence of arrhythmia, which revealed the significant advantage of norepinephrine over placebo (RR 0.55; 95% CI, 0.32 to 0.95; P = 0.030; one trial, 310 participants)."
+  },
+  {
+   "sid": "s0105",
+   "section": "RESULTS",
+   "text": "Length of ICU stay was reported in eight trials, while the length of hospital stay was described in five trials."
+  },
+  {
+   "sid": "s0106",
+   "section": "RESULTS",
+   "text": "Comparison between norepinephrine and vasopressors for the outcome of the incidence of arrhythmia.M-H, Mantel-Haenszel method; CI, confidence interval."
+  },
+  {
+   "sid": "s0107",
+   "section": "DISCUSSION",
+   "text": "DISCUSSION"
+  },
+  {
+   "sid": "s0108",
+   "section": "DISCUSSION",
+   "text": "The 2018 Surviving Sepsis Campaign bundle introduced “hour-1 bundle,” which outlined five essential key elements to be considered within the first hour of recognition of sepsis patients in healthcare facilities."
+  },
+  {
+   "sid": "s0109",
+   "section": "DISCUSSION",
+   "text": "These elements include measuring lactate level, obtaining blood cultures, administering broad-spectrum antibiotics, and instituting 30 mL/kg IV crystalloid for the hypotensive patient, as well as administration of vasopressor to maintain a MAP of 65 mm Hg.33 It clearly shows the importance of early vasopressor use to maintain adequate tissue perfusion in septic shock patients, thus reducing mortality."
+  },
+  {
+   "sid": "s0110",
+   "section": "DISCUSSION",
+   "text": "Using the GRADE approach, the quality of evidence among the measured outcomes ranged from moderate to high (Supplementary file, Table 1)."
+  },
+  {
+   "sid": "s0111",
+   "section": "DISCUSSION",
+   "text": "Generally, the risk of bias in each domain for most trials was reported to be low or unclear."
+  },
+  {
+   "sid": "s0112",
+   "section": "DISCUSSION",
+   "text": "Only two trials showed a high risk of performance bias since both were open-label studies.23,30 All trials were classified as low risk in random sequence generation except for one study, which used randomization based on odd or even day of the month.30 The risk of reporting bias was present in one trial since there was no protocol provided.27"
+  },
+  {
+   "sid": "s0113",
+   "section": "DISCUSSION",
+   "text": "Evaluation of all three primary outcomes – namely, the number of participants who achieved the target MAP, time to achieve the target MAP, as well as all-cause 28-day mortality – revealed no significant difference between norepinephrine and other vasopressors."
+  },
+  {
+   "sid": "s0114",
+   "section": "DISCUSSION",
+   "text": "This is consistent with two previous meta-analyses, which had shown no mortality benefit of norepinephrine over other vasopressors such as dopamine, epinephrine, phenylephrine, and vasopressin.9,34 However, two reviews35,36 reported that norepinephrine was superior to dopamine for the outcome of 28-day mortality."
+  },
+  {
+   "sid": "s0115",
+   "section": "DISCUSSION",
+   "text": "Comparison between norepinephrine and placebo for the number of patients who achieved the target MAP showed significant benefit of norepinephrine over placebo."
+  },
+  {
+   "sid": "s0116",
+   "section": "DISCUSSION",
+   "text": "There was substantial heterogeneity (94%) in the outcome of the number of participants who achieved target MAP, possibly as a result of the differences in the definition of target MAP and the dosage of the drugs used among studies."
+  },
+  {
+   "sid": "s0117",
+   "section": "DISCUSSION",
+   "text": "We chose two life-threatening adverse effects to be assessed as secondary outcomes: the incidence of cardiac arrhythmia; and myocardial infarction."
+  },
+  {
+   "sid": "s0118",
+   "section": "DISCUSSION",
+   "text": "Interestingly, the use of norepinephrine in septic shock is associated with a 36% and 45% reduction of incidence of arrhythmia, respectively, compared to other vasopressors and placebo."
+  },
+  {
+   "sid": "s0119",
+   "section": "DISCUSSION",
+   "text": "This may be explained by the beta-1 effect of norepinephrine, which increases cardiac contractility, thus increasing blood flow to the heart."
+  },
+  {
+   "sid": "s0120",
+   "section": "DISCUSSION",
+   "text": "A previous systematic review had also shown the superiority of norepinephrine over dopamine in reducing the risk of arrhythmia in septic shock patients.36 This review also indicates that the incidence of myocardial infarction was not different between the groups."
+  },
+  {
+   "sid": "s0121",
+   "section": "DISCUSSION",
+   "text": "Other adverse effects were not included as they were reported in variable ways."
+  },
+  {
+   "sid": "s0122",
+   "section": "DISCUSSION",
+   "text": "Additionally, we discovered no significant difference between both groups in terms of vasopressor-free day and all-cause 90-day mortality."
+  },
+  {
+   "sid": "s0123",
+   "section": "DISCUSSION",
+   "text": "We were unable to proceed with meta-analysis for outcomes of length of hospital and ICU stay since all trials reported the number of days in median rather than mean, except in one study."
+  },
+  {
+   "sid": "s0124",
+   "section": "DISCUSSION",
+   "text": "This review has several strengths."
+  },
+  {
+   "sid": "s0125",
+   "section": "DISCUSSION",
+   "text": "We used a systematic search strategy and included only relevant RCTs."
+  },
+  {
+   "sid": "s0126",
+   "section": "DISCUSSION",
+   "text": "Four authors independently conducted trial screening and data extraction."
+  },
+  {
+   "sid": "s0127",
+   "section": "DISCUSSION",
+   "text": "We used Cochrane’s risk of bias tool to assess the quality of all studies and GRADE to evaluate the quality of evidence for important outcomes in this systematic review."
+  },
+  {
+   "sid": "s0128",
+   "section": "DISCUSSION",
+   "text": "We have updated this review with the addition of two recent trials.26,31 Two comparisons were made comparing norepinephrine and other vasopressors as well as with placebo, which had not been addressed in previous reviews."
+  },
+  {
+   "sid": "s0129",
+   "section": "DISCUSSION",
+   "text": "It is intended to demonstrate the strength of norepinephrine alone as opposed to other vasopressors or placebo, if any."
+  },
+  {
+   "sid": "s0130",
+   "section": "LIMITATIONS",
+   "text": "LIMITATIONS"
+  },
+  {
+   "sid": "s0131",
+   "section": "LIMITATIONS",
+   "text": "We acknowledge a few limitations in this review."
+  },
+  {
+   "sid": "s0132",
+   "section": "LIMITATIONS",
+   "text": "Firstly, only 11 trials met the inclusion criteria."
+  },
+  {
+   "sid": "s0133",
+   "section": "LIMITATIONS",
+   "text": "Therefore more clinical studies are required to confirm the findings."
+  },
+  {
+   "sid": "s0134",
+   "section": "LIMITATIONS",
+   "text": "Pediatric age group was not included because of limited trials available."
+  },
+  {
+   "sid": "s0135",
+   "section": "LIMITATIONS",
+   "text": "The largest contribution of the review is from a trial24 with the highest number of sample size (n = 1,679) and may have influenced the overall findings of this review."
+  },
+  {
+   "sid": "s0136",
+   "section": "LIMITATIONS",
+   "text": "There were a few outcomes with moderate to substantial heterogeneity."
+  },
+  {
+   "sid": "s0137",
+   "section": "LIMITATIONS",
+   "text": "These variable outcomes were most probably due to the variation of characteristics of populations and different dosages of vasopressors used in different studies, as well as different definitions of outcomes used among studies."
+  },
+  {
+   "sid": "s0138",
+   "section": "LIMITATIONS",
+   "text": "We could not perform subgroup analysis due to inadequate information available."
+  },
+  {
+   "sid": "s0139",
+   "section": "LIMITATIONS",
+   "text": "A funnel plot was not constructed due to insufficient studies contributing to each outcome."
+  },
+  {
+   "sid": "s0140",
+   "section": "LIMITATIONS",
+   "text": "Our review included only English language publications."
+  },
+  {
+   "sid": "s0141",
+   "section": "LIMITATIONS",
+   "text": "However, there is no evidence of a systematic bias in the use of language restrictions in systematic, review-based meta-analyses in conventional medicine.37 While we believe that all relevant trials have been included, we cannot rule out the possibility that additional trials may be unpublished or published in sources not accessible to our search."
+  },
+  {
+   "sid": "s0142",
+   "section": "CONCLUSION",
+   "text": "CONCLUSION"
+  },
+  {
+   "sid": "s0143",
+   "section": "CONCLUSION",
+   "text": "In summary, there is no sufficient evidence to prove that norepinephrine is superior to other vasopressors in terms of mortality and achievement of the target MAP."
+  },
+  {
+   "sid": "s0144",
+   "section": "CONCLUSION",
+   "text": "However, this meta-analysis demonstrated the superiority of norepinephrine in reducing the incidence of arrhythmia, making it the safest vasopressor to be used in septic shock."
+  },
+  {
+   "sid": "s0145",
+   "section": "CONCLUSION",
+   "text": "Larger RCTs should be conducted to prove the efficacy and safety of norepinephrine over other vasopressors."
+  },
+  {
+   "sid": "s0146",
+   "section": "CONCLUSION",
+   "text": "We recommend future trials to perform proper allocation concealment and blinding of participants and personnel to reduce the risk of bias."
+  },
+  {
+   "sid": "s0147",
+   "section": "CONCLUSION",
+   "text": "The trials should also emphasize outcomes related to parameters of end-organ perfusion, monitoring of the participants, and effects of norepinephrine on other internal organs."
+  },
+  {
+   "sid": "s0148",
+   "section": "Supplementary Information",
+   "text": "Supplementary Information"
+  },
+  {
+   "sid": "s0149",
+   "section": "Footnotes",
+   "text": "Footnotes"
+  },
+  {
+   "sid": "s0150",
+   "section": "Footnotes",
+   "text": "Full text available through open access at http://escholarship.org/uc/uciem_westjem"
+  },
+  {
+   "sid": "s0151",
+   "section": "Footnotes",
+   "text": "Conflicts of Interest: By the WestJEM article submission agreement, all authors are required to disclose all affiliations, funding sources and financial or management relationships that could be perceived as potential sources of bias."
+  },
+  {
+   "sid": "s0152",
+   "section": "Footnotes",
+   "text": "No author has professional or financial relationships with any companies that are relevant to this study."
+  },
+  {
+   "sid": "s0153",
+   "section": "Footnotes",
+   "text": "There are no conflicts of interest or sources of funding to declare."
+  },
+  {
+   "sid": "s0154",
+   "section": "REFERENCES",
+   "text": "REFERENCES"
+  },
+  {
+   "sid": "s0155",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0156",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  }
+ ]
+}

@@ -1,0 +1,1268 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-77",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "The Effect of Curcumin Differs on Individual Cognitive Domains across Different Patient Populations: A Systematic Review and Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_77",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC8708668",
+  "doi": "10.3390/ph14121235",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "58da2d09aab4ecb6c59e7cdbb5268e90358ea355d25be407bbb79ed5768f224c",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "The Effect of Curcumin Differs on Individual Cognitive Domains across Different Patient Populations: A Systematic Review and Meta-Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Curcumin is a polyphenol with strong antioxidant and anti-inflammatory effects that has been shown to be effective in ameliorating cognitive decline in animal studies."
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "However, its clinical effectiveness is inconclusive, and relevant gastrointestinal adverse events (AEs) have been reported."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "The aim of this meta-analysis was to summarize the existing evidence from randomized controlled trials (RCTs) of effects of curcumin on overall cognitive function, individual cognitive domains, and gastrointestinal AE."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "The study includes 8 RCTs and 389 participants."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "A random-effects model was used for the meta-analysis."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Compared with the placebo group, the curcumin group was associated with an improvement in working memory (Hedges’ g = 0.396, 95% confidence interval (CI) = 0.078 to 0.714, p = 0.015) and a borderline benefit in processing speed (Hedges’ g = 0.303, 95% CI = −0.013 to 0.619, p = 0.06)."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "In the domains of language, episodic memory/visual learning, verbal memory, cognitive flexibility/problem solving, and overall cognitive function, no significant difference existed for the comparison between the curcumin and placebo groups."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "The curcumin group had a significantly higher risk of gastrointestinal AEs than the placebo group (odds ratio = 3.019, 95% CI = 1.118 to 8.150, p = 0.029)."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "In the future, the effects of curcumin on working memory, processing speed, and gastrointestinal AE should be further investigated."
+  },
+  {
+   "sid": "s0010",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0011",
+   "section": "1. Introduction",
+   "text": "1.1."
+  },
+  {
+   "sid": "s0012",
+   "section": "1. Introduction",
+   "text": "Curcumin in Cognitive Decline Animal Studies"
+  },
+  {
+   "sid": "s0013",
+   "section": "1. Introduction",
+   "text": "Curcumin is a polyphenol with strong antioxidant and anti-inflammatory activity [1,2,3]."
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction",
+   "text": "It is also the primary active component of the Indian spice turmeric (Curcuma longa) [4] and curry powders [5]."
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "Animal studies have also confirmed that curcumin has protective effects against cognitive decline, both in aging rhesus monkeys [6] and in a streptozotocin-induced dementia rat model [7]."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "Specifically, curcumin has been found to exhibit various selective effects, including preventing atrophic change and cell loss in the prefrontal cortex compared to the hippocampus [7,8], decreasing neuroinflammation compared to promoting neurogenesis [7], and more positive effects on working memory than on recognition [6]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "1.2."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "Curcumin in Cognitive Epidemiological Studies and Clinical Trials"
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "A multi-ethnic Asian study found that, in older adults aged 60 years or more, those who consumed curry “occasionally”, “often”, or “very often” had significantly better Mini-Mental State Examination (MMSE) scores than subjects who “never” or “rarely” consumed curry [9]."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "However, the results of randomized controlled trials (RCTs) are controversial."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "For example, Ringman et al. found that the curcumin group did not show clinical or biochemical evidence of efficacy in cognitive function tests and biomarkers in patients with Alzheimer’s disease [10]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "In contrast, Rainey-Smith et al. found that the curcumin group maintained cognitive function during the study period, while the placebo group kept deteriorating [11]."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "Zhu et al. published a meta-analysis investigating the effect of curcumin on cognition in 2019 [12], summarizing the RCTs available between 2008 and 2018 [10,11,13,14,15,16]."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "They also performed a subgroup analysis according to participants based on the presence of older age, Alzheimer’s disease, and schizophrenia."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "They found that curcumin might be beneficial for the overall cognition of healthy and non-demented older adults."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "However, in Alzheimer’s disease, curcumin seems to have a detrimental effect compared with placebo (standardized mean difference = −0.9, p = 0.002)."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "Since Alzheimer’s disease tends to involve the prefrontal cortex [8] and cause corresponding working memory deficits [17], these differences in outcomes across healthy and diseased populations may indicate the selective effects of curcumin on different brain regions and cognitive domains."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "1.3."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "Individual Cognitive Domains and Gastrointestinal Adverse Events"
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "The most important age-related changes occur in the domains of working memory, processing speed, and problem-solving (executive function) [18]."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "Alzheimer’s disease is characterized by a decline in working memory, episodic memory, and problem solving [19]."
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "text": "Schizophrenia is known for its multi-domain involvement, including working memory, verbal memory, attention, and executive function [20]."
+  },
+  {
+   "sid": "s0033",
+   "section": "1. Introduction",
+   "text": "Since earlier human studies usually treat cognitive function as a whole [3,12], the effects of curcumin on different cognitive domains should also be further investigated."
+  },
+  {
+   "sid": "s0034",
+   "section": "1. Introduction",
+   "text": "Although curcumin is a safe natural compound that can be ingested up to 6 g/day for 4–7 weeks [21] without reported toxicity, side effects, such as gastrointestinal upset and diarrhea, have been observed [21,22,23]."
+  },
+  {
+   "sid": "s0035",
+   "section": "1. Introduction",
+   "text": "The aim of this study was to review the available RCTs with their corresponding data in a trial registry to provide an updated meta-analysis on the effect of curcumin on overall cognitive function and individual cognitive domains."
+  },
+  {
+   "sid": "s0036",
+   "section": "1. Introduction",
+   "text": "In this meta-analysis, we also analyzed the side effects and pertinent withdrawal rates of each included trial."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Results",
+   "text": "2. Results"
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Results",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Results",
+   "text": "Study Selection"
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Results",
+   "text": "The PRISMA flow chart of the literature search process is presented in Figure 1."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Results",
+   "text": "After removing the duplicated articles and excluding non-relevant articles by reading the titles and abstracts, we found 11 RCTs evaluating the effect of curcumin on cognitive function."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Results",
+   "text": "Two articles were excluded due to an intervention duration of less than 8 weeks [14,24]."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Results",
+   "text": "One article was excluded because it was a review of an already-included RCT [25] (Table S3)."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Results",
+   "text": "Finally, eight articles were included [10,11,13,15,16,26,27,28]."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Results",
+   "text": "The clinical trial registry data of these eight articles were also checked and analyzed for qualitative and quantitative analyses [29,30,31,32,33,34,35]."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Results",
+   "text": "In this meta-analysis, all the data needed were successfully retrieved from published articles, accompanying Supplementary Materials, and clinical trial registries."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Results",
+   "text": "In these eight eligible RCTs, there were 389 participants with an age of 65.0 (mean) ± 10.2 (standard deviation) years and 44.7% (n = 174) males."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Results",
+   "text": "All studies were double-blinded."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Results",
+   "text": "The study duration ranged from 8 to 18 months."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Results",
+   "text": "The enrolled subjects included older adults in four studies [11,15,27,28], patients with Alzheimer’s disease in two studies [10,13], and patients with schizophrenia in two studies [16,26]."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Results",
+   "text": "The curcumin formulations were Theracumin® in three studies [15,16,26], Brain Active® in one study [28], Longvida® in one study [27], Biocurcumax® in one study [11], Curcumin C3 Complex® in one study [10], and powders of Kancor flavors or capsules of Arjuna Natural Extracts in one study [13]."
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Results",
+   "text": "The daily dose of curcumin ranged from 80 to 4000 mg."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Results",
+   "text": "The curcumin dosage, study arms, and cognitive function test results are summarized in Table 1."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Results",
+   "text": "For studies with more than one test in a specific cognitive domain, the most representative test was selected by consensus and listed in the first line of the corresponding cells."
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Results",
+   "text": "For example, in Cox et al.’s study published in 2020 [27], there were serial seven subtraction, serial three subtraction, and virtual Morris water maze (vMWM) tests in the working memory domain."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Results",
+   "text": "Serial seven was selected as the representative test because it had the best differentiating power [17,36]."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Results",
+   "text": "In another example, in Ringman et al.’s study published in 2012 [10], ADAS-Cog and MMSE were used to assess overall cognitive function."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Results",
+   "text": "We selected ADAS-Cog because it is more sensitive and detailed than the MMSE (Table 1) [37]."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Results",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Results",
+   "text": "Methodological Quality of Included Studies"
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Results",
+   "text": "Regarding the overall methodological quality of the studies included in the meta-analysis, 75% of the studies had low risk of bias, 12.5% had some risk of bias, and 12.5% had a high risk of bias (Figure 2)."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Results",
+   "text": "In a detailed assessment, one study was rated as “high” risk of bias in missing outcome data [11] and two studies were rated as “some” risk of bias in selective reporting [11,15]."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Results",
+   "text": "Notably, we rated Wynn et al.’s study [16] as “low” risk of bias in all aspects, which was different from the assessment from Zhu et al.’s meta-analysis [39] in the domain of incomplete outcome data and selective reporting [12]."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Results",
+   "text": "This was because Wynn et al. disclosed the full results on ClinicalTrials.gov after Zhu et al.’s article was published [32]."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Results",
+   "text": "The reasons for rating “some” and “high” risk of bias are listed in Table 2."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Results",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Results",
+   "text": "Primary Outcome"
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Results",
+   "text": "2.3.1."
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Results",
+   "text": "Overall Cognitive Function"
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Results",
+   "text": "Six out of the eight enrolled studies had data on overall cognitive assessment."
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Results",
+   "text": "No statistical difference (Hedges’ g = 0.340, 95% CI = −0.353 to 1.033, p = 0.337, I2 = 0.0%) was observed between the curcumin and placebo groups (Figure 3)."
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Results",
+   "text": "The participants were further grouped into older adults, patients with Alzheimer’s disease, and patients with schizophrenia for subgroup analysis."
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Results",
+   "text": "However, regardless of the group, curcumin was no more effective than placebo in overall cognitive function (older adults: Hedges’ g = 0.740, 95% CI = −0.731 to 2.211, p = 0.324, I2 = 94.9%; Alzheimer’s disease: Hedges’ g = −0.326, 95% CI = −0.866 to 0.214, p = 0.237, I2 = 0.0%; schizophrenia: Hedges’ g = 0.511, 95% CI = −0.431 to 1.452, p = 0.288, I2 = 50.2%) (Figure S1)."
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Results",
+   "text": "In the six studies analyzed, Rainey-Smith et al.’s [11] and Kucukgoncu’s [26] studies were the only two with ES more than 1.0, and were considered to be the source of heterogeneity."
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Results",
+   "text": "2.3.2."
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Results",
+   "text": "Individual Cognitive Domains"
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Results",
+   "text": "With regards to the individual domains, working memory was the only domain with significant between-group differences."
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Results",
+   "text": "From the data of the three enrolled studies [26,27,28], the curcumin group significantly improved working memory compared with the placebo group (Hedges’ g = 0.396, 95% CI = 0.078 to 0.714, p = 0.015) without significant heterogeneity (I2 = 0.0%) (Figure 4)."
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Results",
+   "text": "Sensitivity analysis was also performed."
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Results",
+   "text": "In working memory, we selected a serial seven subtraction test to represent Cox et al.’s study [27], rather than serial three subtraction or vMWM tests."
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Results",
+   "text": "To confirm that the result was not affected by the decision, we used serial three subtraction and vMWM tests instead."
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Results",
+   "text": "The substitutions did not alter the statistical significance (serial three subtraction: Hedges’ g = 0.333, 95% CI = 0.016 to 0.650, p = 0.039, I2 = 0.0%; vMWM: Hedges’ g = 0.454, 95% CI = 0.135 to 0.773, p = 0.005, I2 = 0.0%) (Figures S2 and S3)."
+  },
+  {
+   "sid": "s0083",
+   "section": "2. Results",
+   "text": "The processing speed in the curcumin group was also likely to be better than that in the placebo group with a borderline p value (Hedges’ g = 0.303, 95% CI = −0.013 to 0.619, p = 0.060, I2 = 19.5%) (Figure 5)."
+  },
+  {
+   "sid": "s0084",
+   "section": "2. Results",
+   "text": "There was no statistical difference between the curcumin and placebo groups in the domains of language (Hedges’ g = −0.633, 95% CI = −1.878 to 0.612, p = 0.319, I2 = 93.0%; Figure S4), episodic memory/visual learning (Hedges’ g = −0.075, 95% CI = −0.438 to 0.287, p = 0.683, I2 = 0.0%; Figure S5), verbal memory (Hedges’ g = 0.273, 95% CI = −0.190 to 0.739, p = 0.248, I2 = 22.3%; Figure S6), and cognitive flexibility/problem solving (Hedges’ g = 0.050, 95% CI = −0.482 to 0.583, p = 0.853, I2 = 44.4%; Figure S7)."
+  },
+  {
+   "sid": "s0085",
+   "section": "2. Results",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0086",
+   "section": "2. Results",
+   "text": "Secondary Outcomes"
+  },
+  {
+   "sid": "s0087",
+   "section": "2. Results",
+   "text": "The curcumin group was likely to have a higher overall withdrawal rate than the placebo group, with a borderline p-value (OR = 1.643, 95% CI = 0.980–2.753, p = 0.059, I2 = 5.5%; Figure S8)."
+  },
+  {
+   "sid": "s0088",
+   "section": "2. Results",
+   "text": "The adverse event-related withdrawal rate and adverse event rates were not significantly higher in the curcumin group, with an OR of 2.44 (95% CI = 0.791–6.361, p = 0.128, I2 = 45.1%) and 2.245 (95% CI = 0.803 to 6.276, p = 0.123, I2 = 46.5%), respectively (Figures S9 and S10)."
+  },
+  {
+   "sid": "s0089",
+   "section": "2. Results",
+   "text": "However, curcumin was associated with significantly more gastrointestinal adverse events than the placebo (OR = 3.019, 95% CI, 1.118–8.150, p = 0.029; I2 = 13.3%; Figure 6)."
+  },
+  {
+   "sid": "s0090",
+   "section": "2. Results",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0091",
+   "section": "2. Results",
+   "text": "Publication Bias"
+  },
+  {
+   "sid": "s0092",
+   "section": "2. Results",
+   "text": "No publication bias was detected in any funnel plot under visual inspection (Figures S11–S20)."
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Discussion",
+   "text": "3. Discussion"
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Discussion",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Discussion",
+   "text": "Main Results"
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Discussion",
+   "text": "Our meta-analysis found that curcumin supplementation and placebo regimens did not enhance overall cognitive function."
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Discussion",
+   "text": "However, curcumin improved working memory performance more than the placebo."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Discussion",
+   "text": "This finding was validated by selecting different working memory tests for sensitivity analysis."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Discussion",
+   "text": "Curcumin was also likely to be beneficial for processing speed."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Discussion",
+   "text": "Finally, a higher rate of gastrointestinal adverse events was observed in the curcumin group than in the placebo group."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Discussion",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Discussion",
+   "text": "Possible Mechanisms of the Improved Cognitive Function by Curcumin"
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Discussion",
+   "text": "There are multiple pathways related to the cognitive function improvement after the use of curcumin."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Discussion",
+   "text": "Anti-inflammation is one of them, since there were studies showing that cognitive declines in schizophrenia and mood disorders were associated with inflammation [40,41]."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Discussion",
+   "text": "Curcumin can reduce inflammation and provide neuroprotection by inhibiting NFκB and subsequent TNF-α to reduce reactive oxygen species activation [42]."
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Discussion",
+   "text": "Furthermore, activation of the pathways of phosphatidylinositol-3/protein kinase B/glycogen synthase kinase-3 and phosphatidylinositol-3/protein kinase B/cAMP response element-binding protein/brain-derived neurotrophic factor were also found to reduce neurodegeneration [43]."
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Discussion",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Discussion",
+   "text": "Evidence Summary of Multisystem Health Benefits of Curcumin"
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Discussion",
+   "text": "Regarding the cardiovascular system, Ashtary-Larky et al. summarized nine RCTs and concluded that curcumin may reduce cardiovascular disease risk by improving glycemic and lipid profiles, scaling down inflammation, and reducing systolic blood pressure [44]."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Discussion",
+   "text": "With reference to inflammatory diseases, such as ulcerative colitis, a meta-analysis of seven RCTs by Chandan et al. found that curcumin combined with mesalamine was associated with threefold better odds of a clinical response than mesalamine with placebo [45]."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Discussion",
+   "text": "For physically active people and athletes, curcumin improved performance by reducing exercise-induced muscle damage and modulating the inflammation caused by physical activity, according to the systematic reviews of Suhett et al.’s and Fernández-Lázaro et al. [46,47]."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Discussion",
+   "text": "To enhance the effects of cancer therapy, Mansouri et al. systematically reviewed 22 studies, concluding that curcumin could reduce the side effects of chemotherapy or radiotherapy and improve patients’ quality of life [48]."
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Discussion",
+   "text": "Zhu et al. synthesized six RCTs and found that curcumin and placebo did not differ with respect to overall cognitive function."
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Discussion",
+   "text": "However, Zhu et al. did not investigate the effects of curcumin on different cognitive domains due to the limited number of available studies at that time."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Discussion",
+   "text": "Our meta-analysis further divided the cognitive tests into different domains and found that curcumin could improve working memory and possibly processing speed."
+  },
+  {
+   "sid": "s0116",
+   "section": "3. Discussion",
+   "text": "These multi-system health benefits are related to antioxidant and anti-inflammatory activities and may also be synergistic [49]."
+  },
+  {
+   "sid": "s0117",
+   "section": "3. Discussion",
+   "text": "For example, the positive cognitive effects might be related not only to the direct effects of curcumin on neural cells [50], but also to its action on the cardiovascular system, such as protecting the endothelium, maintaining microvascular function, stabilizing cerebrovascular perfusion, and keeping the brain–blood barrier intact [51,52], which can also ameliorate neurodegenerative changes [53]."
+  },
+  {
+   "sid": "s0118",
+   "section": "3. Discussion",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0119",
+   "section": "3. Discussion",
+   "text": "Effects of Curcumin on Different Cognitive Domains"
+  },
+  {
+   "sid": "s0120",
+   "section": "3. Discussion",
+   "text": "The reason why working memory and processing speed improved more than other domains after the administration of the curcumin supplement may be related to its selective effect on different regions and cells."
+  },
+  {
+   "sid": "s0121",
+   "section": "3. Discussion",
+   "text": "Working memory is a unique, short-term active storage mechanism used to accomplish various cognitive activities [17]."
+  },
+  {
+   "sid": "s0122",
+   "section": "3. Discussion",
+   "text": "Delayed-response tasks are usually used in animal studies to explore the relationship between working memory function and the underlying neural mechanism [17]."
+  },
+  {
+   "sid": "s0123",
+   "section": "3. Discussion",
+   "text": "The studies of Watanabe et al. for monkey’s neural activity found that different working memory tasks activated overlapping prefrontal neural populations, and the magnitude of activity was related to the difficulty of the task [54,55]."
+  },
+  {
+   "sid": "s0124",
+   "section": "3. Discussion",
+   "text": "The aforementioned findings indicate that working memory is mostly processed in the prefrontal cortex."
+  },
+  {
+   "sid": "s0125",
+   "section": "3. Discussion",
+   "text": "The protective effect of curcumin in the prefrontal cortex has also been demonstrated in animal models."
+  },
+  {
+   "sid": "s0126",
+   "section": "3. Discussion",
+   "text": "Noorafshan et al. used three different neural damage rat models, including stress-induced, sulfite-induced, and sleep deprivation, and found that curcumin could prevent structural deterioration in neurons and glial cells, and could also counteract behavioral changes [8,56,57]."
+  },
+  {
+   "sid": "s0127",
+   "section": "3. Discussion",
+   "text": "This showed that curcumin had a direct protective effect on the prefrontal cortex and may explain why curcumin was able to effectively improve working memory, as observed in our meta-analysis."
+  },
+  {
+   "sid": "s0128",
+   "section": "3. Discussion",
+   "text": "With regards to processing speed, the quantitative neuroimaging study of Magistro et al. on healthy young people found that the speed of processing was correlated with the volume of the white matter in the whole brain [58]."
+  },
+  {
+   "sid": "s0129",
+   "section": "3. Discussion",
+   "text": "During the process of aging, a decreased overall processing speed and an increased variability of intra-individual processing speed has been observed in the elderly [59]."
+  },
+  {
+   "sid": "s0130",
+   "section": "3. Discussion",
+   "text": "This decline in processing speed has been found to be accompanied by white matter changes on histopathology and neuroimaging [60,61]."
+  },
+  {
+   "sid": "s0131",
+   "section": "3. Discussion",
+   "text": "The current cortical disconnection theory hypothesizes that a decline in white matter integrity disrupts the information flow within neural networks, which may be the cause of the reduction in processing speed [62,63]."
+  },
+  {
+   "sid": "s0132",
+   "section": "3. Discussion",
+   "text": "Daverey et al. found that curcumin can inhibit hypoxia, inflammation, and apoptosis associated with white matter injury in rat cells [64]."
+  },
+  {
+   "sid": "s0133",
+   "section": "3. Discussion",
+   "text": "Naeimi et al. used a rat model of demyelination and found that curcumin could significantly improve myelin repair and maintain white matter integrity [50]."
+  },
+  {
+   "sid": "s0134",
+   "section": "3. Discussion",
+   "text": "These mechanisms may explain the beneficial effects of curcumin on the processing speed."
+  },
+  {
+   "sid": "s0135",
+   "section": "3. Discussion",
+   "text": "In contrast, using a literature search from the electronic database, we did not identify any animal or human studies demonstrating that curcumin could act on Broca’s area for language, occipital lobe for visual learning, fronto-temporo-parietal region for verbal memory, and the interaction between the thalamus and prefrontal cortex for cognitive flexibility."
+  },
+  {
+   "sid": "s0136",
+   "section": "3. Discussion",
+   "text": "This may explain the non-significant results of curcumin for these cognitive domains."
+  },
+  {
+   "sid": "s0137",
+   "section": "3. Discussion",
+   "text": "3.5."
+  },
+  {
+   "sid": "s0138",
+   "section": "3. Discussion",
+   "text": "Adverse Gastrointestinal Effects of Curcumin"
+  },
+  {
+   "sid": "s0139",
+   "section": "3. Discussion",
+   "text": "Curcumin is categorized as “generally considered as safe” by United States Food and Drug Agency [65]."
+  },
+  {
+   "sid": "s0140",
+   "section": "3. Discussion",
+   "text": "However, high-dose curcumin directly stimulates the gastrointestinal mucosa."
+  },
+  {
+   "sid": "s0141",
+   "section": "3. Discussion",
+   "text": "In an extensive report published by the National Toxicology Program (United States), a two-year feeding study found increased incidences of ulcers, hyperplasia, and inflammation of the forestomach, cecum, and colon in male rats and of the cecum in female rats administered curcumin supplement [66]."
+  },
+  {
+   "sid": "s0142",
+   "section": "3. Discussion",
+   "text": "A phase I clinical trial of oral curcumin included 15 patients, of whom one participant showed nausea and two participants experienced diarrhea, both of whose conditions could be medically controlled or spontaneously resolved [23]."
+  },
+  {
+   "sid": "s0143",
+   "section": "3. Discussion",
+   "text": "The side effects of gastrointestinal irritation caused by curcumin may be dose-dependent."
+  },
+  {
+   "sid": "s0144",
+   "section": "3. Discussion",
+   "text": "As experimental studies showed at the cellular level, low-concentration curcumin demonstrated antioxidant effects; however, at higher concentrations, it increased the intracellular reactive oxygen species [67,68,69]."
+  },
+  {
+   "sid": "s0145",
+   "section": "3. Discussion",
+   "text": "When the concentration of curcumin in the cerebrospinal fluid reaches the threshold of cognitive benefit, the focal high concentration of curcumin in gastrointestinal mucosa cause inflammation and ulcers, with symptoms including nausea and diarrhea, similar to the observations in rat and mouse studies [66] and a phase I clinical trial [23]."
+  },
+  {
+   "sid": "s0146",
+   "section": "3. Discussion",
+   "text": "In our study, we also found higher odds of gastrointestinal AEs in the curcumin group."
+  },
+  {
+   "sid": "s0147",
+   "section": "3. Discussion",
+   "text": "We speculate that in the future, the trials of curcumin, including nutraceuticals designed for higher curcumin bioavailability [42], should emphasize adverse event reporting, and may consider an intention-to-treat study design to better preserve the prognostic balance of randomization [70]."
+  },
+  {
+   "sid": "s0148",
+   "section": "3. Discussion",
+   "text": "3.6."
+  },
+  {
+   "sid": "s0149",
+   "section": "3. Discussion",
+   "text": "Different Formulations and Ingredients"
+  },
+  {
+   "sid": "s0150",
+   "section": "3. Discussion",
+   "text": "In the included trials, six different formulations of curcumin were used [71,72,73,74,75,76]."
+  },
+  {
+   "sid": "s0151",
+   "section": "3. Discussion",
+   "text": "The core ingredients were produced by five different corporations [72,73,74,75,76]."
+  },
+  {
+   "sid": "s0152",
+   "section": "3. Discussion",
+   "text": "The different formulations were all developed to enhance the bioavailability of curcumin."
+  },
+  {
+   "sid": "s0153",
+   "section": "3. Discussion",
+   "text": "For example, Biocurcumax is made of curcumin with turmeric essential oil [73]."
+  },
+  {
+   "sid": "s0154",
+   "section": "3. Discussion",
+   "text": "Theracumin is made of the submicron curcumin particles with surface preparation for preventing recrystallization [76]."
+  },
+  {
+   "sid": "s0155",
+   "section": "3. Discussion",
+   "text": "Longvida uses solid lipid curcumin particles to bypass initial hydrolysis and to deliver unglucuronidated (free) curcumin to brain and other target tissues [75]."
+  },
+  {
+   "sid": "s0156",
+   "section": "3. Discussion",
+   "text": "However, there was no systematic comparison of these different formulations regarding their clinical effectiveness on cognitive function."
+  },
+  {
+   "sid": "s0157",
+   "section": "3. Discussion",
+   "text": "In the included eight trials, five used curcumin and three used curcuminoids, which included curcumin, demethoxycurcumin, and bisdemethoxycurcumin."
+  },
+  {
+   "sid": "s0158",
+   "section": "3. Discussion",
+   "text": "Though these three compounds showed different mechanisms of morphine’s rewarding effect in rat brain study [77], curcumin is considered to be the most potent [78,79] and is also the major ingredient (about 75–78%) in curcuminoids."
+  },
+  {
+   "sid": "s0159",
+   "section": "3. Discussion",
+   "text": "The results implied that in our meta-analysis, the cognitive improvement and gastro-intestinal adverse events are likely to stem from the effect of curcumin."
+  },
+  {
+   "sid": "s0160",
+   "section": "3. Discussion",
+   "text": "3.7."
+  },
+  {
+   "sid": "s0161",
+   "section": "3. Discussion",
+   "text": "Limitations"
+  },
+  {
+   "sid": "s0162",
+   "section": "3. Discussion",
+   "text": "There are several limitations in our study."
+  },
+  {
+   "sid": "s0163",
+   "section": "3. Discussion",
+   "text": "First, this meta-analysis synthesized different populations of participants, including older adults, and Alzheimer’s disease and schizophrenia patients."
+  },
+  {
+   "sid": "s0164",
+   "section": "3. Discussion",
+   "text": "The differences in the underlying conditions might be associated with different cognitive changes under curcumin intervention."
+  },
+  {
+   "sid": "s0165",
+   "section": "3. Discussion",
+   "text": "We performed a subgroup analysis to specifically address this issue, and found no significant difference among the three participant groups (Figure S1)."
+  },
+  {
+   "sid": "s0166",
+   "section": "3. Discussion",
+   "text": "Since the inflammation plays an important role in normal aging brain [80], Alzheimer’s disease [81], and schizophrenia [41], the anti-inflammatory effects of curcumin seemed similar in the three aforementioned groups."
+  },
+  {
+   "sid": "s0167",
+   "section": "3. Discussion",
+   "text": "Furthermore, a transdiagnostic meta-analysis is a common and acceptable practice if the potential heterogeneity is well-examined."
+  },
+  {
+   "sid": "s0168",
+   "section": "3. Discussion",
+   "text": "For example, Zhu et al. included older adults, Alzheimer’s disease and schizophrenia patients to evaluate the effect of curcumin in cognitive function [12], and Dauwan et al. included six different brain disorders to examine the effects of physical exercise on quality of life, depressive symptoms, and cognition [82]."
+  },
+  {
+   "sid": "s0169",
+   "section": "3. Discussion",
+   "text": "Second, the number of eligible RCTs was small, resulting in only two to six datasets being extracted in each cognitive domain."
+  },
+  {
+   "sid": "s0170",
+   "section": "3. Discussion",
+   "text": "Nevertheless, the significant benefit of curcumin in the working memory domain remained following the sensitivity analysis, indicating that the result was robust and not likely to be caused by the subjective decision of the index test."
+  },
+  {
+   "sid": "s0171",
+   "section": "3. Discussion",
+   "text": "Lastly, the RCTs in this field mostly employed the per-protocol design, which may inherently overestimate the treatment effect and underestimate the adverse-event-related dropout [83]."
+  },
+  {
+   "sid": "s0172",
+   "section": "3. Discussion",
+   "text": "In this meta-analysis, we also used a per-protocol analysis to prevent distortion of the extracted data."
+  },
+  {
+   "sid": "s0173",
+   "section": "3. Discussion",
+   "text": "In the future, for those who are designing a new RCT in this field, an intention-to-treat design is suggested to truly reflect the clinical effectiveness of curcumin."
+  },
+  {
+   "sid": "s0174",
+   "section": "4. Materials and Methods",
+   "text": "4. Materials and Methods"
+  },
+  {
+   "sid": "s0175",
+   "section": "4. Materials and Methods",
+   "text": "4.1."
+  },
+  {
+   "sid": "s0176",
+   "section": "4. Materials and Methods",
+   "text": "General Guidelines"
+  },
+  {
+   "sid": "s0177",
+   "section": "4. Materials and Methods",
+   "text": "We followed the instructions of the latest version of PRISMA 2020 guidelines (Table S1) [84] and AMSTAR 2 (Assessing the Methodological Quality of Systematic Reviews) guidelines [85]."
+  },
+  {
+   "sid": "s0178",
+   "section": "4. Materials and Methods",
+   "text": "This study was registered in https://inplasy.com/inplasy-2021-9-0085/ (accessed on 24 September 2021, registered number: INPLASY202190085) [86]."
+  },
+  {
+   "sid": "s0179",
+   "section": "4. Materials and Methods",
+   "text": "4.2."
+  },
+  {
+   "sid": "s0180",
+   "section": "4. Materials and Methods",
+   "text": "Database Searches and Identification of Eligible Papers"
+  },
+  {
+   "sid": "s0181",
+   "section": "4. Materials and Methods",
+   "text": "Two authors (I.-C.T. and K.-V.C.) made independent electronic searches in the PubMed, Embase, ClinicalKey, Cochrane CENTRAL, ProQuest, ScienceDirect, and Web of Science with keyword of (“curcumin” OR “turmeric” OR “ginger” OR “curcuma longa” OR “curcuminoid”) AND (“cognitive” OR “cognition” OR “memory” OR “learning” OR “dementia” OR “Alzheimer”) through the earliest record up to 18 August 2021."
+  },
+  {
+   "sid": "s0182",
+   "section": "4. Materials and Methods",
+   "text": "In addition, to include gray literature and unpublished data, we also performed an electronic search on the ClinicalTrials.gov platform."
+  },
+  {
+   "sid": "s0183",
+   "section": "4. Materials and Methods",
+   "text": "A detailed search strategy is provided in the Supplementary Material (Table S2)."
+  },
+  {
+   "sid": "s0184",
+   "section": "4. Materials and Methods",
+   "text": "In the initial stage, these two authors screened the titles and abstracts for eligibility through consensus."
+  },
+  {
+   "sid": "s0185",
+   "section": "4. Materials and Methods",
+   "text": "To expand the pool of potential studies, we scrutinized the reference lists of review articles [3,12,38,87] and performed further manual searches."
+  },
+  {
+   "sid": "s0186",
+   "section": "4. Materials and Methods",
+   "text": "Later, a third reviewer (P.-T.T.) was consulted in situations in which the two authors could not achieve consensus."
+  },
+  {
+   "sid": "s0187",
+   "section": "4. Materials and Methods",
+   "text": "No language restrictions were imposed."
+  },
+  {
+   "sid": "s0188",
+   "section": "4. Materials and Methods",
+   "text": "4.3."
+  },
+  {
+   "sid": "s0189",
+   "section": "4. Materials and Methods",
+   "text": "Inclusion and Exclusion Criteria"
+  },
+  {
+   "sid": "s0190",
+   "section": "4. Materials and Methods",
+   "text": "The PICO (population, intervention, comparison, and outcome) setting of the current meta-analysis included: (1) P: human adult participants (≥20 years old); (2) I: curcumin oral supplement; (3) C: placebo; and (4) O: changes in the scores of the selected cognitive function tests."
+  },
+  {
+   "sid": "s0191",
+   "section": "4. Materials and Methods",
+   "text": "To generate a recruited study list, the following inclusion criteria were used: (1) RCTs with adult human participants (≥20 years old), (2) RCTs investigating the difference in results of cognitive function tests after curcumin supplementation or placebo regimens, (3) RCTs with an intervention duration greater than or equal to 8 weeks, and (4) placebo-controlled trials."
+  },
+  {
+   "sid": "s0192",
+   "section": "4. Materials and Methods",
+   "text": "To be specific, we chose the least treatment duration of 8 weeks, which is the recommended length of curcumin supplement to take effect [88,89]."
+  },
+  {
+   "sid": "s0193",
+   "section": "4. Materials and Methods",
+   "text": "The exclusion criteria were as follows: (1) studies that were not RCTs; (2) studies that included participants <20 years old; (3) studies that did not investigate the influence of curcumin supplement and placebo regimens on cognition; (4) an introductory research review that simply reports previous studies; (5) studies with an intervention duration of less than 8 weeks; (6) studies that lacked placebo or controlled arms."
+  },
+  {
+   "sid": "s0194",
+   "section": "4. Materials and Methods",
+   "text": "4.4."
+  },
+  {
+   "sid": "s0195",
+   "section": "4. Materials and Methods",
+   "text": "Methodological Quality Appraisal"
+  },
+  {
+   "sid": "s0196",
+   "section": "4. Materials and Methods",
+   "text": "To investigate the methodological quality of the recruited studies, we used version 2 of the Cochrane risk-of-bias tool for randomized trials (RoB 2), which consists of six main items: randomization process, intervention adherence, missing outcome data, outcome measurement, selective reporting, and overall risk of bias [83]."
+  },
+  {
+   "sid": "s0197",
+   "section": "4. Materials and Methods",
+   "text": "In RoB 2′s intervention adherence section, one of the two options should be selected for literature assessment: intention-to-treat (intervention assignment) or per-protocol (intervention adherence)."
+  },
+  {
+   "sid": "s0198",
+   "section": "4. Materials and Methods",
+   "text": "In this meta-analysis, we chose a per-protocol evaluation [83]."
+  },
+  {
+   "sid": "s0199",
+   "section": "4. Materials and Methods",
+   "text": "Any discrepancy in the opinions of assessments between the two evaluators (I.-C.T. and K.-V.C.) was solved by the judgment of the third evaluator (P.-T.T.)."
+  },
+  {
+   "sid": "s0200",
+   "section": "4. Materials and Methods",
+   "text": "4.5."
+  },
+  {
+   "sid": "s0201",
+   "section": "4. Materials and Methods",
+   "text": "Primary Outcomes (Changes in Cognitive Function)"
+  },
+  {
+   "sid": "s0202",
+   "section": "4. Materials and Methods",
+   "text": "The primary outcomes were changes in cognitive function tests following at least 8-weeks of use of curcumin or placebo regimens."
+  },
+  {
+   "sid": "s0203",
+   "section": "4. Materials and Methods",
+   "text": "Cognitive function tests were categorized into nine domains, including overall performance, working memory, processing speed, language, episodic memory/visual learning, verbal memory, cognitive flexibility/problem solving, social cognition, and fluid cognition [90]."
+  },
+  {
+   "sid": "s0204",
+   "section": "4. Materials and Methods",
+   "text": "4.6."
+  },
+  {
+   "sid": "s0205",
+   "section": "4. Materials and Methods",
+   "text": "Secondary Outcomes (Withdrawal Rates and Adverse Event Rates)"
+  },
+  {
+   "sid": "s0206",
+   "section": "4. Materials and Methods",
+   "text": "The secondary outcomes were: (1) overall withdrawal rates; (2) specific withdrawal rates related to adverse effects; (3) overall adverse event rates; (4) gastrointestinal adverse event rates."
+  },
+  {
+   "sid": "s0207",
+   "section": "4. Materials and Methods",
+   "text": "For cells with zero-event, the zero was replaced by 0.5 to enable software calculation to properly include the study in to the analysis [91]."
+  },
+  {
+   "sid": "s0208",
+   "section": "4. Materials and Methods",
+   "text": "The aforementioned outcomes were quantified and synthesized using odds ratios (ORs)."
+  },
+  {
+   "sid": "s0209",
+   "section": "4. Materials and Methods",
+   "text": "4.7."
+  },
+  {
+   "sid": "s0210",
+   "section": "4. Materials and Methods",
+   "text": "Data Extraction and Management"
+  },
+  {
+   "sid": "s0211",
+   "section": "4. Materials and Methods",
+   "text": "Two independent authors (I.-C.T. and K.-V.C.) extracted data from the recruited studies, including demographic data, study design, details of curcumin supplement and placebo regimens, and the primary and secondary outcomes."
+  },
+  {
+   "sid": "s0212",
+   "section": "4. Materials and Methods",
+   "text": "In situations where the data were unavailable in the published articles and clinical trial registries, we contacted the corresponding authors to request the original data."
+  },
+  {
+   "sid": "s0213",
+   "section": "4. Materials and Methods",
+   "text": "The combination of the results from the arms using different doses of curcumin was processed according to suggestions from the Cochrane Handbook for Systematic Reviews of Interventions [92]."
+  },
+  {
+   "sid": "s0214",
+   "section": "4. Materials and Methods",
+   "text": "For studies with multiple treatment arms, those without the use of curcumin or placebo regimens were not included in the quantitative analysis [93]."
+  },
+  {
+   "sid": "s0215",
+   "section": "4. Materials and Methods",
+   "text": "4.8."
+  },
+  {
+   "sid": "s0216",
+   "section": "4. Materials and Methods",
+   "text": "Statistical Analysis"
+  },
+  {
+   "sid": "s0217",
+   "section": "4. Materials and Methods",
+   "text": "Based on the heterogeneous target populations in the recruited studies, the meta-analysis was conducted using a random-effects model [94]."
+  },
+  {
+   "sid": "s0218",
+   "section": "4. Materials and Methods",
+   "text": "The meta-analysis was performed using the Comprehensive Meta-Analysis software, version 3 (Biostat, Englewood, NJ, USA)."
+  },
+  {
+   "sid": "s0219",
+   "section": "4. Materials and Methods",
+   "text": "We chose Hedges’ g and 95% confidence intervals (95% CI) as the main effect size (ES) of the primary outcomes (cognitive function changes in different domains)."
+  },
+  {
+   "sid": "s0220",
+   "section": "4. Materials and Methods",
+   "text": "A Hedges’ g of 0.2, 0.5, and 0.8, was considered a small, moderate, and large ES, respectively [95]."
+  },
+  {
+   "sid": "s0221",
+   "section": "4. Materials and Methods",
+   "text": "We chose ORs and their 95% CIs to investigate secondary outcomes (rates of withdrawal and adverse events)."
+  },
+  {
+   "sid": "s0222",
+   "section": "4. Materials and Methods",
+   "text": "Subgroup analysis was performed based on the differences in the target populations, such as older adults, Alzheimer’s disease, and schizophrenia."
+  },
+  {
+   "sid": "s0223",
+   "section": "4. Materials and Methods",
+   "text": "I2 and Cochran’s Q statistics were used to evaluate the degree of heterogeneity among the studies."
+  },
+  {
+   "sid": "s0224",
+   "section": "4. Materials and Methods",
+   "text": "I2 values of 25%, 50%, and 75% were considered low, moderate, and high heterogeneity, respectively [96]."
+  },
+  {
+   "sid": "s0225",
+   "section": "4. Materials and Methods",
+   "text": "If there was more than one test in a specific domain, the test that best discriminated the outcome change was selected for meta-analysis inclusion by consensus of two authors (I.-C.T. and K.-V.C.)."
+  },
+  {
+   "sid": "s0226",
+   "section": "4. Materials and Methods",
+   "text": "For example, serial 7 and serial 3 subtraction tests were used for the evaluation of working memory [36]."
+  },
+  {
+   "sid": "s0227",
+   "section": "4. Materials and Methods",
+   "text": "Sensitivity analysis was also performed by substituting the representative test with other similar assessments and re-analyzed to check whether the association between the intervention and outcomes changed significantly [91]."
+  },
+  {
+   "sid": "s0228",
+   "section": "4. Materials and Methods",
+   "text": "Potential publication bias was evaluated according to the Cochrane Handbook for Systematic Reviews of Interventions [97]."
+  },
+  {
+   "sid": "s0229",
+   "section": "4. Materials and Methods",
+   "text": "We visually inspected funnel plots when there were fewer than 10 datasets."
+  },
+  {
+   "sid": "s0230",
+   "section": "4. Materials and Methods",
+   "text": "Egger’s regression tests were performed when there were 10 or more datasets."
+  },
+  {
+   "sid": "s0231",
+   "section": "4. Materials and Methods",
+   "text": "A two-tailed p-value less than 0.05 was considered statistically significant."
+  },
+  {
+   "sid": "s0232",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0233",
+   "section": "5. Conclusions",
+   "text": "Following at least 8 weeks of nutritional supplementation, curcumin was found to improve working memory more than a placebo regimen."
+  },
+  {
+   "sid": "s0234",
+   "section": "5. Conclusions",
+   "text": "The results in the cognitive domain of processing speed were notable, with a borderline p-value, which may be significant if further trials are included."
+  },
+  {
+   "sid": "s0235",
+   "section": "5. Conclusions",
+   "text": "Moreover, curcumin was associated with higher odds of gastrointestinal AEs than the placebo regimen."
+  },
+  {
+   "sid": "s0236",
+   "section": "5. Conclusions",
+   "text": "Future RCTs should be designed and reported under the intention-to-treat principle to better reflect the true effectiveness of curcumin in the real world."
+  },
+  {
+   "sid": "s0237",
+   "section": "Back matter",
+   "text": "Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+  },
+  {
+   "sid": "s0238",
+   "section": "Back matter",
+   "text": "The following are available online at https://www.mdpi.com/article/10.3390/ph14121235/s1, Figure S1: Subgroup analysis forest plot of the effect of curcumin on overall cognitive performance grouped by the participants’ characteristics, Figure S2: Forest plot of the effect of curcumin on working memory using serial 3 as the index test in Cox et al.’s study, Figure S3: Forest plot of the effect of curcumin on working memory using virtual Morris water maze (vMWM) task as the index text in Cox et al.’s study, Figure S4: Forest plot of the effect of curcumin on language, Figure S5: Forest plot of the effect of curcumin on episodic memory/visual learning, Figure S6: Forest plot of the effect of curcumin on verbal memory, Figure S7: Forest plot of the effect of curcumin on cognitive flexibility/problem solving, Figure S8: Forest plot of the effect of curcumin on withdrawal rate compared with the placebo, Figure S9: Forest plot of the effect of curcumin on adverse event-related withdrawal rate compared with the placebo, Figure S10: Forest plot of the effect of curcumin on adverse event rate compared with the placebo, Figure S11: Funnel plot of the studies evaluating overall cognitive performance, Figure S12: Funnel plot of the studies evaluating working memory, Figure S13: Funnel plot of the studies evaluating processing speed, Figure S14: Funnel plot of the studies evaluating episodic memory/visual learning, Figure S15: Funnel plot of the studies evaluating verbal memory, Figure S16: Funnel plot of the studies evaluating cognitive flexibility/problem solving, Figure S17: Funnel plot of the studies evaluating withdrawal rate, Figure S18: Funnel plot of the studies evaluating the adverse event-related withdrawal rate, Figure S19: Funnel plot of studies the evaluating the adverse event rate, Figure S20: Funnel plot of the studies evaluating the gastrointestinal adverse event rate, Table S1: Excluded studies and reasons, Table S2: PRISMA Checklist, Table S3: Keywords and search results in different databases."
+  },
+  {
+   "sid": "s0239",
+   "section": "Back matter",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0240",
+   "section": "Author Contributions",
+   "text": "Data curation, I.-C.T., P.-T.T. and K.-V.C.; formal analysis, I.-C.T. and K.-V.C.; investigation, C.-W.H., C.-H.C., P.-T.T. and K.-V.C.; methodology, C.-W.H., P.-T.T. and K.-V.C.; software, I.-C.T. and P.-T.T.; supervision, P.-T.T. and K.-V.C.; validation, C.-W.H., P.-T.T. and K.-V.C.; writing—original draft, I.-C.T.; writing—review and editing, C.-W.H., C.-H.C., P.-T.T. and K.-V.C."
+  },
+  {
+   "sid": "s0241",
+   "section": "Author Contributions",
+   "text": "All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0242",
+   "section": "Funding",
+   "text": "This work was funded by National Taiwan University Hospital, Bei-Hu Branch; Ministry of Science and Technology (MOST 106-2314-B-002-180-MY3 and 109-2314-B-002-114-MY3); and the Taiwan Society of Ultrasound in Medicine."
+  },
+  {
+   "sid": "s0243",
+   "section": "Funding",
+   "text": "APC was funded by Ministry of Science and Technology and Taiwan Society of Ultrasound in Medicine."
+  },
+  {
+   "sid": "s0244",
+   "section": "Institutional Review Board Statement",
+   "text": "This meta-analysis did not intervene or interact with humans nor collect identifiable private information, and thus does not require institutional review board approval."
+  },
+  {
+   "sid": "s0245",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0246",
+   "section": "Data Availability Statement",
+   "text": "Data is contained within the article and Supplementary Files."
+  },
+  {
+   "sid": "s0247",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflict of interest."
+  }
+ ]
+}

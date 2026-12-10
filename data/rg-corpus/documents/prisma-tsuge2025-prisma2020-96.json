@@ -1,0 +1,1238 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-96",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Brain-machine interface-based training for improving upper extremity function after stroke: A meta-analysis of randomized controlled trials",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_96",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9381818",
+  "doi": "10.3389/fnins.2022.949575",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "86a6b6f97884c98402f4497aeb38906327fe3c489acb9899d6485f27dd68fae5",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Brain-machine interface-based training for improving upper extremity function after stroke: A meta-analysis of randomized controlled trials"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Background"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Upper extremity dysfunction after stroke is an urgent clinical problem that greatly affects patients' daily life and reduces their quality of life."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "As an emerging rehabilitation method, brain-machine interface (BMI)-based training can extract brain signals and provide feedback to form a closed-loop rehabilitation, which is currently being studied for functional restoration after stroke."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "However, there is no reliable medical evidence to support the effect of BMI-based training on upper extremity function after stroke."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "This review aimed to evaluate the efficacy and safety of BMI-based training for improving upper extremity function after stroke, as well as potential differences in efficacy of different external devices."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "English-language literature published before April 1, 2022, was searched in five electronic databases using search terms including “brain-computer/machine interface”, “stroke” and “upper extremity.” The identified articles were screened, data were extracted, and the methodological quality of the included trials was assessed."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Meta-analysis was performed using RevMan 5.4.1 software."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "The GRADE method was used to assess the quality of the evidence."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "Results"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "A total of 17 studies with 410 post-stroke patients were included."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "Meta-analysis showed that BMI-based training significantly improved upper extremity motor function [standardized mean difference (SMD) = 0.62; 95% confidence interval (CI) (0.34, 0.90); I2 = 38%; p < 0.0001; n = 385; random-effects model; moderate-quality evidence]."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Subgroup meta-analysis indicated that BMI-based training significantly improves upper extremity motor function in both chronic [SMD = 0.68; 95% CI (0.32, 1.03), I2 = 46%; p = 0.0002, random-effects model] and subacute [SMD = 1.11; 95%CI (0.22, 1.99); I2 = 76%; p = 0.01; random-effects model] stroke patients compared with control interventions, and using functional electrical stimulation (FES) [SMD = 1.11; 95% CI (0.67, 1.54); I2 = 11%; p < 0.00001; random-effects model]or visual feedback [SMD = 0.66; 95% CI (0.2, 1.12); I2 = 4%; p = 0.005; random-effects model;] as the feedback devices in BMI training was more effective than using robot."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "In addition, BMI-based training was more effective in improving patients' activities of daily living (ADL) than control interventions [SMD = 1.12; 95% CI (0.65, 1.60); I2 = 0%; p < 0.00001; n = 80; random-effects model]."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "There was no statistical difference in the dropout rate and adverse effects between the BMI-based training group and the control group."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "BMI-based training improved upper limb motor function and ADL in post-stroke patients."
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "text": "BMI combined with FES or visual feedback may be a better combination for functional recovery than robot."
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "text": "BMI-based trainings are well-tolerated and associated with mild adverse effects."
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "text": "Stroke is the second cause of death and the leading cause of disability worldwide (GBD Stroke Collaborators, 2021)."
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "text": "Most stroke survivors suffer varying degrees of disability, which can greatly affect their functional independence, quality of life, and increase the burden of nursing care (Bejot et al., 2016; Mutai et al., 2016; Purton et al., 2021)."
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "text": "Of these, nearly 80% of post-stroke persons have upper extremity dysfunction that gravely affects their ability to perform activities of daily living (ADL), as well as social participation (Feigin, 2008)."
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "text": "Various rehabilitation approaches have been proposed to promote upper limb motor recovery, such as constraint-induced motor therapy (CIMT), and task-oriented training (Winstein et al., 2016)."
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "text": "However, these rehabilitation strategies are limited for individuals with severe motor dysfunction (Corbetta et al., 2015)."
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "text": "For such patients, mirror therapy (Thieme et al., 2018), motor imagery (Guerra et al., 2017), action observation therapy (Ertelt et al., 2007; Tani et al., 2018), electrical/magnetic stimulation (Dawson et al., 2016; Kang et al., 2016; Lu et al., 2022) (e.g., non-invasive brain stimulation, or vagus nerve stimulation) are alternative approaches and those may enhance the reorganization of function in damaged neural networks to minimize motor deficits."
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "text": "In recent years, novel rehabilitation technologies, such as virtual reality (Ikbali Afsar et al., 2018), robot-assisted therapy, and BMI-based training, have been proposed for post-stroke rehabilitation, which can active engagement of patients as well as their motivation compared to conventional rehabilitation (Levin et al., 2010)."
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "text": "BMI is a novel technique that captures brain activity while performing or attempting to perform motor and/or cognitive tasks, and processing it into useful feedback (Chamola et al., 2020)."
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "text": "This feedback can be expressed in many forms, including feedback of a visual (Verbaarschot et al., 2021), auditory (Hubner et al., 2018) or tactile nature (Fleury et al., 2020), or even control signals for external devices (Vilela and Hochberg, 2020)."
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "text": "BMI can be invasive or non-invasive and due to safety and ethical issues, non-invasive may be more promising for clinical applications."
+  },
+  {
+   "sid": "s0031",
+   "section": "Introduction",
+   "text": "Among non-invasive systems, EEG is one of the best candidates because of its low cost, portability, and ability to extract many signal features that convey brain activity (van Dokkum et al., 2015)."
+  },
+  {
+   "sid": "s0032",
+   "section": "Introduction",
+   "text": "Sensorimotor rhythm (SMR), an oscillatory rhythm of synchronized brain activity of 8–30 Hz above the sensorimotor cortex that change with movement and/or movement imagery (Lu et al., 2013), is a critical EEG signal that correlates closely with motor area activation during real and imagined movements (McFarland and Wolpaw, 2011)."
+  },
+  {
+   "sid": "s0033",
+   "section": "Introduction",
+   "text": "Pattern changes in SMR amplitude (asynchronous or synchronous) can trigger external devices through the BMI system to display real-time sensory feedback or perform predetermined actions."
+  },
+  {
+   "sid": "s0034",
+   "section": "Introduction",
+   "text": "In general, BMI can be divided into two categories according to its role: being an effective tool to replace or substitute for a lost function (Assistive BMI), such as assistive communication tools for people with paralysis (Chaudhary et al., 2021), and serving as a novel technology to strengthen damaged neural pathways or induce cortical plasticity (Rehabilitative BMI)."
+  },
+  {
+   "sid": "s0035",
+   "section": "Introduction",
+   "text": "In post-stroke patients, we prefer to use BMI in training to promote neuroplasticity and motor regeneration."
+  },
+  {
+   "sid": "s0036",
+   "section": "Introduction",
+   "text": "Since the first case report on the feasibility of combining BMI and FES for post-stroke patients in 2009 (Daly et al., 2009), a growing number of human BMI studies demonstrate the great potential of this technology in restoring movement (Lyukmanov et al., 2018; Chung et al., 2020; Li et al., 2021)."
+  },
+  {
+   "sid": "s0037",
+   "section": "Introduction",
+   "text": "Most post-stroke upper limb rehabilitation programs use non-invasive BMI systems combined with feedback devices, such as FES (Li et al., 2014; Kim et al., 2016; Biasiucci et al., 2018; Lee et al., 2020), robot (Ang et al., 2015; Cheng et al., 2020), or visual display (Mihara et al., 2013; Pichiorri et al., 2015) to facilitate motor recovery."
+  },
+  {
+   "sid": "s0038",
+   "section": "Introduction",
+   "text": "However, the controversy surrounding the effectiveness of BMI-based training for post-stroke upper extremity dysfunction persists due to the different types of experimental clinical studies and the wide variation in the quality of the literature."
+  },
+  {
+   "sid": "s0039",
+   "section": "Introduction",
+   "text": "In recent years, although some meta-analyses have investigated the effect of BMI-based training on upper limb motor function after stroke (Cervera et al., 2018; Bai et al., 2020; Yang W. et al., 2021; Mansour et al., 2022; Nojima et al., 2022), there are limitations such as the small sample size included in the study and the failure to provide a level of evidence."
+  },
+  {
+   "sid": "s0040",
+   "section": "Introduction",
+   "text": "In addition, we found data extraction errors in a study analyzing the efficacy of BMI in different stroke stages (Yang W. et al., 2021)."
+  },
+  {
+   "sid": "s0041",
+   "section": "Introduction",
+   "text": "The evidence related to the immediate and/or long-term effects of BMI in other aspects (e.g., spasticity, activities of daily living, etc.) is also inconclusive."
+  },
+  {
+   "sid": "s0042",
+   "section": "Introduction",
+   "text": "In this review, we performed a more comprehensive inclusion (17RCTs) covering RCTs from previously published meta-analyses, in addition to two uncited studies Wang et al. (2018) and Li et al. (2022)."
+  },
+  {
+   "sid": "s0043",
+   "section": "Introduction",
+   "text": "We aim to provide updated and higher quality evidence on the effectiveness and safety of BMI-based training in improving function in post-stroke patients."
+  },
+  {
+   "sid": "s0044",
+   "section": "Introduction",
+   "text": "We focus the meta-analysis on the following aspects: (1) to investigate the immediate clinical effects of BMI-based training on improving upper limb motor function in hemiplegia; (2) to investigate the potential differences in treatment effects caused by different external device of BMI (e.g., BMI combined with FES and BMI combined with robot); (3) to investigate the immediate clinical effects of BMI-based training on improving activities of daily living in post-stroke patients."
+  },
+  {
+   "sid": "s0045",
+   "section": "Introduction",
+   "text": "In addition, we analyzed adverse effects and shedding in RCTs to provide evidence for the safety and acceptance of this novel technology, considering its widespread use in clinical settings."
+  },
+  {
+   "sid": "s0046",
+   "section": "Materials and methods",
+   "text": "Materials and methods"
+  },
+  {
+   "sid": "s0047",
+   "section": "Materials and methods",
+   "text": "The review process was confirmed using a checklist in the PRISMA statement for reviews (Ardern et al., 2022)."
+  },
+  {
+   "sid": "s0048",
+   "section": "Materials and methods",
+   "text": "Search strategies"
+  },
+  {
+   "sid": "s0049",
+   "section": "Materials and methods",
+   "text": "The meta-analysis included RCTs that investigated the effects of BMI-based training on upper limb function after stroke which were published in peer-reviewed journals and in English."
+  },
+  {
+   "sid": "s0050",
+   "section": "Materials and methods",
+   "text": "Articles were retrieved from five databases until April 1, 2022 (PubMed, Web of Science, Embase, Scopus, and Cochrane Library) using the following keywords that included “upper extremity,” “stroke,” and “brain-computer/machine interface.” We also performed a manual search, including screening reference lists of previous systematic reviews and meta-analysis, to retrieve additional relevant articles for analysis."
+  },
+  {
+   "sid": "s0051",
+   "section": "Materials and methods",
+   "text": "Inclusion and exclusion criteria"
+  },
+  {
+   "sid": "s0052",
+   "section": "Materials and methods",
+   "text": "Two review authors independently assessed the methodological quality of the included studies."
+  },
+  {
+   "sid": "s0053",
+   "section": "Materials and methods",
+   "text": "We recorded and resolved any disagreements through discussions with a third reviewer."
+  },
+  {
+   "sid": "s0054",
+   "section": "Materials and methods",
+   "text": "The inclusion criteria for this study were as follows:"
+  },
+  {
+   "sid": "s0055",
+   "section": "Materials and methods",
+   "text": "(1) Subjects of the study were adults with stroke diagnosed by computed tomography (CT) or magnetic resonance imaging (MRI)."
+  },
+  {
+   "sid": "s0056",
+   "section": "Materials and methods",
+   "text": "(2) A randomized controlled trial."
+  },
+  {
+   "sid": "s0057",
+   "section": "Materials and methods",
+   "text": "(3) BMI training was performed in more than one session."
+  },
+  {
+   "sid": "s0058",
+   "section": "Materials and methods",
+   "text": "(4) the experimental group involving BMI intervention for the upper limb and the control intervention could be sham BMI training or conventional training without BMI"
+  },
+  {
+   "sid": "s0059",
+   "section": "Materials and methods",
+   "text": "(5) used Fugl–Meyer Assessment Scale (FMA) or Modified Brathel Index (MBI) as an outcome measure."
+  },
+  {
+   "sid": "s0060",
+   "section": "Materials and methods",
+   "text": "The exclusion criteria for this study were as follows:"
+  },
+  {
+   "sid": "s0061",
+   "section": "Materials and methods",
+   "text": "(1) Studies in which both experimental and control groups used BMI therapy."
+  },
+  {
+   "sid": "s0062",
+   "section": "Materials and methods",
+   "text": "(2) Neither pre-and post-intervention FMA nor MBI scores were available."
+  },
+  {
+   "sid": "s0063",
+   "section": "Materials and methods",
+   "text": "(3) redundant report."
+  },
+  {
+   "sid": "s0064",
+   "section": "Materials and methods",
+   "text": "Data extraction"
+  },
+  {
+   "sid": "s0065",
+   "section": "Materials and methods",
+   "text": "Duplicates were first eliminated and the remaining retrieved articles were independently screened by two researchers using the same inclusion and exclusion criteria by reviewing titles and abstracts, and eligible articles were screened in full for final inclusion."
+  },
+  {
+   "sid": "s0066",
+   "section": "Materials and methods",
+   "text": "Articles for which the abstract did not provide sufficient information were selected for full-text analysis."
+  },
+  {
+   "sid": "s0067",
+   "section": "Materials and methods",
+   "text": "Discrepancies were resolved through discussion or consultation with a third investigator."
+  },
+  {
+   "sid": "s0068",
+   "section": "Materials and methods",
+   "text": "The following information was extracted from each study."
+  },
+  {
+   "sid": "s0069",
+   "section": "Materials and methods",
+   "text": "(1) publication information (study authors, year of publication); (2) participant characteristics (age, duration of onset, and sample size) (3) intervention information (type of BMI-based intervention, intervention in the control group, and intervention parameters); and (4) outcome measures [Fugl–Meyer Assessment Scale of Upper Extremity (FMA-UE), MBI, adverse effects and dropout rate]."
+  },
+  {
+   "sid": "s0070",
+   "section": "Materials and methods",
+   "text": "Due to differences in the duration of intervention and follow-up assessments among studies, we extracted the pre-and post-intervention assessments as parameters for analysis of immediate clinical effects."
+  },
+  {
+   "sid": "s0071",
+   "section": "Materials and methods",
+   "text": "Similarly, only adverse effects and shedding that occurred during the intervention were counted."
+  },
+  {
+   "sid": "s0072",
+   "section": "Materials and methods",
+   "text": "Risk of bias and quality of outcomes assessment"
+  },
+  {
+   "sid": "s0073",
+   "section": "Materials and methods",
+   "text": "Two investigators independently reviewed the included studies and assessed the methodological quality, a third reviewer recorded and resolved any discrepancies in the results."
+  },
+  {
+   "sid": "s0074",
+   "section": "Materials and methods",
+   "text": "Because all the studies were RCTs, the Cochrane Handbook for Systematic Reviews of Interventions was used to assess the risk of bias, consisting of random sequence generation, allocation concealment, blinding of participants and personnel, blinding of outcome assessment, incomplete outcome data, selective reporting, and other sources of bias (Higgins et al., 2011; Corbett et al., 2014)."
+  },
+  {
+   "sid": "s0075",
+   "section": "Materials and methods",
+   "text": "The Grading of Recommendations Assessment, Development and Evaluation (GRADE) guidelines for systematic reviews were used to evaluate the quality of outcomes (Guyatt et al., 2008)."
+  },
+  {
+   "sid": "s0076",
+   "section": "Materials and methods",
+   "text": "Outcome measures"
+  },
+  {
+   "sid": "s0077",
+   "section": "Materials and methods",
+   "text": "Outcome measures for the efficacy of therapy were as follows: (1) FMA-UE; (2) MBI; (3) adverse effects; (4) dropout rate."
+  },
+  {
+   "sid": "s0078",
+   "section": "Materials and methods",
+   "text": "The FMA-UE, with a sum of 66 points, is a well-designed, valid, and feasible assessment scale that is now widely used in the clinical assessment of upper extremity motor function (Gladstone et al., 2002; Platz et al., 2005)."
+  },
+  {
+   "sid": "s0079",
+   "section": "Materials and methods",
+   "text": "MBI is a five-level rating scale and evaluates the functional independence and autonomy of the subjects in 10 activities, including (1) bathing (2) personal grooming (3) feeding (4) dressing and undressing (5) bowel, and (6) bladder continence (7) getting on/off the toilet (8) stair climbing (9) moving from wheelchair to bed and return (10) walking."
+  },
+  {
+   "sid": "s0080",
+   "section": "Materials and methods",
+   "text": "With high reliability and stability in people of different sexes and ages (Yang H. et al., 2021)."
+  },
+  {
+   "sid": "s0081",
+   "section": "Materials and methods",
+   "text": "Statistical analyses"
+  },
+  {
+   "sid": "s0082",
+   "section": "Materials and methods",
+   "text": "All statistical analysis used the RevMan 5.4.1 statistical software (The Nordic Cochrane Center, The Cochrane Collaboration, Copenhagen, Denmark)."
+  },
+  {
+   "sid": "s0083",
+   "section": "Materials and methods",
+   "text": "For the continuous variable, FMA-UE and MBI were expressed as standardized mean differences (SMD) and 95% confidence intervals (CIs)."
+  },
+  {
+   "sid": "s0084",
+   "section": "Materials and methods",
+   "text": "If the mean change score and standardized differences (SD) were not available, but the assessment results regarding pre-and post-intervention were available, we transformed the pre/post-intervention scores to a mean change score and SD following the recommendation in the Cochrane Handbook for Systematic Reviews of Interventions."
+  },
+  {
+   "sid": "s0085",
+   "section": "Materials and methods",
+   "text": "For dichotomous variables (adverse events and shedding), risk ratios (RR) or odds ratio (OR) and 95% CIs were used as statistical tools for efficacy analysis and effect sizes, respectively."
+  },
+  {
+   "sid": "s0086",
+   "section": "Materials and methods",
+   "text": "The effect size was quantified as large (SMD > 0.8), medium (SMD 0.5–0.8), or small (SMD 0.2–0.5)."
+  },
+  {
+   "sid": "s0087",
+   "section": "Materials and methods",
+   "text": "Heterogeneity in the intervention effect was inevitable because of the different study designs and the I2 statistic was used as a measure of heterogeneity indicating the percentage of total variability in a set of effect sizes caused by true heterogeneity (i.e., variation between studies) (Huedo-Medina et al., 2006)."
+  },
+  {
+   "sid": "s0088",
+   "section": "Materials and methods",
+   "text": "Values of I2 were used at 25, 50, and 75% to represent low, moderate, and considerable heterogeneity, respectively."
+  },
+  {
+   "sid": "s0089",
+   "section": "Materials and methods",
+   "text": "A fixed-effects model for data pooling was used if the I2 statistic was below 50%, which meant that there was acceptable heterogeneity across the included studies."
+  },
+  {
+   "sid": "s0090",
+   "section": "Materials and methods",
+   "text": "In contrast, the random-effects model was used if the I2 statistic was above 50% and then subgroup analysis or sensitivity analysis was performed to determine the source of heterogeneity."
+  },
+  {
+   "sid": "s0091",
+   "section": "Results",
+   "text": "Results"
+  },
+  {
+   "sid": "s0092",
+   "section": "Results",
+   "text": "Literature search and study characteristics"
+  },
+  {
+   "sid": "s0093",
+   "section": "Results",
+   "text": "A flowchart depicting the selected studies is shown in Figure 1."
+  },
+  {
+   "sid": "s0094",
+   "section": "Results",
+   "text": "We obtained 1,155 articles from the database search and additional records, and after adjusting for duplicated articles, the titles and abstracts of 594 publications were screened."
+  },
+  {
+   "sid": "s0095",
+   "section": "Results",
+   "text": "Of these, 54 articles were assessed for eligibility by full-text screening, and 37 articles were excluded based on the inclusion criteria."
+  },
+  {
+   "sid": "s0096",
+   "section": "Results",
+   "text": "The remaining 17 articles were retained for qualitative synthesis."
+  },
+  {
+   "sid": "s0097",
+   "section": "Results",
+   "text": "PRISMA flowchart of the study selection process."
+  },
+  {
+   "sid": "s0098",
+   "section": "Results",
+   "text": "RCT, randomized controlled trials; BMI, brain-machine interface."
+  },
+  {
+   "sid": "s0099",
+   "section": "Results",
+   "text": "Table 1 shows the characteristics of the 17 studies included in this meta-analysis with a total of 410 participants (study sample sizes ranging from 10 to 74)."
+  },
+  {
+   "sid": "s0100",
+   "section": "Results",
+   "text": "Subjects included in this review were patients with first ischemic or hemorrhagic stroke (cortical and subcortical) confirmed by CT or MRI with a moderate-to-severe disability."
+  },
+  {
+   "sid": "s0101",
+   "section": "Results",
+   "text": "The mean age ranged from 41.6 ± 12.0 to 66.3 ± 4.53."
+  },
+  {
+   "sid": "s0102",
+   "section": "Results",
+   "text": "With 6 months as the cut-off point between the subacute and chronic phases of the stroke, 11 studies were conducted on chronic stroke patients (Mihara et al., 2013; Ramos-Murguialday et al., 2013; Ang et al., 2014, 2015; Kim et al., 2016; Biasiucci et al., 2018; Lin et al., 2018; Wang et al., 2018; Cheng et al., 2020; Lee et al., 2020; Miao et al., 2020), four studies were conducted on subacute stroke patients (Li et al., 2014; Pichiorri et al., 2015; Wu et al., 2019; Chen et al., 2020), and 2 studies included both chronic and subacute stroke patients (Frolov et al., 2017; Li et al., 2022)."
+  },
+  {
+   "sid": "s0103",
+   "section": "Results",
+   "text": "In 16 of the 17 studies, the BMI system relied on electroencephalography (EEG) to detect task-related changes in SMR."
+  },
+  {
+   "sid": "s0104",
+   "section": "Results",
+   "text": "Another study used near-infrared spectroscopy (NIRS) to measure task-related changes in oxygen production and deoxygenated hemoglobin levels from the sensorimotor cortex (Mihara et al., 2013)."
+  },
+  {
+   "sid": "s0105",
+   "section": "Results",
+   "text": "Signals of detected motor intention were used to trigger sensory feedback provided by external devices [orthotics, robotics, functional electrical stimulation, tactile knobs, auditory, visual feedback, or Motion Tracking Device-Virtual Reality (MTD-VR)]."
+  },
+  {
+   "sid": "s0106",
+   "section": "Results",
+   "text": "The duration of treatment ranged from 2 to 8 weeks, with most studies intervening for 4 weeks and total BMI-based treatment time ranging from 2 to 27 h."
+  },
+  {
+   "sid": "s0107",
+   "section": "Results",
+   "text": "Characteristics of the randomized controlled studies."
+  },
+  {
+   "sid": "s0108",
+   "section": "Results",
+   "text": "The quality assessment of the included RCTs is shown in Figures 2, 3."
+  },
+  {
+   "sid": "s0109",
+   "section": "Results",
+   "text": "Performance of each type of bias in all studies."
+  },
+  {
+   "sid": "s0110",
+   "section": "Results",
+   "text": "Summary plot of bias in all studies."
+  },
+  {
+   "sid": "s0111",
+   "section": "Results",
+   "text": "Meta-analysis of treatment effect"
+  },
+  {
+   "sid": "s0112",
+   "section": "Results",
+   "text": "The default study event in Revman 5.4.1 software is “adverse event”, and the default forest plot is “Favours experimental” on the left side of the horizontal coordinate and “Favours control” on the right side of the horizontal coordinate.“ However, our study is actually a ”favorable event“, so in the forest plot that appears below, we changed Revman's default to ”Favours control“ on the left side of the horizontal coordinate and ”Favours experimental“ on the right side of the horizontal coordinate."
+  },
+  {
+   "sid": "s0113",
+   "section": "Results",
+   "text": "Efficacy of BMI on upper limb motor function"
+  },
+  {
+   "sid": "s0114",
+   "section": "Results",
+   "text": "All included studies used FMA-UE as an outcome measure of upper limb motor function."
+  },
+  {
+   "sid": "s0115",
+   "section": "Results",
+   "text": "Seventeen studies involving a total of 410 patients with upper limb motor impairment after stroke evaluated the effect of BMI on FMA-UE."
+  },
+  {
+   "sid": "s0116",
+   "section": "Results",
+   "text": "The number of groups that showed improvements above minimal clinically important difference (MCID = 5.25) was eight and five for BMI-based training groups and control groups, respectively."
+  },
+  {
+   "sid": "s0117",
+   "section": "Results",
+   "text": "The SMD favors BMI-based training vs. control interventions in 15 out of 17 studies."
+  },
+  {
+   "sid": "s0118",
+   "section": "Results",
+   "text": "The combined intervention effect showed that BMI-based training significantly improved upper limb motor function [SMD = 0.75; 95% CI (0.39, 1.10); I2 = 62%; p < 0.0001; random-effects model]."
+  },
+  {
+   "sid": "s0119",
+   "section": "Results",
+   "text": "We observed considerable heterogeneity (I2 = 62%)."
+  },
+  {
+   "sid": "s0120",
+   "section": "Results",
+   "text": "The sensitivity analysis (removing the single-study method) revealed that the main source of heterogeneity was the study by Wu et al. (2019) with an SMD of 3.48."
+  },
+  {
+   "sid": "s0121",
+   "section": "Results",
+   "text": "After excluding this study, the heterogeneity was reduced significantly (I2 = 38%)."
+  },
+  {
+   "sid": "s0122",
+   "section": "Results",
+   "text": "The results also showed that BMI-based training significantly improved upper limb motor function [SMD = 0.62, 95% CI (0.34, 0.90); p < 0.0001; random-effects mode; Figure 4], and the funnel plot became symmetrical (Figure 5)."
+  },
+  {
+   "sid": "s0123",
+   "section": "Results",
+   "text": "According to the GRADE, the overall level of evidence for the effect of BMI-based training on upper limb motor function is “Moderate” (Table 2)."
+  },
+  {
+   "sid": "s0124",
+   "section": "Results",
+   "text": "Forest plot for upper lime motor function (Exclude Wu et al.)."
+  },
+  {
+   "sid": "s0125",
+   "section": "Results",
+   "text": "Funnel plot for the publication bias of upper lime motor function."
+  },
+  {
+   "sid": "s0126",
+   "section": "Results",
+   "text": "GRADE quality of evidence assessment of individual outcome indicators for the efficacy of BMI-based training in the treatment of upper limb dysfunction."
+  },
+  {
+   "sid": "s0127",
+   "section": "Results",
+   "text": "Subgroup analysis of different post-stroke times"
+  },
+  {
+   "sid": "s0128",
+   "section": "Results",
+   "text": "We analyzed the effect of BMI-based training on upper extremity function in patients at different post-stroke times (chronic or subacute)."
+  },
+  {
+   "sid": "s0129",
+   "section": "Results",
+   "text": "Sixteen studies involving a total of 386 patients after stroke were included in the subgroup analysis."
+  },
+  {
+   "sid": "s0130",
+   "section": "Results",
+   "text": "For the subgroup analysis (As shown in Figure 6), the results indicated that BMI-based training had a better effect on upper extremity motor function in both chronic [SMD = 0.68; 95% CI (0.32, 1.03), I2 = 46%; p = 0.0002, random-effects model] and subacute [SMD = 1.11; 95%CI (0.22, 1.99); I2 = 76%; p = 0.01; random-effects model] stroke patients compared with control interventions."
+  },
+  {
+   "sid": "s0131",
+   "section": "Results",
+   "text": "In subacute stroke patients, BMI-based training showed greater efficacy differences than control interventions, although the difference between the two phases was not significant (p = 0.38)."
+  },
+  {
+   "sid": "s0132",
+   "section": "Results",
+   "text": "Forest plot for subgroup analysis for upper lime motor function: subacute vs. chronic phase."
+  },
+  {
+   "sid": "s0133",
+   "section": "Results",
+   "text": "Subgroup analysis of different external devices"
+  },
+  {
+   "sid": "s0134",
+   "section": "Results",
+   "text": "We analyzed the effect of BMI combined with the different external devices on upper extremity function in post-stroke patients."
+  },
+  {
+   "sid": "s0135",
+   "section": "Results",
+   "text": "We divided external devices into three categories: robot, FES, and visual feedback (As shown in Figure 7), the results indicated that the smallest difference between experimental and control groups can be found for the BMI-robot with an SMD of 0.59, whereas the major difference between the study arms is obtained for BMI-FES subgroup with an SMD of 1.11."
+  },
+  {
+   "sid": "s0136",
+   "section": "Results",
+   "text": "Compared with control interventions, BMI combined with FES [SMD = 1.11; 95% CI (0.67, 1.54); I2 = 11%; p < 0.00001; random-effects model]or visual feedback [SMD = 0.66; 95% CI (0.2, 1.12); I2 = 4%; p = 0.005; random-effects model] had a larger effect on up limb motor function recovery."
+  },
+  {
+   "sid": "s0137",
+   "section": "Results",
+   "text": "Whereas, BMI-robot did not show greater efficacy in improving upper extremity function compared to control interventions [SMD = 0.59; 95% CI (−0.03, 1.21); I2 = 75%; p = 0.06; random effects model)."
+  },
+  {
+   "sid": "s0138",
+   "section": "Results",
+   "text": "Forest plot for subgroup analysis for upper lime motor function: different external devices: Robot vs. FES (functional electrical stimulation) vs. visual feedback."
+  },
+  {
+   "sid": "s0139",
+   "section": "Results",
+   "text": "Efficacy of BMI on modified barthel index"
+  },
+  {
+   "sid": "s0140",
+   "section": "Results",
+   "text": "Three studies involving a total of 80 post-stroke patients evaluated the effect of BMI-based training on MBI."
+  },
+  {
+   "sid": "s0141",
+   "section": "Results",
+   "text": "The results are presented in a forest plot (Figure 8)."
+  },
+  {
+   "sid": "s0142",
+   "section": "Results",
+   "text": "In two of the three studies, the improvement in MBI scores in the experimental group exceeded the minimal clinically important difference (MCID = 4.26)."
+  },
+  {
+   "sid": "s0143",
+   "section": "Results",
+   "text": "The combined intervention effect showed that BMI-based training significantly improved ADL [SMD = 1.12; 95% CI (0.65, 1.60); I2 = 0%; p < 0.00001; random-effects model] compared to control interventions."
+  },
+  {
+   "sid": "s0144",
+   "section": "Results",
+   "text": "According to the GRADE, the overall level of evidence for the effect of BMI-based training on MBI is “Moderate” (Table 2)."
+  },
+  {
+   "sid": "s0145",
+   "section": "Results",
+   "text": "Forest plot for Modified Brathel Index."
+  },
+  {
+   "sid": "s0146",
+   "section": "Results",
+   "text": "Meta-analysis of adverse effects"
+  },
+  {
+   "sid": "s0147",
+   "section": "Results",
+   "text": "No serious adverse effects were reported in any of the included studies."
+  },
+  {
+   "sid": "s0148",
+   "section": "Results",
+   "text": "Of the remaining four studies, three reported slight discomforts such as mild transient seizures (Ang et al., 2014), headache (Frolov et al., 2017), elevated blood pressure (Frolov et al., 2017), and hypersensitivity to electrode pads (Li et al., 2014) in subjects receiving BMI-based training, and two studies reported slight discomforts such as hemiplegic shoulder pain (Ang et al., 2015) and headache (Frolov et al., 2017) in subjects receiving the control intervention."
+  },
+  {
+   "sid": "s0149",
+   "section": "Results",
+   "text": "There was no heterogeneity between studies (I2 = 0%)."
+  },
+  {
+   "sid": "s0150",
+   "section": "Results",
+   "text": "The results showed no differences in adverse effects between the BMI-based approaches group and the control group [OR = 1.41; 95% CI (0.35, 5.64); p = 0.63; fixed-effects model."
+  },
+  {
+   "sid": "s0151",
+   "section": "Results",
+   "text": "Figure 9]."
+  },
+  {
+   "sid": "s0152",
+   "section": "Results",
+   "text": "According to the GRADE, the overall level of evidence for the effect of BMI-based training on adverse effects is “High” (Table 2)."
+  },
+  {
+   "sid": "s0153",
+   "section": "Results",
+   "text": "Forest plot for adverse effects."
+  },
+  {
+   "sid": "s0154",
+   "section": "Results",
+   "text": "Dropout rate"
+  },
+  {
+   "sid": "s0155",
+   "section": "Results",
+   "text": "Eight studies involving a total of 220 patients with post-stroke upper limb dysfunction evaluated the effect of BMI-based approaches on the dropout rate."
+  },
+  {
+   "sid": "s0156",
+   "section": "Results",
+   "text": "Heterogeneity of included studies was low (I2 = 0%), and therefore a fixed-effect model was used for meta-analysis."
+  },
+  {
+   "sid": "s0157",
+   "section": "Results",
+   "text": "The results showed no statistically significant difference between the dropout rates of the BMI-based intervention group and the control group [RR = 1.15; 95% CI (0.59, 2.24); p = 0.68; fixed-effects model."
+  },
+  {
+   "sid": "s0158",
+   "section": "Results",
+   "text": "Figure 10]."
+  },
+  {
+   "sid": "s0159",
+   "section": "Results",
+   "text": "According to the GRADE, the overall level of evidence for the effect of BMI-based training on dropout rates is “High” (Table 2)."
+  },
+  {
+   "sid": "s0160",
+   "section": "Results",
+   "text": "Forest plot for dropout rate."
+  },
+  {
+   "sid": "s0161",
+   "section": "Discussion",
+   "text": "Discussion"
+  },
+  {
+   "sid": "s0162",
+   "section": "Discussion",
+   "text": "Various rehabilitation approaches have been proposed due to the heterogeneity of stroke (Szelenberger et al., 2020)."
+  },
+  {
+   "sid": "s0163",
+   "section": "Discussion",
+   "text": "Here, we conducted an updated meta-analysis of 17 studies including 410 patients to investigate the efficacy and safety of BMI-based training on upper extremity function in stroke patients."
+  },
+  {
+   "sid": "s0164",
+   "section": "Discussion",
+   "text": "Overall, the results of our meta-analysis showed that BMI-based training significantly promotes recovery of upper extremity motor function (moderate-quality evidence) and ADL (moderate-quality evidence) after stroke."
+  },
+  {
+   "sid": "s0165",
+   "section": "Discussion",
+   "text": "BMI combined with FES or visual feedback may be a better combination for functional recovery than robots."
+  },
+  {
+   "sid": "s0166",
+   "section": "Discussion",
+   "text": "BMI-based training was considered safe and well-tolerated, with no serious adverse effects reported (high-quality evidence)."
+  },
+  {
+   "sid": "s0167",
+   "section": "Discussion",
+   "text": "Improvement of motor function through BMI-based training"
+  },
+  {
+   "sid": "s0168",
+   "section": "Discussion",
+   "text": "Fugl–Meyer Assessment Scale is a neurological test with good psychometric properties, and a systematic literature review shows that it is the most commonly used measure (Santisteban et al., 2016)."
+  },
+  {
+   "sid": "s0169",
+   "section": "Discussion",
+   "text": "Our meta-analysis found that the immediate effect of upper limb motor function (FMA-UE) induced by BMI-based training showed a favorable moderate effect (SMD = 0.75), which was similar to the meta-analysis published in 2018 (SMD = 0.79) and higher than the meta-analysis published in 2020 (SMD = 0.42) (Bai et al., 2020) AND 2022 (SMD = 0.48)."
+  },
+  {
+   "sid": "s0170",
+   "section": "Discussion",
+   "text": "Our findings clearly demonstrate that BMI-based training shows greater SMD compared to widely used treatments such as CIMT [SMD = 0.557; 95% CI (0.301, 0.813); p < 0.001] (Etoom et al., 2016), mirror therapy [SMD = 0.51; 95% CI (0.29, 0.73); p < 0.00001] (Zeng et al., 2018), motor imagery [SMD = 0.36; 95% CI (0.16, 0.55); p = 0.0004] (Guerra et al., 2017), supporting its clinical application."
+  },
+  {
+   "sid": "s0171",
+   "section": "Discussion",
+   "text": "Furthermore, it has comparable or significant efficacy compared to other novel rehabilitation techniques such as robot-assisted therapy [SMD = 0.25; 95% CI (0.11, 0.38); p = 0.000] (Wu et al., 2021), and virtual reality-based therapy [SMD = 0.42; 95% CI (0.17, 0.67); p = 0.00] (Jin et al., 2022)."
+  },
+  {
+   "sid": "s0172",
+   "section": "Discussion",
+   "text": "The main source of heterogeneity in this meta-analysis was Wu et al. (2019), which investigated the clinical efficacy of BMI-baesd training and changes in functional brain networks."
+  },
+  {
+   "sid": "s0173",
+   "section": "Discussion",
+   "text": "When this study was removed, the heterogeneity was reduced to 38%, which is within an acceptable range of heterogeneity, and the lower heterogeneity provided a higher quality of evidence."
+  },
+  {
+   "sid": "s0174",
+   "section": "Discussion",
+   "text": "A possible reason for the heterogeneity is Wu et al. included in majority patients with subcortical strokes, which leaves the cortical networks preserved which help the interface between brain and the machine through EEG."
+  },
+  {
+   "sid": "s0175",
+   "section": "Discussion",
+   "text": "Also, the high frequency of the intervention in this study (5 times a week, once a day, for 4 weeks, for a total intervention time of 20 h), while other studies with a total of 20 h of intervention time typically take 6 or 8 weeks to complete (Ang et al., 2014; Li et al., 2014; Cheng et al., 2020)."
+  },
+  {
+   "sid": "s0176",
+   "section": "Discussion",
+   "text": "The first subgroup analysis explored the impact of BMI-based training on upper limb motor function at different stages of stroke."
+  },
+  {
+   "sid": "s0177",
+   "section": "Discussion",
+   "text": "Considering the impact of spontaneous recovery, ”subacute\" is defined as within 1–6 months after onset (Cortes et al., 2017), and duration longer than 6 months is considered a chronic phase."
+  },
+  {
+   "sid": "s0178",
+   "section": "Discussion",
+   "text": "Both chronic and subacute strokes have been extensively investigated previously."
+  },
+  {
+   "sid": "s0179",
+   "section": "Discussion",
+   "text": "All studies were included in the subgroup analysis except Li et al. (2022) that did not discuss the efficacy of the subacute and chronic phases separately."
+  },
+  {
+   "sid": "s0180",
+   "section": "Discussion",
+   "text": "The subgroup analyses showed that BMI-based training significantly improved upper limb motor function in both chronic and subacute patients, and demonstrated modest (0.68) and large (1.11) effect sizes, respectively."
+  },
+  {
+   "sid": "s0181",
+   "section": "Discussion",
+   "text": "This suggests that BMI-based training can be used in different stages of stroke, which extends the meaning of BMI in stroke rehabilitation."
+  },
+  {
+   "sid": "s0182",
+   "section": "Discussion",
+   "text": "In chronic and subacute patients, neuroplasticity provides the basis for recovery of motor function after stroke."
+  },
+  {
+   "sid": "s0183",
+   "section": "Discussion",
+   "text": "Plastic reorganization occurs immediately after stroke and provides the basis for recovery of motor function."
+  },
+  {
+   "sid": "s0184",
+   "section": "Discussion",
+   "text": "By providing feedback on the intended movement and thereby restoring the “action-perception coupling”, BMI has already been shown to induce neural plasticity (Ushiba, 2019)."
+  },
+  {
+   "sid": "s0185",
+   "section": "Discussion",
+   "text": "Neuroplasticity changes are mainly reflected in changes in functional connectivity and structure of the brain."
+  },
+  {
+   "sid": "s0186",
+   "section": "Discussion",
+   "text": "In the included studies, most of them used EEG and/or MRI to explore the possible neural mechanisms."
+  },
+  {
+   "sid": "s0187",
+   "section": "Discussion",
+   "text": "The mechanisms were divided into the following categories: cortical activation (M1, contralateral cingulate motor areas, supplementary motor areas, premotor cortex, sensorimotor cortex, parietal lobe, frontal lobe, ipsilateral cerebellum) (Mihara et al., 2013; Ramos-Murguialday et al., 2013; Li et al., 2014; Biasiucci et al., 2018; Wang et al., 2018; Chen et al., 2020; Cheng et al., 2020; Lee et al., 2020), enhanced functional connectivity (Biasiucci et al., 2018) (ipsilesional motor areas) (Biasiucci et al., 2018; Wu et al., 2019), and enhanced structural plasticity (corticospinal tract projections, motor pathways) (Biasiucci et al., 2018)."
+  },
+  {
+   "sid": "s0188",
+   "section": "Discussion",
+   "text": "A study using near-infrared functional brain imaging also demonstrated that feedback training can alter the excitability of M1 areas (Mihara et al., 2013)."
+  },
+  {
+   "sid": "s0189",
+   "section": "Discussion",
+   "text": "In addition, some electrophysiological changes may reflect possible mechanisms of BMI-based training: enhanced SMR desynchronization in sensorimotor cortex and motor areas, enhanced activity in EEG α, β, and μ bands, and movement of event-related potentials toward sensorimotor cortex."
+  },
+  {
+   "sid": "s0190",
+   "section": "Discussion",
+   "text": "The second subgroup analysis showed that BMI combined with FES or visual feedback was effective in improving hemiplegic upper limb motor function, with FES being more effective."
+  },
+  {
+   "sid": "s0191",
+   "section": "Discussion",
+   "text": "FES is based on the principle that one can artificially compensate for the loss of voluntary motor control by stimulating the paralyzed muscles of the affected limb."
+  },
+  {
+   "sid": "s0192",
+   "section": "Discussion",
+   "text": "The possible mechanism could be explained by the specific role of FES in somatosensory stimulation."
+  },
+  {
+   "sid": "s0193",
+   "section": "Discussion",
+   "text": "Previous studies in healthy individuals support the idea that neural activation in primary sensorimotor areas during motor tasks increases after receiving somatosensory stimuli (Wu et al., 2005)."
+  },
+  {
+   "sid": "s0194",
+   "section": "Discussion",
+   "text": "A second possible explanation is that the FES is applied in a bottom-up manner: inducing plasticity in the brain by association with peripheral stimuli."
+  },
+  {
+   "sid": "s0195",
+   "section": "Discussion",
+   "text": "By connecting the FES to the BMI system, muscle contractions become a direct result of the user's intention, turning it into a coupled top-down/bottom-up cycle that can induce brain plasticity more effectively."
+  },
+  {
+   "sid": "s0196",
+   "section": "Discussion",
+   "text": "However, there was no significant difference in the improvement of upper limb motor function between the BMI combined robot and control interventions."
+  },
+  {
+   "sid": "s0197",
+   "section": "Discussion",
+   "text": "The possible reason for this is that there are large differences between studies, for example, although studies have used robots as feedback devices, there are differences between robots, with Ang et al. using the Manus robot, Cheng et al. using the soft robot, and Wu et al. using the exoskeleton."
+  },
+  {
+   "sid": "s0198",
+   "section": "Discussion",
+   "text": "In addition, differences in intervention protocols between studies may also be a reason, with daily intervention time ranging from 0.5 to 1.5 h and total intervention time ranging from 5 to 27 h."
+  },
+  {
+   "sid": "s0199",
+   "section": "Discussion",
+   "text": "Improvement of activities of daily living through BMI-based training"
+  },
+  {
+   "sid": "s0200",
+   "section": "Discussion",
+   "text": "MBI is a five-level scale capable of detecting subtle changes in ADL in stroke patients, with excellent test-retest reliability and relatively low random measurement error (Wang et al., 2022; Yang et al., 2022)."
+  },
+  {
+   "sid": "s0201",
+   "section": "Discussion",
+   "text": "We reviewed the characteristics of the subjects included in the meta-analysis, who were in the subacute and chronic phases of stroke with moderate-to-severe levels of dysfunction, for which the MBI scale was appropriate."
+  },
+  {
+   "sid": "s0202",
+   "section": "Discussion",
+   "text": "The findings support that BMI-based interventions can be more effective in improving ADL in stroke patients."
+  },
+  {
+   "sid": "s0203",
+   "section": "Discussion",
+   "text": "However, there are still limitations in the number of studies and the small sample size."
+  },
+  {
+   "sid": "s0204",
+   "section": "Discussion",
+   "text": "It is worth noting that the motor tasks used in most studies were only distal upper extremity grasping and rotation, etc. Using ADL as a motor task in the BMI paradigm may be a good therapeutic option for improving ADL ability (Kim et al., 2016; Cheng et al., 2020; Lee et al., 2020)."
+  },
+  {
+   "sid": "s0205",
+   "section": "Discussion",
+   "text": "In conclusion, more research is needed to provide evidence for the effects of BMI-based training on ADL."
+  },
+  {
+   "sid": "s0206",
+   "section": "Discussion",
+   "text": "Adverse effects and shedding"
+  },
+  {
+   "sid": "s0207",
+   "section": "Discussion",
+   "text": "In terms of treatment safety, all studies supported that the BMI-based intervention was relatively safe, with no serious adverse effects."
+  },
+  {
+   "sid": "s0208",
+   "section": "Discussion",
+   "text": "Only three studies reported minor adverse effects that were reversed after treatment."
+  },
+  {
+   "sid": "s0209",
+   "section": "Discussion",
+   "text": "Fatigue is one of the most common symptoms of post-stroke (Alghamdi et al., 2021)."
+  },
+  {
+   "sid": "s0210",
+   "section": "Discussion",
+   "text": "Most of the studies included in the meta-analysis had 30-min or longer interventions, and patients needed to maintain their attention during training, which tended to induce fatigue."
+  },
+  {
+   "sid": "s0211",
+   "section": "Discussion",
+   "text": "Frolov et al. (2017) found that a proportion of subjects reported attention-related fatigue after about 20–30 min of training."
+  },
+  {
+   "sid": "s0212",
+   "section": "Discussion",
+   "text": "Therefore, future studies should consider adding sufficient rest Periods (~15 min after the start of training) to alleviate fatigue and potentially improve the effectiveness of the intervention."
+  },
+  {
+   "sid": "s0213",
+   "section": "Discussion",
+   "text": "In terms of treatment acceptability, the results of this study suggest that BMI-based training was well-tolerated."
+  },
+  {
+   "sid": "s0214",
+   "section": "Discussion",
+   "text": "In all studies, no one declined the BMI intervention due to dissatisfaction."
+  },
+  {
+   "sid": "s0215",
+   "section": "Discussion",
+   "text": "Of the six studies (Ang et al., 2014; Li et al., 2014; Pichiorri et al., 2015; Kim et al., 2016; Frolov et al., 2017; Lee et al., 2020) that reported dropout events, the reasons can be summarized in the following categories: occurrence of adverse events, early discharge or transfer, and refusal of intervention (personal reasons)."
+  },
+  {
+   "sid": "s0216",
+   "section": "Discussion",
+   "text": "In summary, BMI-based interventions are safe and well-tolerated."
+  },
+  {
+   "sid": "s0217",
+   "section": "Discussion",
+   "text": "(Ang et al., 2014, 2015; Biasiucci et al., 2018; Chen et al., 2020; Cheng et al., 2020)."
+  },
+  {
+   "sid": "s0218",
+   "section": "Limitations",
+   "text": "Limitations"
+  },
+  {
+   "sid": "s0219",
+   "section": "Limitations",
+   "text": "Several limitations should be considered when interpreting the results of the current study."
+  },
+  {
+   "sid": "s0220",
+   "section": "Limitations",
+   "text": "First, the small sample sizes of most of the included studies may limit the statistical power to detect the effects of BMI-based training on upper extremity function in patients with post-stroke upper extremity dysfunction."
+  },
+  {
+   "sid": "s0221",
+   "section": "Limitations",
+   "text": "Second, fewer studies were available to analyze the effect of BMI-based training on patients performing activities of daily living, and a larger sample and higher quality evidence of BMI-based training is still needed."
+  },
+  {
+   "sid": "s0222",
+   "section": "Limitations",
+   "text": "Third, our paper only performed subgroup analyses of different stages of stroke and combined with external devices, but there was heterogeneity in the results of some subgroup analyses."
+  },
+  {
+   "sid": "s0223",
+   "section": "Limitations",
+   "text": "The efficacy of BMI-based training may also be influenced by other parameters, such as the protocol of the intervention and the severity of the stroke."
+  },
+  {
+   "sid": "s0224",
+   "section": "Conclusion",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0225",
+   "section": "Conclusion",
+   "text": "Our analysis showed that BMI-based training improved upper limb motor function and ADL in post-stroke patients, where the combination of BMI and FES or visual feedback showed better efficacy in improving upper limb motor function."
+  },
+  {
+   "sid": "s0226",
+   "section": "Conclusion",
+   "text": "Existing studies suggest that the mechanism of BMI is mainly related to activation of the cerebral cortex, improvement of functional connectivity, and structural integrity of the brain."
+  },
+  {
+   "sid": "s0227",
+   "section": "Conclusion",
+   "text": "Future studies with larger samples are still needed to provide evidence for the efficacy of BMI-based training in ADL and other areas."
+  },
+  {
+   "sid": "s0228",
+   "section": "Data availability statement",
+   "text": "Data availability statement"
+  },
+  {
+   "sid": "s0229",
+   "section": "Data availability statement",
+   "text": "The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation."
+  },
+  {
+   "sid": "s0230",
+   "section": "Author contributions",
+   "text": "Author contributions"
+  },
+  {
+   "sid": "s0231",
+   "section": "Author contributions",
+   "text": "Y-lX and Y-xY were responsible for the literature screening, data extraction, statistical analysis, and writing up the article."
+  },
+  {
+   "sid": "s0232",
+   "section": "Author contributions",
+   "text": "HJ, L-jG, X-YD, and WQ were responsible for risk of bias assessment."
+  },
+  {
+   "sid": "s0233",
+   "section": "Author contributions",
+   "text": "BZ and Y-xW were responsible for planning and guidance on this paper."
+  },
+  {
+   "sid": "s0234",
+   "section": "Author contributions",
+   "text": "All authors contributed to the article and approved the submitted version."
+  },
+  {
+   "sid": "s0235",
+   "section": "Funding",
+   "text": "Funding"
+  },
+  {
+   "sid": "s0236",
+   "section": "Funding",
+   "text": "This work was supported by Research and Development Project of Affiliated Hospital of North Sichuan Medical College (2021ZD014)."
+  },
+  {
+   "sid": "s0237",
+   "section": "Conflict of interest",
+   "text": "Conflict of interest"
+  },
+  {
+   "sid": "s0238",
+   "section": "Conflict of interest",
+   "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+  },
+  {
+   "sid": "s0239",
+   "section": "Publisher's note",
+   "text": "Publisher's note"
+  },
+  {
+   "sid": "s0240",
+   "section": "Publisher's note",
+   "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers."
+  },
+  {
+   "sid": "s0241",
+   "section": "Publisher's note",
+   "text": "Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher."
+  }
+ ]
+}

@@ -1,0 +1,3581 @@
+{
+ "doc_id": "scctm-prot-0026",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC5857085",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 26,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0026",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/026_PMC5857085.txt",
+  "text_sha256": "236b52c4b7a1bbf0d7219276b588a83f08d084470d31ff19f39e4ffc6859b4de"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Randomised controlled trial to test the effectiveness of a locally-produced ready-to-use supplementary food (RUSF) in preventing growth faltering and improving micronutrient status for children under two years in Cambodia: a study protocol",
+   "is_header": false,
+   "start": 0,
+   "end": 239
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 241,
+   "end": 252
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 254,
+   "end": 268
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Existing ready-to-use supplementary and therapeutic foods (RUSFs and RUTFs) have had limited acceptance and effectiveness in Cambodia.",
+   "is_header": false,
+   "start": 270,
+   "end": 404
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "This has hampered the treatment and prevention of child malnutrition.",
+   "is_header": false,
+   "start": 405,
+   "end": 474
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "An innovative, locally produced, multiple micronutrient fortified lipid-based nutrient supplement (LNS) has been developed for use as an RUSF.",
+   "is_header": false,
+   "start": 475,
+   "end": 617
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Unlike most RUSFs, which contain milk, this product contains fish as the animal protein.",
+   "is_header": false,
+   "start": 618,
+   "end": 706
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Few RUSFs have been formulated using non-milk animal-source foods and they have not been widely tested.",
+   "is_header": false,
+   "start": 707,
+   "end": 810
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "An acceptability trial that was conducted on this novel RUSF in June 2015 demonstrated that children will eat the RUSF and that caregivers will feed it to their children.",
+   "is_header": false,
+   "start": 811,
+   "end": 981
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The current trial aims to evaluate the effectiveness of the RUSF in preventing growth faltering and improving micronutrient status in Cambodian children.",
+   "is_header": false,
+   "start": 982,
+   "end": 1135
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "text": "Methods and analysis",
+   "is_header": true,
+   "start": 1137,
+   "end": 1161
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "text": "This trial is a six-month, prospective, cluster randomised, non-blinded controlled trial among infants in peri-urban Phnom Penh.",
+   "is_header": false,
+   "start": 1163,
+   "end": 1291
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "text": "The trial aims to establish the superiority of the novel RUSF, compared to three alternatives (Corn-Soy Blend Plus Plus (CSB++) and Sprinkles micronutrient powders as active comparators, and the unimproved diet as a control).",
+   "is_header": false,
+   "start": 1292,
+   "end": 1517
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "text": "The allocation ratio is 1:1.",
+   "is_header": false,
+   "start": 1518,
+   "end": 1546
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "text": "Healthy children (N = 540) aged six to eleven months will be recruited.",
+   "is_header": false,
+   "start": 1547,
+   "end": 1618
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "text": "Data will be collected at baseline, and monthly thereafter for a period of six months.",
+   "is_header": false,
+   "start": 1619,
+   "end": 1705
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods and analysis"
+   ],
+   "text": "Participants will be provided with a monthly supply of the food to which their village has been allocated.",
+   "is_header": false,
+   "start": 1706,
+   "end": 1812
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 1814,
+   "end": 1828
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "There is an urgent need to develop locally produced and culturally acceptable RUSFs, and to compare these with existing options in terms of their potential for preventing malnutrition, in Cambodia and elsewhere.",
+   "is_header": false,
+   "start": 1830,
+   "end": 2041
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "This trial will contribute much-needed data on the effectiveness of supplementary foods with an animal-source food other than milk, by comparing a novel RUSF based on fish to one that uses milk (CSB++).",
+   "is_header": false,
+   "start": 2042,
+   "end": 2244
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Moreover, it will deepen the understanding of the impact of multiple micronutrients provided with or without macronutrients, by comparing the novel RUSF and CSB++, which combine macronutrients with multiple micronutrients, to Sprinkles, which contains no macronutrients.",
+   "is_header": false,
+   "start": 2245,
+   "end": 2515
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "In addition, it will augment the body of evidence from Asia.",
+   "is_header": false,
+   "start": 2516,
+   "end": 2576
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2578,
+   "end": 2600
+  },
+  {
+   "sid": "s0023",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "ClinicalTrials.gov, Identifier: LNS-CAMB-INFANTS-EFF;  NCT02257762.",
+   "is_header": false,
+   "start": 2602,
+   "end": 2669
+  },
+  {
+   "sid": "s0024",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Keywords: Ready-to-use supplementary food (RUSF), Lipid-based nutrient supplement (LNS), Childhood malnutrition, Growth faltering, Corn-Soy Blend Plus Plus (CSB++), Supercereal Plus, Sprinkles micronutrient powders, Cambodia",
+   "is_header": false,
+   "start": 2671,
+   "end": 2895
+  },
+  {
+   "sid": "s0025",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Background and rationale",
+   "is_header": true,
+   "start": 2897,
+   "end": 2924
+  },
+  {
+   "sid": "s0026",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Undernutrition is an underlying cause in almost half of all deaths in children under five years [1].",
+   "is_header": false,
+   "start": 2926,
+   "end": 3026
+  },
+  {
+   "sid": "s0027",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In Cambodia, rates of malnutrition remain stubbornly high [2] with 32% of all children under five years (and 40% of three to four year-olds) stunted, 10% wasted, and 24% underweight [2].",
+   "is_header": false,
+   "start": 3027,
+   "end": 3213
+  },
+  {
+   "sid": "s0028",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Suboptimal infant feeding practices, in particular, poor complementary feeding, result in inadequate energy and nutrient intakes to achieve optimal growth and micronutrient status, and consequently, childhood malnutrition.",
+   "is_header": false,
+   "start": 3214,
+   "end": 3436
+  },
+  {
+   "sid": "s0029",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Adequate complementary feeding can prevent malnutrition [3].",
+   "is_header": false,
+   "start": 3438,
+   "end": 3498
+  },
+  {
+   "sid": "s0030",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In Cambodia, the traditional weaning food is a white rice porridge called borbor, which has very low nutrient density.",
+   "is_header": false,
+   "start": 3499,
+   "end": 3617
+  },
+  {
+   "sid": "s0031",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Special supplementary foods, containing a source of protein and lipids such as powered milk, soy or peanuts, and multiple micronutrients, can be used to improve complementary feeding.",
+   "is_header": false,
+   "start": 3618,
+   "end": 3801
+  },
+  {
+   "sid": "s0032",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Supplementary foods can be either foods requiring preparation e.g. fortified blended products, such as Corn-Soy Blend++ (CSB++, now called Supercereal Plus), that is mixed with water to make a porridge; or ready-to-use e.g. biscuits, such as BP5.",
+   "is_header": false,
+   "start": 3802,
+   "end": 4048
+  },
+  {
+   "sid": "s0033",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Until fairly recently, prevention of malnutrition relied on fortified blended products.",
+   "is_header": false,
+   "start": 4049,
+   "end": 4136
+  },
+  {
+   "sid": "s0034",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "However, increasingly, ready-to-use foods are lipid-based nutrient supplements (LNSs) which are often pastes, such as the peanut-based Plumpy’Doz™.",
+   "is_header": false,
+   "start": 4137,
+   "end": 4284
+  },
+  {
+   "sid": "s0035",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "These energy-dense ready-to-use supplementary foods (RUSFs) contain both macro and micronutrients [4, 5].",
+   "is_header": false,
+   "start": 4285,
+   "end": 4390
+  },
+  {
+   "sid": "s0036",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "These new RUSFs are proving effective, as they have a higher energy content, and have a longer shelf life, and, since they require no preparation, are more convenient [5, 6].",
+   "is_header": false,
+   "start": 4391,
+   "end": 4565
+  },
+  {
+   "sid": "s0037",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Another common nutrition intervention is multiple micronutrient supplements such as Sprinkles, used solely to combat micronutrient deficiencies.",
+   "is_header": false,
+   "start": 4566,
+   "end": 4710
+  },
+  {
+   "sid": "s0038",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "These are individually-packed powders that can be added to food.",
+   "is_header": false,
+   "start": 4711,
+   "end": 4775
+  },
+  {
+   "sid": "s0039",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Micronutrients are more likely to achieve growth outcomes when they are combined with energy, for example, in lipid-based nutrient supplements; there is no evidence that micronutrient powders alone contribute to sustained improvements in linear growth [7–12].",
+   "is_header": false,
+   "start": 4776,
+   "end": 5035
+  },
+  {
+   "sid": "s0040",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In Cambodia, various supplements and supplementary or therapeutic foods, including micronutrient powders, CSB++, BP100, and Plumpy’Nut™ have been used or trialled.",
+   "is_header": false,
+   "start": 5037,
+   "end": 5200
+  },
+  {
+   "sid": "s0041",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "The United Nations World Food Program (WFP) in Cambodia distributed CSB++ to children under two years to prevent malnutrition.",
+   "is_header": false,
+   "start": 5201,
+   "end": 5327
+  },
+  {
+   "sid": "s0042",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Micronutrient powders (Sprinkles) have also been distributed through the public health system, though coverage is limited.",
+   "is_header": false,
+   "start": 5328,
+   "end": 5450
+  },
+  {
+   "sid": "s0043",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "These products are relatively expensive to procure and ship to Cambodia and in the case of Sprinkles, are not as effective as foods that contain macronutrients [9, 10].",
+   "is_header": false,
+   "start": 5451,
+   "end": 5619
+  },
+  {
+   "sid": "s0044",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Plumpy’Nut™, which is produced in France by Nutriset, was trialled in Cambodia in 2009 and was not well accepted [13].",
+   "is_header": false,
+   "start": 5620,
+   "end": 5738
+  },
+  {
+   "sid": "s0045",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Nor was CSB++ very well accepted in practice [14].",
+   "is_header": false,
+   "start": 5739,
+   "end": 5789
+  },
+  {
+   "sid": "s0046",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Due to lack of acceptability, and also due to budget constraints, WFP phased out distribution of CSB++ in Cambodia in June 2014.",
+   "is_header": false,
+   "start": 5790,
+   "end": 5918
+  },
+  {
+   "sid": "s0047",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In addition, BP100, which is currently used in Cambodia to treat severe acute malnutrition, has not been well accepted [15].",
+   "is_header": false,
+   "start": 5919,
+   "end": 6043
+  },
+  {
+   "sid": "s0048",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "For these reasons, the Cambodian Ministry of Health sought a ready-to-use food (in both therapeutic and supplementary versions) containing macro and micronutrients that was locally-produced and therefore more likely to be acceptable and cheaper than imported products.",
+   "is_header": false,
+   "start": 6045,
+   "end": 6313
+  },
+  {
+   "sid": "s0049",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In 2009 in Vietnam, UNICEF, IRD (Institute of Research for Development) and the National Institute of Nutrition developed a supplementary food from mainly local ingredients including rice, soy, mung beans, sugar, milk powder, oil and multiple micronutrients (called HEBI).",
+   "is_header": false,
+   "start": 6315,
+   "end": 6587
+  },
+  {
+   "sid": "s0050",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "This product proved more acceptable and as effective as Plumpy’Nut™ and is now widely used in Vietnam [16].",
+   "is_header": false,
+   "start": 6588,
+   "end": 6695
+  },
+  {
+   "sid": "s0051",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In mid-2013, IRD, partnering with UNICEF and the Cambodian Department of Fisheries Post-harvest Technologies and Quality (DFPTQ), began developing a novel RUSF based on the same concept as the Vietnamese product.",
+   "is_header": false,
+   "start": 6696,
+   "end": 6908
+  },
+  {
+   "sid": "s0052",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "WHO recommends daily consumption of animal-source foods for their high protein, energy, and micronutrient availability, which plant-based complementary food alone cannot provide [17].",
+   "is_header": false,
+   "start": 6910,
+   "end": 7093
+  },
+  {
+   "sid": "s0053",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Animal-source foods have been associated with greater micronutrient status, linear growth and non-fat mass gain compared to non-animal-source food [18, 19].",
+   "is_header": false,
+   "start": 7094,
+   "end": 7250
+  },
+  {
+   "sid": "s0054",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Usually, milk or whey powder is the animal-source food most commonly used in supplementary foods including CSB++ and various RUSFs [20, 21].",
+   "is_header": false,
+   "start": 7251,
+   "end": 7391
+  },
+  {
+   "sid": "s0055",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "However, milk powder is an expensive (and often imported) ingredient.",
+   "is_header": false,
+   "start": 7392,
+   "end": 7461
+  },
+  {
+   "sid": "s0056",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Therefore, it could perhaps be replaced with a cheaper, local source of animal protein that is widely accepted by the target population.",
+   "is_header": false,
+   "start": 7462,
+   "end": 7598
+  },
+  {
+   "sid": "s0057",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "There are precedents for replacing milk in supplementary foods for cost effectiveness [22], but until now, only a handful of supplementary foods have used meat, fish or eggs and they have generally not been tested for effectiveness on a wide scale [23–27].",
+   "is_header": false,
+   "start": 7599,
+   "end": 7855
+  },
+  {
+   "sid": "s0058",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "The only known effectiveness study involving a supplementary food with fish compared a peanut and soy-based fortified spread to a corn porridge fortified with fish powder with six to eighteen month old children, and found that children consuming the porridge with fish powder gained less weight from six to eleven months, but otherwise the two supplementary foods performed similarly in terms of weight gain from twelve to eighteen months and linear growth [28].",
+   "is_header": false,
+   "start": 7856,
+   "end": 8318
+  },
+  {
+   "sid": "s0059",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In a number of studies, supplementing with meat or milk (as opposed to a supplementary food product containing no meat or milk), the nutritional improvement was less than expected, and sometimes was only the slowing of growth faltering [29, 30].",
+   "is_header": false,
+   "start": 8319,
+   "end": 8564
+  },
+  {
+   "sid": "s0060",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "A study in Kenya is the only one to have compared milk and meat, and found meat had a greater impact, perhaps because milk inhibited iron and zinc uptake [29].",
+   "is_header": false,
+   "start": 8565,
+   "end": 8724
+  },
+  {
+   "sid": "s0061",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In all of these studies, the limited impact of meat or milk may have been because the additional food did not contain a sufficient range or quantity of micronutrients to overcome deficiencies.",
+   "is_header": false,
+   "start": 8725,
+   "end": 8917
+  },
+  {
+   "sid": "s0062",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "In Cambodia, fish is inexpensive, readily available and highly acceptable to local tastes, and could therefore replace milk in a supplementary food.",
+   "is_header": false,
+   "start": 8919,
+   "end": 9067
+  },
+  {
+   "sid": "s0063",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Combined with rice, soy, mung beans, oil and sugar, the resulting product should be less expensive and more acceptable to Cambodians.",
+   "is_header": false,
+   "start": 9068,
+   "end": 9201
+  },
+  {
+   "sid": "s0064",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "IRD developed the first version of this product in paste form in early 2014.",
+   "is_header": false,
+   "start": 9202,
+   "end": 9278
+  },
+  {
+   "sid": "s0065",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "It was compared to BP100, and found to be equally acceptable in younger children, although older children preferred BP100’s milky taste to the fishy flavour of the RUSF.",
+   "is_header": false,
+   "start": 9279,
+   "end": 9448
+  },
+  {
+   "sid": "s0066",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "The product was revised to reduce the fish smell and make it into a snack.",
+   "is_header": false,
+   "start": 9450,
+   "end": 9524
+  },
+  {
+   "sid": "s0067",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "It was then tested for acceptability in comparison to CSB++ and Sprinkles with borbor in June 2015.",
+   "is_header": false,
+   "start": 9525,
+   "end": 9624
+  },
+  {
+   "sid": "s0068",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "That trial demonstrated that children will eat the RUSF and that caregivers will feed it to their children.",
+   "is_header": false,
+   "start": 9625,
+   "end": 9732
+  },
+  {
+   "sid": "s0069",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "The next step is to assess the effectiveness of the food in preventing malnutrition, and promoting optimal growth and development.",
+   "is_header": false,
+   "start": 9733,
+   "end": 9863
+  },
+  {
+   "sid": "s0070",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "Therefore, a six-month effectiveness trial will be conducted.",
+   "is_header": false,
+   "start": 9864,
+   "end": 9925
+  },
+  {
+   "sid": "s0071",
+   "section": "Background and rationale",
+   "section_path": [
+    "Background and rationale"
+   ],
+   "text": "The impact of the product on children aged six to seventeen months will be compared to the impact of CSB++, Sprinkles, and to a control group consuming an unsupplemented diet, typically borbor at an early age (e.g. six to nine months) and thereafter, family foods.",
+   "is_header": false,
+   "start": 9926,
+   "end": 10190
+  },
+  {
+   "sid": "s0072",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "RUSF formulation",
+   "is_header": true,
+   "start": 10192,
+   "end": 10211
+  },
+  {
+   "sid": "s0073",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "The RUSF has been formulated and produced locally, using local inputs.",
+   "is_header": false,
+   "start": 10213,
+   "end": 10283
+  },
+  {
+   "sid": "s0074",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "Small freshwater fish were cleaned, dried, roasted and ground.",
+   "is_header": false,
+   "start": 10284,
+   "end": 10346
+  },
+  {
+   "sid": "s0075",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "Soy and mung beans were roasted and ground, then mixed with the fish and coconut.",
+   "is_header": false,
+   "start": 10347,
+   "end": 10428
+  },
+  {
+   "sid": "s0076",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "This mix was extruded, then combined with multiple micronutrient premix (DMS), icing sugar, maltodextrin and canola oil to create the RUSF paste.",
+   "is_header": false,
+   "start": 10429,
+   "end": 10574
+  },
+  {
+   "sid": "s0077",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "Wafers were hand-made from rice flour, eggs, water, sugar, salt and coconut with small amounts of vanilla or sesame seeds for added flavour.",
+   "is_header": false,
+   "start": 10575,
+   "end": 10715
+  },
+  {
+   "sid": "s0078",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "The wafer is a hollow cylinder between 8.5-9 cm long with an internal diameter of 0.4–0.5 cm.",
+   "is_header": false,
+   "start": 10716,
+   "end": 10809
+  },
+  {
+   "sid": "s0079",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "Such wafers, unfilled, are a popular Cambodian snack.",
+   "is_header": false,
+   "start": 10810,
+   "end": 10863
+  },
+  {
+   "sid": "s0080",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "The ingredients of the RUSF are detailed in Table 1.",
+   "is_header": false,
+   "start": 10864,
+   "end": 10916
+  },
+  {
+   "sid": "s0081",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "Table 1 Ingredients of RUSF snack (paste and wafer)",
+   "is_header": false,
+   "start": 10918,
+   "end": 10973
+  },
+  {
+   "sid": "s0082",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "Although there are no definitive guidelines for supplementary foods, the RUSF was developed with the recommended guidelines for the nutritional composition of RUTFs in mind [31].",
+   "is_header": false,
+   "start": 10975,
+   "end": 11153
+  },
+  {
+   "sid": "s0083",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "RUTFs should provide 520-550 kcal/100 g with 10–12% and 45–60% of the total energy coming from proteins and lipids respectively.",
+   "is_header": false,
+   "start": 11154,
+   "end": 11282
+  },
+  {
+   "sid": "s0084",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "Our RUSF contains 484 kcal/100 g, with 11% and 45% of the total energy coming from proteins and lipids respectively.",
+   "is_header": false,
+   "start": 11283,
+   "end": 11399
+  },
+  {
+   "sid": "s0085",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "The energy content of the paste is 499 kcal/100 g.",
+   "is_header": false,
+   "start": 11400,
+   "end": 11450
+  },
+  {
+   "sid": "s0086",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "The wafer, filled with the RUSF paste, yields a final snack weighing approximately 10-11 g, including 7 g of paste and 3-4 g of wafer, with an energy content of approximately 48 kcal/piece.",
+   "is_header": false,
+   "start": 11451,
+   "end": 11640
+  },
+  {
+   "sid": "s0087",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "All processing has been conducted in quality-certified facilities.",
+   "is_header": false,
+   "start": 11642,
+   "end": 11708
+  },
+  {
+   "sid": "s0088",
+   "section": "RUSF formulation",
+   "section_path": [
+    "RUSF formulation"
+   ],
+   "text": "The novel RUSF will be tested for microbiological safety (first five batches and every fifth batch thereafter) at the Pasteur Institute in Phnom Penh.",
+   "is_header": false,
+   "start": 11709,
+   "end": 11859
+  },
+  {
+   "sid": "s0089",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods"
+   ],
+   "text": "Design and methods",
+   "is_header": true,
+   "start": 11861,
+   "end": 11882
+  },
+  {
+   "sid": "s0090",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Objective and Hypothesis"
+   ],
+   "text": "Objective and Hypothesis",
+   "is_header": true,
+   "start": 11884,
+   "end": 11912
+  },
+  {
+   "sid": "s0091",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Objective and Hypothesis"
+   ],
+   "text": "This trial aims to evaluate the effectiveness of the locally produced RUSF on children aged six to seventeen months in preventing growth faltering and improving micronutrient status.",
+   "is_header": false,
+   "start": 11914,
+   "end": 12096
+  },
+  {
+   "sid": "s0092",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Objective and Hypothesis"
+   ],
+   "text": "The impact of the product will be compared to CSB++, Sprinkles, and to a control group consuming an unsupplemented diet.",
+   "is_header": false,
+   "start": 12097,
+   "end": 12217
+  },
+  {
+   "sid": "s0093",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Objective and Hypothesis"
+   ],
+   "text": "Based on trials with other RUSFs, and the Cambodian experience with CSB++ [14], it is expected that this novel RUSF will be as effective as CSB++, and more effective than Sprinkles or the standard diet in promoting growth and preventing stunting [32, 33].",
+   "is_header": false,
+   "start": 12219,
+   "end": 12474
+  },
+  {
+   "sid": "s0094",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Trial Design"
+   ],
+   "text": "Trial Design",
+   "is_header": true,
+   "start": 12476,
+   "end": 12492
+  },
+  {
+   "sid": "s0095",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Trial Design"
+   ],
+   "text": "The trial is a prospective, cluster randomised, non-blinded controlled trial among infants six to seventeen months of age.",
+   "is_header": false,
+   "start": 12494,
+   "end": 12616
+  },
+  {
+   "sid": "s0096",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Trial Design"
+   ],
+   "text": "The trial aims to establish the superiority of the novel RUSF, using CSB++, and Sprinkles as active comparators and the unimproved diet as a control.",
+   "is_header": false,
+   "start": 12617,
+   "end": 12766
+  },
+  {
+   "sid": "s0097",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Trial Design"
+   ],
+   "text": "The allocation ratio is 1:1.",
+   "is_header": false,
+   "start": 12767,
+   "end": 12795
+  },
+  {
+   "sid": "s0098",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Trial Design"
+   ],
+   "text": "The study will take place over six months.",
+   "is_header": false,
+   "start": 12796,
+   "end": 12838
+  },
+  {
+   "sid": "s0099",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "Comparators",
+   "is_header": true,
+   "start": 12840,
+   "end": 12855
+  },
+  {
+   "sid": "s0100",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "The RUSF will be compared with:",
+   "is_header": false,
+   "start": 12857,
+   "end": 12888
+  },
+  {
+   "sid": "s0101",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "1. CSB++: CSB++ has been chosen as a comparator because it is currently the standard supplementary food.",
+   "is_header": false,
+   "start": 12892,
+   "end": 12996
+  },
+  {
+   "sid": "s0102",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "WFP usually provides CSB++ for children aged six months to two years to prevent malnutrition.",
+   "is_header": false,
+   "start": 12997,
+   "end": 13090
+  },
+  {
+   "sid": "s0103",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "2. Sprinkles: Sprinkles micronutrient powders have been chosen since they are a commonly provided supplement in developing countries, such as Cambodia, with low dietary diversity, and complementary foods with low nutrient density [34].",
+   "is_header": false,
+   "start": 13094,
+   "end": 13329
+  },
+  {
+   "sid": "s0104",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "3. Control: An unsupplemented diet, typically borbor and family foods, has been chosen as a control because this is the standard diet in Cambodia.",
+   "is_header": false,
+   "start": 13333,
+   "end": 13479
+  },
+  {
+   "sid": "s0105",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "Borbor is the traditional food for weanlings (children transitioning from exclusively milk diets to diets that include complementary foods) and is often the only food given until about nine months.",
+   "is_header": false,
+   "start": 13480,
+   "end": 13677
+  },
+  {
+   "sid": "s0106",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "The active comparators comply with WFP and UNICEF standards for supplementary foods, and have been used and tested in Cambodia and elsewhere [18, 33, 35].",
+   "is_header": false,
+   "start": 13679,
+   "end": 13833
+  },
+  {
+   "sid": "s0107",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "They have been found to be safe and to have no unintended side-effects.",
+   "is_header": false,
+   "start": 13834,
+   "end": 13905
+  },
+  {
+   "sid": "s0108",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "The table below contrasts the characteristics of the RUSF and comparators (Table 2).",
+   "is_header": false,
+   "start": 13906,
+   "end": 13990
+  },
+  {
+   "sid": "s0109",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "Table 2 Characteristics of the RUSF and comparators",
+   "is_header": false,
+   "start": 13992,
+   "end": 14047
+  },
+  {
+   "sid": "s0110",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "The potential comparators that will not be used are BP100 (because it is designed to treat severe acute malnutrition) and peanut-based RUSFs.",
+   "is_header": false,
+   "start": 14049,
+   "end": 14190
+  },
+  {
+   "sid": "s0111",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "The latter will not be included because they are thought to be less acceptable, and are too expensive from current producers.",
+   "is_header": false,
+   "start": 14191,
+   "end": 14316
+  },
+  {
+   "sid": "s0112",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Comparators"
+   ],
+   "text": "Moreover, including peanuts in a locally produced Cambodian RUSF is not advisable as local production standards may not be adequate to safeguard against aflatoxin contamination, given that the rate of aflatoxin contamination of peanuts in South-East Asia is probably quite high [36–38].",
+   "is_header": false,
+   "start": 14317,
+   "end": 14603
+  },
+  {
+   "sid": "s0113",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Outcomes and their measurement"
+   ],
+   "text": "Outcomes and their measurement",
+   "is_header": true,
+   "start": 14605,
+   "end": 14639
+  },
+  {
+   "sid": "s0114",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Outcomes and their measurement"
+   ],
+   "text": "The main outcome of interest is anthropometric status, i.e. length/height-for- age (L/HAZ), weight-for-height (WHZ) and weight-for-age (WAZ), calculated through monthly weight and height measurements.",
+   "is_header": false,
+   "start": 14641,
+   "end": 14841
+  },
+  {
+   "sid": "s0115",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Outcomes and their measurement"
+   ],
+   "text": "A HAZ < − 2 indicates stunting, a WAZ < − 2 indicates underweight, and a WHZ < − 2 indicates wasting.",
+   "is_header": false,
+   "start": 14842,
+   "end": 14943
+  },
+  {
+   "sid": "s0116",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Outcomes and their measurement"
+   ],
+   "text": "A secondary outcome is children’s body composition.",
+   "is_header": false,
+   "start": 14944,
+   "end": 14995
+  },
+  {
+   "sid": "s0117",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Outcomes and their measurement"
+   ],
+   "text": "Body composition, like linear growth, gives an indication of the quality of nutritional recovery, inasmuch as non-fat or lean tissue growth requires balanced nutrition while fat gain requires only calories [39].",
+   "is_header": false,
+   "start": 14996,
+   "end": 15207
+  },
+  {
+   "sid": "s0118",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Outcomes and their measurement"
+   ],
+   "text": "Body composition will be calculated using triceps and subscapular skinfolds [40, 41].",
+   "is_header": false,
+   "start": 15208,
+   "end": 15293
+  },
+  {
+   "sid": "s0119",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Outcomes and their measurement"
+   ],
+   "text": "Another secondary outcome is biochemical status, including iron status and anaemia, infection measured by C-reactive protein (CRP) and alpha-2 acid glycoprotein (AGP), and parasite infestation.",
+   "is_header": false,
+   "start": 15294,
+   "end": 15487
+  },
+  {
+   "sid": "s0120",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Outcomes and their measurement"
+   ],
+   "text": "An additional outcome is cognitive development and achievement of developmental milestones.",
+   "is_header": false,
+   "start": 15488,
+   "end": 15579
+  },
+  {
+   "sid": "s0121",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Blinding"
+   ],
+   "text": "Blinding",
+   "is_header": true,
+   "start": 15581,
+   "end": 15593
+  },
+  {
+   "sid": "s0122",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Blinding"
+   ],
+   "text": "This will be an open trial with no blinding, since the three foods will be visibly different to data collectors, caregivers and children.",
+   "is_header": false,
+   "start": 15595,
+   "end": 15732
+  },
+  {
+   "sid": "s0123",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Blinding"
+   ],
+   "text": "The principal investigator (who will do supervision in the field) and the staff administering the intervention will know which food has been allocated to a given village.",
+   "is_header": false,
+   "start": 15733,
+   "end": 15903
+  },
+  {
+   "sid": "s0124",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Study setting"
+   ],
+   "text": "Study setting",
+   "is_header": true,
+   "start": 15905,
+   "end": 15922
+  },
+  {
+   "sid": "s0125",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Study setting"
+   ],
+   "text": "The study will be conducted in northern peri-urban Phnom Penh (Khan Russey Keo, Mekong Health District).",
+   "is_header": false,
+   "start": 15924,
+   "end": 16028
+  },
+  {
+   "sid": "s0126",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Study setting"
+   ],
+   "text": "This area has a large population of urban poor whose children experience higher than average rates of underweight and stunting [42, 43].",
+   "is_header": false,
+   "start": 16029,
+   "end": 16165
+  },
+  {
+   "sid": "s0127",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "Allocation sequence generation and concealment",
+   "is_header": true,
+   "start": 16167,
+   "end": 16217
+  },
+  {
+   "sid": "s0128",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "Randomisation of the interventions will occur at site level.",
+   "is_header": false,
+   "start": 16219,
+   "end": 16279
+  },
+  {
+   "sid": "s0129",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "Using UNICEF data on health centre coverage, potential villages and their populations (including the expected population of children aged 6–11 months) will be listed.",
+   "is_header": false,
+   "start": 16280,
+   "end": 16446
+  },
+  {
+   "sid": "s0130",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "Villages receiving Sprinkles or CSB++ will be excluded based on information provided by UNICEF, WFP and the Ministry of Health.",
+   "is_header": false,
+   "start": 16447,
+   "end": 16574
+  },
+  {
+   "sid": "s0131",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "Small villages that are close to each other may merged into one site, or large villages split into multiple sites, in order to create sites of similar sizes.",
+   "is_header": false,
+   "start": 16575,
+   "end": 16732
+  },
+  {
+   "sid": "s0132",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "Sites will then be randomised to one of the arms.",
+   "is_header": false,
+   "start": 16733,
+   "end": 16782
+  },
+  {
+   "sid": "s0133",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "Thus, participants will not be individually randomised.",
+   "is_header": false,
+   "start": 16784,
+   "end": 16839
+  },
+  {
+   "sid": "s0134",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "All subjects in a given site will be in the same intervention group to avoid potentially confounding social interaction, such as inter-household sharing of different foods, and to ensure better compliance [44].",
+   "is_header": false,
+   "start": 16840,
+   "end": 17050
+  },
+  {
+   "sid": "s0135",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "Sites will be randomly allocated to one of the foods, using an Excel random number table and a randomised incomplete block design.",
+   "is_header": false,
+   "start": 17051,
+   "end": 17181
+  },
+  {
+   "sid": "s0136",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "The principal researcher will generate the allocation sequence.",
+   "is_header": false,
+   "start": 17182,
+   "end": 17245
+  },
+  {
+   "sid": "s0137",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Allocation sequence generation and concealment"
+   ],
+   "text": "At least three sites will be allocated to each food.",
+   "is_header": false,
+   "start": 17246,
+   "end": 17298
+  },
+  {
+   "sid": "s0138",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "Sample size",
+   "is_header": true,
+   "start": 17300,
+   "end": 17315
+  },
+  {
+   "sid": "s0139",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "The main outcome of interest is anthropometric status (WHZ, WAZ and L/HAZ), calculated through changes in weight and length/height for the novel RUSF in comparison to the CSB++, Sprinkles, and the control after six months of the interventions.",
+   "is_header": false,
+   "start": 17317,
+   "end": 17560
+  },
+  {
+   "sid": "s0140",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "An overall required sample size of 424 subjects, or 106 subjects per group, was calculated, based on the assumptions of a difference in mean z-scores of 0.1 between the groups (95%CI), an SD = 0.8, and an assumption that subjects provide five measurements (out of a possible total of seven), with a precision of 0.05, power of 0.8.",
+   "is_header": false,
+   "start": 17561,
+   "end": 17892
+  },
+  {
+   "sid": "s0141",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "This is in keeping with similar effectiveness studies which have aimed to detect a difference in mean z-scores of 0.16 between groups, assuming SD = 0.8 [45], or a difference in mean z-scores of 0.1 and SD = 0.8 [20].",
+   "is_header": false,
+   "start": 17893,
+   "end": 18110
+  },
+  {
+   "sid": "s0142",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "Therefore, detection of difference in mean z-scores of 0.1 between groups is reasonable.",
+   "is_header": false,
+   "start": 18111,
+   "end": 18199
+  },
+  {
+   "sid": "s0143",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "In similar studies, retention has been high at [22, 28, 35].",
+   "is_header": false,
+   "start": 18201,
+   "end": 18261
+  },
+  {
+   "sid": "s0144",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "Therefore, we can assume a maximum attrition of 25% with confidence.",
+   "is_header": false,
+   "start": 18262,
+   "end": 18330
+  },
+  {
+   "sid": "s0145",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "The total number of subjects enrolled will therefore be 530, or approximately 133 children in each group.",
+   "is_header": false,
+   "start": 18331,
+   "end": 18436
+  },
+  {
+   "sid": "s0146",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "This will be rounded up to 135 children/group for a total of 540 subjects, which should be adequate.",
+   "is_header": false,
+   "start": 18437,
+   "end": 18537
+  },
+  {
+   "sid": "s0147",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "See Fig. 1 for the planned site selection, recruitment and enrolment of children.",
+   "is_header": false,
+   "start": 18538,
+   "end": 18619
+  },
+  {
+   "sid": "s0148",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Sample size"
+   ],
+   "text": "Fig. 1 Site selection, recruitment and enrolment of children",
+   "is_header": false,
+   "start": 18623,
+   "end": 18683
+  },
+  {
+   "sid": "s0149",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Eligibility criteria"
+   ],
+   "text": "Eligibility criteria",
+   "is_header": true,
+   "start": 18685,
+   "end": 18709
+  },
+  {
+   "sid": "s0150",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Eligibility criteria"
+   ],
+   "text": "Children must be between six to eleven months of age at enrolment.",
+   "is_header": false,
+   "start": 18711,
+   "end": 18777
+  },
+  {
+   "sid": "s0151",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Eligibility criteria"
+   ],
+   "text": "It is expected that there will be approximately equal numbers of female and male children.",
+   "is_header": false,
+   "start": 18778,
+   "end": 18868
+  },
+  {
+   "sid": "s0152",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Eligibility criteria"
+   ],
+   "text": "Subjects must be normally nourished or only moderately malnourished (mid-upper arm circumference, MUAC> 115 mm, WHZ score > − 3), and healthy.",
+   "is_header": false,
+   "start": 18869,
+   "end": 19011
+  },
+  {
+   "sid": "s0153",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Eligibility criteria"
+   ],
+   "text": "Their iron status should be normal or only moderately anaemic; children with severe anaemia (haemoglobin, Hb < 70 g/l) will be referred for treatment.",
+   "is_header": false,
+   "start": 19012,
+   "end": 19162
+  },
+  {
+   "sid": "s0154",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Eligibility criteria"
+   ],
+   "text": "Any children who have been using Sprinkles or CSB++, are regularly consuming or receiving other food or micronutrient supplementation, are enrolled in any other research or supplementary feeding program, or have received therapy for acute malnutrition within one month prior to recruitment, will be excluded.",
+   "is_header": false,
+   "start": 19163,
+   "end": 19471
+  },
+  {
+   "sid": "s0155",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Eligibility criteria"
+   ],
+   "text": "Children with known food intolerances will also be excluded.",
+   "is_header": false,
+   "start": 19472,
+   "end": 19532
+  },
+  {
+   "sid": "s0156",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Eligibility criteria"
+   ],
+   "text": "Caregivers must be healthy, and must give informed signed consent for their children to be included.",
+   "is_header": false,
+   "start": 19533,
+   "end": 19633
+  },
+  {
+   "sid": "s0157",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "Recruitment, Enrolment and Consent",
+   "is_header": true,
+   "start": 19635,
+   "end": 19673
+  },
+  {
+   "sid": "s0158",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "Village Health Support Group members (local health volunteers) will assist with recruitment, initially by inviting potential caregivers and children to participate in the trial.",
+   "is_header": false,
+   "start": 19675,
+   "end": 19852
+  },
+  {
+   "sid": "s0159",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "The data collection team will use a screening form to assess initial eligibility of participants.",
+   "is_header": false,
+   "start": 19853,
+   "end": 19950
+  },
+  {
+   "sid": "s0160",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "Some participants may be excluded at this point (e.g. on the basis of age or unwillingness to participate).",
+   "is_header": false,
+   "start": 19951,
+   "end": 20058
+  },
+  {
+   "sid": "s0161",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "Those who are excluded for severe acute malnutrition, anaemia or illness will be referred for treatment.",
+   "is_header": false,
+   "start": 20059,
+   "end": 20163
+  },
+  {
+   "sid": "s0162",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "Those who are eligible will be provided with written and verbal information about the trial in Khmer language.",
+   "is_header": false,
+   "start": 20165,
+   "end": 20275
+  },
+  {
+   "sid": "s0163",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "If the participant is willing to continue, they will be asked to provide their verbal and signed (or fingerprinted) consent for them and their children to participate.",
+   "is_header": false,
+   "start": 20276,
+   "end": 20443
+  },
+  {
+   "sid": "s0164",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "It will be made clear that potential participants have the option of not joining the study.",
+   "is_header": false,
+   "start": 20444,
+   "end": 20535
+  },
+  {
+   "sid": "s0165",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Recruitment, Enrolment and Consent"
+   ],
+   "text": "If they consent to participate, it will be made clear that they can ask questions, make complaints, or withdraw at any time.",
+   "is_header": false,
+   "start": 20536,
+   "end": 20660
+  },
+  {
+   "sid": "s0166",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "Data collection",
+   "is_header": true,
+   "start": 20662,
+   "end": 20681
+  },
+  {
+   "sid": "s0167",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "After informed consent and enrolment, baseline data will be collected.",
+   "is_header": false,
+   "start": 20683,
+   "end": 20753
+  },
+  {
+   "sid": "s0168",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "This will include demographics, morbidity, anthropometry (weight, height, MUAC, skinfolds), biochemical samples (blood, stool), dietary data (breastfeeding, food frequency and dietary diversity), and developmental milestone achievement.",
+   "is_header": false,
+   "start": 20754,
+   "end": 20990
+  },
+  {
+   "sid": "s0169",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "Participants may still be excluded if they are malnourished (MUAC< 115 mm, WHZ score < − 3) or severely anaemic.",
+   "is_header": false,
+   "start": 20991,
+   "end": 21103
+  },
+  {
+   "sid": "s0170",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "Participants in the intervention groups will then be provided with a one-month supply of the food to which their site has been allocated.",
+   "is_header": false,
+   "start": 21105,
+   "end": 21242
+  },
+  {
+   "sid": "s0171",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "Thereafter, participants will be provided with food on a monthly basis, and they will continue to consume the food over a six-month period.",
+   "is_header": false,
+   "start": 21243,
+   "end": 21382
+  },
+  {
+   "sid": "s0172",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "Data will be collected monthly (anthropometry, morbidity, developmental milestones), and/or at endline (biochemical).",
+   "is_header": false,
+   "start": 21383,
+   "end": 21500
+  },
+  {
+   "sid": "s0173",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "Staff will inform the Village Health Support Group members in advance of monthly data collection sessions, and the latter will arrange for participants to be present.",
+   "is_header": false,
+   "start": 21502,
+   "end": 21668
+  },
+  {
+   "sid": "s0174",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection"
+   ],
+   "text": "If caregivers are not present, they will be followed up by mobile phone and/or by the Village Health Support Group members and home visits will be conducted.",
+   "is_header": false,
+   "start": 21669,
+   "end": 21826
+  },
+  {
+   "sid": "s0175",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Anthropometric data"
+   ],
+   "text": "Anthropometric data",
+   "is_header": true,
+   "start": 21828,
+   "end": 21852
+  },
+  {
+   "sid": "s0176",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Anthropometric data"
+   ],
+   "text": "Anthropometric measurements will include weight to the nearest 0.1 kg, recumbent length to the nearest 0.1 cm, skinfolds to the nearest 1 mm, and MUAC to the nearest 1 mm.",
+   "is_header": false,
+   "start": 21854,
+   "end": 22025
+  },
+  {
+   "sid": "s0177",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Anthropometric data"
+   ],
+   "text": "Weight will be measured with a SECA scale, length will be measured on wooden UNICEF height boards, MUAC will be measured with a flexible UNICEF insertion tape and skinfolds will be measured with a standard caliper (Holtain, United Kingdom).",
+   "is_header": false,
+   "start": 22026,
+   "end": 22266
+  },
+  {
+   "sid": "s0178",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Anthropometric data"
+   ],
+   "text": "Anthropometry will be measured monthly.",
+   "is_header": false,
+   "start": 22267,
+   "end": 22306
+  },
+  {
+   "sid": "s0179",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Anthropometric data"
+   ],
+   "text": "Children with MUAC < 115 mm and WHZ < − 3 at enrolment or at any time during the study will be excluded from the study and referred to the health centre for treatment.",
+   "is_header": false,
+   "start": 22307,
+   "end": 22474
+  },
+  {
+   "sid": "s0180",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Morbidity data"
+   ],
+   "text": "Morbidity data",
+   "is_header": true,
+   "start": 22476,
+   "end": 22495
+  },
+  {
+   "sid": "s0181",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Morbidity data"
+   ],
+   "text": "Data on diarrhoea and respiratory infections will be collected at the beginning of the study and monthly thereafter.",
+   "is_header": false,
+   "start": 22497,
+   "end": 22613
+  },
+  {
+   "sid": "s0182",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Morbidity data"
+   ],
+   "text": "Children with serious illnesses or severe malnutrition will be excluded from the study and referred to the health clinic for treatment.",
+   "is_header": false,
+   "start": 22614,
+   "end": 22749
+  },
+  {
+   "sid": "s0183",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "Biochemical samples",
+   "is_header": true,
+   "start": 22751,
+   "end": 22775
+  },
+  {
+   "sid": "s0184",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "Blood samples (4mls) will be drawn at baseline and endline by trained nurses who are skilled and experienced in taking paediatric blood samples.",
+   "is_header": false,
+   "start": 22777,
+   "end": 22921
+  },
+  {
+   "sid": "s0185",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "One to two drops will be used immediately to measure haemoglobin (using a HemoCue HB301 photometer).",
+   "is_header": false,
+   "start": 22922,
+   "end": 23022
+  },
+  {
+   "sid": "s0186",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "Of the remaining blood, 2mls will be placed in a trace element sodium heparin vacuette for further micronutrient analysis.",
+   "is_header": false,
+   "start": 23023,
+   "end": 23145
+  },
+  {
+   "sid": "s0187",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "The remaining blood will be placed in Ethylenediamine tetraacetic acid (EDTA) tubes for fatty acid analysis, then 40 μl will be pipetted onto pre-treated chromatography paper to be analysed as a dried blood spot.",
+   "is_header": false,
+   "start": 23146,
+   "end": 23358
+  },
+  {
+   "sid": "s0188",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "Blood samples will be stored, transported and analysed appropriately to avoid contamination and deterioration.",
+   "is_header": false,
+   "start": 23359,
+   "end": 23469
+  },
+  {
+   "sid": "s0189",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "Analysis will be conducted for micronutrient status including haemoglobin (g/l), ferritin (μg/l), transferrin receptor (mg/l), retinol- binding protein (vitamin A status) (μmol/l), zinc (μmol/l), C reactive protein (mg/l), using internationally accepted indicators [46].",
+   "is_header": false,
+   "start": 23470,
+   "end": 23740
+  },
+  {
+   "sid": "s0190",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "Stool samples will be taken and tested for parasites.",
+   "is_header": false,
+   "start": 23742,
+   "end": 23795
+  },
+  {
+   "sid": "s0191",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "Stool containers will be distributed to caregivers and collected the following day.",
+   "is_header": false,
+   "start": 23796,
+   "end": 23879
+  },
+  {
+   "sid": "s0192",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Biochemical samples"
+   ],
+   "text": "Analysis will be conducted using FLOTAX method.",
+   "is_header": false,
+   "start": 23880,
+   "end": 23927
+  },
+  {
+   "sid": "s0193",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Cognitive data and developmental milestones"
+   ],
+   "text": "Cognitive data and developmental milestones",
+   "is_header": true,
+   "start": 23929,
+   "end": 23977
+  },
+  {
+   "sid": "s0194",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Cognitive data and developmental milestones"
+   ],
+   "text": "The mental and motor development and behaviour of the participants will be tested monthly using the Bayley Scales of Infant Development (BSID), an internationally recognised standard of determining children’s developmental progress.",
+   "is_header": false,
+   "start": 23979,
+   "end": 24211
+  },
+  {
+   "sid": "s0195",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Cognitive data and developmental milestones"
+   ],
+   "text": "In addition, a more detailed assessment will be conducted at endline.",
+   "is_header": false,
+   "start": 24212,
+   "end": 24281
+  },
+  {
+   "sid": "s0196",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Compliance data"
+   ],
+   "text": "Compliance data",
+   "is_header": true,
+   "start": 24283,
+   "end": 24303
+  },
+  {
+   "sid": "s0197",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Compliance data"
+   ],
+   "text": "Data on consumption, sharing, and adherence will be gathered monthly.",
+   "is_header": false,
+   "start": 24305,
+   "end": 24374
+  },
+  {
+   "sid": "s0198",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Compliance data"
+   ],
+   "text": "Subjects will be provided with a month’s supply of food at this time.",
+   "is_header": false,
+   "start": 24375,
+   "end": 24444
+  },
+  {
+   "sid": "s0199",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Dietary data"
+   ],
+   "text": "Dietary data",
+   "is_header": true,
+   "start": 24446,
+   "end": 24463
+  },
+  {
+   "sid": "s0200",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Dietary data"
+   ],
+   "text": "Dietary data including breastfeeding status, food frequency and dietary diversity for caregivers and children will be collected monthly, using the Cambodian Demographic and Health Survey (CDHS) questionnaires as a model.",
+   "is_header": false,
+   "start": 24465,
+   "end": 24685
+  },
+  {
+   "sid": "s0201",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Endline data"
+   ],
+   "text": "Endline data",
+   "is_header": true,
+   "start": 24687,
+   "end": 24704
+  },
+  {
+   "sid": "s0202",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Data collection",
+    "Endline data"
+   ],
+   "text": "Endline data will be collected on infants aged twelve to seventeen months at the end of the study.",
+   "is_header": false,
+   "start": 24706,
+   "end": 24804
+  },
+  {
+   "sid": "s0203",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Timeline"
+   ],
+   "text": "Timeline",
+   "is_header": true,
+   "start": 24806,
+   "end": 24818
+  },
+  {
+   "sid": "s0204",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Timeline"
+   ],
+   "text": "The study will take place in 2016–2017 (see Table 3).",
+   "is_header": false,
+   "start": 24820,
+   "end": 24873
+  },
+  {
+   "sid": "s0205",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Timeline"
+   ],
+   "text": "Table 3 Schedule of enrolment, interventions and assessments",
+   "is_header": false,
+   "start": 24875,
+   "end": 24939
+  },
+  {
+   "sid": "s0206",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Statistical analysis",
+   "is_header": true,
+   "start": 24941,
+   "end": 24965
+  },
+  {
+   "sid": "s0207",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "All data will be double-entered in Excel.",
+   "is_header": false,
+   "start": 24967,
+   "end": 25008
+  },
+  {
+   "sid": "s0208",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Data will be analysed in the statistical software required by the PhD candidates’ respective universities.",
+   "is_header": false,
+   "start": 25009,
+   "end": 25115
+  },
+  {
+   "sid": "s0209",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Thus, anthropometric data will be analysed by one PhD candidate in the statistical software STATA version 13.1, and biochemical and cognitive/developmental data will be analysed by another PhD candidate in SPSS and R.",
+   "is_header": false,
+   "start": 25116,
+   "end": 25333
+  },
+  {
+   "sid": "s0210",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Since most of the measures being taken are repeated on a monthly basis, the assumption of independence is not satisfied.",
+   "is_header": false,
+   "start": 25335,
+   "end": 25455
+  },
+  {
+   "sid": "s0211",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Therefore, a mixed effect model, which is appropriate for repeated measurements, will be used.",
+   "is_header": false,
+   "start": 25456,
+   "end": 25550
+  },
+  {
+   "sid": "s0212",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Predictor variables will be checked for normality and linearity, and manipulated and recoded as necessary.",
+   "is_header": false,
+   "start": 25551,
+   "end": 25657
+  },
+  {
+   "sid": "s0213",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Outcome variables will be manipulated and recoded if necessary to deal with non-normality and/or for easier interpretation.",
+   "is_header": false,
+   "start": 25658,
+   "end": 25781
+  },
+  {
+   "sid": "s0214",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Initial univariate screening will be conducted at p ≤ 0.2 level using simple logistic regression to screen for variables that could have an effect, and collinearity assumptions will be checked, in order to determine which covariates to include in the model.",
+   "is_header": false,
+   "start": 25782,
+   "end": 26039
+  },
+  {
+   "sid": "s0215",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "A complete mixed effects logistic regression will then be fit to the data.",
+   "is_header": false,
+   "start": 26040,
+   "end": 26114
+  },
+  {
+   "sid": "s0216",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Significance levels will be considered p < 0.05.",
+   "is_header": false,
+   "start": 26115,
+   "end": 26163
+  },
+  {
+   "sid": "s0217",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis"
+   ],
+   "text": "Any missing data will be treated as “missing at random” and accounted with the mixed effect model.",
+   "is_header": false,
+   "start": 26164,
+   "end": 26262
+  },
+  {
+   "sid": "s0218",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Anthropometric status"
+   ],
+   "text": "Anthropometric status",
+   "is_header": true,
+   "start": 26264,
+   "end": 26290
+  },
+  {
+   "sid": "s0219",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Anthropometric status"
+   ],
+   "text": "The main outcome of interest is change in anthropometric status.",
+   "is_header": false,
+   "start": 26292,
+   "end": 26356
+  },
+  {
+   "sid": "s0220",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Anthropometric status"
+   ],
+   "text": "The independent variables are the food, sex and age, and the dependent variables are the mean weight-for-height (WHZ), height/length-for-age (H/LAZ) and weight-for-age (WAZ).",
+   "is_header": false,
+   "start": 26357,
+   "end": 26531
+  },
+  {
+   "sid": "s0221",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Anthropometric status"
+   ],
+   "text": "Anthropometric indices for children will be calculated using World Health Organisation (WHO) 2006 standards (ANTHRO version 3.2.2 January 2011) and expressed as z-scores for weight-for-height (WHZ), height/length-for-age (H/LAZ) and weight-for-age (WAZ).",
+   "is_header": false,
+   "start": 26532,
+   "end": 26786
+  },
+  {
+   "sid": "s0222",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Anthropometric status"
+   ],
+   "text": "Thus, multiple means will be compared, and changes will be analysed using a mixed effects model to determine whether there are statistically significant changes in WHZ, H/LAZ and WAZ of participants consuming the different foods.",
+   "is_header": false,
+   "start": 26787,
+   "end": 27016
+  },
+  {
+   "sid": "s0223",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Body composition"
+   ],
+   "text": "Body composition",
+   "is_header": true,
+   "start": 27018,
+   "end": 27039
+  },
+  {
+   "sid": "s0224",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Body composition"
+   ],
+   "text": "A second outcome is body composition measured by skinfold thickness.",
+   "is_header": false,
+   "start": 27041,
+   "end": 27109
+  },
+  {
+   "sid": "s0225",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Body composition"
+   ],
+   "text": "The independent variable is the food and the dependent variable will be the mean of skinfold thickness.",
+   "is_header": false,
+   "start": 27110,
+   "end": 27213
+  },
+  {
+   "sid": "s0226",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Body composition"
+   ],
+   "text": "The data will be analysed using a mixed effects model to determine whether there is a statistically significant difference in the body composition of participants eating the different foods.",
+   "is_header": false,
+   "start": 27214,
+   "end": 27404
+  },
+  {
+   "sid": "s0227",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Enrolment data"
+   ],
+   "text": "Enrolment data",
+   "is_header": true,
+   "start": 27406,
+   "end": 27425
+  },
+  {
+   "sid": "s0228",
+   "section": "Design and methods",
+   "section_path": [
+    "Design and methods",
+    "Statistical analysis",
+    "Enrolment data"
+   ],
+   "text": "Enrolment data describing the characteristics of the recruited participants (e.g. sex, age, anthropometric and biochemical status, morbidity, breastfeeding status) will be reported as means ± SD for continuous measures.",
+   "is_header": false,
+   "start": 27427,
+   "end": 27646
+  },
+  {
+   "sid": "s0229",
+   "section": "Ethics and consent",
+   "section_path": [
+    "Ethics and consent"
+   ],
+   "text": "Ethics and consent",
+   "is_header": true,
+   "start": 27648,
+   "end": 27669
+  },
+  {
+   "sid": "s0230",
+   "section": "Ethics and consent",
+   "section_path": [
+    "Ethics and consent"
+   ],
+   "text": "Ethics approval was received from the University of Queensland Medical Research Ethics Committee and the National Ethics Committee for Health Research (NECHR) in Cambodia.",
+   "is_header": false,
+   "start": 27671,
+   "end": 27842
+  },
+  {
+   "sid": "s0231",
+   "section": "Ethics and consent",
+   "section_path": [
+    "Ethics and consent"
+   ],
+   "text": "Written informed consent will be obtained from all the caregivers or parents of the participating children before recruitment into the study.",
+   "is_header": false,
+   "start": 27843,
+   "end": 27984
+  },
+  {
+   "sid": "s0232",
+   "section": "Ethics and consent",
+   "section_path": [
+    "Ethics and consent"
+   ],
+   "text": "Based on the experience of similar trials [20, 22, 28, 45], and given the inclusion and exclusion criteria, no harm is expected from trial participation.",
+   "is_header": false,
+   "start": 27985,
+   "end": 28138
+  },
+  {
+   "sid": "s0233",
+   "section": "Ethics and consent",
+   "section_path": [
+    "Ethics and consent"
+   ],
+   "text": "However, morbidity data will be collected every month, and this will record any harm (nausea, etc.) that could come from participation in the trial.",
+   "is_header": false,
+   "start": 28139,
+   "end": 28287
+  },
+  {
+   "sid": "s0234",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 28289,
+   "end": 28302
+  },
+  {
+   "sid": "s0235",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The development and comparison of new supplementary foods with current fortified blends and existing RUSFs in terms of their potential for preventing growth faltering and malnutrition responds to a need noted by various researchers [5, 22, 47–49] as well as to a programmatic need.",
+   "is_header": false,
+   "start": 28304,
+   "end": 28585
+  },
+  {
+   "sid": "s0236",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Such products need to be affordable, effective, and acceptable in terms of preparation as well as taste [23].",
+   "is_header": false,
+   "start": 28586,
+   "end": 28695
+  },
+  {
+   "sid": "s0237",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The novel RUSF has proved acceptable and this trial will test its effectiveness, in terms of the main outcomes, namely, anthropometric measures, body composition and biochemical status.",
+   "is_header": false,
+   "start": 28696,
+   "end": 28881
+  },
+  {
+   "sid": "s0238",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Six months is sufficient time to see changes in the main outcome, that is, in anthropometric measures.",
+   "is_header": false,
+   "start": 28883,
+   "end": 28985
+  },
+  {
+   "sid": "s0239",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Similar effectiveness studies (considering weight and length outcomes) have ranged from as little as four weeks [20], with many studies taking twelve weeks to compare three to eight food supplementation regimes [18, 22, 29, 32, 33, 50], and others taking six months [39].",
+   "is_header": false,
+   "start": 28986,
+   "end": 29257
+  },
+  {
+   "sid": "s0240",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The INCAP study in Guatemala provided supplementary food to children for up to seven years, but nevertheless noted a detectable difference after three and six months of supplementation [10].",
+   "is_header": false,
+   "start": 29258,
+   "end": 29448
+  },
+  {
+   "sid": "s0241",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "With respect to linear growth, healthy infants grow approximately 1.25 cm each month from six to eleven months [51].",
+   "is_header": false,
+   "start": 29449,
+   "end": 29565
+  },
+  {
+   "sid": "s0242",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Golden notes that although the maximum rate of height gain is as yet unknown, catch- up growth can easily be three times the rate of normal growth.",
+   "is_header": false,
+   "start": 29566,
+   "end": 29713
+  },
+  {
+   "sid": "s0243",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Thus, a malnourished child less than one year of age can gain one z-score in two to four weeks if receiving adequate nutrition [4].",
+   "is_header": false,
+   "start": 29714,
+   "end": 29845
+  },
+  {
+   "sid": "s0244",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The mean HAZ-score for a Cambodian child of six months is − 0.5, for twelve to seventeen month-olds is − 1.3 and for eighteen to twenty-three month-olds is − 1.8 [2].",
+   "is_header": false,
+   "start": 29846,
+   "end": 30012
+  },
+  {
+   "sid": "s0245",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Therefore, s/he loses around 0.8 z-score in six to eleven months, or approximately 0.07 z-score per month.",
+   "is_header": false,
+   "start": 30013,
+   "end": 30119
+  },
+  {
+   "sid": "s0246",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In our trial, if the intervention stops or slows growth faltering, we could see a difference in HAZ-scores of up to 0.42 over six months between intervention and control groups.",
+   "is_header": false,
+   "start": 30120,
+   "end": 30297
+  },
+  {
+   "sid": "s0247",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Since it is not uncommon nowadays to find stunted but overweight individuals [4], a recent Cochrane review recommended that future research report results on body composition [49].",
+   "is_header": false,
+   "start": 30299,
+   "end": 30479
+  },
+  {
+   "sid": "s0248",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Among stunted, non-wasted children, prevention is preferable to treatment [5].",
+   "is_header": false,
+   "start": 30480,
+   "end": 30558
+  },
+  {
+   "sid": "s0249",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In either treatment or prevention of malnutrition, the aim is to increase non-fat mass (bones, muscles) in preference to fat mass, and one should therefore see linear growth as well as increased weight, since linear growth is a better indicator of nutritional recovery than weight gain [4].",
+   "is_header": false,
+   "start": 30559,
+   "end": 30849
+  },
+  {
+   "sid": "s0250",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Therefore, body composition will also be an important outcome of our trial.",
+   "is_header": false,
+   "start": 30850,
+   "end": 30925
+  },
+  {
+   "sid": "s0251",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The effectiveness trial of our novel RUSF will determine how a ready-to-use, fish-based, supplementary food compares with CSB++, Sprinkles, and an unsupplemented diet in terms of preventing of growth faltering and improving micronutrient status.",
+   "is_header": false,
+   "start": 30927,
+   "end": 31172
+  },
+  {
+   "sid": "s0252",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This trial will contribute much-needed data on the effectiveness of supplementary foods with an animal-source food other than milk, by comparing a supplementary food with fish (the RUSF) and one with milk (CSB++).",
+   "is_header": false,
+   "start": 31173,
+   "end": 31386
+  },
+  {
+   "sid": "s0253",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Moreover, it will deepen the understanding of the impact of multiple micronutrients provided with or without macronutrients, by comparing the RUSF and CSB++, which combine macronutrients with multiple micronutrients, and Sprinkles, which contains no macronutrients.",
+   "is_header": false,
+   "start": 31387,
+   "end": 31652
+  },
+  {
+   "sid": "s0254",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Moreover, most studies on supplementary foods are from Africa, so this research will be an important contribution to the body of evidence from Asia [49].",
+   "is_header": false,
+   "start": 31653,
+   "end": 31806
+  },
+  {
+   "sid": "s0255",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "There are two limitations of this trial.",
+   "is_header": false,
+   "start": 31808,
+   "end": 31848
+  },
+  {
+   "sid": "s0256",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "First, the data on consumption and compliance is based on self-reporting, and therefore risks response bias.",
+   "is_header": false,
+   "start": 31849,
+   "end": 31957
+  },
+  {
+   "sid": "s0257",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "It could be expected that any response bias would favour over-reporting of consumption, which may suggest lower effectiveness of the interventions.",
+   "is_header": false,
+   "start": 31958,
+   "end": 32105
+  },
+  {
+   "sid": "s0258",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Similarly, sharing of foods with family members would likely be under- reported, again leading to underestimation of effectiveness.",
+   "is_header": false,
+   "start": 32106,
+   "end": 32237
+  },
+  {
+   "sid": "s0259",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The second limitation is related to the generalisability of the findings to non-urban Cambodian populations, and to other South East Asian populations.",
+   "is_header": false,
+   "start": 32238,
+   "end": 32389
+  },
+  {
+   "sid": "s0260",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Rural areas of Cambodia experience higher levels of malnutrition and poorer infant and young child feeding practices than urban [2].",
+   "is_header": false,
+   "start": 32390,
+   "end": 32522
+  },
+  {
+   "sid": "s0261",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Therefore, in rural settings, it would be difficult to predict if the interventions would appear more efficacious, or less.",
+   "is_header": false,
+   "start": 32523,
+   "end": 32646
+  },
+  {
+   "sid": "s0262",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "From a programmatic point of view, if the novel RUSF proves successful, not only would it provide an acceptable, effective product for preventing childhood malnutrition.",
+   "is_header": false,
+   "start": 32648,
+   "end": 32817
+  },
+  {
+   "sid": "s0263",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "It might also simplify interventions in maternal and child nutrition in Cambodia and in countries where similar products could be produced, since, because of its composition, it could be used with pregnant and lactating women as well as children aged six months to two years.",
+   "is_header": false,
+   "start": 32818,
+   "end": 33093
+  },
+  {
+   "sid": "s0264",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 33095,
+   "end": 33114
+  },
+  {
+   "sid": "s0265",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "The authors thank Remco Peters, Sanne Sigh, Marjoleine Dijkhuizen and Lyndon Paul (Vissot) for their work on product development.",
+   "is_header": false,
+   "start": 33116,
+   "end": 33245
+  },
+  {
+   "sid": "s0266",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "BB thanks Dr Eliana Jimenez Soto for her support and comments on early versions of the protocol and data collection tools.",
+   "is_header": false,
+   "start": 33246,
+   "end": 33368
+  },
+  {
+   "sid": "s0267",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and material"
+   ],
+   "text": "Availability of data and material",
+   "is_header": true,
+   "start": 33370,
+   "end": 33407
+  },
+  {
+   "sid": "s0268",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and material"
+   ],
+   "text": "The datasets generated and/or analysed during the current study will be made available from the corresponding author after the publication of major outputs, upon reasonable request.",
+   "is_header": false,
+   "start": 33409,
+   "end": 33590
+  },
+  {
+   "sid": "s0269",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 33592,
+   "end": 33603
+  },
+  {
+   "sid": "s0270",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "This work is supported by UNICEF Cambodia; Department of Fisheries Post- Harvest Technologies and Quality Control (DFPTQ), Fisheries Administration, Ministry of Agriculture, Forestry and Fisheries, Cambodia; and IRD France.",
+   "is_header": false,
+   "start": 33605,
+   "end": 33828
+  },
+  {
+   "sid": "s0271",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 33830,
+   "end": 33846
+  },
+  {
+   "sid": "s0272",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "AGP| Alpha-2 acid glycoprotein",
+   "is_header": false,
+   "start": 33847,
+   "end": 33877
+  },
+  {
+   "sid": "s0273",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 33878,
+   "end": 33885
+  },
+  {
+   "sid": "s0274",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "BSID| Bayley Scales of Infant Development",
+   "is_header": false,
+   "start": 33886,
+   "end": 33927
+  },
+  {
+   "sid": "s0275",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CDHS| Cambodian Demographic and Health Survey",
+   "is_header": false,
+   "start": 33928,
+   "end": 33973
+  },
+  {
+   "sid": "s0276",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CRP| C-reactive protein",
+   "is_header": false,
+   "start": 33974,
+   "end": 33997
+  },
+  {
+   "sid": "s0277",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CSB++| Corn-Soy Blend Plus Plus, now called Supercereal Plus",
+   "is_header": false,
+   "start": 33998,
+   "end": 34058
+  },
+  {
+   "sid": "s0278",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "DFPTQ| (Cambodian) Department of Fisheries Post-harvest Technologies and Quality",
+   "is_header": false,
+   "start": 34059,
+   "end": 34139
+  },
+  {
+   "sid": "s0279",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "EDTA| Ethylenediamine tetraacetic acid",
+   "is_header": false,
+   "start": 34140,
+   "end": 34178
+  },
+  {
+   "sid": "s0280",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Hb| Haemoglobin",
+   "is_header": false,
+   "start": 34179,
+   "end": 34194
+  },
+  {
+   "sid": "s0281",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "L/HAZ| Length/height-for-age z-score",
+   "is_header": false,
+   "start": 34195,
+   "end": 34231
+  },
+  {
+   "sid": "s0282",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "LNS| Lipid-based nutrient supplement",
+   "is_header": false,
+   "start": 34232,
+   "end": 34268
+  },
+  {
+   "sid": "s0283",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MUAC| Mid-upper arm circumference",
+   "is_header": false,
+   "start": 34269,
+   "end": 34302
+  },
+  {
+   "sid": "s0284",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "NECHR| National Ethics Committee for Health Research",
+   "is_header": false,
+   "start": 34303,
+   "end": 34355
+  },
+  {
+   "sid": "s0285",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "RUSF| Ready- to-use supplementary food",
+   "is_header": false,
+   "start": 34356,
+   "end": 34394
+  },
+  {
+   "sid": "s0286",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "RUTF| Ready- to-use therapeutic food",
+   "is_header": false,
+   "start": 34395,
+   "end": 34431
+  },
+  {
+   "sid": "s0287",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SD| Standard deviation",
+   "is_header": false,
+   "start": 34432,
+   "end": 34454
+  },
+  {
+   "sid": "s0288",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "WAZ| Weight-for-age z-score",
+   "is_header": false,
+   "start": 34455,
+   "end": 34482
+  },
+  {
+   "sid": "s0289",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "WFP| United Nations World Food Program",
+   "is_header": false,
+   "start": 34483,
+   "end": 34521
+  },
+  {
+   "sid": "s0290",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "WHO| World Health Organisation",
+   "is_header": false,
+   "start": 34522,
+   "end": 34552
+  },
+  {
+   "sid": "s0291",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "WHZ| Weight-for-height z-score",
+   "is_header": false,
+   "start": 34553,
+   "end": 34583
+  },
+  {
+   "sid": "s0292",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 34585,
+   "end": 34610
+  },
+  {
+   "sid": "s0293",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "BB developed the original research design, and refined it with FTW, SM, MG, DS, CC, JB and AL.",
+   "is_header": false,
+   "start": 34612,
+   "end": 34706
+  },
+  {
+   "sid": "s0294",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "BB wrote the initial draft protocol and all authors subsequently contributed to, commented on, and approved the final version.",
+   "is_header": false,
+   "start": 34707,
+   "end": 34833
+  },
+  {
+   "sid": "s0295",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "text": "Notes",
+   "is_header": true,
+   "start": 34835,
+   "end": 34843
+  },
+  {
+   "sid": "s0296",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval and consent to participate",
+   "is_header": true,
+   "start": 34845,
+   "end": 34890
+  },
+  {
+   "sid": "s0297",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval was received from the University of Queensland Medical Research Ethics Committee (2014001070) and from Cambodia’s National Ethics Committee for Health Research (402 NECHR).",
+   "is_header": false,
+   "start": 34892,
+   "end": 35080
+  },
+  {
+   "sid": "s0298",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Written informed consent will be obtained from all the caregivers or parents of the participating children before recruitment into the study.",
+   "is_header": false,
+   "start": 35081,
+   "end": 35222
+  },
+  {
+   "sid": "s0299",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Consent for publication",
+   "is_header": true,
+   "start": 35224,
+   "end": 35250
+  },
+  {
+   "sid": "s0300",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 35252,
+   "end": 35267
+  },
+  {
+   "sid": "s0301",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 35269,
+   "end": 35291
+  },
+  {
+   "sid": "s0302",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 35293,
+   "end": 35351
+  },
+  {
+   "sid": "s0303",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Publisher’s Note",
+   "is_header": true,
+   "start": 35353,
+   "end": 35372
+  },
+  {
+   "sid": "s0304",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 35374,
+   "end": 35492
+  }
+ ],
+ "title": "Randomised controlled trial to test the effectiveness of a locally-produced ready-to-use supplementary food (RUSF) in preventing growth faltering and improving micronutrient status for children under two years in Cambodia: a study protocol"
+}

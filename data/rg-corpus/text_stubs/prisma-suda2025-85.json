@@ -1,0 +1,1985 @@
+{
+ "doc_id": "prisma-suda2025-85",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Suda2025_85",
+  "cohort": "suda2025",
+  "pmcid": "PMC9532337",
+  "doi": "10.1007/s00068-021-01752-7",
+  "license": "cc-by-nc-nd",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "8d86a6a146bf096daead61c5d09a00a95a7427c82937f9388f82305a772de72d",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/suda2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Suda et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": false,
+  "prisma_era": "unclear",
+  "prisma_era_basis": "cites neither; published 2021 or later"
+ },
+ "text_removed": "article licence does not allow redistribution; rebuild with release_texts.py rebuild",
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": null,
+   "text_sha256": "d13dd22c7cdc858144fd1205a6910d60eb58c1f6cd948dbc12bdb21c4ac03ede"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "3b20adc3b2ce1c15ea6880c3151baabea06f5ba9132c18a9b969fc5299a7d655"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "0a5c254fd41be3701eed328fbd6fd934a60cd9c7d02aedb24c5e1bf45621e95f"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "8696622f344183c4f73993a175acb8daa6418a5cc29099e5d2d762cba2d6f7f2"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "76d29976a9804022b0e87714169bf1d941d31dfb2820ebb7d46e12dde495cf52"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "50182b6535ac0b402b4b87e7885183975fe549d318ed4f3425279e7b04a72ba0"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "3ff7c41e6d9ec29df8b9a3b35c578c0cf33d9740cc8b0199852c86cd3c59455c"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "62e3ca7e1a080284abcb326c771f22f3ff4f043cfaf91d4b7dd18599034b2d1c"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "a208864ea9a632cc57a9c2be4993bf133c4316ae3eb35ef623357b50a7b2c3f3"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "15844310a9cf7f3e0830c0cdeffe3c75749e6893ed304598c9e13d64bd0b9468"
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "d9e1b981579a777f1a19638b186ed3daf188cfc2d2ca3f169211c0e33bd2a1a6"
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "267c23695b6e8fc29bd88b9f5d1962d3d208fa9c2fafd974614e6ab3b84fa55c"
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": null,
+   "text_sha256": "05097d6c34b46d8124510c2d2a3efd20ba4ff4d5d8230376ff03398a0c2b1843"
+  },
+  {
+   "sid": "s0016",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e"
+  },
+  {
+   "sid": "s0017",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "64c856423e31020ceffb22f2841777b3d55d1dafe37d8c3a4a339c6d055780f8"
+  },
+  {
+   "sid": "s0018",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "1cae877aee9000bbbc337d130f7d878603d9db88d2e3032b7749090ee400d6ff"
+  },
+  {
+   "sid": "s0019",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "d47f6bd3390d38a4cd7ce2fee463ed86cbfa12d1b32a11feb14ca9c1f1fb3480"
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "32a61497f4c520d1e3d9ac9ad6f00d469d676bd78ddffd5b1470df68f39ab118"
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "09a9b07e3c0e05c7524c6c0d0ff2ee39067f6b4cf62616355fa663d0d65526a2"
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "451945953c745d4b179ac16f3318b0a12b17b0f97319b72bff7061be792c68e4"
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "2849c8c9efc348e935b98b066b77098064aedaf5035f559b9451ad7fe90b5f5b"
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "text": null,
+   "text_sha256": "d5a9c11f65ac1ce3ff15f8c5c40a7201fbeb65d697204a74a03f6cd8af6563ab"
+  },
+  {
+   "sid": "s0025",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "8696622f344183c4f73993a175acb8daa6418a5cc29099e5d2d762cba2d6f7f2"
+  },
+  {
+   "sid": "s0026",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "27c8d6f55f607b7951f0eba0ea6bea1b52323516dca58cfe4f91311fd47d7140"
+  },
+  {
+   "sid": "s0027",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "1683f9745ca63aa2eaa7f7ad4e5bf4d21377647a3440c8a1e03e889c794a6541"
+  },
+  {
+   "sid": "s0028",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "398f8929fdbaa661aa006614cfcac45b38c30e3abbe7ffda41a1623afe97f428"
+  },
+  {
+   "sid": "s0029",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "9a726e6a9f946a5f79d386a8479cb27893b0fb16f5c6aa23a2eafdea1dbde0a4"
+  },
+  {
+   "sid": "s0030",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "31d66c769d00e2ad1cce9d3d6fd2badb031e64e88ad09cddce350734cd92b9bc"
+  },
+  {
+   "sid": "s0031",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "892d05f90528e5bb509d9238586bebb4ed7f83a72c7083ff69f37ab1cbffe2ac"
+  },
+  {
+   "sid": "s0032",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "94a15545c69bd13b6f9bd279f00888a5294acc0b93b37f27124faf9295ab8759"
+  },
+  {
+   "sid": "s0033",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "8ffc0c907dfa15d50b7b2d0f786953273ad0c40c8f13e4161585a571ebdc81cf"
+  },
+  {
+   "sid": "s0034",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "d3b89f05ebc1748646d653f4e2b4da66c0ca055544a6f82445b7d382df5966c7"
+  },
+  {
+   "sid": "s0035",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "0fbcb19a86c78eda455e16c2150cace4f4c4b69f65ad13f5af27eeb82d5f38a0"
+  },
+  {
+   "sid": "s0036",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "298644bd092086d304daaed31a9d8db638b8837f21cf4ba6515eee0de9a942fd"
+  },
+  {
+   "sid": "s0037",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "f7e6d0e3840b15b71163ba9f8d3fa008b8ea1a8ef51057f57e5ebf4190488039"
+  },
+  {
+   "sid": "s0038",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "9b03a2d8b0f42a58535f62536fd98f4bc1b23a1f34b9131bd90efa21e82ac25c"
+  },
+  {
+   "sid": "s0039",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "726193bdb0a00f4d08eb91f314f68758aa85969698e7c54e38c098e22317f648"
+  },
+  {
+   "sid": "s0040",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "45c86c565fa0ec83d0944e452f6dbd99b23882c7ef23121e7d26a1dd572e7b9a"
+  },
+  {
+   "sid": "s0041",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "b6c25ac893d9a23c6503bfe175b838e61e81f895ca18a28ccf178cb2e5bc9fa8"
+  },
+  {
+   "sid": "s0042",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "d7f2862afea870998a2068b3d41ede4462c7c325af568c401372be764979b569"
+  },
+  {
+   "sid": "s0043",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "411fde2f6dd9e9a93347895f8381c1fb7f07c09cdfc4651edcfe9a8cb0fd6f1d"
+  },
+  {
+   "sid": "s0044",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "5ba74dcecc439b794ff823d7ecccd84840751dd2a23ff7d35f051f2e703149eb"
+  },
+  {
+   "sid": "s0045",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "6926c6a297b81e9548ad5fd2b426782d493b433134bdb0e6398d8266669f9b71"
+  },
+  {
+   "sid": "s0046",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "2eb2898779337827b2eac094f9e36e1c7e8c80595babe72af26df397292c8851"
+  },
+  {
+   "sid": "s0047",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "745c7eda61f66fbb1ecf0fc0081e05234683f89d25dbb5baf51cfaf13c862c7e"
+  },
+  {
+   "sid": "s0048",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "396c3b4cc548c9cf5cea6e590dd0e5af15bd9cdfc6c3a850796fed531c8260d1"
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "9c7ff97671639693f98ed5582737d2a1f473ea24daf391d66a2ab419c0ac04a4"
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "8970447f173a2c35ce385f1ef00f97e9e7e82f8bf95986eac52d7f943a61893b"
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "ac9c7cf9c502f8169f1c4a2c3e46fb76ce54349a9741047c53e2053e34b07f8a"
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "76d5cb6fb2f1a2cc464eb8b8a7e38fff3358e73c7cafa9c026b81cdbf03d5e3a"
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "0fda4c14b549f9201d678e3871f4c1d26b72f4053fccd06c500bf3c3e72a921e"
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "02d4b49542d8c019b217324fef02355ad0e31cc8b3f944d946f4812710b38506"
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "e6141c09c01ba89642298cee46bb8081d48826e11db0dc03016e4a5035cb574a"
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "1afb570d5c719a8f296bd872a4f3ef87d1ede55178ad60c77214807150ddfecf"
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "4bd5dc7ee204a7d1779ebbb00cbda2db3ea31c4747b1ea50e59d21d071374153"
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "1f2f2dd63f67b79d013680aecbe81a741c8274f6e617cf7bb930f03f5b03119a"
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "c49b0992dbd0475352c8b1d528698d0876735f958253129b844785d7e6b76cf5"
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "f613b06cf8a2f2045fef1d19d8e197cfa5eb9b0d0509eb91aac4079f76220fc5"
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "db920f205c6c63244656981ca7166fe02c3a597f5a29d51acfe50a429c6b8435"
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "89ac67890fe31da973b8f2c16c4e8d43a76129deb5c7629c184661e9dadc133b"
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "511e81b6794d7159dfbcd56ea6589f6db81408f5c4c27ced04a14d16eb7bf71f"
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "d36b806117374a47fe6588a4ea453507108724b5a91fe50da29cb354f002f0ba"
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "fb99f73b32542a536fa70a31236909e10e7d8663e0f6024c90977e284ccf4bd0"
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "f95c66ca6c63a80f162c8c4dd5fabe3ebc782acf78c06bda1d27c6328b4c6ef6"
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "3a449e732096c1ed7e37ac158525bd4d96f7e2288138b33be178edf8d90e41e7"
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "7743d512ddc7d9f31889712afe5752d0798c1631babb39ba4d7d566265e32471"
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "c9c6f8f6066c06518fbb7f6b76df81fb1f45881b6128b4df826d89fd21d85f27"
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "8e74f0d47421e9f049ac618858d5d22c961cd1295b7127d8aefa6b4376aafd63"
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "7760ce9e8bce469a4f91ffccc1abb2aab2db45c9c853791361b1810536347897"
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "24d3fdde2209609fb4d5965afcb06dc91ea7629403e3469bcce4fafa6e785d8e"
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "9d0240ea370cb75ac3d6c6fbbdc96ce31387029b7ba6a83bb4a161ed6265283d"
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "977806cc3a8cf206a1cde4f7428af27d6b5217e3e08dc9b4e996e4d50c0fa6b8"
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "e662b40f1b8cb1faa87190880a421794bb5e907da37169b15ffb3fa9e58782ca"
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "4b0592f6cef7edccf276b11e777d512994a1090aa8d679a9288fe84d2ed4c7cd"
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "d3e83e5ebc2b1aa2f1b4eac71dbc722e4c368ae660b7a8bab91db8ac7fd47de3"
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "ac663df85a37e44719225129f0d7e6c75585b0825345f776098ae9a4ee29d20a"
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "text": null,
+   "text_sha256": "c671d548d46ee813682e159fdf5907672b6168dfe19178d9dcdaf1adacc7e78f"
+  },
+  {
+   "sid": "s0080",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd"
+  },
+  {
+   "sid": "s0081",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "d57c5989dcacd7c55adf3d9d5577d142237bbc4ee714390c70f1edd5faeb686c"
+  },
+  {
+   "sid": "s0082",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "f057a3857a88bc73a7746621a96af50998a7db4ab68d0de04d67e7e92afe051c"
+  },
+  {
+   "sid": "s0083",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "aea20a17534127b23a93d0ec721d2238a7a78d53653aed5341813173f715a1d4"
+  },
+  {
+   "sid": "s0084",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "f90de037899cad672325d13682925d291ccfd72456b779a0f6fb4cbd276d4c4e"
+  },
+  {
+   "sid": "s0085",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "afbc5d8af1277ffa2d05d87fe3132981698e702b4d187a13d4f8b67e8070f3d1"
+  },
+  {
+   "sid": "s0086",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "74e5a20e6733dd7ad16b07bcaf9fe93a965dce9e052d4bc554683dc93798ba4d"
+  },
+  {
+   "sid": "s0087",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "213bc48a88946fd4c71e7688742e92c469416f8476ce9b49ffb29f2ac13f2b97"
+  },
+  {
+   "sid": "s0088",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "e928af349c515b3f79f192ec2fc7552cae1013a97e1e4fb0dffb69bf2f1b57bf"
+  },
+  {
+   "sid": "s0089",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "c6cbaf18c5b60a29b580d3057e04b3e4ed04c26390d41678401cefc4701dc6c3"
+  },
+  {
+   "sid": "s0090",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "12b04b64d6635c82d53544812606a4ae6c8ca0b0a96eca83e1da3140cf938c0e"
+  },
+  {
+   "sid": "s0091",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "03ab4a906ca01568125162fdd8aeb82956c345914ee1f076b6f76bd88747e92a"
+  },
+  {
+   "sid": "s0092",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "41f8a196413518e92d4b8b898067f52cb855121bae3af0cabc11752707498e97"
+  },
+  {
+   "sid": "s0093",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "5c761ec4677d14c1c0292a0e62064e812b40456a829512b8883a254e00d0c313"
+  },
+  {
+   "sid": "s0094",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "2ed2faaca053fce744c4f2ab411308a867458226521823d7c536fb65d305bb88"
+  },
+  {
+   "sid": "s0095",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "5fe2110c18c5f672136118c9a7ed56ccae9d6ea34f9579fd8a51a9ec2e65e981"
+  },
+  {
+   "sid": "s0096",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "7d78939ed0cd04b04df90e9f463e86496aa9fff092aa79d77a4901eae112ce02"
+  },
+  {
+   "sid": "s0097",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "65d6396f729fdec87591708cec76daf21520bee2f237cc0683264d3612678c9d"
+  },
+  {
+   "sid": "s0098",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "63b566e59fcb7f4079ad7773f5a6e7eb700d0c5b6af7837c02dd68785d250dbd"
+  },
+  {
+   "sid": "s0099",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "94efd02df0e230b424ce5f5878a7688b510c24a48ec11ed60215893260b3c80f"
+  },
+  {
+   "sid": "s0100",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "d96a9e94f56e2f149fb3a0d3a71f647bccb96e7a45a51da458ff7caa6e7e2feb"
+  },
+  {
+   "sid": "s0101",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "91712fb3dd0b23208acf916fa44cace4d541eecbd11f51c29ae676eb2db21956"
+  },
+  {
+   "sid": "s0102",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "f9e421f0982df54d821911a2a7d56b5032038c5d649748f5cded37b2e40ae6cd"
+  },
+  {
+   "sid": "s0103",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "867c25f21a2118c262fc572c06640b6c536d0d5b5610b0d25a99bb245a820af3"
+  },
+  {
+   "sid": "s0104",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "0683d80e8d647127b0c6df7937f0482b38b0cd7dfeb8bd18914d470ead3465e6"
+  },
+  {
+   "sid": "s0105",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "4b9a102cdd776257b1997f394aa69cbaf952cf618d9a6b248738933c28f1c703"
+  },
+  {
+   "sid": "s0106",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "dfcaf0ac2cd80953639b0e195585e3a1dd271908b6e1554b6e319def9506c0e4"
+  },
+  {
+   "sid": "s0107",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "23b981fa17696ad222a918a892c36a01494060a7c912ffbc29830209c6223b11"
+  },
+  {
+   "sid": "s0108",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "a94a8faf3df52ab003d19fd324e1aadb7e5030a1b0d43cf626e3cb5556f7a3a0"
+  },
+  {
+   "sid": "s0109",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "9e03d01bdf1f638eadd3d60bd658ed3be46d312cffbce9a4335f12e73285f4d2"
+  },
+  {
+   "sid": "s0110",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "62b4f01c0b1c2a4dee11a199fc2925a0156f560f5e86d0f469e02585876c20d9"
+  },
+  {
+   "sid": "s0111",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "e4140078a99f0c3404564d4049358d227799a3c7ca4aec6fdf66b8de8c918ab1"
+  },
+  {
+   "sid": "s0112",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "f3ab938c23d9861c5e01850a3d45b3e76c59cf6377b97f06388229270f7d2d62"
+  },
+  {
+   "sid": "s0113",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "1ad9d731d7c25a1ed758399081bd92f4f4993610dbb9690a4e03f0f2c4773202"
+  },
+  {
+   "sid": "s0114",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "bef9e4ffa3baaea283da114c2485cf31f8909ef302eb656ffcbadd8718fd86b4"
+  },
+  {
+   "sid": "s0115",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "4ea24f6f16ae376ae3a97e55acd2109a44e7d6144caa67497a89ca35f87b2d7a"
+  },
+  {
+   "sid": "s0116",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "22c488842305e82e57fa335f0eb074d39af4a410daac79e4e310b6f8aab4dfb8"
+  },
+  {
+   "sid": "s0117",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "486270b555d3a0901fc085e98095cf62b0f22b21cc3e5f4ea6581166221cb5e9"
+  },
+  {
+   "sid": "s0118",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "7713a09bebc3aa92fc461d7084cca51d0b2ebf969137d2f8af5931eeebb31c8d"
+  },
+  {
+   "sid": "s0119",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "bd869213331c734d309970278d92af3cb0b6f4962940af7b5ac90c7adf0e4248"
+  },
+  {
+   "sid": "s0120",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "bd7d27216443ba9a5b8c3db3fbabbec462726d4f2e521d138b58bf7d6f206574"
+  },
+  {
+   "sid": "s0121",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "bc1a8a29682e533aee93b1aea34e9b3262524869ac01b724589aec2c639739e3"
+  },
+  {
+   "sid": "s0122",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "f0066309fe29130f777ebde60560609e470cb30d8b9e4c6c0bff4b5bf91b3661"
+  },
+  {
+   "sid": "s0123",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "fa1eb9df6d41e887ce8ff7327e4d9f7e1d82a5f1b48e670397207adedad5f13c"
+  },
+  {
+   "sid": "s0124",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "21e1440031185f7945dad16b250121ff801f9aa9e0fabf446f75892733e7b9e5"
+  },
+  {
+   "sid": "s0125",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "8f3406a0d31317d6fd50b5808b9e8ab6e59f41a07cc32dbadb949231c96db52f"
+  },
+  {
+   "sid": "s0126",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "34922b0d8582ae02810576381fc8fda79d327744bc3593f323008e0415a40705"
+  },
+  {
+   "sid": "s0127",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "f6294da1638f91e61df1ac2a1008c3592724ffb4342595228ed289d75362683f"
+  },
+  {
+   "sid": "s0128",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "970fd6aa3267801241fda2c4f6abbffef9fa8d5eb52fa54fe182bc017b416f20"
+  },
+  {
+   "sid": "s0129",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "14534f2e411a707936732d746d41ac9068b3ae1adf29e31c47b4870a39cbed7a"
+  },
+  {
+   "sid": "s0130",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "2bb2d93b7333dd8dc1bd657fd74ed9cff7ede3853b76c797c81adb621263453f"
+  },
+  {
+   "sid": "s0131",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "3db263b5db14aee92ee49415fc4eb1626ccff5bb7f4b33772f1d533177ca65f6"
+  },
+  {
+   "sid": "s0132",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "b4f317081d8c752a2b067b1b84b6edd17c7186303833eeff8a72e504361637aa"
+  },
+  {
+   "sid": "s0133",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "950aad2d3f835361923ef397e29ad42b340933ce3aa53fd1ae17fd7e385bfba9"
+  },
+  {
+   "sid": "s0134",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "bc422314730b162c931bc6c1caa13b2435fca1825605cfdcf12d232e30294e3c"
+  },
+  {
+   "sid": "s0135",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "078b03c533e1b7524c35ba234f9051ccddcce080a779b4274f8abd42cfb01126"
+  },
+  {
+   "sid": "s0136",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "c81da8c0953c8609740d4fa61ab448cd1b5275d90d7c2d531f8b9f54a6865209"
+  },
+  {
+   "sid": "s0137",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "ece8f2fc58e29183d510a452117705d9358cf036625afc8db34a9422fa088dba"
+  },
+  {
+   "sid": "s0138",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "a21f87f918b51d2e454b943d902c6225bc5fb2c9e289f2808ef3ffad3b5670d8"
+  },
+  {
+   "sid": "s0139",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "c346b93f92090b2008d158befa15056dc1d38b1f84a1661375e342e01885c117"
+  },
+  {
+   "sid": "s0140",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "83d2c6cf99c001cc5ad1c22eef15ef7aa637bb24a97a3f2103cab8a88d9beaee"
+  },
+  {
+   "sid": "s0141",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "160f5de4f78253029a428ccaf5cd6af90b882432fd3538df8853d979a2f0ac7e"
+  },
+  {
+   "sid": "s0142",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "dedc37773eaba6d7d5ee913baad5b1b5786dbeb20ca3dfbd6e2afe2c7dfff0fb"
+  },
+  {
+   "sid": "s0143",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "85813bf9a359ea96aaef1e75631c6d5c86c825e7a8ad4ebe11ad93947fd8b839"
+  },
+  {
+   "sid": "s0144",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "366ee45df53dbfded9c709ab528b9f2927287e17df678700e413b62fbf47a412"
+  },
+  {
+   "sid": "s0145",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "f99cba4d247df4b85dd2288ea1c3506440eead638f9bd250e7064f7831b2ccf9"
+  },
+  {
+   "sid": "s0146",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "508c01e3a4c6f5fd819b2ab60a1eb3a9b8540f59f334f1a6015b90d9e07e29d6"
+  },
+  {
+   "sid": "s0147",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "d3efadc869b1768cab4906df8b30b420505921d39736d3de1d0d5ed2dfe2234d"
+  },
+  {
+   "sid": "s0148",
+   "section": "Results",
+   "text": null,
+   "text_sha256": "069f1663fff513945d94a0b300d65e09daa5a3ed9018c10cc4bbecaa4041c8b6"
+  },
+  {
+   "sid": "s0149",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "1329eec9f8c57ca5540bd52d53f166ef69bb17c3a950949bf5e238df095b8200"
+  },
+  {
+   "sid": "s0150",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "e978b00de465a271a13bf2f6b9d74d67fdfaa7d973a37378fa32f988c3280599"
+  },
+  {
+   "sid": "s0151",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "ea616dbd7492fa1341259fd808186d3904008d4157c9b032f547bea05ae8b773"
+  },
+  {
+   "sid": "s0152",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "51ed18f8285053b92b8be972511ec7d9e5f423e855b171779f07bf8a4b6cdcbe"
+  },
+  {
+   "sid": "s0153",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "91a59a9e33a68721b618f57660710ef798be5ad9552823266445c53dd730de76"
+  },
+  {
+   "sid": "s0154",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "0d5e8b1370a3fffec47bd6f50e77c313efa339d3acaf856c5cb4e29bc920277c"
+  },
+  {
+   "sid": "s0155",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "bec47744d299b85045fe6183d8dbb90e22788b6426315287974df62673fdc9dc"
+  },
+  {
+   "sid": "s0156",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "90ac0c74e5e0aa44883137cbc973f8c6ef17c9547d42e2c1e218f0a17d17a500"
+  },
+  {
+   "sid": "s0157",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "83507411bf90e6bf80eaa78d302d05738ad670dfd45ddf6e6bf2dc076ddd93c7"
+  },
+  {
+   "sid": "s0158",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "48679254cebcc31d8d69b9447b44d55a3efc665201af96e54c3504f0d255e79d"
+  },
+  {
+   "sid": "s0159",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "0a34bf6e084660e69d3f0d2e9aa1660f6328686d8aab9e52b9a017e8dfd326b6"
+  },
+  {
+   "sid": "s0160",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "58b01be82505790347f5d4b514256f500a2236f4b0f76c03ecdbe490a9c1361c"
+  },
+  {
+   "sid": "s0161",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "f0a4d5f36051a3d3220656364b0a42dacf03b744f930381d13e2ce82b9a26aab"
+  },
+  {
+   "sid": "s0162",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "f00ab4f3a9ce08040ab1e699afa63c78352f029fe87af2f878f510a4e82f9dc2"
+  },
+  {
+   "sid": "s0163",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "e3d72baedbb288269df5efd01545083e57377d504a480c6a665a4e1a35124a9d"
+  },
+  {
+   "sid": "s0164",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "b2e389c0ccc6728bb0fec5b7f9bf81103129479588e626247c13832411b00f01"
+  },
+  {
+   "sid": "s0165",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "c0281570578e73ffa72c6022806360cc159d10296dfeb17c4188430a12216afa"
+  },
+  {
+   "sid": "s0166",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "a9615a607f48608a69cdc4033f0e5777bbcccfab92276ad5849fa0d008b27b32"
+  },
+  {
+   "sid": "s0167",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "45b9b3425e35b087b793b1589433938ab7999d9e2a289d4af3b530207de63848"
+  },
+  {
+   "sid": "s0168",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "a891f5d001c81f5bb939e9dbde9c9364cd5d4b4234cf35bd28a3a1748b18d788"
+  },
+  {
+   "sid": "s0169",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "d96a9e94f56e2f149fb3a0d3a71f647bccb96e7a45a51da458ff7caa6e7e2feb"
+  },
+  {
+   "sid": "s0170",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "5cf93f4ef4f3f1f875a7b913c7f89ff389c6d1c688c28772c1ec9a0406a840fc"
+  },
+  {
+   "sid": "s0171",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "9776c57e5b9febe6f8a90a98844aea4350c563356e03b75b5be490b5877b744e"
+  },
+  {
+   "sid": "s0172",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "0683d80e8d647127b0c6df7937f0482b38b0cd7dfeb8bd18914d470ead3465e6"
+  },
+  {
+   "sid": "s0173",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "7319efc5b3147276d4b106130b291a166e3766853aa339729f54c1e252e844c7"
+  },
+  {
+   "sid": "s0174",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "4e1643c134b099d2922c7bc813953b283354f88094524fc4c4d255c81d7ab6b7"
+  },
+  {
+   "sid": "s0175",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "2d9459038f44d857900a126467d294f3ec1dd8b99bedb3edcbbe20a94a82a91c"
+  },
+  {
+   "sid": "s0176",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "26ed76485c3d28f246a5e203d0cfd744c4305907ee18cd11a32b2d907df89edd"
+  },
+  {
+   "sid": "s0177",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "7e878f5f7887bc175c8ad05e69e1da446cdc36b2d987d87d7a96930c3f8c1c54"
+  },
+  {
+   "sid": "s0178",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "d208082a5bd752cec652073e013b651c7467c298e05912ac38685a28932114db"
+  },
+  {
+   "sid": "s0179",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "6fb4398928aafc438d62c1fdd1f847b59dfc2176871fda35f7b70af01ab107c6"
+  },
+  {
+   "sid": "s0180",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "3fd180aac6a693a6bfa06bb817fca622588bbdfbdee20d554422750013f0976f"
+  },
+  {
+   "sid": "s0181",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "741b6e10a2ac23ab4a180f91d0b32d909ded42a4e49f728d0ed317fbfb5bc532"
+  },
+  {
+   "sid": "s0182",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "e37e149ed3751ed796b1b68d100f5c1df6709ff31cbb331268e1bbb8df8ac9fa"
+  },
+  {
+   "sid": "s0183",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "58127f33c4e9610fb97ce72ee76de37f4ea1254a89cf4d0d85faefd102716fea"
+  },
+  {
+   "sid": "s0184",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "3dfa65aee4774678a149af972de9ecd22a37cf758dceb35bce9321f8222799d2"
+  },
+  {
+   "sid": "s0185",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "dfeff4b794cec14862e5cc73b631806d4f995544f82a523c6f5200e00f93726e"
+  },
+  {
+   "sid": "s0186",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "5889d7f8f720ebc0aa81b24a59d8e1a44f0152c7757d5bd5624112c04cf4aca7"
+  },
+  {
+   "sid": "s0187",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "e417c0da7f16e02d316201fc046c5eb685a091241a5746c1dab9465a4b3b5cf1"
+  },
+  {
+   "sid": "s0188",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "970fd6aa3267801241fda2c4f6abbffef9fa8d5eb52fa54fe182bc017b416f20"
+  },
+  {
+   "sid": "s0189",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "7dba9a4fe261e24217f8fb584ee6c5c5cb75d72346b4da28f68cc4a2221948bc"
+  },
+  {
+   "sid": "s0190",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "f4099d208ca0afc8af8e0d8663852d866e24e38d6eadd914e4443a52d034d987"
+  },
+  {
+   "sid": "s0191",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "621ca6531dea2736d97b73ac0e5a86ca1f96a6dda599bd9d0fddbc8a9cf25e73"
+  },
+  {
+   "sid": "s0192",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "0cb174388c1b0209ef74d082f0e47c9bba1d2383cf554f338b11b013fdf652aa"
+  },
+  {
+   "sid": "s0193",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "cb1113d2d365b232c7c972611d5051a8b422c896a87b7897ac1bdf905f9f1ee9"
+  },
+  {
+   "sid": "s0194",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "1f3a7598c90792e40e915888bd186c01d443b3d41923114796782c2b37b76b59"
+  },
+  {
+   "sid": "s0195",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "903b8e4ad5715c8c7d79f75b6902f61b7b383a14c5dee77fea230082d6829dec"
+  },
+  {
+   "sid": "s0196",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "d9bfcbb9ee90fc80cd8e6a7c1547b0053bc5691295ea4409e1c81395d90a2fe1"
+  },
+  {
+   "sid": "s0197",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "2dcc4380fd5eb3a3546f106101fe7508e27e2ee9c51985da7ee941c3e6cbe768"
+  },
+  {
+   "sid": "s0198",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "21acfcdbd9bbc4ad1e7290837c37e1d7a18ee1862fc9ef2f890ce43981090ff1"
+  },
+  {
+   "sid": "s0199",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "c5089f880a2f0036f230b5e718a1cd6244a4056760b0d4d3648332a416f21d5a"
+  },
+  {
+   "sid": "s0200",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "3831616913532b116e68423b198de243e69e80401e1e39e3d85d12f49a6db64b"
+  },
+  {
+   "sid": "s0201",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "436703c187c85d8983234d5c9d728d7695da57b1050be69b769c7f3beec06303"
+  },
+  {
+   "sid": "s0202",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "9f5ce6ef24b89eecc8508f069a1be5f521e940afb92fa05e46fc19486cca9acc"
+  },
+  {
+   "sid": "s0203",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "d9488fefe3016b820c0c98b88ef632193a8133f87c762290f6474b344abc2ad2"
+  },
+  {
+   "sid": "s0204",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "c9bc25b7a2460ce8fd1b83fee4d70d4fb51098b7f4f5ac4870454ad2d675624e"
+  },
+  {
+   "sid": "s0205",
+   "section": "Traction and cast versus intramedullary nail",
+   "text": null,
+   "text_sha256": "a7c78184d1915e8c6f4d52850533e059c8bf705d2c3a16cac96d456951a85371"
+  },
+  {
+   "sid": "s0206",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "a0b6b391e3f6ebed99d9bed023bdfa57b282859e2a4fc2dd70046039e7e47c81"
+  },
+  {
+   "sid": "s0207",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "e978b00de465a271a13bf2f6b9d74d67fdfaa7d973a37378fa32f988c3280599"
+  },
+  {
+   "sid": "s0208",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "cb6014bf5aa691360b055cdaf40e59d64f242fef28508fa9c4f115ca5902bf08"
+  },
+  {
+   "sid": "s0209",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "9fbe77e7f5d352f9f2036cc1e03100cb2ddb3676520a8e752374b9cde6d2b315"
+  },
+  {
+   "sid": "s0210",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "5c761ec4677d14c1c0292a0e62064e812b40456a829512b8883a254e00d0c313"
+  },
+  {
+   "sid": "s0211",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "cb6c9e76f99b19617d6f1e54695e76fe49bd61d81064d5f5920b0b081e3958c4"
+  },
+  {
+   "sid": "s0212",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "7003ab68b65ac3738fab81f7bafcff7855f59bc61996b8d5bdaff94dd949a2bd"
+  },
+  {
+   "sid": "s0213",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "7d78939ed0cd04b04df90e9f463e86496aa9fff092aa79d77a4901eae112ce02"
+  },
+  {
+   "sid": "s0214",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "257206808f60d8e7946c918960d8114cb808c10d9b102514ea51bda7edcab3b3"
+  },
+  {
+   "sid": "s0215",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "d96a9e94f56e2f149fb3a0d3a71f647bccb96e7a45a51da458ff7caa6e7e2feb"
+  },
+  {
+   "sid": "s0216",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "7f4e2b9612cded295d2d3b99538fc54b6f57a2b0265770ccbbda19ae8d272939"
+  },
+  {
+   "sid": "s0217",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "bc17d30c5a1fe2b9a1e121b5e3ed10b65ea121fcfa0750b3d531ef62acffccf0"
+  },
+  {
+   "sid": "s0218",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "5e1adfda6048726c980245cac8eebf076d0439aaa1ffa305139c51d88b7af203"
+  },
+  {
+   "sid": "s0219",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "0683d80e8d647127b0c6df7937f0482b38b0cd7dfeb8bd18914d470ead3465e6"
+  },
+  {
+   "sid": "s0220",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "01da02907d684a9253641c620dc9d2f260223c9a0f09b5cec3f15b909be7dc4b"
+  },
+  {
+   "sid": "s0221",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "34caac490e833e583ab495d9642d846688d3940b73f030b65c66a6caec1e6960"
+  },
+  {
+   "sid": "s0222",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "f8b17ab9aeddfab87388e28071777063dda41defe3cf1fdee06b79e31fb34cb8"
+  },
+  {
+   "sid": "s0223",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "81faba1010e168122ec50bea6d72e102a2d079f4a2d81fce201cffe65c36db68"
+  },
+  {
+   "sid": "s0224",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "8e029d0bc607d0f9c233faabbdbb18a016b3d645bde04071916edb08ca0925de"
+  },
+  {
+   "sid": "s0225",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "60a6ef1e40e8b587f05f07c6ed3f62917cb32c4f097749bcf326612938015489"
+  },
+  {
+   "sid": "s0226",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "4c6322b7bcb7953d586ca5823d2c365c4a2fae332ab3650594c4652eb5d70947"
+  },
+  {
+   "sid": "s0227",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "4806f4d53d047089737c390f2920736752a5f489cd414e5d54c81d097d6edffb"
+  },
+  {
+   "sid": "s0228",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "508c01e3a4c6f5fd819b2ab60a1eb3a9b8540f59f334f1a6015b90d9e07e29d6"
+  },
+  {
+   "sid": "s0229",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "8f4c952002bd4029ec4cab1d02f963e9afede4b93aa53f1fee8f4e7afb3f7c4b"
+  },
+  {
+   "sid": "s0230",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "3f4614b0da68ead66111249aa77aba4b0041d75713cf18aa64a081041cf3d40e"
+  },
+  {
+   "sid": "s0231",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "02f697bc8a46469e47eb9c9f5ed1c41637905a6cc2134681ca6222c020714c2c"
+  },
+  {
+   "sid": "s0232",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "3381687e692f0cff64f374995e24612ba2b0d47764072f583adedc917fb8ef1c"
+  },
+  {
+   "sid": "s0233",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "f64bae8b18bb6cf62ce16ae4a54af16cecb8dbb60013241621f5ca5543c095a3"
+  },
+  {
+   "sid": "s0234",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "970fd6aa3267801241fda2c4f6abbffef9fa8d5eb52fa54fe182bc017b416f20"
+  },
+  {
+   "sid": "s0235",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "2fe1f56b3e52c9eb64e097e90d5657fcde704c4f944fe18dbce2f20cb36431ed"
+  },
+  {
+   "sid": "s0236",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "b02b183c87db2178136d0e607769353b75cea83d66cbc1fe380db45c67198b73"
+  },
+  {
+   "sid": "s0237",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "c9805fecd026ebc93a1ce939a5197e1d89de9394126013bf515ca934a26afd6b"
+  },
+  {
+   "sid": "s0238",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "3445134231922bc39417494f7290b1d59ec19c32c2f4c961a3dfd4612ece5bca"
+  },
+  {
+   "sid": "s0239",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "8eac0bfd9455937c332b92b8ca566f65f85c82ea3d59ae59622b49e6171257a5"
+  },
+  {
+   "sid": "s0240",
+   "section": "Traction and cast versus cast",
+   "text": null,
+   "text_sha256": "f53afffe5b75b84969e9aa844f3b2e9b7bf1293a359fabb8f22d91a394ea83d8"
+  },
+  {
+   "sid": "s0241",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "fc67e8732acaf543adf10b6579de7c7d20f4715f830b554513b2d5c231c040cc"
+  },
+  {
+   "sid": "s0242",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "5afdef50f9423d2e1e706f3fe0a49ae44dc32f6cd915eaf1072152af3837d2c2"
+  },
+  {
+   "sid": "s0243",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "8abab66e198513e11e9dba557b1a12ddc451cb43b2a3626492b9f8089a37cf0f"
+  },
+  {
+   "sid": "s0244",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "7be31b68fe77821f7476c4a01bf35d4c72edc644fdffb5cb6eb9ee66ddca05d6"
+  },
+  {
+   "sid": "s0245",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "4a14f3ab676efd577e5f1649f0645479942909cd3601a7a199a08bd66b6b0a3a"
+  },
+  {
+   "sid": "s0246",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "45a718207b309fd058fe2f0cb348bcb9c9cad733a3c68164cb3d00e4cd455b23"
+  },
+  {
+   "sid": "s0247",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "d244ae629b2cfa38cd332c8bbddc64321859bb975bfe499e05d8c68489ff8a2e"
+  },
+  {
+   "sid": "s0248",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "07ffe43634aa7250af66d38c8565fb4d71382c8d1c9db17403a980a8b90bbc62"
+  },
+  {
+   "sid": "s0249",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "bcda785cf274368310c21a8b4b42d8e16a525ab8a15cee6c7ce5600ebf284124"
+  },
+  {
+   "sid": "s0250",
+   "section": "Complications",
+   "text": null,
+   "text_sha256": "76d83493869a7de7498889a8aa55ba90c6d5f49ade02afecbab841a6293cf7bb"
+  },
+  {
+   "sid": "s0251",
+   "section": "Quality of life: patient satisfaction",
+   "text": null,
+   "text_sha256": "4d781fdcc14c91d3cbe5297632f068e7eeba854be93d86bbb15fcf6de62ccdd8"
+  },
+  {
+   "sid": "s0252",
+   "section": "Quality of life: patient satisfaction",
+   "text": null,
+   "text_sha256": "7a387a35b06dc7a1b9f4a9feab64b2a3c46790d2f6b5265e0be7a6478bd0493c"
+  },
+  {
+   "sid": "s0253",
+   "section": "Quality of life: patient satisfaction",
+   "text": null,
+   "text_sha256": "b1eca70868e968c7ab690d0bd4e4466f0572fb84354616cb62e72623c5b1d18c"
+  },
+  {
+   "sid": "s0254",
+   "section": "Quality of life: patient satisfaction",
+   "text": null,
+   "text_sha256": "3fe49d62700d98a58bb0f0304be2d87c226f883168fad6023d99d234317138ef"
+  },
+  {
+   "sid": "s0255",
+   "section": "Quality of life: patient satisfaction",
+   "text": null,
+   "text_sha256": "62a6c8dff9da807db9771c510ef0bf0bbe1eb7cc1a4c757d8ec306a34add7aff"
+  },
+  {
+   "sid": "s0256",
+   "section": "Quality of life: patient satisfaction",
+   "text": null,
+   "text_sha256": "6669bd7ffbc0b58ff734cd6e01d5ee447ab8d20a038c01319f5b4caa901ef88a"
+  },
+  {
+   "sid": "s0257",
+   "section": "Quality of life: patient satisfaction",
+   "text": null,
+   "text_sha256": "93d32218ffedc27d8701ce0509867bfc98300454cf941baae78f2a1d688bd88c"
+  },
+  {
+   "sid": "s0258",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "5eb6cf647d2c5d14a044e2d103dcef4cf0cdc872434c374debc1043092bc4746"
+  },
+  {
+   "sid": "s0259",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "865be49a7d05f586921cf7698e3521c97a7eb973309c707975508b033cc44272"
+  },
+  {
+   "sid": "s0260",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "d7383ea5d6d461391edebac6cc468bc82a28054a823166843bdcffca426cd14d"
+  },
+  {
+   "sid": "s0261",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "6c04dd3cdcb5e97fb74fff7a5f2833bccaaaa1dd8b10cbce2047c8c2be428f17"
+  },
+  {
+   "sid": "s0262",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "20c65503f2b0d79a043df89ae8914419896ed3e7efa0ce2d8ea13aaf72f74f1b"
+  },
+  {
+   "sid": "s0263",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "a36300187d96404d48d68dde783962b7ca1b591fc6d415ebb0da172765ac276a"
+  },
+  {
+   "sid": "s0264",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "f6402358ecc42b2f5a1e1c40bfdf6cedb977eb4975c397206dff4985dd20d05c"
+  },
+  {
+   "sid": "s0265",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "73b1b12be9466bb0aa8228a8002b58c8f152864e1fbe80df62b7a507a61debe1"
+  },
+  {
+   "sid": "s0266",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "cef5e520ab1c0cd26a26104a40c7f884c0bea58c4acbfcb065eb56ad8cef9708"
+  },
+  {
+   "sid": "s0267",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "5a06d30db6b721a6f1c3363bef4bb705b9e626c2f0fe8043d0fc5b6ed9a4c165"
+  },
+  {
+   "sid": "s0268",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "50f9e94be24b6b2cf7eec8df996e8ce87f1e82230ce6d9a1899488697b4618ac"
+  },
+  {
+   "sid": "s0269",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "7a247403f64c5d90506618a3a9f2e16b910233ebd3a5e020d270be5773dd18da"
+  },
+  {
+   "sid": "s0270",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "8d0e189cdee8fc6a51e1b268579d7b5a99a933e78d2fcd002c5a83d4c215f88b"
+  },
+  {
+   "sid": "s0271",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "3db19b7971d73084b8e612502e4458b8ede579146a64039e78f18488a77cda91"
+  },
+  {
+   "sid": "s0272",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "abe2d9b0972713a7c40fab5d3d5a0717dadb82af5fd2817d4a2e81d7d941b879"
+  },
+  {
+   "sid": "s0273",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "319bebb096a6e0eef4448a0e0d3ce7a8b8950411b23867d0e274eeb9a735410a"
+  },
+  {
+   "sid": "s0274",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "b8e61dbea14f7962951cabd3449d8d983340311815dfbddceda31092bf76bfc6"
+  },
+  {
+   "sid": "s0275",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "80d65c3a1bdce17f7b138b2e0b95c9baea20acfc289c4df86e80de332f6efcf5"
+  },
+  {
+   "sid": "s0276",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "e1c7d009429999a98060b28e0c5c7845bed9826b30e498828c3a43302578fd5b"
+  },
+  {
+   "sid": "s0277",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "75baac5976fdde307f8f043b7d931226a03ce930e018f6b762730e5dfbd0d384"
+  },
+  {
+   "sid": "s0278",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "763684fc9a0f76cb6b17e6832e4fbdcf52e97c703e171af3f48a78997e74bd4d"
+  },
+  {
+   "sid": "s0279",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "886fcc80942305d868e8f595193c5a7f4618d2e616f83f62c42fa7ea2117fc7c"
+  },
+  {
+   "sid": "s0280",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "dae363a8ba708e0bb70a9a11feb2d37a2e967d4cc75e3ce9e39a2807263bee11"
+  },
+  {
+   "sid": "s0281",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "078838fff947be4ba9162128147b1292bebd5592686b50e96ce3e95b81487953"
+  },
+  {
+   "sid": "s0282",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "46c444e50e86e83257ee3fa51011c8beec731231b64bc4db1129ecee2004360d"
+  },
+  {
+   "sid": "s0283",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "d7cb31f648b82372a1924e69b59e79991110718be0971c76ca2221b4cbfa4bbf"
+  },
+  {
+   "sid": "s0284",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "e4ce3a0cb6d8dfeae89a215133211738eda237fd1e65fcaaa0c1a2d10fa7d81f"
+  },
+  {
+   "sid": "s0285",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "efa3aa6f7c0170a896c6bdc66554cd68b90a8417c5379ae9b87a98de570efd3d"
+  },
+  {
+   "sid": "s0286",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "973ed38947b3c8ee90053fda0ebe9d4d8c6cf890e6e3084daf739e4e3b5d1c70"
+  },
+  {
+   "sid": "s0287",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "9f8362bad2543d437c7f8231259f1803c6b41c13a1a54b46d95cfc6fc2d1f11a"
+  },
+  {
+   "sid": "s0288",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "76106557c3d4f20f87ae9285acd826b739da5331cfed05e8bd234a644ce7b742"
+  },
+  {
+   "sid": "s0289",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "04c80214d3473148e1237553c6d27b91581aa8f18479148d05f9009f93113bb0"
+  },
+  {
+   "sid": "s0290",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "36d74ad3f37868861be281bac5d04939c4bdc649834b8194c9dc370d01ec2d98"
+  },
+  {
+   "sid": "s0291",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "63f310e2aff0ed591a61907581c0dcdfa7390f44dbf6b29fe48c1de8cbca6701"
+  },
+  {
+   "sid": "s0292",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "69b1b67de5ef98bea519f7c33bf6a1acc7b8d3693331dfd93488dffd794b6844"
+  },
+  {
+   "sid": "s0293",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "248344174dbb3abceb0b80c7f3d9dafd3617fd6aaca6365cfdf153e62b2d7b52"
+  },
+  {
+   "sid": "s0294",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "e830cd5a26627cc5614da1da919be0b946f7c2f650d06c91ef605f0d395d7471"
+  },
+  {
+   "sid": "s0295",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "ed9921e571d9bf1d16acd7bc6f0b903160828a3e169c092c4ebcfd4c9a13a2f4"
+  },
+  {
+   "sid": "s0296",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "f4faf869a5c6a6c8ebc42e476804f6cca538c902f51d7c1a5e625ec855240cc6"
+  },
+  {
+   "sid": "s0297",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "d8f2204c1fed8e44216e8d48b1f75f7a09297e8ed74dc89e2c606896358d418d"
+  },
+  {
+   "sid": "s0298",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "9dda608007a65c7b637f3e9112e78d824b90b61820c5503c1a928c37a9d0ff49"
+  },
+  {
+   "sid": "s0299",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "ec11b16690c43c35ecafc3d8f16cbe7b443fc726ae2f9f0b5d2e5f6d3fd6976a"
+  },
+  {
+   "sid": "s0300",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "b5c68792e0a5e2fcbf0bdbe394091476ef16c3862a84bf0e312696406afebee3"
+  },
+  {
+   "sid": "s0301",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "ec57f4e97bce2667004c86acfb07d3e18a9802dc8ec62b156593ff368b283074"
+  },
+  {
+   "sid": "s0302",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "bfce59e0d3464fee23e86a9d61d6d49666919a3c0cd14dcb729b3516a4bbed7e"
+  },
+  {
+   "sid": "s0303",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "60740bebc09d284c50626de81d5995e3d6493eb002627d3d56d6546675f2a4fa"
+  },
+  {
+   "sid": "s0304",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "ced4f8066bd4511f582c84cef4de4535b6eb35e8d2aa8d2395e5d320490ea963"
+  },
+  {
+   "sid": "s0305",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "24200e40605bb769f9ce1d58f79fef6069f7cb38c8153622543b26039dc2ab7f"
+  },
+  {
+   "sid": "s0306",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "2cfbe3a147d374bdf30f0c942bc84a1d16fd51412df78aff721284d2155121b5"
+  },
+  {
+   "sid": "s0307",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "e0415d97224459d54af2f2895fc12c9503920d6e99ea6ac614fb18acdd013f0b"
+  },
+  {
+   "sid": "s0308",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "073bf15570981db5310a88ff05658c4838124ab8030759960caa3be934386fc6"
+  },
+  {
+   "sid": "s0309",
+   "section": "Discussion",
+   "text": null,
+   "text_sha256": "bcef7d53255c99915e7e741c65d4cc792994b95723f7cb5e604964f6a5fc6b63"
+  },
+  {
+   "sid": "s0310",
+   "section": "Conclusion",
+   "text": null,
+   "text_sha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3"
+  },
+  {
+   "sid": "s0311",
+   "section": "Conclusion",
+   "text": null,
+   "text_sha256": "d67f16969b26fcafc68a58836ed3001e4a513c5f2e721d2f7520edf0c81d7225"
+  },
+  {
+   "sid": "s0312",
+   "section": "Conclusion",
+   "text": null,
+   "text_sha256": "b677933322475ef29c5d41e42dd13e7c8d2a3a12dc88afd1f44a353e5506ecb8"
+  },
+  {
+   "sid": "s0313",
+   "section": "Conclusion",
+   "text": null,
+   "text_sha256": "7f9c00698697956d7026e6cecc5a496ef7ea1a0de40b5e753ed1a4c1a60bb51f"
+  },
+  {
+   "sid": "s0314",
+   "section": "Conclusion",
+   "text": null,
+   "text_sha256": "197b6546eafe35f9e23ed71ed4a0eb4583441bac0bdf3b13ee1c1c84584ac9e8"
+  },
+  {
+   "sid": "s0315",
+   "section": "Conclusion",
+   "text": null,
+   "text_sha256": "2c94d5833bdf45c2149f472be911f5ee3c20904f70615341d93271f94450463a"
+  },
+  {
+   "sid": "s0316",
+   "section": "Conclusion",
+   "text": null,
+   "text_sha256": "abf5d07585018096b2fa17fe8a0d4ad96ad0efb0567e35e01dfc0db01aad5293"
+  },
+  {
+   "sid": "s0317",
+   "section": "Funding",
+   "text": null,
+   "text_sha256": "e93df741ad323efdfca3f9a08236d6aa90476b2f3ca01c9b67f062209d4fa660"
+  },
+  {
+   "sid": "s0318",
+   "section": "Funding",
+   "text": null,
+   "text_sha256": "29ab1c76e96dfea9116976ced8566b0e46f3fc32343a7f1cf9b77cb289605514"
+  },
+  {
+   "sid": "s0319",
+   "section": "Declarations",
+   "text": null,
+   "text_sha256": "4826cfad244c14610657d4aa58e63b76422fee57c18a0fccbe825fa47574ec87"
+  },
+  {
+   "sid": "s0320",
+   "section": "Declarations",
+   "text": null,
+   "text_sha256": "5af10c86e10b529c5bf404e221d60773778372a83beadca60479bf50c3ffc4a7"
+  },
+  {
+   "sid": "s0321",
+   "section": "Declarations",
+   "text": null,
+   "text_sha256": "b68292870369fdf5bfca0a6e726a327e05145f49567eff9ba0141ec6c4d77cb3"
+  },
+  {
+   "sid": "s0322",
+   "section": "Declarations",
+   "text": null,
+   "text_sha256": "b77bfa1e7ffc761640d6d32bfc16ef21f7b312d75429c5e9ee92e35c00459e32"
+  },
+  {
+   "sid": "s0323",
+   "section": "Declarations",
+   "text": null,
+   "text_sha256": "07952cb178222c1e368eb63a45291e5490142a95df767ee0da4beafa911e8663"
+  },
+  {
+   "sid": "s0324",
+   "section": "Declarations",
+   "text": null,
+   "text_sha256": "007a7b76f00026a63cc49b1732bc21e59fc372e13bfb5c82dd1fca7a7ca2e3aa"
+  },
+  {
+   "sid": "s0325",
+   "section": "References",
+   "text": null,
+   "text_sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39"
+  }
+ ],
+ "title_sha256": "d13dd22c7cdc858144fd1205a6910d60eb58c1f6cd948dbc12bdb21c4ac03ede"
+}

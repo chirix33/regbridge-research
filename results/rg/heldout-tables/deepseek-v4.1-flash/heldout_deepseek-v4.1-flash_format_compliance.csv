@@ -1,0 +1,7 @@
+System,Model,Requested rows,Valid decisions,Invalid rows n (%),Missing rows n (%),Unparseable responses,Pipeline-failed items n (%),Coerced free text n (%),Failed docs
+Long-Context,deepseek-v4.1-flash,2466,42,0 (0.0),2424 (98.3),54,0 (0.0),0 (0.0),54
+ItemWise,deepseek-v4.1-flash,1668,1364,1 (0.1),303 (18.2),303,0 (0.0),0 (0.0),0
+RAG,deepseek-v4.1-flash,2466,2238,0 (0.0),228 (9.2),228,0 (0.0),0 (0.0),0
+Agent,deepseek-v4.1-flash,2467,2013,14 (0.6),440 (17.8),0,0 (0.0),0 (0.0),5
+Rules-only,—,2466,2466,0 (0.0),0 (0.0),0,0 (0.0),0 (0.0),0
+RegBridge,deepseek-v4.1-flash,2466,2466,0 (0.0),0 (0.0),0,0 (0.0),0 (0.0),0

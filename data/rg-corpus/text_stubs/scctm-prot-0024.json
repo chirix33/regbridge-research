@@ -1,0 +1,3897 @@
+{
+ "doc_id": "scctm-prot-0024",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC5935890",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by-nc-nd",
+  "redistributable_text": false,
+  "scctm_pair_id": 24,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0024",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/024_PMC5935890.txt",
+  "text_sha256": "680ab05f7298fa9bbedfc73ffca047446db927f27538a50d926bad8350e24c75"
+ },
+ "text_removed": "article licence does not allow redistribution; rebuild with release_texts.py rebuild",
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "is_header": false,
+   "start": 0,
+   "end": 153,
+   "text": null,
+   "text_sha256": "ba6bfeca0d11f714d641f5788956a0658efb9ee114a0c60fc5d7a269111bc082"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": true,
+   "start": 155,
+   "end": 166,
+   "text": null,
+   "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "is_header": true,
+   "start": 168,
+   "end": 182,
+   "text": null,
+   "text_sha256": "ea2b8a878841df5955c78edc6cae47446483b86e3f5ccb04e1a8d940cf7e59fd"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "is_header": false,
+   "start": 184,
+   "end": 308,
+   "text": null,
+   "text_sha256": "5257eca6a931dbfaa4683518e1a81f98bd0e587460aea01ae61dd5bb32c1a6f5"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "is_header": false,
+   "start": 309,
+   "end": 544,
+   "text": null,
+   "text_sha256": "3cc3eb88cbbbe9194d82853d888b27b759d30d3283724e294faa243a300bae47"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "is_header": false,
+   "start": 545,
+   "end": 728,
+   "text": null,
+   "text_sha256": "04aa0ab20cf7c3792ec223067f69c57b2b446db6ca47c799c394fd2e861aedf6"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "is_header": false,
+   "start": 729,
+   "end": 978,
+   "text": null,
+   "text_sha256": "2d5f8085d4a5a437ffb09290d1f3a227744e7e8db232222d83d8092aa60a0714"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "is_header": true,
+   "start": 980,
+   "end": 998,
+   "text": null,
+   "text_sha256": "519972e2f6dfc3dad2a8856570602f31913a23e4e872919a97475f70df98c12b"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "is_header": false,
+   "start": 1000,
+   "end": 1173,
+   "text": null,
+   "text_sha256": "8c4b29e011979fffb80f901a0ef156c6f8aa9aa70e531a5dfb00e700d4d6475c"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "is_header": false,
+   "start": 1174,
+   "end": 1382,
+   "text": null,
+   "text_sha256": "f964e38d606065c5172b1558b33f50302beb80b09ac56e85e210b0432a409ea9"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "is_header": false,
+   "start": 1383,
+   "end": 1519,
+   "text": null,
+   "text_sha256": "c604f538ad7925d2a62139da3b3e157eb1ff6ff67f811abcd05dbf13c05f4eb8"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "is_header": false,
+   "start": 1520,
+   "end": 1765,
+   "text": null,
+   "text_sha256": "34562263673456777a73e9ee16a88eeeb9bf9f675a2ef0586e916602b8759f42"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "is_header": false,
+   "start": 1766,
+   "end": 1989,
+   "text": null,
+   "text_sha256": "0e276efcdf7409de697f5d018c4d4131309522022e67edd260cf6f0a98683c78"
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "is_header": true,
+   "start": 1991,
+   "end": 2005,
+   "text": null,
+   "text_sha256": "5eb6cf647d2c5d14a044e2d103dcef4cf0cdc872434c374debc1043092bc4746"
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 2007,
+   "end": 2256,
+   "text": null,
+   "text_sha256": "fca9164446f8003cb8fc943e6f66f36f7b053b507d1806b2033f1dafe08ceb8e"
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "is_header": false,
+   "start": 2257,
+   "end": 2487,
+   "text": null,
+   "text_sha256": "b7761a5ef3e4e2ce556282654059a5f838d7ba9be5c0ab2b03f500dab1d5ebb3"
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "is_header": true,
+   "start": 2489,
+   "end": 2511,
+   "text": null,
+   "text_sha256": "468fa7c7aa1af86444188f40be524c7a3649ea20bd8654aa9b2e0ff50bcf9d27"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "is_header": false,
+   "start": 2513,
+   "end": 2575,
+   "text": null,
+   "text_sha256": "4ca65e984bd32d8a02d46cec5970621134969bd8a88a32f526f379e8c413e54a"
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "is_header": false,
+   "start": 2577,
+   "end": 2713,
+   "text": null,
+   "text_sha256": "d44cad1d227f95f7cc3d8afc83ba3b2e91014032d80c777599f1097b5d73f3b4"
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "is_header": false,
+   "start": 2715,
+   "end": 3155,
+   "text": null,
+   "text_sha256": "3e1455545a164fc0e53fcb6896d361299bc17f44c6d849a82d0b835d6a9a3878"
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": true,
+   "start": 3157,
+   "end": 3175,
+   "text": null,
+   "text_sha256": "6e62ee82e3df2a7dfcaba91e18eab2a77c9c7f7b4a5dceb49528346078b636d2"
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3177,
+   "end": 3314,
+   "text": null,
+   "text_sha256": "20810e647a294a6e51b55f513222aba3a5400b9d8fdb80ca75539ee2260a0914"
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3315,
+   "end": 3578,
+   "text": null,
+   "text_sha256": "dab86182d7aad5dc99a918860e011a09b03ff037c02321538e64410d7d94728e"
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3579,
+   "end": 3648,
+   "text": null,
+   "text_sha256": "b67247e34c867f9d6b500fe7c2387b6a496a8083fc7247de611f0aaf8827a9e3"
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3649,
+   "end": 3753,
+   "text": null,
+   "text_sha256": "953fe34213af966dde0d56ad3b67774201a79ff52c3cf5886ecbc3ff45b916c8"
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3754,
+   "end": 3856,
+   "text": null,
+   "text_sha256": "d73cff1a6ba14631aa9fd2e9c4251bf7034bcc03fe844c42f07357c7f676d2af"
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 3858,
+   "end": 4067,
+   "text": null,
+   "text_sha256": "61025c2a19ad3dba77c63a98394dcbb1f1448c856a69b96b09725a21c77b87c3"
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4068,
+   "end": 4319,
+   "text": null,
+   "text_sha256": "0a7e699fa23dc3d61ec59e6c4f15d4076da5bdd29cc0f5375c89d81cc424637b"
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4320,
+   "end": 4413,
+   "text": null,
+   "text_sha256": "6f3b18ea127617836f5caa5f755d6ac4e30763d68ac06671dfb40ad8fa3f058d"
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4415,
+   "end": 4648,
+   "text": null,
+   "text_sha256": "4494a96bf67e5001bd2c9003f3f6aafce1e481426d19b63a6a85c3d5b31162ae"
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4649,
+   "end": 4814,
+   "text": null,
+   "text_sha256": "5b8bbab9090f872eb177f61a08aec038d6119048be802117e61e86f82227f0cc"
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 4815,
+   "end": 5123,
+   "text": null,
+   "text_sha256": "f16a131cfc77c82a4d6421ac06613a9ecf0444362656969d238bba2db5de40e6"
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5125,
+   "end": 5227,
+   "text": null,
+   "text_sha256": "ea47346a7bbd8c46fa6670c88e886a44b92e3c6b2b9d6490fa0495b5915e51f9"
+  },
+  {
+   "sid": "s0033",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5228,
+   "end": 5370,
+   "text": null,
+   "text_sha256": "f83f85ca323797f2db952d9a78c61a21f444a1353fd5552826bae02be0a335ce"
+  },
+  {
+   "sid": "s0034",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5371,
+   "end": 5532,
+   "text": null,
+   "text_sha256": "fc691b68895510b97a0cd6a0f9adda9616489da847efddfe1ee900d27d713da9"
+  },
+  {
+   "sid": "s0035",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5533,
+   "end": 5758,
+   "text": null,
+   "text_sha256": "03f5b91764e44d3823d6928afc0157d890f25fc60a1c32c9dd20636c638117f6"
+  },
+  {
+   "sid": "s0036",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5759,
+   "end": 5909,
+   "text": null,
+   "text_sha256": "ac04298eea7f9b9d33a5254595d277592216b99f8c0e49b226573e280c5dbcc2"
+  },
+  {
+   "sid": "s0037",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 5911,
+   "end": 6226,
+   "text": null,
+   "text_sha256": "9eaa1fda95d3584c3b7a1f27e0e3f8ec1c333e48bbff967882c6602511dd77d3"
+  },
+  {
+   "sid": "s0038",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6227,
+   "end": 6525,
+   "text": null,
+   "text_sha256": "2a441db947447eb6eca74983b756749f3380be3e839bdb839af9cccd9c84d0e6"
+  },
+  {
+   "sid": "s0039",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6527,
+   "end": 6676,
+   "text": null,
+   "text_sha256": "9f86b9307d80117dcd0d6d4c43e4e508c2cefb8538ef9d139d2b9c4e2ffb0749"
+  },
+  {
+   "sid": "s0040",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6677,
+   "end": 6964,
+   "text": null,
+   "text_sha256": "ba75071259d7166f900b2f4198c6f38ee08acbecdd5d0e056becf5cd201af241"
+  },
+  {
+   "sid": "s0041",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 6965,
+   "end": 7225,
+   "text": null,
+   "text_sha256": "0e5799db1363644b7bc927ad55489862f74eefd6f799d265aeca41338457cea7"
+  },
+  {
+   "sid": "s0042",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 7226,
+   "end": 7337,
+   "text": null,
+   "text_sha256": "4ce04075fd65f239ca74dcaa977f9ed6a75d6f038c02a05372b2b9bbdbc9126e"
+  },
+  {
+   "sid": "s0043",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 7339,
+   "end": 7502,
+   "text": null,
+   "text_sha256": "9f28686dd67530c80a76b656985975854833c97bb955b504fb9b71d6adb4be8d"
+  },
+  {
+   "sid": "s0044",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 7503,
+   "end": 7670,
+   "text": null,
+   "text_sha256": "dca0e573c5a63e9ad1eeaace6c9409e31763fd55915771f7c5f839dd4084c69b"
+  },
+  {
+   "sid": "s0045",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 7671,
+   "end": 8006,
+   "text": null,
+   "text_sha256": "07c13a4ed4df62062715afce7bd21f6b17eedf5ff7325ddcb183ba80d89c288f"
+  },
+  {
+   "sid": "s0046",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 8007,
+   "end": 8220,
+   "text": null,
+   "text_sha256": "e527a6ea0f9149db5b9faeed8e36208aca42288c517a2d934f9a6dbc3abaed92"
+  },
+  {
+   "sid": "s0047",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 8221,
+   "end": 8477,
+   "text": null,
+   "text_sha256": "8b17123830a0aedcf2d42c9cc3a7b7c55b61df8f434983bd1b419f79cd39c28f"
+  },
+  {
+   "sid": "s0048",
+   "section": "1. Introduction",
+   "section_path": [
+    "1. Introduction"
+   ],
+   "is_header": false,
+   "start": 8478,
+   "end": 8709,
+   "text": null,
+   "text_sha256": "cf48b6b7f97bad4a98c6ae0f70a96ced5ed3ca5ef3c03a753487053389ac6ba0"
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods"
+   ],
+   "is_header": true,
+   "start": 8711,
+   "end": 8724,
+   "text": null,
+   "text_sha256": "5c5a0cd20bce9dda6128cf7f116d703a2f3a24bf8f32aba52f8dec072435f234"
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.1. Setting"
+   ],
+   "is_header": true,
+   "start": 8726,
+   "end": 8742,
+   "text": null,
+   "text_sha256": "f8592930d72f78e668def2661a0ecf069afa050587ae795ca235bee200585cc2"
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.1. Setting"
+   ],
+   "is_header": false,
+   "start": 8744,
+   "end": 8881,
+   "text": null,
+   "text_sha256": "7b2d9fc547f637af19734b2177b2feaecf7efda7c2cbeb1a722dc471a181c999"
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.1. Setting"
+   ],
+   "is_header": false,
+   "start": 8882,
+   "end": 9010,
+   "text": null,
+   "text_sha256": "713e4566ef3d3614ac0193ab6c0a0e769b8185bbf70afe5d5b8f1b118cdb5d12"
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.1. Setting"
+   ],
+   "is_header": false,
+   "start": 9011,
+   "end": 9287,
+   "text": null,
+   "text_sha256": "da61467309a11e3cd6971815997ed9ecfe53bf970d9ce8c45ecc850740bc0ef4"
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.1. Setting"
+   ],
+   "is_header": false,
+   "start": 9291,
+   "end": 9320,
+   "text": null,
+   "text_sha256": "5cd2a9dc5b899640d71936fbdf3421af11133f384106424145a9c13eaf5d43c1"
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.1. Setting"
+   ],
+   "is_header": false,
+   "start": 9321,
+   "end": 9346,
+   "text": null,
+   "text_sha256": "cd406d6a6b7839a878f5f1214c52e89c3ee73447da5ec1dc6d6e52ddd993e3f3"
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": true,
+   "start": 9348,
+   "end": 9369,
+   "text": null,
+   "text_sha256": "b5d47fe9e3dfdc04445b34c1392708e12175463c8b89752c8b1159a540a6b80c"
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": false,
+   "start": 9371,
+   "end": 9530,
+   "text": null,
+   "text_sha256": "35272452939a00919381f1fed2755aa4ada0bf1e6bf7fefdb8d736857c1d8130"
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": false,
+   "start": 9531,
+   "end": 9645,
+   "text": null,
+   "text_sha256": "3f706e06821ff7b472e2a4578c244c0b78352ed7bb5def3c5203d62968cb4305"
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": false,
+   "start": 9646,
+   "end": 9805,
+   "text": null,
+   "text_sha256": "8275b158568e27bb7985a762d6797bc797c4244079d76ec11b187e57334f18de"
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": false,
+   "start": 9806,
+   "end": 10063,
+   "text": null,
+   "text_sha256": "08b7bc5d361bf0e3640878edf662ef3522c9c42734071013bd78f1156a6ae859"
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": false,
+   "start": 10065,
+   "end": 10336,
+   "text": null,
+   "text_sha256": "3d7fc3594d4bb03c0d8bf7d2a8db6e87bc254fdf31965dab3f40b7d544916ce8"
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": false,
+   "start": 10337,
+   "end": 10569,
+   "text": null,
+   "text_sha256": "fde8996ef332cbb43a462ed86d06c22050af705e2b5bdff898b5aec9d743bcf7"
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": false,
+   "start": 10570,
+   "end": 10911,
+   "text": null,
+   "text_sha256": "07173ba32e06fb174d825d4f535d19f4a3efd1be035ceb9fb0ef74ef19db4ea4"
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.2. Study design"
+   ],
+   "is_header": false,
+   "start": 10912,
+   "end": 11162,
+   "text": null,
+   "text_sha256": "7017a276713b3df523549b2b11fc9b481940e625a44c59adff663c42ab7898a1"
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.3. Eligibility criteria"
+   ],
+   "is_header": true,
+   "start": 11164,
+   "end": 11193,
+   "text": null,
+   "text_sha256": "a5ce2f713859169fde957943e729ce79d8e906912090bd79be5fb08832e240fa"
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.3. Eligibility criteria"
+   ],
+   "is_header": false,
+   "start": 11195,
+   "end": 11331,
+   "text": null,
+   "text_sha256": "169f7cf30e66701d7021b94cea447a6d3a89994b962559f9087c3f4f2cbba555"
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.3. Eligibility criteria"
+   ],
+   "is_header": false,
+   "start": 11332,
+   "end": 11495,
+   "text": null,
+   "text_sha256": "59431c525a57e5bfccb7bff0a4d5603c8c5e65fbf94157196f8daaf39cf3024a"
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.3. Eligibility criteria"
+   ],
+   "is_header": false,
+   "start": 11496,
+   "end": 11755,
+   "text": null,
+   "text_sha256": "37ea1f8437b929a29993557c4e39ff85bef9afd0fa34e392d83b21557a914b7f"
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.3. Eligibility criteria"
+   ],
+   "is_header": false,
+   "start": 11756,
+   "end": 11970,
+   "text": null,
+   "text_sha256": "7cf69c2206c183e569d177dc5f96198dc0c39a60188bd911832a91076c025871"
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.3. Eligibility criteria"
+   ],
+   "is_header": false,
+   "start": 11971,
+   "end": 12148,
+   "text": null,
+   "text_sha256": "55b865a7e1e12a0ccf30c67d7a1263e75550f04d0a8487725a448fbba494de2a"
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": true,
+   "start": 12150,
+   "end": 12172,
+   "text": null,
+   "text_sha256": "8261d4c7cc47af70090b99d39ac8f84bb395db3216319d80727f9039e266aee2"
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 12174,
+   "end": 12300,
+   "text": null,
+   "text_sha256": "15a98336783979fb07cc48860dfab998ba7706b6af281dfaf289f51009ad7643"
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 12301,
+   "end": 12747,
+   "text": null,
+   "text_sha256": "5a8db69f5e71039e5fae789f29c1771cd92c248a98b153d83741fbb34b228f34"
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 12748,
+   "end": 12993,
+   "text": null,
+   "text_sha256": "37db2c9241de48959d9dde75943c60233f48e052be9f6b2109d590e4ad29e9c8"
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 12994,
+   "end": 13081,
+   "text": null,
+   "text_sha256": "e885418fa7531395d73bf4e0e622534f3db80be6a279cd17ed6347964933cda2"
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 13083,
+   "end": 13304,
+   "text": null,
+   "text_sha256": "1fb5dcba6c9078e7854aabc5afd3701c040a38759c017257c51bb1bc0e5e8ab3"
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 13305,
+   "end": 13509,
+   "text": null,
+   "text_sha256": "403663a19d407e649a34666f94b5b67b5e1ad33dc43cd9bd7cd57279cddf104d"
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 13510,
+   "end": 13815,
+   "text": null,
+   "text_sha256": "9cbc355f87679124974287c356f0a67eec359e71ef26578e2c37c185c933f524"
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 13819,
+   "end": 13852,
+   "text": null,
+   "text_sha256": "3aa63d6e10824ca27dec722e96360aa8ea0495bf0c66d838b2c096ef52ac36f5"
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 13853,
+   "end": 13932,
+   "text": null,
+   "text_sha256": "a62d3baa3cd40b44ae95fb003a0524e1c6684a4ef1c895cbcd9e056e566dabfe"
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.4. Randomization"
+   ],
+   "is_header": false,
+   "start": 13934,
+   "end": 14095,
+   "text": null,
+   "text_sha256": "e1127d4bbb80326597e477ef4babf2db25d4cfd3208471cee51e533aa6f6f7d7"
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study"
+   ],
+   "is_header": true,
+   "start": 14097,
+   "end": 14125,
+   "text": null,
+   "text_sha256": "9a2e9d31f3d183de135baafefa269a24628c87e78b6442a865ea72aba091277f"
+  },
+  {
+   "sid": "s0083",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.1. Eligibility criteria for village-level study"
+   ],
+   "is_header": true,
+   "start": 14127,
+   "end": 14183,
+   "text": null,
+   "text_sha256": "93efa093304342e308d666431462fc6b8a86988e5fa249510447fb2d0c3e9f92"
+  },
+  {
+   "sid": "s0084",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.1. Eligibility criteria for village-level study"
+   ],
+   "is_header": false,
+   "start": 14185,
+   "end": 14384,
+   "text": null,
+   "text_sha256": "140c8cab6be4c9df1aa71d134b5dabee7941f4e85858c00745f25dc2f0246324"
+  },
+  {
+   "sid": "s0085",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.1. Eligibility criteria for village-level study"
+   ],
+   "is_header": false,
+   "start": 14385,
+   "end": 14563,
+   "text": null,
+   "text_sha256": "6b30c1bc85db04b6b7a3cb03d2b9a5ae4f7cdc0b1be6f51a786550602591b349"
+  },
+  {
+   "sid": "s0086",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.1. Eligibility criteria for village-level study"
+   ],
+   "is_header": false,
+   "start": 14564,
+   "end": 14747,
+   "text": null,
+   "text_sha256": "85952af1a6b51ea6a3c3535248146dc2eaf506f86e22e8ed62c4c6d7a0591bc1"
+  },
+  {
+   "sid": "s0087",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.1. Eligibility criteria for village-level study"
+   ],
+   "is_header": false,
+   "start": 14748,
+   "end": 14892,
+   "text": null,
+   "text_sha256": "8cb5693e968ff023f6d424bbe1321a6c1d97516d549b963dc4c942e8f42b7fc3"
+  },
+  {
+   "sid": "s0088",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": true,
+   "start": 14894,
+   "end": 14947,
+   "text": null,
+   "text_sha256": "a27e4c6c97a2b519bf4621397be91fa64f00cac6fdec07c88b1155a5a59401a1"
+  },
+  {
+   "sid": "s0089",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 14949,
+   "end": 15174,
+   "text": null,
+   "text_sha256": "c668e4f84c91eafb6ab73fe77732a92acc395d75ea127f7654a0a49005c0659e"
+  },
+  {
+   "sid": "s0090",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 15175,
+   "end": 15369,
+   "text": null,
+   "text_sha256": "5a5ef9982bc77e5688051326d9c8d5037b2b83e955155ad773e03920fc098450"
+  },
+  {
+   "sid": "s0091",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 15370,
+   "end": 15684,
+   "text": null,
+   "text_sha256": "843c7d74aa2532f9353c4067051125603625ab7388b9346e0b0c1a8667fc3a87"
+  },
+  {
+   "sid": "s0092",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 15685,
+   "end": 15846,
+   "text": null,
+   "text_sha256": "0ad4689fe6daf301ab54c275cf71fa24d8273c8cca688aaf28ad1d4e7f575bef"
+  },
+  {
+   "sid": "s0093",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 15847,
+   "end": 15958,
+   "text": null,
+   "text_sha256": "5ed26a427bfbb899b1cfc298d830bcf68071459a3491373a7838b5df93f0aebe"
+  },
+  {
+   "sid": "s0094",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 15959,
+   "end": 16056,
+   "text": null,
+   "text_sha256": "511d32dee94c34bf9a1578b2af6346a7c4fa2dd344d11fc179e45e8f94bf62c0"
+  },
+  {
+   "sid": "s0095",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 16057,
+   "end": 16180,
+   "text": null,
+   "text_sha256": "172a46bdfca60a58326ed35e46a44d8e27e32019799769dc1a538fe91aed14f4"
+  },
+  {
+   "sid": "s0096",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 16181,
+   "end": 16272,
+   "text": null,
+   "text_sha256": "5bba3de49ca433ec461ffd6f78bf9e154a8d3bf2938952ec0e0ccca3af505dcf"
+  },
+  {
+   "sid": "s0097",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 16273,
+   "end": 16321,
+   "text": null,
+   "text_sha256": "058c0d111d75f2f50a2b097fc8cd616de8da767ca77a6a21a9a5ba2961faa944"
+  },
+  {
+   "sid": "s0098",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.2. Sampling strategy for village-level study"
+   ],
+   "is_header": false,
+   "start": 16322,
+   "end": 16457,
+   "text": null,
+   "text_sha256": "bf83aff74681e4d2420e5074933f594c552e6dadc66a0c389528ae2d6b1c6855"
+  },
+  {
+   "sid": "s0099",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.3. Enrollment in village-level study"
+   ],
+   "is_header": true,
+   "start": 16459,
+   "end": 16504,
+   "text": null,
+   "text_sha256": "484afcf6c66161e28c8fb21d875ee501d540e193ab4ad3afb4f820bcf2c0a8d2"
+  },
+  {
+   "sid": "s0100",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.3. Enrollment in village-level study"
+   ],
+   "is_header": false,
+   "start": 16506,
+   "end": 16628,
+   "text": null,
+   "text_sha256": "8d5e020a2550d7a85f9856ffe5504c8107a81b3aebac16cb8ecc4492f3828a4a"
+  },
+  {
+   "sid": "s0101",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.3. Enrollment in village-level study"
+   ],
+   "is_header": false,
+   "start": 16629,
+   "end": 16689,
+   "text": null,
+   "text_sha256": "39a2d578f5f1d753b04c28f46afa7cd6a584fc7e33fb8d09fd023f6f50349322"
+  },
+  {
+   "sid": "s0102",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.3. Enrollment in village-level study"
+   ],
+   "is_header": false,
+   "start": 16690,
+   "end": 16958,
+   "text": null,
+   "text_sha256": "147e34465cdb0c91fd1afc60e0837c8d9fb79c426fbbc697e22a4a7b0c59e690"
+  },
+  {
+   "sid": "s0103",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.3. Enrollment in village-level study"
+   ],
+   "is_header": false,
+   "start": 16959,
+   "end": 17119,
+   "text": null,
+   "text_sha256": "e2e1395e53f6625ce0e1cfb6a5a7ee3fed760beba20fe014cce2191756f04fb5"
+  },
+  {
+   "sid": "s0104",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.3. Enrollment in village-level study"
+   ],
+   "is_header": false,
+   "start": 17120,
+   "end": 17402,
+   "text": null,
+   "text_sha256": "741dfe043000fc68ec2232cd480b0c2a6b2b3549e3f12212aba3e09d25bb97a6"
+  },
+  {
+   "sid": "s0105",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.3. Enrollment in village-level study"
+   ],
+   "is_header": false,
+   "start": 17403,
+   "end": 17485,
+   "text": null,
+   "text_sha256": "0123d24ebfb2327c8b3c85d0bbc11cb42793ad9d3bb8c8dc3d7b3123227b6304"
+  },
+  {
+   "sid": "s0106",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.5. Village-level study",
+    "2.5.3. Enrollment in village-level study"
+   ],
+   "is_header": false,
+   "start": 17486,
+   "end": 17576,
+   "text": null,
+   "text_sha256": "ba545d0b8ddf841fdce0440c8e487168c999b1a79c00a0cc44726513221ce2d9"
+  },
+  {
+   "sid": "s0107",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": true,
+   "start": 17578,
+   "end": 17599,
+   "text": null,
+   "text_sha256": "ba0f76f56525483ac8512f96ca17dd830eb6750209a1157fcabd08966354f0dc"
+  },
+  {
+   "sid": "s0108",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 17601,
+   "end": 17707,
+   "text": null,
+   "text_sha256": "4dd6a11fd525cfcb50b4a5f558ed41896b3286590547c3c74f0a90c825ff3bbb"
+  },
+  {
+   "sid": "s0109",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 17708,
+   "end": 18044,
+   "text": null,
+   "text_sha256": "4395c74e72f077e92cda9303f4f8f1159704c607c78418f37939e4fd40fa91be"
+  },
+  {
+   "sid": "s0110",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 18045,
+   "end": 18385,
+   "text": null,
+   "text_sha256": "dd298da7cc3d9c989123c84796db430409a8772e13c4c3069f7e23c1654306c1"
+  },
+  {
+   "sid": "s0111",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 18386,
+   "end": 18554,
+   "text": null,
+   "text_sha256": "a1665f59c279bb56a6b69fa0bacc3cce712e8b3a79cf7ae50ce45a80309031b5"
+  },
+  {
+   "sid": "s0112",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 18555,
+   "end": 18696,
+   "text": null,
+   "text_sha256": "fef59083fae9565a3adfdc6cab49f89cec2b0e8f6000520543c4659838d3fe90"
+  },
+  {
+   "sid": "s0113",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 18700,
+   "end": 18815,
+   "text": null,
+   "text_sha256": "502426c97993e21612b09a085d9ff1812cadf9fd9c2ee31d045b4cc514d8bf88"
+  },
+  {
+   "sid": "s0114",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 18817,
+   "end": 18980,
+   "text": null,
+   "text_sha256": "8aed135ae359f3c2fa51e0b0f2a7dbf6d4ffc7fe79ccb7d7a877585638c402a4"
+  },
+  {
+   "sid": "s0115",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 18981,
+   "end": 19106,
+   "text": null,
+   "text_sha256": "439de2b270cdd83f174d9acfb3cc12064d3cd4e9aab2753e873244cb241e815b"
+  },
+  {
+   "sid": "s0116",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 19107,
+   "end": 19299,
+   "text": null,
+   "text_sha256": "785557546af2614839c9fd546fad800a9074b67b4458befb2f0a249fbb45ec6e"
+  },
+  {
+   "sid": "s0117",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 19300,
+   "end": 19424,
+   "text": null,
+   "text_sha256": "2afb164fcaf00e8d7d8de51510c0b5ea49c5b98f77762f8bea69443e40f1f424"
+  },
+  {
+   "sid": "s0118",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 19425,
+   "end": 19605,
+   "text": null,
+   "text_sha256": "a335a17fa1cc60af1706fd2bb6b9df61aa15ce67570ec59becf73f96b1fa5649"
+  },
+  {
+   "sid": "s0119",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 19606,
+   "end": 19789,
+   "text": null,
+   "text_sha256": "fefedd6e7e0faa17b6e2e4349bcbffa8aa0de58a7d3aa45e062aada6cd729131"
+  },
+  {
+   "sid": "s0120",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 19790,
+   "end": 20003,
+   "text": null,
+   "text_sha256": "5889224aa444617d3acd6eda76a8c4e7f27ffbe5b57ab00ce673bfd7f95d6b42"
+  },
+  {
+   "sid": "s0121",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.6. Intervention"
+   ],
+   "is_header": false,
+   "start": 20004,
+   "end": 20148,
+   "text": null,
+   "text_sha256": "f000f5e5a9ea536b21ba241a5effc960ba21f1240a5fabf5190e7249735fd05b"
+  },
+  {
+   "sid": "s0122",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": true,
+   "start": 20150,
+   "end": 20175,
+   "text": null,
+   "text_sha256": "b9dee60cf33f4cd5c83b42f3377a64f5a0075a7c7821223c36706da3a118026a"
+  },
+  {
+   "sid": "s0123",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 20177,
+   "end": 20745,
+   "text": null,
+   "text_sha256": "85df9e1c614f2cbb52e533abfb46972401df44d4fc85738f5190019a02e42a40"
+  },
+  {
+   "sid": "s0124",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 20747,
+   "end": 20976,
+   "text": null,
+   "text_sha256": "8446fa6e108868acbd844dda14ca1106bb05a4da73753b8403376856665a1baa"
+  },
+  {
+   "sid": "s0125",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 20977,
+   "end": 21200,
+   "text": null,
+   "text_sha256": "6b7bb9124a96b78f99a06ad4472e7f10a9b49a4139fb1f973b07d5b159e11553"
+  },
+  {
+   "sid": "s0126",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 21201,
+   "end": 21493,
+   "text": null,
+   "text_sha256": "3df50802c9cae9835dc8240235e3e17e1c783c442bad7a5679ff8e11fec34c7e"
+  },
+  {
+   "sid": "s0127",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 21494,
+   "end": 21760,
+   "text": null,
+   "text_sha256": "6f71f8d6b62b41a4f05fd0de2a2974dc0d1e482a17c40ac41f3568bc07bc838c"
+  },
+  {
+   "sid": "s0128",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 21761,
+   "end": 21886,
+   "text": null,
+   "text_sha256": "f23d9f9080468179488e1505abe06fe22a1dcc8792cdae14765773e5031be9ee"
+  },
+  {
+   "sid": "s0129",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 21887,
+   "end": 22058,
+   "text": null,
+   "text_sha256": "40983c20fa6b2f3b971e38d90a3c1ce9c1f4830fe909f70aad68ca75cc09cc98"
+  },
+  {
+   "sid": "s0130",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 22059,
+   "end": 22387,
+   "text": null,
+   "text_sha256": "fe6dd59cf01b5bf0e63ed626cc71d91a1f79c415f8bc5df79ec039d4febb6214"
+  },
+  {
+   "sid": "s0131",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.7. Primary outcomes"
+   ],
+   "is_header": false,
+   "start": 22388,
+   "end": 22557,
+   "text": null,
+   "text_sha256": "9d0a7babc304c09dc35c906537d2f9b64349faff3cf7a848d594d08ed74d78b9"
+  },
+  {
+   "sid": "s0132",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households"
+   ],
+   "is_header": true,
+   "start": 22559,
+   "end": 22624,
+   "text": null,
+   "text_sha256": "3653fbe5971467926355ffd6325fd646f0bee822917334e8b1ea080670fe37c6"
+  },
+  {
+   "sid": "s0133",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households"
+   ],
+   "is_header": false,
+   "start": 22626,
+   "end": 22777,
+   "text": null,
+   "text_sha256": "bf9780ca82b42581a2cee4f28507fdb4e2a25b260e0560de9d5e86472c1cdcf5"
+  },
+  {
+   "sid": "s0134",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households"
+   ],
+   "is_header": false,
+   "start": 22778,
+   "end": 22976,
+   "text": null,
+   "text_sha256": "16b38c2cd423f88ae30251bec5b6886becd2f0ef83e774d858343660ab82224c"
+  },
+  {
+   "sid": "s0135",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households"
+   ],
+   "is_header": false,
+   "start": 22977,
+   "end": 23440,
+   "text": null,
+   "text_sha256": "c42d213b4d0a097492f3aed077fbf044fc6a4dac7f20ed27de4d3f67751eed19"
+  },
+  {
+   "sid": "s0136",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households"
+   ],
+   "is_header": false,
+   "start": 23441,
+   "end": 23701,
+   "text": null,
+   "text_sha256": "f3d6b3720751baaafd5c112c4cb566d2dee407f88c0cb11daee1f4bc9fc66728"
+  },
+  {
+   "sid": "s0137",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households"
+   ],
+   "is_header": false,
+   "start": 23702,
+   "end": 23781,
+   "text": null,
+   "text_sha256": "0462782b927294b8594828cbaeb7c4eead939ce5a881d2f2e6c91704d4f86ac9"
+  },
+  {
+   "sid": "s0138",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.1. Reported diarrhea and ARI"
+   ],
+   "is_header": true,
+   "start": 23783,
+   "end": 23820,
+   "text": null,
+   "text_sha256": "77e6252af6f8e1add1ec87bf596b84ce9682add8484d8853d6a26a9249eb9fea"
+  },
+  {
+   "sid": "s0139",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.1. Reported diarrhea and ARI"
+   ],
+   "is_header": false,
+   "start": 23822,
+   "end": 24067,
+   "text": null,
+   "text_sha256": "05fa3642c4882c2d6594b97150f4c9da69862d284e2b9ef01fcdd9da3dc5e4e8"
+  },
+  {
+   "sid": "s0140",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.1. Reported diarrhea and ARI"
+   ],
+   "is_header": false,
+   "start": 24068,
+   "end": 24316,
+   "text": null,
+   "text_sha256": "60ea93517289c54a39bfc4fb4b428cd81f5442564b23c0f343785d0825d9c600"
+  },
+  {
+   "sid": "s0141",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.1. Reported diarrhea and ARI"
+   ],
+   "is_header": false,
+   "start": 24317,
+   "end": 24416,
+   "text": null,
+   "text_sha256": "8d164433d3efc7fd743666939416a1473297964db50bffec0bcd7553a6a5ce81"
+  },
+  {
+   "sid": "s0142",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.1. Reported diarrhea and ARI"
+   ],
+   "is_header": false,
+   "start": 24417,
+   "end": 24517,
+   "text": null,
+   "text_sha256": "cfd56f4144c506efb4c1094c7782142b75d1811206edc4209609fe36356bcab6"
+  },
+  {
+   "sid": "s0143",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.1. Reported diarrhea and ARI"
+   ],
+   "is_header": false,
+   "start": 24518,
+   "end": 24781,
+   "text": null,
+   "text_sha256": "cd5bc469d040beea3f0d52bff49707d4351ecc838374f31215d513025252ed09"
+  },
+  {
+   "sid": "s0144",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.1. Reported diarrhea and ARI"
+   ],
+   "is_header": false,
+   "start": 24782,
+   "end": 24880,
+   "text": null,
+   "text_sha256": "9f36ab44c764e8427ac3585fcdea72900cafbcd84b0c3eb049a64d1935d7fc91"
+  },
+  {
+   "sid": "s0145",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.1. Reported diarrhea and ARI"
+   ],
+   "is_header": false,
+   "start": 24881,
+   "end": 25025,
+   "text": null,
+   "text_sha256": "88956b7ebab6b0ecf40e630b1d312bc7a7d0e566b976fbe140ab2195411bdb1c"
+  },
+  {
+   "sid": "s0146",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": true,
+   "start": 25027,
+   "end": 25088,
+   "text": null,
+   "text_sha256": "e7e6e06547ff8683eb3dc3ce5469e7dc40e7a451349f800ed91499860f5e2712"
+  },
+  {
+   "sid": "s0147",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 25090,
+   "end": 25322,
+   "text": null,
+   "text_sha256": "73322cab8666f18ccdea9c01bcb6c026e0391a37bbe40aba853bc094ade36d41"
+  },
+  {
+   "sid": "s0148",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 25323,
+   "end": 25558,
+   "text": null,
+   "text_sha256": "595b5e987d651c402bb2cb7da0eefa46a1e3191860887765da07be0342b6ba38"
+  },
+  {
+   "sid": "s0149",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 25559,
+   "end": 25710,
+   "text": null,
+   "text_sha256": "36fdd9e6aade26676571f368ecc8864549f8dd60254f950579a1f6c26e9fb59c"
+  },
+  {
+   "sid": "s0150",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 25711,
+   "end": 25869,
+   "text": null,
+   "text_sha256": "353e642c3eb0b670de27692621f059a996b5389ef48bfe4bd44a20d9f3e0fc1c"
+  },
+  {
+   "sid": "s0151",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 25870,
+   "end": 25952,
+   "text": null,
+   "text_sha256": "746c9353b39664faa76220e914dcc129b09a2364986bdf222cdea25bc70a4fd4"
+  },
+  {
+   "sid": "s0152",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 25953,
+   "end": 26069,
+   "text": null,
+   "text_sha256": "a897781f0362638491934356f15a4bd752d25e8a4c4bcb2384064ed9705e002c"
+  },
+  {
+   "sid": "s0153",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 26071,
+   "end": 26429,
+   "text": null,
+   "text_sha256": "cc7a0d7c3d7e413a9f8db8606043b868fff827f0dd005ce2767e273b2cc0f5f2"
+  },
+  {
+   "sid": "s0154",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 26431,
+   "end": 26605,
+   "text": null,
+   "text_sha256": "1e6b0eb7e5462d89130fd78832177e6f87ead737e45fd897e6ff7c0a24d25a3b"
+  },
+  {
+   "sid": "s0155",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.2. Symptom identification using the IMCI methodology"
+   ],
+   "is_header": false,
+   "start": 26606,
+   "end": 26912,
+   "text": null,
+   "text_sha256": "7122c0db1dbb9543819374febfe2244690f5a673e2bcd8ddc1836734edcf14d4"
+  },
+  {
+   "sid": "s0156",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": true,
+   "start": 26914,
+   "end": 26997,
+   "text": null,
+   "text_sha256": "2bee69b2d21fa42853a16177c8d4fa171856c14b0370b46fe338d5175945e33d"
+  },
+  {
+   "sid": "s0157",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 26999,
+   "end": 27174,
+   "text": null,
+   "text_sha256": "e141ddc4e65ff14f203f30f213729b409fab39da4a705279178efb26dc9aa8c8"
+  },
+  {
+   "sid": "s0158",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 27175,
+   "end": 27353,
+   "text": null,
+   "text_sha256": "deda58dd2b04a2016c7231f22790c0d2e1224e1713c1e67500bcd2e2c10352c3"
+  },
+  {
+   "sid": "s0159",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 27354,
+   "end": 27604,
+   "text": null,
+   "text_sha256": "2cc0534660fedd636d6f719940810979d94e57da0f78ade1ddf6dd4f27cb0e8a"
+  },
+  {
+   "sid": "s0160",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 27605,
+   "end": 27744,
+   "text": null,
+   "text_sha256": "7e0ee67f3b67038ca122842912b17b57b021ab78160a30c07ca0e3aaee262376"
+  },
+  {
+   "sid": "s0161",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 27745,
+   "end": 28149,
+   "text": null,
+   "text_sha256": "8b36ea41a2cd7b66b221005f635dc6995e125306b82782b92034ee15a1803d34"
+  },
+  {
+   "sid": "s0162",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 28151,
+   "end": 28314,
+   "text": null,
+   "text_sha256": "72722b23670d92cb6bf4758f3b7135166a0eb67c1aea9d8cfc76dc9f506f6e6f"
+  },
+  {
+   "sid": "s0163",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 28315,
+   "end": 28497,
+   "text": null,
+   "text_sha256": "823eabce293cded1632684c552d5bb623af928fd8b9eb1e176932dc0bbde9ce7"
+  },
+  {
+   "sid": "s0164",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 28498,
+   "end": 28790,
+   "text": null,
+   "text_sha256": "ff056969afcc211c1a97983b4ae188b30ed5dc453307c84a666f929e4406417b"
+  },
+  {
+   "sid": "s0165",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 28791,
+   "end": 28973,
+   "text": null,
+   "text_sha256": "824ec73a283aff7896e3dea097284021fff224a24d03c64e22c40c833ec5b370"
+  },
+  {
+   "sid": "s0166",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 28974,
+   "end": 29074,
+   "text": null,
+   "text_sha256": "6d1109e7ddd5316ab7a2e6e36f067575c92b9bdc9dc285c38735d054b0a430cc"
+  },
+  {
+   "sid": "s0167",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 29076,
+   "end": 29169,
+   "text": null,
+   "text_sha256": "741fa8eb6cffa2a1004e6df6d6155a6e43fe9b5ebd450aeb575757aedbdc5367"
+  },
+  {
+   "sid": "s0168",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 29170,
+   "end": 29411,
+   "text": null,
+   "text_sha256": "af29b5aa4fe513ec6002d42dc8aace2cf0b342b1bc678549e1fde5309ed532b7"
+  },
+  {
+   "sid": "s0169",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 29412,
+   "end": 29475,
+   "text": null,
+   "text_sha256": "45360b9639f82eed181335d227c2dc01b305f5eae486c045433133b25936f4be"
+  },
+  {
+   "sid": "s0170",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 29476,
+   "end": 29619,
+   "text": null,
+   "text_sha256": "135a918903600f8bcc15a211ce7108e4d44c98ecc614716daef51139fb9be5b7"
+  },
+  {
+   "sid": "s0171",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 29620,
+   "end": 29766,
+   "text": null,
+   "text_sha256": "776f5c56707593359763850748070c99d684d11e917901cbc1320bc1f686b0e4"
+  },
+  {
+   "sid": "s0172",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.3. Cardiovascular function, blood oxygenation and carbon monoxide exposure"
+   ],
+   "is_header": false,
+   "start": 29767,
+   "end": 29916,
+   "text": null,
+   "text_sha256": "11bbee772fee2991ab107e9193f6b6f84be28b0855b95bcf2b3e0decf4489296"
+  },
+  {
+   "sid": "s0173",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": true,
+   "start": 29918,
+   "end": 29953,
+   "text": null,
+   "text_sha256": "a71485d336bee3265e5de5fc81b620691ca54ab9f6ae7999f730ed7291f7b9b4"
+  },
+  {
+   "sid": "s0174",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 29955,
+   "end": 30124,
+   "text": null,
+   "text_sha256": "0914ea552784076768cb7f700c30089c0885816536814df8f5a30ba16b0d0f85"
+  },
+  {
+   "sid": "s0175",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 30125,
+   "end": 30456,
+   "text": null,
+   "text_sha256": "0d98377f88bd5f75e038ce449c4158284f37c3789fa57bcfb68721b6fb999521"
+  },
+  {
+   "sid": "s0176",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 30457,
+   "end": 30561,
+   "text": null,
+   "text_sha256": "7c42f91ad7d2499cafde8ba927bf4dbc488e4657774cd84ba290546d82bc042a"
+  },
+  {
+   "sid": "s0177",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 30562,
+   "end": 30729,
+   "text": null,
+   "text_sha256": "bd43817655084a7ab44357f4ed3ef3dd587203c47f0c3a9aeb90754723913912"
+  },
+  {
+   "sid": "s0178",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 30730,
+   "end": 30847,
+   "text": null,
+   "text_sha256": "7fd5241f03db0334694bf4f0feaadc01fcf012a4936ad81a22b6900da1b09b5f"
+  },
+  {
+   "sid": "s0179",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 30848,
+   "end": 30961,
+   "text": null,
+   "text_sha256": "3f47626b9d37099ad0001af97982fda9badb0c24df9ee35ddba7371c7a95a1a6"
+  },
+  {
+   "sid": "s0180",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 30962,
+   "end": 31278,
+   "text": null,
+   "text_sha256": "e5cfa185cf15dd66cd433dfbcdcdb3a1de6ba9ac23588782ebf61e9fb599a0a3"
+  },
+  {
+   "sid": "s0181",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 31279,
+   "end": 31456,
+   "text": null,
+   "text_sha256": "257ecde1b02caca73c58938dbfc6d3f3c93bbbbba98f203ec64802251eb6eba2"
+  },
+  {
+   "sid": "s0182",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.4. Inflammatory biomarkers"
+   ],
+   "is_header": false,
+   "start": 31457,
+   "end": 31569,
+   "text": null,
+   "text_sha256": "2b39b74f6b27063d9d13eb5d7ca1d2dcebb5de4fddfde029297641d2355d0edf"
+  },
+  {
+   "sid": "s0183",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": true,
+   "start": 31571,
+   "end": 31610,
+   "text": null,
+   "text_sha256": "53111832c210e8c7403328a37ca232fef646fb0600e5faeabbf8035f771b565c"
+  },
+  {
+   "sid": "s0184",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": false,
+   "start": 31612,
+   "end": 32255,
+   "text": null,
+   "text_sha256": "7cea02676b24e3b13a54ee9a4dcbf6b564453b885905afdfe722974529f8131d"
+  },
+  {
+   "sid": "s0185",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": false,
+   "start": 32256,
+   "end": 32460,
+   "text": null,
+   "text_sha256": "d29804f0704186676d36c83fc4d2ef9bfe0cabf22b6592faa4d2699a2c7acc88"
+  },
+  {
+   "sid": "s0186",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": false,
+   "start": 32461,
+   "end": 32767,
+   "text": null,
+   "text_sha256": "e14b2962717287aef08fe0e828f3374523b867dae45581cb66713421669662e4"
+  },
+  {
+   "sid": "s0187",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": false,
+   "start": 32769,
+   "end": 32903,
+   "text": null,
+   "text_sha256": "93dc1d26599ba6fe2befd082c6c8a09925c1c7354493267827b1ae5c764c488d"
+  },
+  {
+   "sid": "s0188",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": false,
+   "start": 32904,
+   "end": 33110,
+   "text": null,
+   "text_sha256": "1323d7b29e449618cf1ba0d9ea8a43a030738909cb36362f82d44f2b2171dcdf"
+  },
+  {
+   "sid": "s0189",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": false,
+   "start": 33111,
+   "end": 33249,
+   "text": null,
+   "text_sha256": "839ea0ebd1eca2e5d4e469f29437ec2ba14555fe7c19996463744170fef88ad2"
+  },
+  {
+   "sid": "s0190",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": false,
+   "start": 33250,
+   "end": 33330,
+   "text": null,
+   "text_sha256": "9a4aaba8c1b5e3bdb96331931fea50b76f7a612f75995891ff78b261b65d6dcf"
+  },
+  {
+   "sid": "s0191",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.5. Enteric pathogen antibodies"
+   ],
+   "is_header": false,
+   "start": 33331,
+   "end": 33780,
+   "text": null,
+   "text_sha256": "2ee9833593ddc865368b0acab8c31bb0366edb9ed9b162f8016d1ecf4f6166e5"
+  },
+  {
+   "sid": "s0192",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.6. Drinking water quality"
+   ],
+   "is_header": true,
+   "start": 33782,
+   "end": 33816,
+   "text": null,
+   "text_sha256": "1448478c008069251421883ee08ad2d25361eb09e049ac8f6d61b057ea52d345"
+  },
+  {
+   "sid": "s0193",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.6. Drinking water quality"
+   ],
+   "is_header": false,
+   "start": 33818,
+   "end": 34001,
+   "text": null,
+   "text_sha256": "b701cf03a5a832d46ef2b7c4ebd174e0966d15ca2140e8f8ab221bd5a914c0a5"
+  },
+  {
+   "sid": "s0194",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.6. Drinking water quality"
+   ],
+   "is_header": false,
+   "start": 34002,
+   "end": 34165,
+   "text": null,
+   "text_sha256": "be3d5d8c4c634cfd8c9f6fcd3b1b799c12f7f84c9a6743380ff2966a6a8f1c93"
+  },
+  {
+   "sid": "s0195",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.6. Drinking water quality"
+   ],
+   "is_header": false,
+   "start": 34166,
+   "end": 34299,
+   "text": null,
+   "text_sha256": "fd3e3da198675ae4fa26bea3f424caffecfaa33b74b0ef0cdd9b6b602037ef18"
+  },
+  {
+   "sid": "s0196",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.6. Drinking water quality"
+   ],
+   "is_header": false,
+   "start": 34300,
+   "end": 34468,
+   "text": null,
+   "text_sha256": "4e660057185a772034800bce265f41f9bba2efaaae3c3fdae2eab61f12f34892"
+  },
+  {
+   "sid": "s0197",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.6. Drinking water quality"
+   ],
+   "is_header": false,
+   "start": 34469,
+   "end": 34558,
+   "text": null,
+   "text_sha256": "6678ad1a187dac5483b745c25bea71a6c8bd865435b9a52e5bdece1d5839f293"
+  },
+  {
+   "sid": "s0198",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.6. Drinking water quality"
+   ],
+   "is_header": false,
+   "start": 34559,
+   "end": 34817,
+   "text": null,
+   "text_sha256": "c5bf2255279866469fbf986c8936333a4575e092797a799036c541170ee10bd7"
+  },
+  {
+   "sid": "s0199",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.6. Drinking water quality"
+   ],
+   "is_header": false,
+   "start": 34818,
+   "end": 34919,
+   "text": null,
+   "text_sha256": "f275ce42062cb493d2d40485046694b1843749db51101280285f8252304a729d"
+  },
+  {
+   "sid": "s0200",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": true,
+   "start": 34921,
+   "end": 34969,
+   "text": null,
+   "text_sha256": "ef90d329ee2c6a3dbbc6216cc40f69b9baa4a05f37842e680a4796b67ca1741e"
+  },
+  {
+   "sid": "s0201",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 34971,
+   "end": 35197,
+   "text": null,
+   "text_sha256": "a84a6da20d506a0852b6a3a6d0517c908378639831db4b063fd4949ae4403812"
+  },
+  {
+   "sid": "s0202",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 35198,
+   "end": 35320,
+   "text": null,
+   "text_sha256": "1745c0d8cd78d4bf486c8f19020994c9744ff755d8a6121dfbfa5d9b4972c9d4"
+  },
+  {
+   "sid": "s0203",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 35321,
+   "end": 35553,
+   "text": null,
+   "text_sha256": "b5cb7816d74bf26f7118ddf6f26574ab44e5cd594ad40d9b8abfff21e78774bf"
+  },
+  {
+   "sid": "s0204",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 35555,
+   "end": 35732,
+   "text": null,
+   "text_sha256": "fac4d77284d6b1d0d13e64af78b9fdb4657420f69e3ad510a6aa40fb4a2d86b8"
+  },
+  {
+   "sid": "s0205",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 35733,
+   "end": 36014,
+   "text": null,
+   "text_sha256": "7299276176a575ff3ca676a89858659e2e81b4755d3c0c98ee50cd042df15ae3"
+  },
+  {
+   "sid": "s0206",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 36015,
+   "end": 36379,
+   "text": null,
+   "text_sha256": "f02c48f253e1658ebe13ab9466e3fb179217785addabd65f056f7b4ed86be51d"
+  },
+  {
+   "sid": "s0207",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 36380,
+   "end": 36531,
+   "text": null,
+   "text_sha256": "7f286eef11a6a4d991374f0efdd01cfa099ef7f192a52ac35fab1947758d11b8"
+  },
+  {
+   "sid": "s0208",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 36533,
+   "end": 36813,
+   "text": null,
+   "text_sha256": "3471f5045f46a29f58c5464a8aeb4358bee19b3470d12e16aace993d9a1dacd1"
+  },
+  {
+   "sid": "s0209",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 36814,
+   "end": 37079,
+   "text": null,
+   "text_sha256": "bcc0de899d4e708fd56fbfb69205a3e30e107945a79f178e6a96bd37dc666b74"
+  },
+  {
+   "sid": "s0210",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 37080,
+   "end": 37223,
+   "text": null,
+   "text_sha256": "81556a53b62b8cb782ac4710c84149bedddd40cb53cc76677b1ac24a84ea4d90"
+  },
+  {
+   "sid": "s0211",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 37224,
+   "end": 37490,
+   "text": null,
+   "text_sha256": "da40a9b8169957bbd7c5cf9eae4678afef323e5dfa45ba53e118d3a3501a97bf"
+  },
+  {
+   "sid": "s0212",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 37491,
+   "end": 37617,
+   "text": null,
+   "text_sha256": "7721e0a7ba80e2c2624726d35576f7865a2c718f1f51a7996217c65ac1fabb35"
+  },
+  {
+   "sid": "s0213",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 37621,
+   "end": 37696,
+   "text": null,
+   "text_sha256": "22750d3ec97a46d9a9ba50800abbc732933e4747af9d62effa9e039efc926454"
+  },
+  {
+   "sid": "s0214",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 37697,
+   "end": 37769,
+   "text": null,
+   "text_sha256": "46ba026cc4d43e7475e7d89220d0127bc9577ec4704e9d6e59a8afd0b071a15f"
+  },
+  {
+   "sid": "s0215",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 37771,
+   "end": 37839,
+   "text": null,
+   "text_sha256": "daf3f5eb01da6335980357f730b20ad81a074b82ca82a5da078c7d18012bd2ac"
+  },
+  {
+   "sid": "s0216",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 37840,
+   "end": 38094,
+   "text": null,
+   "text_sha256": "a92aeb24b146c6e4d169fafbf0bc1d696818078cc12c27bb53e26caee3520388"
+  },
+  {
+   "sid": "s0217",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 38095,
+   "end": 38228,
+   "text": null,
+   "text_sha256": "559bec1c5b660da3b24b195a4cd2df63dd4cd4005218b26e244a6b91356912ed"
+  },
+  {
+   "sid": "s0218",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 38229,
+   "end": 38319,
+   "text": null,
+   "text_sha256": "f88121e272be98581ab17627be18c6856321aa3a5b29d8c7e1d49e3d19426989"
+  },
+  {
+   "sid": "s0219",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 38320,
+   "end": 38410,
+   "text": null,
+   "text_sha256": "90bda4b8f72b28725edb8eac33267a8d9c550135069103d17359912941ef1ee8"
+  },
+  {
+   "sid": "s0220",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.7. Personal particulate matter exposure"
+   ],
+   "is_header": false,
+   "start": 38411,
+   "end": 38487,
+   "text": null,
+   "text_sha256": "014b780e45a25cdb1e4ceb516b6d0bd4ad94ffd5a3f271966483137fbcac7f8b"
+  },
+  {
+   "sid": "s0221",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": true,
+   "start": 38489,
+   "end": 38515,
+   "text": null,
+   "text_sha256": "70cb971052cbbe72419a06c89b4be53bae719e7fafa97d3860cb2ed9f2420dd4"
+  },
+  {
+   "sid": "s0222",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": false,
+   "start": 38517,
+   "end": 38744,
+   "text": null,
+   "text_sha256": "5ea4acd86782bbd30d779d271c75c559096d524082c14e487923f664b1c4178d"
+  },
+  {
+   "sid": "s0223",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": false,
+   "start": 38745,
+   "end": 38929,
+   "text": null,
+   "text_sha256": "805611de3ebfe06af54882a65cf7134e20ea8f070e20ac429bb455e35d0e37ce"
+  },
+  {
+   "sid": "s0224",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": false,
+   "start": 38930,
+   "end": 39096,
+   "text": null,
+   "text_sha256": "6655f75f8ca92d5ec96a88851d844c041af97d7d73c8f823c33cbb63c4e90bd8"
+  },
+  {
+   "sid": "s0225",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": false,
+   "start": 39097,
+   "end": 39387,
+   "text": null,
+   "text_sha256": "e93c30c3d72c866bfbafbcf4b559f6ee67efbdf7dc353665084b341f258cae2c"
+  },
+  {
+   "sid": "s0226",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": false,
+   "start": 39388,
+   "end": 39520,
+   "text": null,
+   "text_sha256": "756a06445344e565bb65fc861476ef307801128a05ab21505a909f7e9badbdeb"
+  },
+  {
+   "sid": "s0227",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": false,
+   "start": 39521,
+   "end": 39730,
+   "text": null,
+   "text_sha256": "2e6d4f56a7b72b8980813a58acb058a74991e80785114d115651729f338aca32"
+  },
+  {
+   "sid": "s0228",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": false,
+   "start": 39732,
+   "end": 40034,
+   "text": null,
+   "text_sha256": "ee9ea35d67e75979bc94988f0c097f9cdc3aa9affc4653493a08c8c5ba7db328"
+  },
+  {
+   "sid": "s0229",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.8. Secondary outcomes: intensive data-collection households",
+    "2.8.8. Uptake and use"
+   ],
+   "is_header": false,
+   "start": 40035,
+   "end": 40377,
+   "text": null,
+   "text_sha256": "d5007d9d8f3b1b4d4936ce756aef2ffa58b1aa18133227767bb0348ff3be1351"
+  },
+  {
+   "sid": "s0230",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": true,
+   "start": 40379,
+   "end": 40411,
+   "text": null,
+   "text_sha256": "6aa12a3736c15d22e1b1c8ee41a3be7126872f23af2e267b0502cadec63909ba"
+  },
+  {
+   "sid": "s0231",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 40413,
+   "end": 40580,
+   "text": null,
+   "text_sha256": "2ea52d2f2f21b7c0d1b32cd5c657ce02830262a14256ef761eb0530c4f164a43"
+  },
+  {
+   "sid": "s0232",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 40581,
+   "end": 40814,
+   "text": null,
+   "text_sha256": "f6aa93e414f7f053b32b7651e591b1d5f7278cd1064be550a59e3f51afe87fe3"
+  },
+  {
+   "sid": "s0233",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 40815,
+   "end": 41135,
+   "text": null,
+   "text_sha256": "6164fcd75c078729f9bfc8b9fb645c46861c752b6d24bfa05d625ba7676ab554"
+  },
+  {
+   "sid": "s0234",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 41136,
+   "end": 41229,
+   "text": null,
+   "text_sha256": "9b09eddd0a4cf7e4cc975dc4337c84935321aeb5e58b563f861d3cf9c19709c1"
+  },
+  {
+   "sid": "s0235",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 41230,
+   "end": 41371,
+   "text": null,
+   "text_sha256": "11f5ca699dd473d8fff57c01fe231f5a1722602c74d4a20d6c7b3b479f0dea2f"
+  },
+  {
+   "sid": "s0236",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 41372,
+   "end": 41918,
+   "text": null,
+   "text_sha256": "16efd4a484533e495a0c7bb666ce54c716e994602d92f90acb0234632f2c7f3e"
+  },
+  {
+   "sid": "s0237",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 41920,
+   "end": 42069,
+   "text": null,
+   "text_sha256": "ddbf091efcc35b576079490b0ece0478fd095fedf9da694344675f717e5701bb"
+  },
+  {
+   "sid": "s0238",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 42070,
+   "end": 42431,
+   "text": null,
+   "text_sha256": "eeafcb04bfd9a5033255f21df153ce80c14c63281bca27e971af8fae37247dfd"
+  },
+  {
+   "sid": "s0239",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 42432,
+   "end": 42717,
+   "text": null,
+   "text_sha256": "40550302c7cc221931742706724c15250e97a3ee5f39f64c75fb94a4864c1f63"
+  },
+  {
+   "sid": "s0240",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 42718,
+   "end": 42992,
+   "text": null,
+   "text_sha256": "263db0022237be585478b33ba05f151c55ba02b69b78a2ff6f6abe206ee57736"
+  },
+  {
+   "sid": "s0241",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 42993,
+   "end": 43130,
+   "text": null,
+   "text_sha256": "9b0e1b80eb311c3141f0a47eace1dc7ae0a26205822f0db4585505112fee580f"
+  },
+  {
+   "sid": "s0242",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 43132,
+   "end": 43319,
+   "text": null,
+   "text_sha256": "2e20003ad7af6da778fc82c1a6a2fe4429b8624972124c0be50872cfc7397bdf"
+  },
+  {
+   "sid": "s0243",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 43320,
+   "end": 43465,
+   "text": null,
+   "text_sha256": "0b1b594d1419d8352356e80c7af1e9541a34f3b133f539ddeec04619d23caaa9"
+  },
+  {
+   "sid": "s0244",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 43466,
+   "end": 43671,
+   "text": null,
+   "text_sha256": "93a4e2283d8a6df743bed60098e863eb6b0b9b79f8e041ba507ecffa49774e21"
+  },
+  {
+   "sid": "s0245",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 43673,
+   "end": 43985,
+   "text": null,
+   "text_sha256": "09179fa0e97cd8c9ea2a2a2719a33bbc7de9c9d756ab4c6b61833064a3725bee"
+  },
+  {
+   "sid": "s0246",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 43986,
+   "end": 44105,
+   "text": null,
+   "text_sha256": "09b190243c8e423b2b76286f65967420cee10ac9313dc0b3830b16c350c05451"
+  },
+  {
+   "sid": "s0247",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.9. Sample size calculation"
+   ],
+   "is_header": false,
+   "start": 44106,
+   "end": 44279,
+   "text": null,
+   "text_sha256": "301f77963699a37e22b856fb7366be9482408091f8fef6193da5551121f788e9"
+  },
+  {
+   "sid": "s0248",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": true,
+   "start": 44281,
+   "end": 44319,
+   "text": null,
+   "text_sha256": "73c37278a3ad966143ece7e6767809608452d8aabe6fd313a62cc4341da06106"
+  },
+  {
+   "sid": "s0249",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 44321,
+   "end": 44499,
+   "text": null,
+   "text_sha256": "680fbb7918c856dd6d2ac81d94645199d534f6c782790384c7d9655c76519be0"
+  },
+  {
+   "sid": "s0250",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 44500,
+   "end": 44586,
+   "text": null,
+   "text_sha256": "6c84a5172da19f666390789d4f9ae349d24e80641055d06b4768dfe36823b4f5"
+  },
+  {
+   "sid": "s0251",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 44587,
+   "end": 44834,
+   "text": null,
+   "text_sha256": "b7fe98c73ddda71ac002285e3fdd34ff280338f021f054694cfecfa573be7a70"
+  },
+  {
+   "sid": "s0252",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 44835,
+   "end": 45001,
+   "text": null,
+   "text_sha256": "641e9bc9d817848e8f73d205168d3a7bba6d9ffbffd74e8e28be1e8403b1e1d3"
+  },
+  {
+   "sid": "s0253",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 45003,
+   "end": 45116,
+   "text": null,
+   "text_sha256": "eef67fe5aa501d29350dc3d1be1ab4e55bdc3996be80a383883e2686cc8a3db8"
+  },
+  {
+   "sid": "s0254",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 45117,
+   "end": 45241,
+   "text": null,
+   "text_sha256": "f711e791912b48f624bdfdc27a431c28d9bf8caa25f232ddbe18c62cdf4e3230"
+  },
+  {
+   "sid": "s0255",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 45242,
+   "end": 45517,
+   "text": null,
+   "text_sha256": "5c01158b34abfa6ba0f663dd456dfadb4f5cd11182792864fd15712d09e4c0cb"
+  },
+  {
+   "sid": "s0256",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 45518,
+   "end": 45694,
+   "text": null,
+   "text_sha256": "b148e83b72fbb48920ae7bfbf7a490d86bb7de9d15db8f177e8ccd07cfa18798"
+  },
+  {
+   "sid": "s0257",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 45695,
+   "end": 45894,
+   "text": null,
+   "text_sha256": "98de627f92ace7ec4efcb6eaff74e35da373a53b48c28d7e216b9e81d78f0e67"
+  },
+  {
+   "sid": "s0258",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 45895,
+   "end": 46019,
+   "text": null,
+   "text_sha256": "e167cffcdb89972fa9ab4b0b929343a9820f52ec612ecb3a91458bfb165c02db"
+  },
+  {
+   "sid": "s0259",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.10. Data management and analysis"
+   ],
+   "is_header": false,
+   "start": 46020,
+   "end": 46186,
+   "text": null,
+   "text_sha256": "bb043902f56e39242ab4035256c0cd154a961ebf19e1fbc33853a993da9a9f65"
+  },
+  {
+   "sid": "s0260",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.11. Ethics and trial registration"
+   ],
+   "is_header": true,
+   "start": 46188,
+   "end": 46227,
+   "text": null,
+   "text_sha256": "2c5b17098cd7197140a8113fb29de6a03e39142e8395654d58d6adaacaa66b32"
+  },
+  {
+   "sid": "s0261",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.11. Ethics and trial registration"
+   ],
+   "is_header": false,
+   "start": 46229,
+   "end": 46425,
+   "text": null,
+   "text_sha256": "9d65eccbca6e113c82ff2af5de4185d2dbe1e34c9357896d08b93215d42be96b"
+  },
+  {
+   "sid": "s0262",
+   "section": "2. Methods",
+   "section_path": [
+    "2. Methods",
+    "2.11. Ethics and trial registration"
+   ],
+   "is_header": false,
+   "start": 46426,
+   "end": 46508,
+   "text": null,
+   "text_sha256": "f2e34d0e811859511d36641e21819e830a25c6267752907704f59df708b29782"
+  },
+  {
+   "sid": "s0263",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": true,
+   "start": 46510,
+   "end": 46526,
+   "text": null,
+   "text_sha256": "b9c07b8330b791b506107b31b1da94c9b67aed43d05b46b7c4382169b8024923"
+  },
+  {
+   "sid": "s0264",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 46528,
+   "end": 46605,
+   "text": null,
+   "text_sha256": "04fbf7fa2d71457caad0340b0f1de9e35d50642e93ccf8f79911bb815a903897"
+  },
+  {
+   "sid": "s0265",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 46606,
+   "end": 46782,
+   "text": null,
+   "text_sha256": "5e565b9db5025439d95401df43e8f202130e93bb9b8e9e9c8f50ee33554d3c76"
+  },
+  {
+   "sid": "s0266",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 46783,
+   "end": 46896,
+   "text": null,
+   "text_sha256": "211d4214a98b0b6c7a0f13164ffd002b66cff2edd08ecc81e5cd6b2d826152e5"
+  },
+  {
+   "sid": "s0267",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 46897,
+   "end": 47087,
+   "text": null,
+   "text_sha256": "8b39be9f6b0ec3e6763364a7e12e4f6de3a5fc126846f1f3418a9a90abf8e74f"
+  },
+  {
+   "sid": "s0268",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 47089,
+   "end": 47321,
+   "text": null,
+   "text_sha256": "5c808dc4c8f1f06ed7dadb70cb2d1c72e50554839258931aaa626705f6e063da"
+  },
+  {
+   "sid": "s0269",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 47322,
+   "end": 47628,
+   "text": null,
+   "text_sha256": "ea5f30ba0c6e3e944e30256a823f150e16c5150ca6e9f27259798b77b7990353"
+  },
+  {
+   "sid": "s0270",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 47629,
+   "end": 47821,
+   "text": null,
+   "text_sha256": "9d972dbe9ac8a9ac6aaef503928eb44f10753093e075b1a6bc2badf966199802"
+  },
+  {
+   "sid": "s0271",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 47822,
+   "end": 47989,
+   "text": null,
+   "text_sha256": "58b482c9c2b9c6baa9b8a93075c1bb2ffd15cce45a9acca5f429849672bd8fa2"
+  },
+  {
+   "sid": "s0272",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 47991,
+   "end": 48144,
+   "text": null,
+   "text_sha256": "b1175affccd0f742539e152dc40ba7387b40aa5c0515c771d38fa6179db717a4"
+  },
+  {
+   "sid": "s0273",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 48145,
+   "end": 48351,
+   "text": null,
+   "text_sha256": "cf53340eb38f0994bce1aa8a6635bdc7f3c0c2976992817a9899be8d1d834f33"
+  },
+  {
+   "sid": "s0274",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 48352,
+   "end": 48470,
+   "text": null,
+   "text_sha256": "7e1995d420b347a2f7ceeb77e5ff80a5bc63ca7cc26bc5ff65801b5770cbc96f"
+  },
+  {
+   "sid": "s0275",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 48471,
+   "end": 48679,
+   "text": null,
+   "text_sha256": "2b7769c50dbf1893ea51e793da1fd47fd793f0ff76971a345e85a3771c79075f"
+  },
+  {
+   "sid": "s0276",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 48681,
+   "end": 48838,
+   "text": null,
+   "text_sha256": "f65208b292dab62b3eec3b50e0ee3a3c308041df2c7d66c0dbc22409e9bdbff1"
+  },
+  {
+   "sid": "s0277",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 48839,
+   "end": 48998,
+   "text": null,
+   "text_sha256": "f03ac6a9b762b93ddd1a8548fe460934777bd47af10441910a8d5396a3143bb5"
+  },
+  {
+   "sid": "s0278",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 49000,
+   "end": 49238,
+   "text": null,
+   "text_sha256": "ea7612cccb606dfd18a2b9685598ab5f38b76af4d8fac4b4e1d228e58091eb10"
+  },
+  {
+   "sid": "s0279",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 49239,
+   "end": 49373,
+   "text": null,
+   "text_sha256": "ec84b1d18254503e27727988d84a5db7adad915a9b7091eecd7b4d6675e66bc6"
+  },
+  {
+   "sid": "s0280",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 49374,
+   "end": 49697,
+   "text": null,
+   "text_sha256": "94e970cd0cc4c2d5c6c9ce5566ed80fef4aa44e7137fa3a9762f3cecff4a0e30"
+  },
+  {
+   "sid": "s0281",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 49698,
+   "end": 50098,
+   "text": null,
+   "text_sha256": "a63f8582273ae369115e930b7893d1148466666530c148ca7c8080406162f78c"
+  },
+  {
+   "sid": "s0282",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 50100,
+   "end": 50228,
+   "text": null,
+   "text_sha256": "7ca2086c672978023d650436aa71c4d2eadf031c8876ec1aadb07ba1b5857a10"
+  },
+  {
+   "sid": "s0283",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 50229,
+   "end": 50439,
+   "text": null,
+   "text_sha256": "db789aacfb742d03219a68bb9f855edf1e5b6a18610e0d42b6c5619c40774283"
+  },
+  {
+   "sid": "s0284",
+   "section": "3. Discussion",
+   "section_path": [
+    "3. Discussion"
+   ],
+   "is_header": false,
+   "start": 50440,
+   "end": 50639,
+   "text": null,
+   "text_sha256": "c4a3427bcee486b0a27068106d1e255be00d2add6f8d482385a6f228bf42a3a7"
+  },
+  {
+   "sid": "s0285",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "is_header": true,
+   "start": 50641,
+   "end": 50651,
+   "text": null,
+   "text_sha256": "e93df741ad323efdfca3f9a08236d6aa90476b2f3ca01c9b67f062209d4fa660"
+  },
+  {
+   "sid": "s0286",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "is_header": false,
+   "start": 50653,
+   "end": 50807,
+   "text": null,
+   "text_sha256": "d4cca794a4ae5db89afd0bc75dff36a86e328c1742b9b2809606984645f0830e"
+  },
+  {
+   "sid": "s0287",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "is_header": false,
+   "start": 50808,
+   "end": 50918,
+   "text": null,
+   "text_sha256": "477e1e113e5638614c16caaeb24bf893d288b05ad5ab8776ef7b6b3109186a41"
+  },
+  {
+   "sid": "s0288",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "is_header": true,
+   "start": 50920,
+   "end": 50942,
+   "text": null,
+   "text_sha256": "9abdb71c61909fcbda986b221203187a32a089656a81ea1f1147df607f367b55"
+  },
+  {
+   "sid": "s0289",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "is_header": false,
+   "start": 50944,
+   "end": 51137,
+   "text": null,
+   "text_sha256": "610b9ffe84d1f50fc3233203ddb81829447a22736fb37f339c4bb8493e7df991"
+  },
+  {
+   "sid": "s0290",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "is_header": false,
+   "start": 51138,
+   "end": 51324,
+   "text": null,
+   "text_sha256": "843cce4e33bb9bd7db62f79efc0044c7289b9ada81f0ee619e340140a251be54"
+  },
+  {
+   "sid": "s0291",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": true,
+   "start": 51326,
+   "end": 51345,
+   "text": null,
+   "text_sha256": "c9015d53b90846454375a2fdf2829c66fad7a2e52de1e89e73949ca59c905e49"
+  },
+  {
+   "sid": "s0292",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": false,
+   "start": 51347,
+   "end": 51410,
+   "text": null,
+   "text_sha256": "1e22d35a0a0a1f84bf56b1796c5817dc76d229044a8bd6840b8a3b362f148050"
+  },
+  {
+   "sid": "s0293",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "is_header": false,
+   "start": 51411,
+   "end": 51529,
+   "text": null,
+   "text_sha256": "66195ea076dfc3fd56f556041a5fc5900df49acbcc692a398f695298d6ad835a"
+  }
+ ],
+ "title_sha256": "ba6bfeca0d11f714d641f5788956a0658efb9ee114a0c60fc5d7a269111bc082"
+}

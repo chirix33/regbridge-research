@@ -1,0 +1,4 @@
+# Store and check out every file byte for byte (no line-ending conversion). The freeze record
+# results/rg/FREEZE.json holds SHA-256 digests of the pipeline, scoring code, guidelines and splits,
+# so a converted line ending would make `python -m app.rg_eval check-freeze` fail.
+* -text

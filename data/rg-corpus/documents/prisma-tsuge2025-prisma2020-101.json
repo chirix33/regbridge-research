@@ -1,0 +1,1353 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-101",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Effects of Exercise, Rehabilitation, and Nutritional Approaches on Body Composition and Bone Density in People with Multiple Sclerosis: A Systematic Review and Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_101",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC10532597",
+  "doi": "10.3390/jfmk8030132",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "454d4e304e748b0a8e0391bc73e4e1efedb1174e5961473146d789432ad6b218",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Effects of Exercise, Rehabilitation, and Nutritional Approaches on Body Composition and Bone Density in People with Multiple Sclerosis: A Systematic Review and Meta-Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "People with multiple sclerosis (pwMS) are affected by a wide range of disabilities, including a decrease in bone mineral density (BMD) and a worsening of body composition (BC), which negatively impact their quality of life quality."
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "This study aims to analyze the effects of nonpharmacological interventions—in particular, physical activity, nutritional approaches, and rehabilitation—on BC and BMD in pwMS."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "This systematic review and meta-analysis was performed following the updated version of the PRISMA guidelines."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "In July 2022, five databases (MEDLINE, Embase, The Cochrane Library, Google Scholar, Web of Science) and gray literature were screened."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "Relevant articles published between 1 January 1990 and 1 September 2022 in any language were included."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Outcomes of interest were anthropometric, BC measures, and BMD."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "The RoB 2.0 tool was used to assess the risk of bias."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "After duplicates elimination, 1120 records were screened, and 36 studies were included."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "A total of 25 articles were focused on physical activity and rehabilitation, 10 on nutrition, and 1 on multimodal intervention."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "One-third of the studies were judged to be at high risk of bias."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "The meta-analysis showed a high degree of heterogeneity due to the high variability in disease severity and intervention duration, intensity, frequency, and type."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "In general, no intervention showed consistent positive effects on BC."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "However, the most promising interventions seemed to be high-intensity training and ketogenic diets."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "Only a few studies considered BMD, and the results are inconsistent."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "Nevertheless, more studies are needed in order to confirm these results."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "Multiple sclerosis (MS) is an immune-mediated demyelinating chronic inflammatory disease of the central nervous system that affected approximately 2.8 million people worldwide in 2020, and its global prevalence has increased by 14.7% since 2013."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "Among all World Health Organization (WHO) regions, Europe has the highest prevalence rate of MS, with approximately 133 per 100,000 people affected [1]."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "MS is twice as common in women than in men, and the age of onset is generally between the third and fifth decade of life [2]."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "MS is responsible for a wide range of disabilities with various clinical manifestations that depend on the location and severity of the lesions."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "They usually include typical but also nonspecific symptoms such as weakness or numbness of the limbs, blurry or double vision, dizziness, fatigue, and gait disturbance [3], which severely impact people’s perceived quality of life [4]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "The pathogenesis of MS is complex, but several risk factors have been linked with MS insurgence and progression, including both genetic susceptibility and environmental exposures [5]."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "To date, there is no definitive therapy for MS, but current treatments often consist of multidisciplinary approaches, including medications, symptomatic treatments, rehabilitation, lifestyle modifications, and psychological support [2]."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "Several studies have reported a high prevalence of overweight and obesity among people with multiple sclerosis (pwMS), mainly due to low energy expenditure caused by limited physical activity (PA) and the use of high-dose steroids during acute relapses [6,7]."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "However, these results are not consistent across all the studies, as some of them reported no significant differences in the mean body mass index (BMI) between healthy populations and pwMS [8,9]."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "Obesity has been found to be related both to the insurgence and the deterioration of MS. Childhood and adolescent obesity is reported to increase MS susceptibility, especially among females [10,11,12,13], and some studies have reported that there seems to be a faster rate of MS-related disability progression in patients with obesity [14,15]."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "However, a recent review by Schreiner and Genes [6] reported that insufficient data on this topic have been published, as the major analysis was conducted during the COVID-19 pandemic and included mostly low-powered observational studies [6]."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "Other anthropometric parameters have been found to be risk factors for MS. Central obesity, evaluated through waist circumference and waist-to-hip ratio, seems to be associated with a worsening of the disability level, evaluated through the expanded disability scale status (EDSS) [8,16,17]."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "In addition to the controversial results regarding the direct association between high BMI and MS, excessive weight and fat percentage (%F) are well known to be associated with several comorbidities, such as increased insulin resistance, blood lipid issues, cardiovascular diseases, depression, and other consequences [18]."
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "Moreover, the decreased level of PA and pharmacological treatment can lead to the deterioration of the body composition (BC) with an increase in fat mass and a decrease in lean body mass [7,19], with a direct implication in the health of pwMS [20]."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "Lack of PA, increased inflammation, and the use of medications enhancing bone resorption and inhibiting osteoblastic activity (e.g., corticosteroids, anticonvulsants, benzodiazepines, 25-hydroxyvitamin D) could also be related to the higher prevalence of lowered bone mineral density (BMD) and osteoporosis in MS patients, thus highlighting the importance of considering bone health when dealing with these patients [21,22,23,24,25]."
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "text": "Specifically, multiple cohort studies have shown that pwMS have a significantly lower BMD at the femoral neck and the lumbar spine than healthy controls [21,25,26]."
+  },
+  {
+   "sid": "s0033",
+   "section": "1. Introduction",
+   "text": "However, the determinants of lowered BMD in MS are still unclear [21], but an interrelationship among many contributing factors suggests a link between the increased level of disability and inflammation."
+  },
+  {
+   "sid": "s0034",
+   "section": "1. Introduction",
+   "text": "MS is closely linked to osteoporosis not only due to lower BMD but due to the higher risk of falling in MS patients than in the healthy population [23,27]; indeed, a 50% incidence of falling at least once in 3–6 months has been reported among pwMS [23]."
+  },
+  {
+   "sid": "s0035",
+   "section": "1. Introduction",
+   "text": "Many fall-risk factors caused by MS have been examined, such as imbalance and instability, impaired mobility, and generally increased disability rate [23,25,28]."
+  },
+  {
+   "sid": "s0036",
+   "section": "1. Introduction",
+   "text": "Considering all the reported issues, interventions are needed in order to improve weight status, BC, and BMD in pwMS."
+  },
+  {
+   "sid": "s0037",
+   "section": "1. Introduction",
+   "text": "Different strategies, especially those based on physical activity or rehabilitation interventions and dietary (D) approaches, have been proposed to manage the disease over time, slowing the progression of MS and reducing the number of relapses [29,30,31]."
+  },
+  {
+   "sid": "s0038",
+   "section": "1. Introduction",
+   "text": "However, only a few studies have considered the effects of these treatments on BC, BMI, and BMD [32,33,34,35]."
+  },
+  {
+   "sid": "s0039",
+   "section": "1. Introduction",
+   "text": "Recent evidence reported a positive relationship between PA interventions and MS course."
+  },
+  {
+   "sid": "s0040",
+   "section": "1. Introduction",
+   "text": "Among the other benefits (i.e., feasibility, well tolerability, mood, etc.), a general reduction in BMI and %F has been reported in pwMS following specific physical exercises, such as general PA [36], Pilates [37], and aerobic training [38]."
+  },
+  {
+   "sid": "s0041",
+   "section": "1. Introduction",
+   "text": "Additionally, some studies focused on D interventions reported an improvement in BC [39,40]."
+  },
+  {
+   "sid": "s0042",
+   "section": "1. Introduction",
+   "text": "Despite these promising results, the effects are often controversial [39,41,42], and the positive effects of nonpharmacological treatments on BC have not been proven."
+  },
+  {
+   "sid": "s0043",
+   "section": "1. Introduction",
+   "text": "Moreover, studies that consider the effects of nonpharmacological interventions on BMD in pwMS are scarce [43,44,45,46]."
+  },
+  {
+   "sid": "s0044",
+   "section": "1. Introduction",
+   "text": "The main objective of this systematic review is to collect and analyze all the studies that investigated the effects of any nonpharmacological intervention, including PA, rehabilitation, and nutritional approaches, on BMI, BC, and BMD in pwMS."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Materials and Methods",
+   "text": "This systematic review was conducted in accordance with the updated version of the preferred reporting items for systematic reviews and meta-analysis (PRISMA) guidelines [47]."
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Materials and Methods",
+   "text": "Articles were included if they reported data on the effects of any nonpharmacological interventions on BMD and body measures in pwMS."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Materials and Methods",
+   "text": "The included articles were full-text articles of any language published between 1 January 1990 and 1 September 2022."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Materials and Methods",
+   "text": "The study was registered in the “International Prospective Register of Systematic Reviews” (PROSPERO code CRD42022337939)."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Materials and Methods",
+   "text": "Selection Criteria"
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Materials and Methods",
+   "text": "The PICO model was used to establish the selection criteria: (i) Population: pwMS. (ii) Interventions: any nonpharmacological intervention."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Materials and Methods",
+   "text": "Interventions will include but will not be limited to exercise training interventions, physical therapy, nutritional and physiological interventions. (iii) Comparator: Control group that received no treatment or a standard treatment, healthy controls, or no control group. (iv) Outcomes: BMD and anthropometric measures."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Materials and Methods",
+   "text": "Specifically, we considered BMI, waist circumference, waist-to-hip ratio, and BC parameters, such as %F, fat-free mass, and lean body mass."
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Materials and Methods",
+   "text": "The exclusion criteria were as follows: people with different pathologies were considered together in the same study; the studies did not report data on the post-interventions; the studies had an observational study design."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "Literature Search"
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "The following electronic bibliographic databases were searched for eligible articles: MEDLINE, Embase, The Cochrane Library (Cochrane Database of Systematic Reviews, Cochrane Central Register of Controlled Trials (CENTRAL), Cochrane Methodology Register), Google Scholar, and Web of Science (science and social science citation index)."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "Gray literature was screened through research from institutional repositories or online platforms."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "The search strategy included only terms relating to or describing the intervention, combined with Boolean operators."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "The complete search strategy used for MEDLINE is reported in Table 1."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "The search terms were adapted for use with other bibliographic databases."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "Data were extracted by two independent blinded reviewers (N.R. and A.P.)."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Materials and Methods",
+   "text": "In the first step, studies were selected by screening the titles and abstracts considering the inclusion and exclusion criteria."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Materials and Methods",
+   "text": "In the second phase, the full articles were reviewed by the same two authors for inclusion in the review."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Materials and Methods",
+   "text": "Disagreements will be resolved by a third reviewer (N.L.) for final consensus."
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Materials and Methods",
+   "text": "Data Collection"
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Materials and Methods",
+   "text": "Two reviewers (N.R. and A.P.) independently extracted the data from a properly developed electronic spreadsheet."
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Materials and Methods",
+   "text": "The following data were extracted: identification of the authors; year of publication; study design; characteristics of the participants of both the intervention and the control group (age and sex, severity and type of MS, sample size, inclusion and exclusion criteria, sampling process) details of the intervention (type, time, frequency, duration, and intensity) and control condition; all measures related to outcomes (BMI, waist circumference, waist-to-hip ratio, %F, fat free mass, lean body mass, BMD); information for the assessment of the risk of bias."
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Materials and Methods",
+   "text": "The Risk of Bias tool 2.0 was used by two independent reviewers (N.R. and A.P.) to assess the risk of bias and applicability of the studies [48]."
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Materials and Methods",
+   "text": "This tool was used to assess the risk of bias in patient selection, blindness, and randomization, and a three-way classification (low, some concerns, high risk for 5 domains) was provided for each included study."
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Materials and Methods",
+   "text": "Statistical Analysis"
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Materials and Methods",
+   "text": "Data from the included articles are reported as number and percentage for categorical variables, mean or median, with standard deviation or interquartile range or 95% confidence interval according to how data were reported in the manuscripts."
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Materials and Methods",
+   "text": "Data for the meta-analysis were extracted and pooled using a random-effects approach, with the application of standardized mean differences for continuous outcomes."
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Materials and Methods",
+   "text": "Heterogeneity was assessed via both the chi-square test and the I-squared statistic, considering an I2 value greater than 50% to indicate substantial heterogeneity."
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Materials and Methods",
+   "text": "Data analyses were performed with MedCalc Statistical Software version 20.218 (MedCalc Software Ltd., Ostend, Belgium) and Review Manager 5.4 version."
+  },
+  {
+   "sid": "s0079",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0080",
+   "section": "3. Results",
+   "text": "A total of 1279 records were identified, of which 159 were duplicates."
+  },
+  {
+   "sid": "s0081",
+   "section": "3. Results",
+   "text": "After the screening of titles and abstracts, 1069 articles were excluded due to not meeting the inclusion criteria."
+  },
+  {
+   "sid": "s0082",
+   "section": "3. Results",
+   "text": "The full texts of the remaining 51 papers were screened, and 24 articles were excluded."
+  },
+  {
+   "sid": "s0083",
+   "section": "3. Results",
+   "text": "Then, 29 records were identified after citation searching and other resources, and 15 were assessed for eligibility."
+  },
+  {
+   "sid": "s0084",
+   "section": "3. Results",
+   "text": "Of them, five were excluded."
+  },
+  {
+   "sid": "s0085",
+   "section": "3. Results",
+   "text": "Finally, 36 articles were found to be eligible for inclusion."
+  },
+  {
+   "sid": "s0086",
+   "section": "3. Results",
+   "text": "The study’s flow diagram is shown in Figure 1."
+  },
+  {
+   "sid": "s0087",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0088",
+   "section": "3. Results",
+   "text": "Characteristics of the Analyzed Studies"
+  },
+  {
+   "sid": "s0089",
+   "section": "3. Results",
+   "text": "Table 2 presents the demographic and design details of the 36 included studies."
+  },
+  {
+   "sid": "s0090",
+   "section": "3. Results",
+   "text": "According to the study design, 22 (61.1%) studies were randomized controlled trials (RCTs) [32,33,35,38,39,41,42,44,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66], and 3 (8.3%) were non-RCTs [67,68,69]; 8 (22.2%) were pretest–posttest longitudinal trials [40,45,46,70,71,72,73,74] (of which 4 were single-group trials) [40,46,73,74]; and 3 (8.3%) were quasi-experimental open-label studies, among which 1 was defined as a “prospective, mixed and quasi-experimental study” [75] and 2 as “single-arm, uncontrolled, open-label pilot studies” [76,77]."
+  },
+  {
+   "sid": "s0091",
+   "section": "3. Results",
+   "text": "Considering comparative studies among two or more groups (both RCTs and non-RCTs), 3 (8.3%) studies involved healthy people as comparator samples [67,68,69], while 14 (38.9%) involved other MS patients [32,33,35,38,39,49,50,51,53,55,56,60,61,62,63,65,66]."
+  },
+  {
+   "sid": "s0092",
+   "section": "3. Results",
+   "text": "A total of 14 studies (38.9%) only considered MS patients with RRMS [32,38,39,40,42,50,51,59,63,67,69,71,72,73,77], while the other 12 papers (33.3%) also included different typologies of MS, such as SPMS [35,46,49,55,56,65,75,76,78], PPMS [33,55,60,65,75], CP [53,61,62], PRMS [46], or all MS typologies together [66]."
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Results",
+   "text": "Ten studies (28.6%) did not specify this detail [34,41,44,45,52,57,58,64,68,74]."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "In relation to the EDSS scale, 16 studies (44.4%) included patients with an EDSS score on average below 3.0 [32,39,40,42,51,53,57,59,62,63,64,66,67,68,70,72,74,77]."
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "Conversely, nine papers (25.0%) did not specify these data in their studies [33,44,45,46,50,52,60,75,76], while one study (2.8%) only stated the selected range [69]."
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "Most of the studies (19, 52.8%) considered 15 patients or fewer in the intervention group [33,38,41,44,45,50,52,53,57,58,60,62,65,66,67,69,70,71,76]."
+  },
+  {
+   "sid": "s0097",
+   "section": "3. Results",
+   "text": "Only two studies (5.6%) involved more than 50 patients [40,72]."
+  },
+  {
+   "sid": "s0098",
+   "section": "3. Results",
+   "text": "Almost all of the considered studies chose comparator groups with a sample size approximately equal to the intervention group."
+  },
+  {
+   "sid": "s0099",
+   "section": "3. Results",
+   "text": "Nevertheless, two studies (5.6%) showed a substantial difference between samples, where the comparator group comprises half to one-third of the intervention group [61,63]."
+  },
+  {
+   "sid": "s0100",
+   "section": "3. Results",
+   "text": "The female sex was the most represented among the considered studies."
+  },
+  {
+   "sid": "s0101",
+   "section": "3. Results",
+   "text": "Indeed, the majority of them (97.1%) included over 50% of women in their intervention sample [32,33,34,35,38,40,41,42,45,46,49,50,51,52,53,55,56,57,58,59,60,61,62,63,64,65,66,67,69,70,71,72,73,74,75,76,77,78], and four studies (11.4%) only involved females [50,59,65,71]."
+  },
+  {
+   "sid": "s0102",
+   "section": "3. Results",
+   "text": "No studies considered males and females separately."
+  },
+  {
+   "sid": "s0103",
+   "section": "3. Results",
+   "text": "Twenty-two studies (61.1%) involved patients over 40 years of age on average [33,34,35,38,40,42,45,49,50,52,53,55,56,57,58,61,62,63,64,65,66,68,69,71,73,74,75,76,78], while two articles (5.6%) did not specify the mean age for their samples [44,60]."
+  },
+  {
+   "sid": "s0104",
+   "section": "3. Results",
+   "text": "In addition to sex distribution, comparator groups mostly matched the intervention groups for mean age."
+  },
+  {
+   "sid": "s0105",
+   "section": "3. Results",
+   "text": "Table 3 reports a summary of the studies’ characteristics."
+  },
+  {
+   "sid": "s0106",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0107",
+   "section": "3. Results",
+   "text": "Outcomes of Interest"
+  },
+  {
+   "sid": "s0108",
+   "section": "3. Results",
+   "text": "The outcomes of interest considered in this study are BMI, BC parameters (which comprise waist circumference, waist-to-hip ratio, %F and fat free mass), and BMD."
+  },
+  {
+   "sid": "s0109",
+   "section": "3. Results",
+   "text": "Of the 36 studies considered, 24 (66.7%) reported data on BMI pre- and post-intervention [17,32,38,39,40,41,42,50,55,58,59,60,61,64,66,67,68,69,73,74,75,76,81,82], and among them, 7 reported data only on BMI [39,42,55,58,64,67,76]; 26 studies reported data on %F (72.2%) [17,32,33,34,38,40,44,45,50,56,57,59,61,62,63,65,66,68,69,70,71,72,73,74,75,77,80], 8 reported data on waist circumference and/or waist-to-hip ratio (22.2%) [17,40,41,50,56,60,69,77], and only 4 (11.1%) analyzed BMD [34,44,45,46]."
+  },
+  {
+   "sid": "s0110",
+   "section": "3. Results",
+   "text": "Among all the studies, 12 (33.3%) considered BMI or BC as the primary outcome [34,38,41,45,50,64,65,66,68,74,75,77], whereas all 4 papers that considered BMD analyzed it as the primary outcome [34,44,45,46]."
+  },
+  {
+   "sid": "s0111",
+   "section": "3. Results",
+   "text": "Regarding the methods used for the evaluation of BMD, only the study of Yang et al. [46] used calcaneal quantitative ultrasound (QUS), whereas the other three studies evaluated it through dual-energy X-ray absorptiometry (DEXA) [34,44,45]."
+  },
+  {
+   "sid": "s0112",
+   "section": "3. Results",
+   "text": "The methods utilized for the evaluation of %F were heterogeneous: DEXA in 12 studies (46.2%) [17,33,34,44,45,61,62,63,66,68,73,74]; bioelectrical impedance analysis (BIA) in 3 studies (11.5%) [32,38,57]; Bod-Pod in 2 studies (7.7%) [40,77]; and anthropometric method based on skinfolds thicknesses in 8 studies (30.8%) [50,56,57,59,65,72,75,80]."
+  },
+  {
+   "sid": "s0113",
+   "section": "3. Results",
+   "text": "In 2 studies (7.7%), the authors did not report the methods used [69,81], whereas Dalgas et al. [57] used both BIA and skinfolds."
+  },
+  {
+   "sid": "s0114",
+   "section": "3. Results",
+   "text": "Concerning the mean BMI of the intervention groups, 8 fell into the normal-weight category (30.4%) [50,55,61,68,69,70,72,74], 13 into the overweight category (56.5%) [32,34,38,39,41,56,58,59,64,66,67,76,80], and 3 into the obese category (23.1%) [40,73,77]."
+  },
+  {
+   "sid": "s0115",
+   "section": "3. Results",
+   "text": "Wens et al. [61] divided the sample into two intervention groups, one with a normal weight and one with an overweight mean BMI; whereas in their study, Riccio et al. [60] had three intervention groups, two normal weight and one overweight."
+  },
+  {
+   "sid": "s0116",
+   "section": "3. Results",
+   "text": "In one study, the authors divided the sample between normal-weight and overweight subjects [42]."
+  },
+  {
+   "sid": "s0117",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0118",
+   "section": "3. Results",
+   "text": "Types of Interventions"
+  },
+  {
+   "sid": "s0119",
+   "section": "3. Results",
+   "text": "Regarding the PA interventions, the literature search identified four interventions based on a different kind of high-intensity training carried out for 8 or 12 weeks [38,61,66,68], two interventions based on Pilates for 12 [33] or 8 weeks [50], one hypertrophic training for 7 weeks [44], four interventions based on resistance and endurance training for 10 weeks [45] or 24 weeks [62,63,65], four on an aerobic training program for 8 weeks [59,67,69] and one for 12 months [72]."
+  },
+  {
+   "sid": "s0120",
+   "section": "3. Results",
+   "text": "Two studies were based on lower extremity training, one for 8 weeks [82] and one for 12 weeks [57]."
+  },
+  {
+   "sid": "s0121",
+   "section": "3. Results",
+   "text": "Two studies examined the effects of home-based PA, one high-intensity program [68], and one primarily walking [34], and both of them for 6 months."
+  },
+  {
+   "sid": "s0122",
+   "section": "3. Results",
+   "text": "One study reported the effect of task-oriented circuit training for 14 weeks (two weeks supervised and 12 weeks at home) [55]."
+  },
+  {
+   "sid": "s0123",
+   "section": "3. Results",
+   "text": "Finally, one study analyzed the effects of pragmatic physical interventions [41], and one was an individualized combination of stretching, aerobic, and endurance exercises [70]."
+  },
+  {
+   "sid": "s0124",
+   "section": "3. Results",
+   "text": "Diet-based interventions were applied in 10 studies from the analyzed set (27.8%) [32,35,39,40,49,52,56,60,64,73,75,77,78]."
+  },
+  {
+   "sid": "s0125",
+   "section": "3. Results",
+   "text": "Among these, six (60.0%) were randomized controlled trials [32,35,39,49,52,56,60,64,75,78]."
+  },
+  {
+   "sid": "s0126",
+   "section": "3. Results",
+   "text": "Five trials (50.0%) administered a dietary protocol alone (e.g., ketogenic diet, hypocaloric diet) [40,52,64,73,75,77], while five studies (50.0%) opted for the administration of supplementation [32,39] or both [35,49,60,75,78]."
+  },
+  {
+   "sid": "s0127",
+   "section": "3. Results",
+   "text": "For most studies (8, 80.0%), the trial duration was below 12 months [35,39,40,49,52,56,60,73,75,78]; among these, only one study presented an intervention shorter than 3 months [52]."
+  },
+  {
+   "sid": "s0128",
+   "section": "3. Results",
+   "text": "The longest dietary trials were 12 months [64] and 24 months [32]."
+  },
+  {
+   "sid": "s0129",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0130",
+   "section": "3. Results",
+   "text": "Effects of Physical Activity and Multimodal Intervention on BMI, BC, and BMD"
+  },
+  {
+   "sid": "s0131",
+   "section": "3. Results",
+   "text": "Table 4 reports the characteristics and results of the PA interventions."
+  },
+  {
+   "sid": "s0132",
+   "section": "3. Results",
+   "text": "The results revealed that the majority of high-intensity training programs had positive effects on BC with a reduction in %F and an increase in lean body mass [38,61,66]."
+  },
+  {
+   "sid": "s0133",
+   "section": "3. Results",
+   "text": "The only exception is the high-intensity concurrent training by Keytsman et al. [74], which reported no changes in BC."
+  },
+  {
+   "sid": "s0134",
+   "section": "3. Results",
+   "text": "Regarding the two studies that investigated the effects of Pilates, only one reported a significant reduction in BMI, waist circumference, and %F [50], whereas the study by Duff et al. reported no effects [33]."
+  },
+  {
+   "sid": "s0135",
+   "section": "3. Results",
+   "text": "The effects of endurance and aerobic training are heterogeneous."
+  },
+  {
+   "sid": "s0136",
+   "section": "3. Results",
+   "text": "Among the four studies that administered a resistance and endurance training program, only one showed a reduction in %F [65], two showed an increase in lean body mass [62,63] and one showed no changes in BC [45]."
+  },
+  {
+   "sid": "s0137",
+   "section": "3. Results",
+   "text": "Aerobic interventions on pwMS were reported to decrease BMI and %F in all studies [59,67,72], except for the study by Castellano et al. [69], which reported no changes in BC, BMI, and waist circumference."
+  },
+  {
+   "sid": "s0138",
+   "section": "3. Results",
+   "text": "Six months of a high-intensity home-based program showed a reduction in weight and BMI in pwMS but no effects on %F and fat-free mass in both pwMS and healthy controls [74]; whereas internet-delivered PA (primarily walking) had positive effects on BMD and %F but no increase in lean body mass [34]."
+  },
+  {
+   "sid": "s0139",
+   "section": "3. Results",
+   "text": "No effects on BMI have been reported for task-oriented circuit training [55]."
+  },
+  {
+   "sid": "s0140",
+   "section": "3. Results",
+   "text": "Leisure exercise intervention, pragmatic physical intervention, and individualized combined PA intervention showed no effects on BMI [41,58], waist-to-hip ratio [41], and BC [70]; no effects on BC and BMI have also been found after 12 weeks [57] and 8 weeks [80] of lower-extremity resistance training."
+  },
+  {
+   "sid": "s0141",
+   "section": "3. Results",
+   "text": "One study tested the effects of a multimodal intervention on nine females with MS, combining 12 months of a modified Paleolithic diet with physical exercise, and reported a reduction in weight and BMI."
+  },
+  {
+   "sid": "s0142",
+   "section": "3. Results",
+   "text": "However, no control group was analyzed [76]."
+  },
+  {
+   "sid": "s0143",
+   "section": "3. Results",
+   "text": "Only four studies considered the effects of physical interventions on BMD [34,44,45,46]."
+  },
+  {
+   "sid": "s0144",
+   "section": "3. Results",
+   "text": "Montealegre et al. [44] examined the effects of 7 weeks of hypertrophic training, reporting a reduction in BMD."
+  },
+  {
+   "sid": "s0145",
+   "section": "3. Results",
+   "text": "A positive effect on BMD has been shown after 7 weeks of whole-body vibration training [46] and after 6 months of internet-delivered PA [34]."
+  },
+  {
+   "sid": "s0146",
+   "section": "3. Results",
+   "text": "No effect on BMD has been reported after 10 weeks of resistance training [45]."
+  },
+  {
+   "sid": "s0147",
+   "section": "3. Results",
+   "text": "Based on the results derived from the meta-analysis that analyzed the effects of PA interventions on BMI and %F, the standardized mean difference between the intervention groups before and after the intervention was estimated to be −0.37 (−0.80 and 0.06 CI) and −0.34 (−0.96 and 0.27 CI), respectively."
+  },
+  {
+   "sid": "s0148",
+   "section": "3. Results",
+   "text": "The results did not indicate significant positive effects of PA interventions on BMI and indicated no effects on BC."
+  },
+  {
+   "sid": "s0149",
+   "section": "3. Results",
+   "text": "In both cases, the heterogeneity was high (I2 = 84% for BMI and I2 = 87% for %F)."
+  },
+  {
+   "sid": "s0150",
+   "section": "3. Results",
+   "text": "Figure 2 and Figure 3 present the forest plots with the standardized mean difference index and its 95% confidence interval in each study, as well as the final estimation of the index from the combination of studies."
+  },
+  {
+   "sid": "s0151",
+   "section": "3. Results",
+   "text": "3.5."
+  },
+  {
+   "sid": "s0152",
+   "section": "3. Results",
+   "text": "Effects of Diet/Supplement-Based Interventions on BC and BMD"
+  },
+  {
+   "sid": "s0153",
+   "section": "3. Results",
+   "text": "Table 5 presents the characteristics and the results of the D interventions."
+  },
+  {
+   "sid": "s0154",
+   "section": "3. Results",
+   "text": "Diverse effects of D interventions on BC and BMD have been registered."
+  },
+  {
+   "sid": "s0155",
+   "section": "3. Results",
+   "text": "Two studies (20.0%) analyzed BMI as the only anthropometric outcome [64]."
+  },
+  {
+   "sid": "s0156",
+   "section": "3. Results",
+   "text": "Similarly, two studies (20.0%) considered BC only [32,75], while five studies (50.0%) considered both [35,40,49,52,56,73,77,78]."
+  },
+  {
+   "sid": "s0157",
+   "section": "3. Results",
+   "text": "Moreover, five studies (50.0%) also included circumferences among their anthropometric outcomes [32,40,52,60,77]."
+  },
+  {
+   "sid": "s0158",
+   "section": "3. Results",
+   "text": "Among studies that analyzed BMI, a significant reduction in BMI consequent to interventions was registered in five cases (71.4%) [40,64,73,77]."
+  },
+  {
+   "sid": "s0159",
+   "section": "3. Results",
+   "text": "Of these, three studies (60.0%) reported BMI reductions in both the intervention and comparator groups [35,39,49,56,64,78], although one of these reported a more significant and faster reduction in the control group [64]."
+  },
+  {
+   "sid": "s0160",
+   "section": "3. Results",
+   "text": "Conversely, two studies (28.6%) did not report any changes in BMI from baseline or between groups [52,60]."
+  },
+  {
+   "sid": "s0161",
+   "section": "3. Results",
+   "text": "Body fat was reduced in six of the considered studies (60.0%) [35,40,49,56,73,75,77,78], and in only two cases were no significant changes registered [32,52]."
+  },
+  {
+   "sid": "s0162",
+   "section": "3. Results",
+   "text": "Interestingly, in one case [35,49,56,78], a decrease in %F was registered only for the intervention group, while BMI significantly decreased both in the intervention and control groups from baseline."
+  },
+  {
+   "sid": "s0163",
+   "section": "3. Results",
+   "text": "Only in two cases (20.0%) was there a significant reduction in bodily circumference reported [40,77]."
+  },
+  {
+   "sid": "s0164",
+   "section": "3. Results",
+   "text": "No studies highlighted a worsening of BC parameters over time, although two studies (20.0%) also reported a decrease in fat-free mass along with BMI, %F, and waist circumference [40,73,75,77]."
+  },
+  {
+   "sid": "s0165",
+   "section": "3. Results",
+   "text": "Studies characterized by a diet-based trial without supplementations mostly administered a ketogenic diet [40,75,77]."
+  },
+  {
+   "sid": "s0166",
+   "section": "3. Results",
+   "text": "All these studies registered a consistent reduction in all BC parameters (BMI, %F, fat free mass, waist circumference), as well as one of the other dietary interventions [73]."
+  },
+  {
+   "sid": "s0167",
+   "section": "3. Results",
+   "text": "Among trials that administered dietary supplementations [32,39], only in one study was there a significant decrease in BMI, but it was registered for both the intervention and control groups [39]."
+  },
+  {
+   "sid": "s0168",
+   "section": "3. Results",
+   "text": "Trials administering both diet and supplements registered, in most cases, a reduction in body fat after 4 months from baseline [35,49,56,75,78]."
+  },
+  {
+   "sid": "s0169",
+   "section": "3. Results",
+   "text": "These studies specifically provided supplemental formulae based on polyphenol administration to increase ketone bodies."
+  },
+  {
+   "sid": "s0170",
+   "section": "3. Results",
+   "text": "Only one of these mixed-dietary trials did not show any changes among groups over time [60]."
+  },
+  {
+   "sid": "s0171",
+   "section": "3. Results",
+   "text": "The forest plots reporting the results of the meta-analysis that analyzed the effects of D interventions on BMI and %F are presented in Figure 4 and Figure 5."
+  },
+  {
+   "sid": "s0172",
+   "section": "3. Results",
+   "text": "The standardized mean differences in the intervention groups before and after the intervention were estimated to be −0.31 (−0.53 and −0.08 CI) for BMI and −0.16 (−1.11 and 0.68 CI) for %F. The meta-analysis resulted in a significant positive effect of D interventions on BMI but no effect on %F. In both cases, the heterogeneity was high (I2 = 92% for BMI and I2 = 82%)."
+  },
+  {
+   "sid": "s0173",
+   "section": "3. Results",
+   "text": "Concerning bone health, no studies administering dietary trials focused on changes in BMD."
+  },
+  {
+   "sid": "s0174",
+   "section": "3. Results",
+   "text": "3.6."
+  },
+  {
+   "sid": "s0175",
+   "section": "3. Results",
+   "text": "Risk of Bias"
+  },
+  {
+   "sid": "s0176",
+   "section": "3. Results",
+   "text": "Figure S1 of the Supplementary Material shows the risk of bias for each domain in all included studies assessed through the Rob tool."
+  },
+  {
+   "sid": "s0177",
+   "section": "3. Results",
+   "text": "Only seven papers had an overall low risk of bias [32,33,55,57,61,63,64]."
+  },
+  {
+   "sid": "s0178",
+   "section": "3. Results",
+   "text": "The majority of the studies (47.2%) overall were judged as having some concerns of bias, whereas 12 (33.3%) were judged to be at high risk of bias."
+  },
+  {
+   "sid": "s0179",
+   "section": "3. Results",
+   "text": "The papers judged at high risk of bias were judged as such mainly because of the measures of outcomes and selections of the results; only two of them [60,76] had high risk in the randomization process and deviation from the intended interventions domains."
+  },
+  {
+   "sid": "s0180",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0181",
+   "section": "4. Discussion",
+   "text": "This systematic review aims to investigate the state of research on the effects of any nonpharmacological interventions on anthropometric measures, in particular BMI and BC and BMD in pwMS."
+  },
+  {
+   "sid": "s0182",
+   "section": "4. Discussion",
+   "text": "Only a few studies have examined the effects of nonpharmacological interventions on BC or BMD as either primary or secondary outcomes."
+  },
+  {
+   "sid": "s0183",
+   "section": "4. Discussion",
+   "text": "The results of this review are based on 36 interventional studies, of which 22 are RCTs, 3 trials involved healthy control subjects, and 11 did not include a comparator group."
+  },
+  {
+   "sid": "s0184",
+   "section": "4. Discussion",
+   "text": "The main nonpharmacological interventions are PA, rehabilitation or exercise interventions, dietary interventions, including probiotic supplementation, and one case of multimodal intervention [76]."
+  },
+  {
+   "sid": "s0185",
+   "section": "4. Discussion",
+   "text": "Among them, the most common PA and exercise interventions are aerobic training, high-intensity training, Pilates, vibration training, and home-based exercises; whereas the majority of D interventions are supplementations (i.e., omega-3 and coconut oil and probiotic supplements) and diets (i.e., ketogenic, plant-based, and isocaloric)."
+  },
+  {
+   "sid": "s0186",
+   "section": "4. Discussion",
+   "text": "The relationship between weight status and MS is complex and multifaceted."
+  },
+  {
+   "sid": "s0187",
+   "section": "4. Discussion",
+   "text": "Some studies have reported a close relationship between childhood and adolescent obesity and MS susceptibility [6,10,12], especially in women [13]."
+  },
+  {
+   "sid": "s0188",
+   "section": "4. Discussion",
+   "text": "However, even if the pathophysiological mechanism underlying this association has not been proven [81], several hypotheses have been proposed, mainly linked to the role of adipokines as possible modulators of the immune response [8] and the low level of vitamin D in children with high body mass."
+  },
+  {
+   "sid": "s0189",
+   "section": "4. Discussion",
+   "text": "On the other hand, the association between high BMI and MS clinical outcomes is not well understood."
+  },
+  {
+   "sid": "s0190",
+   "section": "4. Discussion",
+   "text": "A recent paper by Lutfullin et al. [14], which analyzed 1066 individuals with newly diagnosed MS from the German National MS cohort, reported that obesity was associated with higher disability at baseline and in the follow-up."
+  },
+  {
+   "sid": "s0191",
+   "section": "4. Discussion",
+   "text": "Other studies confirm this association [15]."
+  },
+  {
+   "sid": "s0192",
+   "section": "4. Discussion",
+   "text": "Moreover, obesity is associated with several comorbidities, such as coronary heart disease, noninsulin-dependent diabetes mellitus, lipid abnormalities, and bone loss [7]."
+  },
+  {
+   "sid": "s0193",
+   "section": "4. Discussion",
+   "text": "PwMS have also been reported not to participate in adequate daily recreational or structured PA for several reasons, such as those arising from physical, economic, and emotional barriers [82], thus increasing their risk of weight-associated disorders [29]."
+  },
+  {
+   "sid": "s0194",
+   "section": "4. Discussion",
+   "text": "In light of the importance of BMI as a proxy for weight and health status, future research should consider the BC of patients with MS, especially %F and fat free mass [18,43]."
+  },
+  {
+   "sid": "s0195",
+   "section": "4. Discussion",
+   "text": "Even if recent studies reported no significantly higher BMI in pwMS than in healthy subjects [9,83], Wingo et al. [84] found that men with MS had a higher %F and less fat free mass than BMI-matched individuals."
+  },
+  {
+   "sid": "s0196",
+   "section": "4. Discussion",
+   "text": "Despite the importance of BC and BMD for the health and quality of life of pwMS, studies focused on these variables are scarce [7], and only 23 articles in this review considered BMI (10, 27.8%), BC (9, 25.0%), and BMD (4, 11.4%) as first outcomes."
+  },
+  {
+   "sid": "s0197",
+   "section": "4. Discussion",
+   "text": "The majority of the studies in the scientific literature are focused on MS-related clinical outcomes, such as cognition impairment [85], fatigue and depression [79], and disability [86] for PA and on health clinical outcomes and fatigue and quality of life [87,88] for D and supplementation interventions [89,90,91,92,93]."
+  },
+  {
+   "sid": "s0198",
+   "section": "4. Discussion",
+   "text": "Considering the studies analyzed in this review, not all of them reported a beneficial effect of nonpharmacological interventions on BC, with some finding no effects at all [32,33,39,41,42,45,51,52,55,57,58,60,69,70,74,80], or the effects are sometimes found in both the control and the intervention groups [53,62,64]; therefore, it can be associated with the specific intervention."
+  },
+  {
+   "sid": "s0199",
+   "section": "4. Discussion",
+   "text": "Regarding PA interventions, the best results on BC are found in practice for 8 weeks of clinical mat Pilates [50] and high-intensity training for 8 or 12 weeks [38,61]."
+  },
+  {
+   "sid": "s0200",
+   "section": "4. Discussion",
+   "text": "Additionally, 12 months of individualized aerobic endurance exercise has been shown to induce a decrease in %F, but the study lacked a control group, and the risk of bias was moderate [72]."
+  },
+  {
+   "sid": "s0201",
+   "section": "4. Discussion",
+   "text": "No consistent results can be summarized for the other types of interventions."
+  },
+  {
+   "sid": "s0202",
+   "section": "4. Discussion",
+   "text": "Regarding D interventions, one RCT study [64] showed the best effects on BMI through a 12-month administration of a low-fat plant-based diet, while the most significant improvement in BC was registered in another study [56] through the administration of a ketogenic/Mediterranean dietary plan over 4 months."
+  },
+  {
+   "sid": "s0203",
+   "section": "4. Discussion",
+   "text": "Comprehensively, ketogenic dietary plans showed good results on BC and weight status [40,56,77]."
+  },
+  {
+   "sid": "s0204",
+   "section": "4. Discussion",
+   "text": "Conversely, dietary interventions based on polyunsaturated fatty acid administration [32,39,60] did not show any change from baseline even after 24 months [32]."
+  },
+  {
+   "sid": "s0205",
+   "section": "4. Discussion",
+   "text": "Moreover, only two dietary studies showed a low risk of bias [32,64]."
+  },
+  {
+   "sid": "s0206",
+   "section": "4. Discussion",
+   "text": "In general, it is not objectively clear if a specific intervention is superior to others or whether a certain type, frequency, or duration is better in terms of positively influencing BC."
+  },
+  {
+   "sid": "s0207",
+   "section": "4. Discussion",
+   "text": "Bisht et al. [76] are the only study that reported the effect of a multimodal intervention on the weight and BMI of pwMS."
+  },
+  {
+   "sid": "s0208",
+   "section": "4. Discussion",
+   "text": "A combination of a modified paleolithic diet with supplements, stretching, strengthening exercise with electrical stimulation, meditation, and massage has been shown to significantly decrease the weight and BMI of patients."
+  },
+  {
+   "sid": "s0209",
+   "section": "4. Discussion",
+   "text": "However, the sample size was very low, with no control group and a high risk of bias; therefore, more studies are needed to confirm these results."
+  },
+  {
+   "sid": "s0210",
+   "section": "4. Discussion",
+   "text": "Our meta-analysis indicated that no significant effect of PA on %F can be detected, although there was a tendency toward an improvement in BMI."
+  },
+  {
+   "sid": "s0211",
+   "section": "4. Discussion",
+   "text": "D interventions showed similar results, with a significant positive influence on BMI but no significant effect on %F. It is important to consider the high heterogeneity between the considered RCTs, with I2 values of 84% and 87% for PA interventions and 92% and 84% for D interventions."
+  },
+  {
+   "sid": "s0212",
+   "section": "4. Discussion",
+   "text": "This high heterogeneity in the results can be due to several factors."
+  },
+  {
+   "sid": "s0213",
+   "section": "4. Discussion",
+   "text": "First, the different types of PA and D interventions, the different durations, the small sample size for the majority of the studies (fewer than 15 patients in 54.3% of cases) and that in pwMS training intensity analyses are limited by work capacity; therefore, the RCTs are not consistent for all patients."
+  },
+  {
+   "sid": "s0214",
+   "section": "4. Discussion",
+   "text": "Another important confounding factor is that most of the studies had a sample comprising mostly females."
+  },
+  {
+   "sid": "s0215",
+   "section": "4. Discussion",
+   "text": "This mirrors the higher frequency of MS among women than among men [94,95]."
+  },
+  {
+   "sid": "s0216",
+   "section": "4. Discussion",
+   "text": "Indeed, an average sex ratio of 2.3–3.5-1 between women and men is reported for MS [96]."
+  },
+  {
+   "sid": "s0217",
+   "section": "4. Discussion",
+   "text": "However, this could have biased the results, as it is well known that the effects of PA and D interventions on BC have different effects on the two sexes [97,98,99,100,101,102]."
+  },
+  {
+   "sid": "s0218",
+   "section": "4. Discussion",
+   "text": "Therefore, future research should consider analyzing the two sexes separately."
+  },
+  {
+   "sid": "s0219",
+   "section": "4. Discussion",
+   "text": "Moreover, it is important to consider the high variability in multiple sclerosis-related drug intake, which could influence both the BC and the BMD of the patients."
+  },
+  {
+   "sid": "s0220",
+   "section": "4. Discussion",
+   "text": "Although, to our knowledge, this is the first systematic review to analyze the effects of nonpharmacological treatments on BMI, BC, and BMD in pwMS, other reviews partially analyze the effects of PA on BC in pwMS and find similar results."
+  },
+  {
+   "sid": "s0221",
+   "section": "4. Discussion",
+   "text": "Mokhtarzarde et al. [18], analyzing a limited number of papers, concluded that the scientific literature did not support the positive effects of PA in pwMS."
+  },
+  {
+   "sid": "s0222",
+   "section": "4. Discussion",
+   "text": "A recent review that analyzed the effects of Pilates in patients with MS underlined its role in improving BC, muscle strength, and core stability [37]."
+  },
+  {
+   "sid": "s0223",
+   "section": "4. Discussion",
+   "text": "Ewanchuk and colleagues conducted a scoping review investigating the effects of PA on vascular comorbidities in pwMS."
+  },
+  {
+   "sid": "s0224",
+   "section": "4. Discussion",
+   "text": "The results focused on BC reported substantial variability in the outcomes; in particular, the PA interventions seemed to be ineffective on BMI but could decrease %F if the intervention duration was at least 12 weeks [36]."
+  },
+  {
+   "sid": "s0225",
+   "section": "4. Discussion",
+   "text": "Regarding D interventions, Mische et al. concluded that the Mediterranean diet, due to its strong relationship with cardiovascular comorbidities, should be employed in pwMS, but other studies are needed to confirm this hypothesis [91]."
+  },
+  {
+   "sid": "s0226",
+   "section": "4. Discussion",
+   "text": "Regarding the effects of nonpharmacological interventions on BMD, studies are scarce and often inconclusive."
+  },
+  {
+   "sid": "s0227",
+   "section": "4. Discussion",
+   "text": "Low BMD can be considered a primary cause of concern in MS due to the higher prevalence of hospitalization, impaired quality of life, and mortality for MS people compared to populations without this pathology [22,23,103,104]."
+  },
+  {
+   "sid": "s0228",
+   "section": "4. Discussion",
+   "text": "All these elements together undoubtedly contribute to considering osteoporosis prevention a major point of interest, especially when considering that up to one-third of pwMS have been diagnosed with osteoporosis [25]."
+  },
+  {
+   "sid": "s0229",
+   "section": "4. Discussion",
+   "text": "Given their increased risk for falling and lowered BMD, MS patients are exposed to a high risk for bone fractures [105,106]."
+  },
+  {
+   "sid": "s0230",
+   "section": "4. Discussion",
+   "text": "PwMS indeed experience at least one fall over 12 months in 60% of cases, usually as a direct consequence of low-impact traumas caused by falls [24]."
+  },
+  {
+   "sid": "s0231",
+   "section": "4. Discussion",
+   "text": "Fracture onset in pwMS has been investigated through several cohort studies, which stated an incidence between 1.43% and 6.2% [24]."
+  },
+  {
+   "sid": "s0232",
+   "section": "4. Discussion",
+   "text": "A recent, wide cohort study involving over 1200 subjects [107] underlined how osteoporosis fractures are more common in pwMS than in other patients (47.4% vs. 34.2%)."
+  },
+  {
+   "sid": "s0233",
+   "section": "4. Discussion",
+   "text": "Despite the undoubted concern about low BMD in pwMS, we found only four studies that analyzed the effects of PA on BMD [34,44,45,46] and no studies on D interventions."
+  },
+  {
+   "sid": "s0234",
+   "section": "4. Discussion",
+   "text": "Only one of the four studies was an RCT [34]; therefore, no meta-analysis could be performed."
+  },
+  {
+   "sid": "s0235",
+   "section": "4. Discussion",
+   "text": "Pilutti et al. [34] reported that 6 months of internet-delivered PA increased BMD in comparison to pwMS who did not have any behavioral intervention."
+  },
+  {
+   "sid": "s0236",
+   "section": "4. Discussion",
+   "text": "Additionally, 8 weeks of whole-body vibration training seemed to increase BMD [46]."
+  },
+  {
+   "sid": "s0237",
+   "section": "4. Discussion",
+   "text": "On the other hand, resistance training and hypertrophic training did not have any effect or decreased BMD in MS patients [44,45]."
+  },
+  {
+   "sid": "s0238",
+   "section": "4. Discussion",
+   "text": "It must be considered that the risk of bias was high in all three non-RCTs and moderate in the RCT; therefore, other RCTs need to be conducted to determine the effects of PA on BMD."
+  },
+  {
+   "sid": "s0239",
+   "section": "4. Discussion",
+   "text": "Considering the promising results obtained through exercise on BMD in multiple studies in healthy and MS subjects [108,109,110,111], a further investigation concerning pwMS on this topic should be carried out."
+  },
+  {
+   "sid": "s0240",
+   "section": "4. Discussion",
+   "text": "Indeed, it is well known that exercise positively influences bone metabolism [112]."
+  },
+  {
+   "sid": "s0241",
+   "section": "4. Discussion",
+   "text": "However, given the multi-etiological susceptibility of pwMS to osteopenia and osteoporosis, the need for specifically tailored protocols should be considered."
+  },
+  {
+   "sid": "s0242",
+   "section": "4. Discussion",
+   "text": "This review has some limitations."
+  },
+  {
+   "sid": "s0243",
+   "section": "4. Discussion",
+   "text": "First, the studies often reported different outcomes; therefore, we limited our main analysis only to %F and BMI; patients’ BC and BMD were evaluated through different methodologies, which could have introduced some bias."
+  },
+  {
+   "sid": "s0244",
+   "section": "4. Discussion",
+   "text": "Second, all the meta-analyses reported had a high degree of heterogeneity."
+  },
+  {
+   "sid": "s0245",
+   "section": "4. Discussion",
+   "text": "This aspect, despite limiting the overall generalizability of the findings, was not solvable even after the analyses of the funnel plots and after taking into account Cochrane’s recommendations (Schroll et al., 2011; [113])."
+  },
+  {
+   "sid": "s0246",
+   "section": "4. Discussion",
+   "text": "The source of heterogeneity is probably derived from the high variability of disease severity and phenotype and of interventions’ duration, intensity, frequency, and type."
+  },
+  {
+   "sid": "s0247",
+   "section": "4. Discussion",
+   "text": "In addition, the exercise intensity was simply reported as defined by the authors of each manuscript."
+  },
+  {
+   "sid": "s0248",
+   "section": "4. Discussion",
+   "text": "In any case, it needs to be noted that high-intensity exercises were adapted for pwMS, taking into account the facts that pwMS fatigue quite easily and may lose motor control during training execution."
+  },
+  {
+   "sid": "s0249",
+   "section": "4. Discussion",
+   "text": "Finally, some of the studies had no control group or used healthy subjects as a comparator; therefore, they could not be included in the meta-analysis."
+  },
+  {
+   "sid": "s0250",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0251",
+   "section": "5. Conclusions",
+   "text": "In conclusion, this is the first systematic review that investigates the effects of any nonpharmacological treatment on BMI, BC, and BMD in pwMS."
+  },
+  {
+   "sid": "s0252",
+   "section": "5. Conclusions",
+   "text": "The majority of the collected studies included PA and D interventions, and only one analyzed the effects of a multimodal intervention that combined diet, physical exercise, and rehabilitation."
+  },
+  {
+   "sid": "s0253",
+   "section": "5. Conclusions",
+   "text": "Due to the high heterogeneity of the studies and the overall low quality of the evidence, it is difficult to summarize the results, and in general, neither PA nor nutritional interventions showed consistent positive effects on BMI and BC in patients with MS. However, high-intensity training and ketogenic diets seemed to have promising effects on the improvement of BC."
+  },
+  {
+   "sid": "s0254",
+   "section": "5. Conclusions",
+   "text": "Regarding BMD, the results are even less consistent, and only a few studies have taken into consideration this outcome, despite its importance in pwMS."
+  },
+  {
+   "sid": "s0255",
+   "section": "5. Conclusions",
+   "text": "In conclusion, more RCTs examining the effects of nonpharmacological treatments are recommended in order to understand the potential of these interventions in improving body measures and decreasing the risk of low bone health and osteoporosis in pwMS."
+  },
+  {
+   "sid": "s0256",
+   "section": "Back matter",
+   "text": "Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s)."
+  },
+  {
+   "sid": "s0257",
+   "section": "Back matter",
+   "text": "MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content."
+  },
+  {
+   "sid": "s0258",
+   "section": "Back matter",
+   "text": "The following supporting information can be downloaded at: https://www.mdpi.com/article/10.3390/jfmk8030132/s1, Figure S1: Assessment of risk of bias."
+  },
+  {
+   "sid": "s0259",
+   "section": "Back matter",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0260",
+   "section": "Author Contributions",
+   "text": "N.R.: formal analysis, investigation, data curation, writing—original draft; A.P.: investigation, data curation, writing—original draft; S.S.: validation, data curation, writing—review and editing; G.P.: validation, data curation, writing—review and editing; A.C.: investigation; visualization, writing—review and editing; A.B.: validation, visualization, writing—review and editing; L.C.: investigation, methodology, writing—review and editing; F.M.: conceptualization, resources, project administration; writing—review and editing; N.L.: conceptualization, methodology, project administration; supervision, writing—review and editing."
+  },
+  {
+   "sid": "s0261",
+   "section": "Author Contributions",
+   "text": "All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0262",
+   "section": "Institutional Review Board Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0263",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0264",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflict of interest."
+  }
+ ]
+}

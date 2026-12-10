@@ -1,0 +1,147 @@
+{
+ "annotators": [
+  "A1",
+  "A2",
+  "A3",
+  "A4"
+ ],
+ "per_annotator": {
+  "A1": [
+   "scctm-prot-0034",
+   "scctm-prot-0085",
+   "scctm-res-0006",
+   "scctm-res-0034",
+   "scctm-prot-0027",
+   "scctm-res-0039",
+   "scctm-prot-0010",
+   "scctm-res-0042",
+   "scctm-prot-0050"
+  ],
+  "A2": [
+   "scctm-res-0091",
+   "scctm-prot-0010",
+   "scctm-prot-0071",
+   "scctm-res-0085",
+   "scctm-res-0006",
+   "scctm-prot-0098",
+   "scctm-prot-0062",
+   "scctm-prot-0030",
+   "scctm-res-0066"
+  ],
+  "A3": [
+   "scctm-res-0085",
+   "scctm-res-0071",
+   "scctm-res-0027",
+   "scctm-res-0098",
+   "scctm-prot-0062",
+   "scctm-prot-0034",
+   "scctm-prot-0079",
+   "scctm-res-0039",
+   "scctm-prot-0039"
+  ],
+  "A4": [
+   "scctm-prot-0050",
+   "scctm-prot-0071",
+   "scctm-res-0030",
+   "scctm-res-0042",
+   "scctm-res-0091",
+   "scctm-res-0098",
+   "scctm-prot-0079",
+   "scctm-res-0079",
+   "scctm-prot-0066"
+  ]
+ },
+ "per_document": {
+  "scctm-prot-0010": [
+   "A1",
+   "A2"
+  ],
+  "scctm-res-0006": [
+   "A1",
+   "A2"
+  ],
+  "scctm-prot-0034": [
+   "A1",
+   "A3"
+  ],
+  "scctm-res-0039": [
+   "A1",
+   "A3"
+  ],
+  "scctm-prot-0050": [
+   "A1",
+   "A4"
+  ],
+  "scctm-res-0042": [
+   "A1",
+   "A4"
+  ],
+  "scctm-prot-0062": [
+   "A2",
+   "A3"
+  ],
+  "scctm-res-0085": [
+   "A2",
+   "A3"
+  ],
+  "scctm-prot-0071": [
+   "A2",
+   "A4"
+  ],
+  "scctm-res-0091": [
+   "A2",
+   "A4"
+  ],
+  "scctm-prot-0079": [
+   "A3",
+   "A4"
+  ],
+  "scctm-res-0098": [
+   "A3",
+   "A4"
+  ],
+  "scctm-prot-0027": [
+   "A1"
+  ],
+  "scctm-prot-0030": [
+   "A2"
+  ],
+  "scctm-prot-0039": [
+   "A3"
+  ],
+  "scctm-prot-0066": [
+   "A4"
+  ],
+  "scctm-prot-0085": [
+   "A1"
+  ],
+  "scctm-prot-0098": [
+   "A2"
+  ],
+  "scctm-res-0027": [
+   "A3"
+  ],
+  "scctm-res-0030": [
+   "A4"
+  ],
+  "scctm-res-0034": [
+   "A1"
+  ],
+  "scctm-res-0066": [
+   "A2"
+  ],
+  "scctm-res-0071": [
+   "A3"
+  ],
+  "scctm-res-0079": [
+   "A4"
+  ]
+ },
+ "counts": {
+  "A1": 9,
+  "A2": 9,
+  "A3": 9,
+  "A4": 9
+ },
+ "note": "Annotator IDs are pseudonyms; the user keeps the mapping to people outside the repository."
+}

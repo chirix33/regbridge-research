@@ -1,0 +1,1048 @@
+{
+ "doc_id": "prisma-tsuge2025-others-10",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "The effects of robot-assisted gait training combined with non-invasive brain stimulation on lower limb function in patients with stroke and spinal cord injury: A systematic review and meta-analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_others_10",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9426300",
+  "doi": "10.3389/fnhum.2022.969036",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "3669335e2186f3249f92ff4ab37f7b363370f3580a6f3b47cf92156bff7c878f",
+  "prisma_ai_release": "prisma-ai-share-others",
+  "prisma_ai_release_note": "PRISMA-AI-Share repository only (Tsuge 'others' cohort; not in the Zenodo release)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "MIT (repository licence)",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2009",
+  "prisma_era_basis": "cites or mentions PRISMA 2009 and not PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "The effects of robot-assisted gait training combined with non-invasive brain stimulation on lower limb function in patients with stroke and spinal cord injury: A systematic review and meta-analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Objective:"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "This study aimed to investigate the effect of robot-assisted gait training (RAGT) therapy combined with non-invasive brain stimulation (NIBS) on lower limb function in patients with stroke and spinal cord injury (SCI)."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Data sources"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "PubMed, Cochrane Central Register of Controlled Trials, Ovid MEDLINE, and Web of Science were searched."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Study selection"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Randomized controlled trials (RCTs) published as of 3 March 2021."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "RCTs evaluating RAGT combined with NIBS, such as transcranial direct current stimulation (tDCS) and repetitive transcranial magnetic stimulation (rTMS), for lower limb function (e.g., Fugl-Meyer assessment for patients with stroke) and activities (i.e., gait velocity) in patients with stroke and SCI were included."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "Data extraction"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "Two reviewers independently screened the records, extracted the data, and assessed the risk of bias."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Data synthesis"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "A meta-analysis of five studies (104 participants) and risk of bias were conducted."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "Pooled estimates demonstrated that RAGT combined with NIBS significantly improved lower limb function [standardized mean difference (SMD) = 0.52; 95% confidence interval (CI) = 0.06–0.99] but not lower limb activities (SMD = −0.13; 95% CI = −0.63–0.38)."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "Subgroup analyses also failed to find a greater improvement in lower limb function of RAGT with tDCS compared to sham stimulation."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "No significant differences between participant characteristics or types of NIBS were observed."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "This meta-analysis demonstrated that RAGT therapy in combination with NIBS was effective in patients with stroke and SCI."
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "text": "However, a greater improvement in lower limb function and activities were not observed using RAGT with tDCS compared to sham stimulation."
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "text": "Keywords: transcranial direct current stimulation, repetitive transcranial magnetic stimulation, robotics, stroke, spinal cord injury, lower limb"
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "text": "Many patients with stroke and spinal cord injury (SCI) suffer from motor and gait dysfunction due to lower limb paralysis."
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "text": "It was reported that about 290,000 individuals per year experience a stroke in Japan (Takashima et al., 2017)."
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "text": "As common sequelae in stroke patients, mobility deficits associated with lower limb dysfunction seriously affect patients' functional independence and quality of life (van de Port et al., 2006; Tyson et al., 2007)."
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "text": "As for SCI, the prevalence ranges from 280 to 1,298 cases per million people (Bickenbach, 2013), with a male-to-female sex ratio of 3–4:1."
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "text": "Similarly, patients with SCI usually have mild to moderate lower limb dysfunction and disability."
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "text": "More than half of such injuries occur before 30 years of age (Sekhon and Fehlings, 2001) and cause subsequent psychological stress to the patient and their caregivers because of disability at such an early age."
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "text": "Patients with lower limb motor paralysis due to stroke and SCI suffer from impaired motor and gait function."
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "text": "Improvement in gait function is strongly desired in patients with lower limb motor paralysis caused by stroke and SCI."
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "text": "However, 6 months after stroke onset, it is estimated that only about 30% of patients can recover to an ambulatory level (Jørgensen et al., 1995)."
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "text": "More effective treatment for patients with stroke and SCI is desired."
+  },
+  {
+   "sid": "s0031",
+   "section": "Introduction",
+   "text": "The application of robotic technology for stroke (Krebs and Hogan, 2006; Oujamaa et al., 2009; Veerbeek et al., 2011; Mehrholz et al., 2020) and SCI (Mehrholz et al., 2012; Cheung et al., 2017) to improve motor function has increased in recent years."
+  },
+  {
+   "sid": "s0032",
+   "section": "Introduction",
+   "text": "Robot-assisted gait training (RAGT) devices utilize electromechanically actuated motors that control movement and exert force on the joints or other parts of the lower limbs and are categorized as end-effector, exoskeleton, mobile, and ankle devices (Oujamaa et al., 2009)."
+  },
+  {
+   "sid": "s0033",
+   "section": "Introduction",
+   "text": "However, the efficacy of these devices is still under discussion and yet to be clarified."
+  },
+  {
+   "sid": "s0034",
+   "section": "Introduction",
+   "text": "Some studies have shown a positive effect of RAGT on gait velocity and walking independence in both stroke and SCI (Krebs and Hogan, 2006; Oujamaa et al., 2009; Veerbeek et al., 2011; Mehrholz et al., 2012, 2020; Cheung et al., 2017), while others have found no effect (Mehrholz et al., 2012, 2020)."
+  },
+  {
+   "sid": "s0035",
+   "section": "Introduction",
+   "text": "Therefore, careful consideration of means to increase the effectiveness of RAGT is warranted."
+  },
+  {
+   "sid": "s0036",
+   "section": "Introduction",
+   "text": "Furthermore, as an example of rehabilitation in patients with lower limb motor paralysis, some studies have shown the effectiveness of non-invasive brain stimulation (NIBS), such as transcranial direct current stimulation (tDCS) and repetitive transcranial magnetic stimulation (rTMS)."
+  },
+  {
+   "sid": "s0037",
+   "section": "Introduction",
+   "text": "Multiple meta-analyses and systematic reviews have examined the efficacy of tDCS, rTMS, or spinal direct current stimulation on lower limb motor function related to gait and balance function in patients with stroke or SCI (Chieffo et al., 2016; Fleming et al., 2017; Li et al., 2018; Ghayour-Najafabadi et al., 2019; Tung et al., 2019; Abualait and Ibrahim, 2020; Elsner et al., 2020; Gowan and Hordacre, 2020)."
+  },
+  {
+   "sid": "s0038",
+   "section": "Introduction",
+   "text": "Although most meta-analyses have demonstrated the effectiveness of NIBS, some have shown limited effectiveness."
+  },
+  {
+   "sid": "s0039",
+   "section": "Introduction",
+   "text": "Thus, systematic reviews with meta-analyses have verified the effectiveness of RAGT alone or NIBS alone on lower limb motor function in patients with stroke and SCI."
+  },
+  {
+   "sid": "s0040",
+   "section": "Introduction",
+   "text": "The combination of therapeutic exercise and NIBS holds promise for facilitating neuromodulation in subjects with corticospinal-tract lesions (Hiscock et al., 2008; Dimyan and Cohen, 2010; Tanaka et al., 2011; Benito et al., 2012; Sohn et al., 2013; Murray et al., 2015)."
+  },
+  {
+   "sid": "s0041",
+   "section": "Introduction",
+   "text": "We hypothesized that RAGT therapy combined with NIBS might be more effective than RAGT combined with sham stimulation in improving lower limb motor function related to gait function in patients with lower limb paralysis."
+  },
+  {
+   "sid": "s0042",
+   "section": "Introduction",
+   "text": "In the present study, we conducted a systematic review with meta-analysis to demonstrate the effects of combined therapy with RAGT and NIBS in patients with stroke and SCI."
+  },
+  {
+   "sid": "s0043",
+   "section": "Methods",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0044",
+   "section": "Methods",
+   "text": "Search strategy"
+  },
+  {
+   "sid": "s0045",
+   "section": "Methods",
+   "text": "The literature review protocol was developed following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses statement (Moher et al., 2009)."
+  },
+  {
+   "sid": "s0046",
+   "section": "Methods",
+   "text": "Articles were assessed and collected from PubMed, Cochrane Central Register of Controlled Trials, Ovid MEDLINE, and Web of Science up to 3 March 2021."
+  },
+  {
+   "sid": "s0047",
+   "section": "Methods",
+   "text": "Study selection"
+  },
+  {
+   "sid": "s0048",
+   "section": "Methods",
+   "text": "The primary search was conducted using the combined terms: “stroke” OR “spinal cord injury,” “lower limb*” OR “lower extremit*,” “transcranial magnetic stimulation” OR “transcranial electrical stimulation” OR “transcranial direct current stimulation” AND “robot*” OR “orthos*” OR “orthotic” OR “automat*” OR “computer-aided” OR “computer-assisted” OR “power-assist*.”"
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods",
+   "text": "Additionally, the following parameters were used: clinical trials, randomized controlled trials (RCTs), and scientific articles written in English, with full text available."
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods",
+   "text": "The publication date was not restricted; additional studies were identified by manual search, and duplicates were removed."
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods",
+   "text": "The inclusion criteria were as follows: (1) adult participants (age > 18 years); (2) outcomes, including the effects of NIBS, such as tDCS or rTMS, on lower limb motor function, RCT or randomized controlled crossover trial; (3) recruitment of more than five patients; (4) the same interventions between the experimental and control groups, except for tDCS or rTMS treatment in the experimental group; and (5) studies published in English."
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods",
+   "text": "The exclusion criteria were as follows: (1) non-peer-reviewed articles and articles only describing protocols; (2) studies that met the eligibility criteria but lacked outcomes owing to a lack of e-mail reply from the author; (3) studies of patients with lower limb dysfunction which was caused by other diseases such as Parkinson's disease or amyotrophic lateral sclerosis."
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods",
+   "text": "Concerning the reference selection process and inclusion and exclusion criteria above, the potential articles were screened by two reviewers to remove irrelevant studies."
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods",
+   "text": "Potentially eligible studies were chosen from the remainder if the full text was available."
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods",
+   "text": "From the final selected studies, data on the study design and subjects, intervention, methods, and reporting of information on the effectiveness of RAGT combined with NIBS were extracted from the selected articles to provide information on the results and effects that would be useful in clinical practice (Table 1)."
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods",
+   "text": "Characteristics of the included trials."
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods",
+   "text": "Data extraction and quality assessment"
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods",
+   "text": "The two researchers extracted data regarding the following parameters of the intervention (tDCS or rTMS) and control groups: number of participants, time since onset, severity, motor function at baseline as inclusion criteria, training period and protocol, robotic setting, and outcome measures."
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods",
+   "text": "The quality of the studies based on the inclusion and exclusion criteria was assessed using the Physiotherapy Evidence Database (PEDro) scale."
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "text": "The results of the two researchers were compared, and any discrepancies were evaluated by a third researcher and resolved through discussion."
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "text": "Outcomes"
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "text": "Several different outcomes were used in each included study."
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "text": "In this study, we performed comprehensive meta-analyses of similar outcomes owing to low participant numbers in each included study."
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "text": "Therefore, the outcomes were classified based on the International Classification of Functioning, Disability, and Health (ICF) into two components: (1) body functions/structures and (2) activities/participation."
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "text": "If multiple outcome assessments of a study were classified in the same domain, the most comprehensive assessment was adopted."
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "text": "Outcomes after the intervention were used for the meta-analysis."
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "text": "If the data were missing, the authors were contacted."
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "text": "Data synthesis and analysis"
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "text": "Results were pooled, and meta-analysis was conducted using Cochrane Collaboration's Review Manager software Version 5.4 (RevMan 5.4, The Nordic Cochrane Center, Copenhagen, Denmark)."
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "text": "After pooling the software for calculation, the data are expressed using standard mean difference (SMD) and 95% confidence intervals (CI)."
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "text": "Statistical heterogeneity was considered high if the I2 value was > 50%."
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "text": "P < 0.05 in the equivalent z test was considered statistically significant."
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "text": "In addition, the following subgroup analyses were conducted: (1) according to participants' characteristics: stroke or SCI; and (2) according to the type of NIBS: tDCS or rTMS."
+  },
+  {
+   "sid": "s0074",
+   "section": "Results",
+   "text": "Results"
+  },
+  {
+   "sid": "s0075",
+   "section": "Results",
+   "text": "Study selection"
+  },
+  {
+   "sid": "s0076",
+   "section": "Results",
+   "text": "A flowchart of the study selection process is illustrated in Figure 1."
+  },
+  {
+   "sid": "s0077",
+   "section": "Results",
+   "text": "The characteristics of the included studies are listed in Table 1."
+  },
+  {
+   "sid": "s0078",
+   "section": "Results",
+   "text": "After independent reviews by two researchers, five RCTs comparing the effects of RAGT therapy combined with tDCS or rTMS to sham stimulation on lower limb motor function in patients with stroke and SCI met the eligibility criteria."
+  },
+  {
+   "sid": "s0079",
+   "section": "Results",
+   "text": "Flowchart for trial selection."
+  },
+  {
+   "sid": "s0080",
+   "section": "Results",
+   "text": "Assessment of risk of bias"
+  },
+  {
+   "sid": "s0081",
+   "section": "Results",
+   "text": "For the included RCTs, an assessment of the risk of bias was conducted."
+  },
+  {
+   "sid": "s0082",
+   "section": "Results",
+   "text": "The PEDro scale scores for all included studies were between 10 and 11, indicating high quality."
+  },
+  {
+   "sid": "s0083",
+   "section": "Results",
+   "text": "The patients were blinded in all studies."
+  },
+  {
+   "sid": "s0084",
+   "section": "Results",
+   "text": "Among the studies, there was only one in which therapists were not blinded."
+  },
+  {
+   "sid": "s0085",
+   "section": "Results",
+   "text": "Therefore, the potential risk of bias was low."
+  },
+  {
+   "sid": "s0086",
+   "section": "Results",
+   "text": "Appropriate randomization was performed in all studies except one, in which participants were assigned in order."
+  },
+  {
+   "sid": "s0087",
+   "section": "Results",
+   "text": "Allocation concealment and baseline similarity between groups for the most important prognostic indicators appeared to be present in all studies."
+  },
+  {
+   "sid": "s0088",
+   "section": "Results",
+   "text": "The assessment results of the risk of bias using the PEDro score are shown in Supplementary Table 1."
+  },
+  {
+   "sid": "s0089",
+   "section": "Results",
+   "text": "Outcome selection"
+  },
+  {
+   "sid": "s0090",
+   "section": "Results",
+   "text": "The five included RCTs used various outcomes (Table 1)."
+  },
+  {
+   "sid": "s0091",
+   "section": "Results",
+   "text": "Based on the ICF, these outcomes were classified into the following two subgroups: body functions and activities."
+  },
+  {
+   "sid": "s0092",
+   "section": "Results",
+   "text": "The subgroups of body functions included the following outcomes: (1) Fugl–Meyer assessment of the lower limbs, (2) Stroke Impact Scale 16, and (3) total motor score from the lower extremities of the American Spinal Injury Association Impairment Scale clinical examination."
+  },
+  {
+   "sid": "s0093",
+   "section": "Results",
+   "text": "The subgroup of activities included the 10 m walk test."
+  },
+  {
+   "sid": "s0094",
+   "section": "Results",
+   "text": "Meta-analysis"
+  },
+  {
+   "sid": "s0095",
+   "section": "Results",
+   "text": "The results of the meta-analysis showed that RAGT with NIBS exhibited a higher effectiveness than sham stimulation regarding lower limb function (SMD = 0.52, 95% CI = 0.06–0.99, n = 84, I2 = 0%; Figure 2) but not regarding lower limb activities (SMD = −0.13, 95% CI = −0.63–0.38, n = 62, I2 = 0%; Figure 3)."
+  },
+  {
+   "sid": "s0096",
+   "section": "Results",
+   "text": "Forest plots: RAGT + NIBS vs. RAGT + sham with outcomes of lower limb body function based on the International Classification of Functioning, Disability, and Health."
+  },
+  {
+   "sid": "s0097",
+   "section": "Results",
+   "text": "AIS, American Spinal Injury Association Impairment Scale; NIBS, non-invasive brain stimulation; RAGT, robot assisted gait training."
+  },
+  {
+   "sid": "s0098",
+   "section": "Results",
+   "text": "Forest plots: RAGT + NIBS vs. RAGT + sham with outcomes of activities (gait velocity) based on the International Classification of Functioning, Disability, and Health."
+  },
+  {
+   "sid": "s0099",
+   "section": "Results",
+   "text": "NIBS, non-invasive brain stimulation; RAGT, robot assisted gait training."
+  },
+  {
+   "sid": "s0100",
+   "section": "Results",
+   "text": "The subgroup analyses focused on the participants' characteristics (stroke or SCI) and type of NIBS (tDCS or rTMS) for secondary outcome measures (Table 2)."
+  },
+  {
+   "sid": "s0101",
+   "section": "Results",
+   "text": "In the function and activities of the lower limbs, while subgroup analyses were performed separately for stroke and SCI, a greater improvement with RAGT with NIBS than with sham stimulation was not observed."
+  },
+  {
+   "sid": "s0102",
+   "section": "Results",
+   "text": "A higher level of improvement in lower limb function was observed for RAGT with rTMS than with sham stimulation but not for RAGT with tDCS."
+  },
+  {
+   "sid": "s0103",
+   "section": "Results",
+   "text": "In lower limb activities, while subgroup analyses were performed separately for tDCS and rTMS, a greater improvement with RAGT with NIBS than with sham stimulation was not observed."
+  },
+  {
+   "sid": "s0104",
+   "section": "Results",
+   "text": "The subgroup analysis showed no significant differences between participants' characteristics or types of NIBS for body function and activities of the lower limbs."
+  },
+  {
+   "sid": "s0105",
+   "section": "Results",
+   "text": "Subgroup analysis of participants' characteristics (stroke or SCI) and type of NIBS (tDCS or rTMS)."
+  },
+  {
+   "sid": "s0106",
+   "section": "Results",
+   "text": "Statistical heterogeneity"
+  },
+  {
+   "sid": "s0107",
+   "section": "Results",
+   "text": "The statistical heterogeneity of all outcome measures was low to moderate (I2 < 50%) in this study (Figures 2, 3; Table 2)."
+  },
+  {
+   "sid": "s0108",
+   "section": "Results",
+   "text": "Therefore, the results of these meta-analyses were considered reliable."
+  },
+  {
+   "sid": "s0109",
+   "section": "Results",
+   "text": "Adverse effects"
+  },
+  {
+   "sid": "s0110",
+   "section": "Results",
+   "text": "Two studies reported adverse effects."
+  },
+  {
+   "sid": "s0111",
+   "section": "Results",
+   "text": "One study reported that eight subjects had slightly uncomfortable twitching of the facial muscles or speaking difficulty because of facial-muscle contraction during rTMS, and one subject had a mild headache 1 h after the first rTMS session."
+  },
+  {
+   "sid": "s0112",
+   "section": "Results",
+   "text": "The other study reported that one subject in the tDCS group dropped out because of side effects, but no details were provided."
+  },
+  {
+   "sid": "s0113",
+   "section": "Results",
+   "text": "Only one study did not report adverse effects."
+  },
+  {
+   "sid": "s0114",
+   "section": "Discussion",
+   "text": "Discussion"
+  },
+  {
+   "sid": "s0115",
+   "section": "Discussion",
+   "text": "The present study demonstrated that RAGT therapy combined with NIBS had a significantly better effect compared to RAGT combined with sham stimulation on lower limb body function but not activities (gait velocity) in patients with stroke and SCI."
+  },
+  {
+   "sid": "s0116",
+   "section": "Discussion",
+   "text": "However, in terms of the type of NIBS, there were no significant differences between tDCS and rTMS in body function and lower limb activities, and a greater improvement in lower limb function was not observed using RAGT with tDCS than with sham stimulation."
+  },
+  {
+   "sid": "s0117",
+   "section": "Discussion",
+   "text": "The review showed that three of the five studies applied NIBS immediately before RAGT as pre-conditioning for after-effects (Danzl et al., 2013; Kumru et al., 2016b; Seo et al., 2017)."
+  },
+  {
+   "sid": "s0118",
+   "section": "Discussion",
+   "text": "Furthermore, four of the five studies used tDCS as the NIBS intervention (Geroin et al., 2011; Danzl et al., 2013; Kumru et al., 2016a; Seo et al., 2017)."
+  },
+  {
+   "sid": "s0119",
+   "section": "Discussion",
+   "text": "That is, the results of this review alone are insufficient to determine the efficacy of rTMS immediately before RAGT for patients with lower limb paralysis in improving lower limb function and activities."
+  },
+  {
+   "sid": "s0120",
+   "section": "Discussion",
+   "text": "The combination of therapeutic exercise and NIBS such as tDCS (Tanaka et al., 2011; Sohn et al., 2013; Murray et al., 2015) and rTMS (Hiscock et al., 2008; Dimyan and Cohen, 2010; Benito et al., 2012) holds promise for facilitating neuromodulation in subjects with corticospinal tract lesions."
+  },
+  {
+   "sid": "s0121",
+   "section": "Discussion",
+   "text": "It is suggested that these effects are based on the principle of activity-dependent neuroplasticity."
+  },
+  {
+   "sid": "s0122",
+   "section": "Discussion",
+   "text": "Therefore, the mechanism for the positive effect of combining the two different modalities could be a compound effect."
+  },
+  {
+   "sid": "s0123",
+   "section": "Discussion",
+   "text": "The integrity and function of neural networks depend on sustained sensory input and, when interrupted, the brain undergoes multiple processes to correct the disruption (Dayan and Cohen, 2011; Hosp and Luft, 2011)."
+  },
+  {
+   "sid": "s0124",
+   "section": "Discussion",
+   "text": "Neuroplasticity leads to changes that facilitate the restoration of sensorimotor integration and output (Jenkins and Merzenich, 1987; Wall et al., 2002)."
+  },
+  {
+   "sid": "s0125",
+   "section": "Discussion",
+   "text": "These phenomena underlie mechanisms for long-term potentiation of motor learning and sensorimotor remapping in viable brain regions (Chen et al., 2011; Dalise et al., 2014)."
+  },
+  {
+   "sid": "s0126",
+   "section": "Discussion",
+   "text": "That is, NIBS might enhance sensorimotor functions by acting on these neuroplastic mechanisms."
+  },
+  {
+   "sid": "s0127",
+   "section": "Discussion",
+   "text": "Both motor training and NIBS are associated with morphological dendritic plasticity changes within the primary motor cortex (M1) and cognitive brain areas, and these effects might explain the efficacy of combined treatment (Barbati et al., 2020; Cambiaghi et al., 2020, 2021)."
+  },
+  {
+   "sid": "s0128",
+   "section": "Discussion",
+   "text": "However, in this study, there was no greater improvement in lower limb function and activities using RAGT with tDCS than with sham stimulation in patients with stroke and SCI."
+  },
+  {
+   "sid": "s0129",
+   "section": "Discussion",
+   "text": "In NIBS, tDCS was the primary intervention in this study."
+  },
+  {
+   "sid": "s0130",
+   "section": "Discussion",
+   "text": "In contrast, the effect size of the combination of rTMS and RAGT was large in patients with SCI (Kumru et al., 2016b)."
+  },
+  {
+   "sid": "s0131",
+   "section": "Discussion",
+   "text": "In a previous meta-analysis examining the effect of NIBS on patients with stroke, it was reported that the effect size of rTMS (Hedges' g = 0.46) was larger than that of tDCS (Hedges' g = 0.31) (O'Brien et al., 2018)."
+  },
+  {
+   "sid": "s0132",
+   "section": "Discussion",
+   "text": "The present study results also showed that the implementation of rTMS rather than of tDCS before or during RAGT might be effective in enhancing the effect of RAGT, at least in patients with SCI (Kumru et al., 2016b)."
+  },
+  {
+   "sid": "s0133",
+   "section": "Discussion",
+   "text": "However, since only one study of RAGT combined with rTMS was included in this meta-analysis, more studies related to RAGT combined with rTMS remain needed."
+  },
+  {
+   "sid": "s0134",
+   "section": "Discussion",
+   "text": "The main significance of this study is therefore that it objectively shows that RAGT combined with tDCS, which has been expected to have effectiveness for lower limb function and activities in patients with stroke and SCI, has no effectiveness."
+  },
+  {
+   "sid": "s0135",
+   "section": "Discussion",
+   "text": "Applications using tDCS should consider the duration per session, electrode size, number, and placement."
+  },
+  {
+   "sid": "s0136",
+   "section": "Discussion",
+   "text": "One study included in this meta-analysis (Geroin et al., 2011) only applied tDCS for 7 min, which might be too short to generate significant effects."
+  },
+  {
+   "sid": "s0137",
+   "section": "Discussion",
+   "text": "Although this study was also included in the Cochrane review (Elsner et al., 2020) which investigated the effect of tDCS on improving activities of daily living and physical functioning in people after stroke, this is the only study that applied tDCS for <10 min. The guidelines state that shorter tDCS duration has shorter after-effects (Woods et al., 2016)."
+  },
+  {
+   "sid": "s0138",
+   "section": "Discussion",
+   "text": "Accordingly, this study was not included in the current meta-analysis of lower limb function due to the lack of outcome."
+  },
+  {
+   "sid": "s0139",
+   "section": "Discussion",
+   "text": "However, it was included in the meta-analysis of activities that may be contributing factors to non-significant effects of tDCS."
+  },
+  {
+   "sid": "s0140",
+   "section": "Discussion",
+   "text": "Furthermore, a previous study reported that smaller electrodes, compared to larger electrodes, may produce more focal current density, which could lead to more effective and localized neural modulation (Bastani and Jaberzadeh, 2013)."
+  },
+  {
+   "sid": "s0141",
+   "section": "Discussion",
+   "text": "In another study, the authors applied multi-channel electrodes (Otal et al., 2016)."
+  },
+  {
+   "sid": "s0142",
+   "section": "Discussion",
+   "text": "A computational modeling study that compared electrode placements targeting M1 (i.e., electrode placements for all studies included in this meta-analysis) and the cerebellum found that cerebellar stimulation produced substantially higher electric field strengths in the target area compared to M1 stimulation, suggesting that the cerebellum may indeed be a suitable target for tDCS (Gowan and Hordacre, 2020)."
+  },
+  {
+   "sid": "s0143",
+   "section": "Discussion",
+   "text": "Future tDCS studies should consider these factors."
+  },
+  {
+   "sid": "s0144",
+   "section": "Discussion",
+   "text": "Furthermore, more recently, studies on the effects of other NIBS, such as transcranial alternating current stimulation (tACS) and transcranial random noise stimulation (tRNS), have been reported (Terney et al., 2008; Moliadze et al., 2010; Saiote et al., 2013; Inukai et al., 2016; Nakazono et al., 2016)."
+  },
+  {
+   "sid": "s0145",
+   "section": "Discussion",
+   "text": "In particular, tRNS has been reported to increase the excitability of cortical primary motor areas more stable than tDCS and tACS (Inukai et al., 2016)."
+  },
+  {
+   "sid": "s0146",
+   "section": "Discussion",
+   "text": "Thus, various new NIBS algorithms have been developed."
+  },
+  {
+   "sid": "s0147",
+   "section": "Discussion",
+   "text": "Rather than tDCS, different NIBS algorithms might further improve body function and activities, such as gait and velocity of the lower extremities, if performed during or just before RAGT."
+  },
+  {
+   "sid": "s0148",
+   "section": "Discussion",
+   "text": "No study in which rTMS was applied during RAGT was included in this meta-analysis."
+  },
+  {
+   "sid": "s0149",
+   "section": "Discussion",
+   "text": "Further RCTs are needed because rTMS or various new NIBS implementations during RAGT might be an effective intervention to increase lower motor function in patients with stroke and SCI."
+  },
+  {
+   "sid": "s0150",
+   "section": "Discussion",
+   "text": "Our study had several limitations that must be considered."
+  },
+  {
+   "sid": "s0151",
+   "section": "Discussion",
+   "text": "It was difficult to compare the outcomes of all the included studies."
+  },
+  {
+   "sid": "s0152",
+   "section": "Discussion",
+   "text": "This was because different studies used different clinical measurements to assess factors such as muscle strength and function and activities of daily living, which hindered their comparison."
+  },
+  {
+   "sid": "s0153",
+   "section": "Discussion",
+   "text": "Thus, we comprehensively conducted the meta-analysis based on the ICF."
+  },
+  {
+   "sid": "s0154",
+   "section": "Discussion",
+   "text": "As a result, statistical heterogeneity was low among the studies."
+  },
+  {
+   "sid": "s0155",
+   "section": "Discussion",
+   "text": "The number of the studies included in the present study was only five RCTs."
+  },
+  {
+   "sid": "s0156",
+   "section": "Discussion",
+   "text": "This might be not satisfactory as a meta-analysis."
+  },
+  {
+   "sid": "s0157",
+   "section": "Discussion",
+   "text": "However, as there is no meta-analysis with including over 100 subjects in previous studies for the areas covered in this study (Byeon, 2020; Shen et al., 2020), the suggestion in the present study must be significant for the practitioners."
+  },
+  {
+   "sid": "s0158",
+   "section": "Discussion",
+   "text": "Although the results of the subgroup analysis focused on the type of NIBS showed that three tDCS studies had no effectiveness and only one rTMS study had effectiveness for lower limb function, the results of this study alone may not be interpretable because of insufficient of studies."
+  },
+  {
+   "sid": "s0159",
+   "section": "Discussion",
+   "text": "If more studies related to RAGT therapy combined with tDCS and rTMS are conducted in the future, it will become clear whether the present subgroup analysis results are due to mechanistic differences; such future studies would further enhance the significance of the findings in this study."
+  },
+  {
+   "sid": "s0160",
+   "section": "Discussion",
+   "text": "This study is valuable for demonstrating this need."
+  },
+  {
+   "sid": "s0161",
+   "section": "Conclusion",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0162",
+   "section": "Conclusion",
+   "text": "This systematic review and meta-analysis demonstrated the efficacy of RAGT therapy in combination with NIBS for body function but not for activities of the lower limbs in patients with stroke or SCI with motor paralysis."
+  },
+  {
+   "sid": "s0163",
+   "section": "Conclusion",
+   "text": "However, in terms of the type of NIBS, there were no significant differences between tDCS and rTMS in body function and lower limb activities, and a greater improvement in lower limb function was not observed using RAGT with tDCS than with sham stimulation."
+  },
+  {
+   "sid": "s0164",
+   "section": "Conclusion",
+   "text": "Since only one study of RAGT combined with rTMS was included in this meta-analysis, additional future studies related to RAGT combined with rTMS or different NIBS implementations such as tACS and tRNS are warranted."
+  },
+  {
+   "sid": "s0165",
+   "section": "Data availability statement",
+   "text": "Data availability statement"
+  },
+  {
+   "sid": "s0166",
+   "section": "Data availability statement",
+   "text": "The original contributions presented in the study are included in the article/Supplementary material, further inquiries can be directed to the corresponding author/s."
+  },
+  {
+   "sid": "s0167",
+   "section": "Author contributions",
+   "text": "Author contributions"
+  },
+  {
+   "sid": "s0168",
+   "section": "Author contributions",
+   "text": "FK and MK were founded."
+  },
+  {
+   "sid": "s0169",
+   "section": "Author contributions",
+   "text": "FK managed the project and resources, supervision, conceptualization, partially writing—review, and editing."
+  },
+  {
+   "sid": "s0170",
+   "section": "Author contributions",
+   "text": "WK, SS, and RY contributed to data collection, synthesizing the data, and searching the literature."
+  },
+  {
+   "sid": "s0171",
+   "section": "Author contributions",
+   "text": "WK and partially all other authors wrote the article."
+  },
+  {
+   "sid": "s0172",
+   "section": "Author contributions",
+   "text": "All authors contributed to revising the manuscript and preparing the final version of the manuscript."
+  },
+  {
+   "sid": "s0173",
+   "section": "Funding",
+   "text": "Funding"
+  },
+  {
+   "sid": "s0174",
+   "section": "Funding",
+   "text": "This study was supported by the Japan Agency for Medical Research and Development (Grant Nos. JP19he2202005 and JP19he2302006)."
+  },
+  {
+   "sid": "s0175",
+   "section": "Conflict of interest",
+   "text": "Conflict of interest"
+  },
+  {
+   "sid": "s0176",
+   "section": "Conflict of interest",
+   "text": "Authors FK and MK are the founders of INTEP Inc., a commercial company for the development of rehabilitation devices since July 2020."
+  },
+  {
+   "sid": "s0177",
+   "section": "Conflict of interest",
+   "text": "This company had no association with the device or setup used in the current study."
+  },
+  {
+   "sid": "s0178",
+   "section": "Conflict of interest",
+   "text": "The remaining authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+  },
+  {
+   "sid": "s0179",
+   "section": "Publisher's note",
+   "text": "Publisher's note"
+  },
+  {
+   "sid": "s0180",
+   "section": "Publisher's note",
+   "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers."
+  },
+  {
+   "sid": "s0181",
+   "section": "Publisher's note",
+   "text": "Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher."
+  },
+  {
+   "sid": "s0182",
+   "section": "Acknowledgments",
+   "text": "Acknowledgments"
+  },
+  {
+   "sid": "s0183",
+   "section": "Acknowledgments",
+   "text": "We would like to thank Editage (www.editage.com) for English language editing."
+  },
+  {
+   "sid": "s0184",
+   "section": "Glossary",
+   "text": "Glossary"
+  },
+  {
+   "sid": "s0185",
+   "section": "Glossary",
+   "text": "robot-assisted gait training"
+  },
+  {
+   "sid": "s0186",
+   "section": "Glossary",
+   "text": "non-invasive brain stimulation"
+  },
+  {
+   "sid": "s0187",
+   "section": "Glossary",
+   "text": "randomized controlled trial"
+  },
+  {
+   "sid": "s0188",
+   "section": "Glossary",
+   "text": "transcranial direct current stimulation"
+  },
+  {
+   "sid": "s0189",
+   "section": "Glossary",
+   "text": "repetitive transcranial magnetic stimulation"
+  },
+  {
+   "sid": "s0190",
+   "section": "Glossary",
+   "text": "standardized mean difference"
+  },
+  {
+   "sid": "s0191",
+   "section": "Glossary",
+   "text": "confidence interval"
+  },
+  {
+   "sid": "s0192",
+   "section": "Glossary",
+   "text": "spinal cord injury"
+  },
+  {
+   "sid": "s0193",
+   "section": "Glossary",
+   "text": "physiotherapy evidence database scale"
+  },
+  {
+   "sid": "s0194",
+   "section": "Glossary",
+   "text": "International Classification of Functioning, Disability, and Health."
+  },
+  {
+   "sid": "s0195",
+   "section": "Supplementary material",
+   "text": "Supplementary material"
+  },
+  {
+   "sid": "s0196",
+   "section": "Supplementary material",
+   "text": "The Supplementary Material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fnhum.2022.969036/full#supplementary-material"
+  },
+  {
+   "sid": "s0197",
+   "section": "Supplementary material",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0198",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0199",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0200",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0201",
+   "section": "Associated Data",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0202",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0203",
+   "section": "Associated Data",
+   "text": "The original contributions presented in the study are included in the article/Supplementary material, further inquiries can be directed to the corresponding author/s."
+  }
+ ]
+}

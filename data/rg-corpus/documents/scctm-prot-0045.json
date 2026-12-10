@@ -1,0 +1,3595 @@
+{
+ "doc_id": "scctm-prot-0045",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC4464611",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 45,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0045",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/045_PMC4464611.txt",
+  "text_sha256": "5f1fe01c2e9e3e56c5dbb52576ef0d9724830af0e76f4097dc0610702af48829"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Effect of person-centred care on antipsychotic drug use in nursing homes (EPCentCare): study protocol for a cluster-randomised controlled trial",
+   "is_header": false,
+   "start": 0,
+   "end": 143
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 145,
+   "end": 156
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 158,
+   "end": 172
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The majority of nursing home residents with dementia experience behavioural and psychological symptoms like apathy, agitation, and anxiety.",
+   "is_header": false,
+   "start": 174,
+   "end": 313
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "According to analyses of prescription prevalence in Germany, antipsychotic drugs are regularly prescribed as first-line treatment of neuropsychiatric symptoms in persons with dementia, although guidelines clearly prioritise non- pharmacological interventions.",
+   "is_header": false,
+   "start": 314,
+   "end": 573
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Frequently, antipsychotic drugs are prescribed for inappropriate reasons and for too long without regular reviewing.",
+   "is_header": false,
+   "start": 574,
+   "end": 690
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The use of antipsychotics is associated with adverse events like increased risk of falling, stroke, and mortality.",
+   "is_header": false,
+   "start": 691,
+   "end": 805
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The aim of the study is to investigate whether a person-centred care approach, successfully evaluated in nursing homes in the United Kingdom, can be implemented in German nursing homes and, in comparison with a control group, can result in a clinically relevant reduction of the proportion of residents with antipsychotic prescriptions.",
+   "is_header": false,
+   "start": 806,
+   "end": 1142
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Methods/design",
+   "is_header": true,
+   "start": 1144,
+   "end": 1162
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The study is a cluster-randomised controlled trial comparing an intervention group (two-day initial training on person-centred care and ongoing training and support programme) with a control group.",
+   "is_header": false,
+   "start": 1164,
+   "end": 1361
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Both study groups will receive, as optimised usual care, a medication review by an experienced psychiatrist/geriatrician providing feedback to the prescribing physician.",
+   "is_header": false,
+   "start": 1362,
+   "end": 1531
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Overall, 36 nursing homes in East, North, and West Germany will be randomised.",
+   "is_header": false,
+   "start": 1532,
+   "end": 1610
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The primary outcome is the proportion of residents receiving at least one antipsychotic prescription (long-term medication) after 12 months of follow- up.",
+   "is_header": false,
+   "start": 1611,
+   "end": 1765
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Secondary outcomes are residents’ quality of life, agitated behaviour, as well as safety parameters like falls and fall-related medical attention.",
+   "is_header": false,
+   "start": 1766,
+   "end": 1912
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "A health economic evaluation and a process evaluation will be performed alongside the study.",
+   "is_header": false,
+   "start": 1913,
+   "end": 2005
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 2007,
+   "end": 2021
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "To improve care, a reduction of the current high prescription rate of antipsychotics in nursing homes by the intervention programme is expected.",
+   "is_header": false,
+   "start": 2023,
+   "end": 2167
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2169,
+   "end": 2191
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "ClinicalTrials.gov:  NCT02295462",
+   "is_header": false,
+   "start": 2193,
+   "end": 2225
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Electronic supplementary material",
+   "is_header": true,
+   "start": 2227,
+   "end": 2264
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "The online version of this article (doi:10.1186/s13012-015-0268-3) contains supplementary material, which is available to authorized users.",
+   "is_header": false,
+   "start": 2266,
+   "end": 2405
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Keywords: Implementation research, Nursing homes, Dementia, Antipsychotic agents, Person-centred care, Behavioural and psychological symptoms of dementia",
+   "is_header": false,
+   "start": 2407,
+   "end": 2560
+  },
+  {
+   "sid": "s0022",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2562,
+   "end": 2575
+  },
+  {
+   "sid": "s0023",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Prescription rates of antipsychotic drugs for residents in German nursing homes are considerably high [1] and have not changed for years [2–5].",
+   "is_header": false,
+   "start": 2577,
+   "end": 2720
+  },
+  {
+   "sid": "s0024",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Recent data show that antipsychotics are prescribed for almost 30 % of German nursing home residents [1].",
+   "is_header": false,
+   "start": 2721,
+   "end": 2826
+  },
+  {
+   "sid": "s0025",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Studies indicate that up to two thirds of antipsychotics for residents are prescribed for inappropriate reasons [6].",
+   "is_header": false,
+   "start": 2827,
+   "end": 2943
+  },
+  {
+   "sid": "s0026",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Furthermore, antipsychotics are often prescribed for too long without carrying out a regular review [7].",
+   "is_header": false,
+   "start": 2944,
+   "end": 3048
+  },
+  {
+   "sid": "s0027",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Both long-term and short-term use of antipsychotics increase mortality compared to non-users [8–10], with cardiac death and infections being the main causes.",
+   "is_header": false,
+   "start": 3049,
+   "end": 3206
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "All antipsychotics are associated with an increased risk of stroke, and the risk might even be higher in patients/residents receiving atypical antipsychotics compared to those receiving conventional antipsychotics [11].",
+   "is_header": false,
+   "start": 3207,
+   "end": 3426
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Adverse effects also include sedation, dizziness and increased risk of falling and fall-related injuries, tremor and rigidity [12–16], worsening of cognitive function [17], and other effects which are most likely to result in reduced quality of life (QoL) and well-being as well as withdrawal from social life and participation.",
+   "is_header": false,
+   "start": 3427,
+   "end": 3755
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Antipsychotics are mostly prescribed to control behavioural and psychological symptoms of dementia (BPSD) [1].",
+   "is_header": false,
+   "start": 3757,
+   "end": 3867
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "BPSD are a meaningful clinical target for interventions since restlessness, agitation, aggression, delusions, apathy, disinhibition, and hallucinations are highly prevalent among residents with dementia [18] and pose a major challenge for nursing home staff, frequently leading to distress in patients and carers [19].",
+   "is_header": false,
+   "start": 3868,
+   "end": 4186
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The majority of residents with dementia experience BPSD at some point of the dementia trajectory, even in early stages of dementia [20, 21].",
+   "is_header": false,
+   "start": 4187,
+   "end": 4327
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These symptoms are highly consistent over the course of five years with a tendency to increase over time [22].",
+   "is_header": false,
+   "start": 4328,
+   "end": 4438
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "International and national clinical practice guidelines recommend that psychological and environmental approaches should be the first treatment option of BPSD [23, 24], since non-pharmacological interventions individually tailored to the person with dementia are effective [25].",
+   "is_header": false,
+   "start": 4439,
+   "end": 4717
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "To meet individual needs of residents and improve their QoL, the person-centred care (PCC) approach seems to be appropriate.",
+   "is_header": false,
+   "start": 4718,
+   "end": 4842
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "One highly recognised concept has been introduced by Kitwood [26, 27].",
+   "is_header": false,
+   "start": 4843,
+   "end": 4913
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The components of this concept are to regard personhood in people with dementia as increasingly concealed rather than lost, to acknowledge the personhood of each individual in all aspects of care, to personalise care and environment, to offer shared decision-making, to interpret behaviour from the viewpoint of the person with dementia, and to prioritise the relationship as much as the care tasks [28].",
+   "is_header": false,
+   "start": 4914,
+   "end": 5318
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Personalised activities were effective at reducing agitation in care home residents [29, 30].",
+   "is_header": false,
+   "start": 5319,
+   "end": 5412
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Drugs should only be used as a last resort and should be discontinued immediately after symptoms vanish or improve over a period of 3 months [31, 32].",
+   "is_header": false,
+   "start": 5413,
+   "end": 5563
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Thus, nursing homes are urgently requested to strive for a decrease of antipsychotics prescribed for BPSD in favour of non-pharmacological treatment [1].",
+   "is_header": false,
+   "start": 5564,
+   "end": 5717
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Systematic reviews [33, 34] indicate that training and support for care home staff reduce prescription of antipsychotics in residents with dementia and can be viable alternatives for managing BPSD.",
+   "is_header": false,
+   "start": 5719,
+   "end": 5916
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The most recent and most rigorous trial [35], which is the basis for the present study, demonstrates the strongest effect without adverse events.",
+   "is_header": false,
+   "start": 5917,
+   "end": 6062
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In addition to a PCC approach, a review of drugs was conducted by an old-age psychiatrist taking part in this study [35].",
+   "is_header": false,
+   "start": 6063,
+   "end": 6184
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "After 12 months, the proportion of residents receiving antipsychotics in the intervention homes (23.0 %) was significantly lower than in the control homes (42.1 %) with an average reduction in antipsychotic use of 19.1 % (95 % confidence interval 0.5 to 37.7 %) [35].",
+   "is_header": false,
+   "start": 6185,
+   "end": 6452
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Summarising, to evaluate the intervention programme by Fossey et al. [35] seems to be the most promising approach, although the programme requires a thorough adaptation to the German long-term care and health system.",
+   "is_header": false,
+   "start": 6454,
+   "end": 6670
+  },
+  {
+   "sid": "s0046",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "Trial objective",
+   "is_header": true,
+   "start": 6672,
+   "end": 6690
+  },
+  {
+   "sid": "s0047",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "The aim of our study is to investigate whether a PCC approach, successfully evaluated in nursing homes in the United Kingdom [35], can be implemented in German nursing homes and, in comparison with a control group, can result in a clinically relevant reduction of the proportion of residents with antipsychotic prescriptions.",
+   "is_header": false,
+   "start": 6692,
+   "end": 7017
+  },
+  {
+   "sid": "s0048",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "Our primary outcome is the proportion of residents with at least one antipsychotic prescription (long-term medication) after 12 months of follow-up.",
+   "is_header": false,
+   "start": 7018,
+   "end": 7166
+  },
+  {
+   "sid": "s0049",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "A further aim is to investigate whether QoL will improve or at least be unchanged as shown by Fossey et al. [35].",
+   "is_header": false,
+   "start": 7168,
+   "end": 7281
+  },
+  {
+   "sid": "s0050",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "In accordance with the results of the primary efficacy study and a Cochrane review [33], we assume that the intervention is not only effective but also does not harm the residents, i.e. dementia-related BPSD will not worsen in the intervention group, and prescription rates of other psychotropic medication as well as the application of physical restraints will not increase.",
+   "is_header": false,
+   "start": 7282,
+   "end": 7657
+  },
+  {
+   "sid": "s0051",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "Therefore, the following secondary outcomes will be evaluated (at 12 months):",
+   "is_header": false,
+   "start": 7658,
+   "end": 7735
+  },
+  {
+   "sid": "s0052",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "* Presence of agitated behaviour,",
+   "is_header": false,
+   "start": 7739,
+   "end": 7772
+  },
+  {
+   "sid": "s0053",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "* Residents’ QoL,",
+   "is_header": false,
+   "start": 7776,
+   "end": 7793
+  },
+  {
+   "sid": "s0054",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "* Median daily dose of antipsychotics in chlorpromazine equivalents,",
+   "is_header": false,
+   "start": 7797,
+   "end": 7865
+  },
+  {
+   "sid": "s0055",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "* Proportion of residents with dementia with antipsychotic prescription,",
+   "is_header": false,
+   "start": 7869,
+   "end": 7941
+  },
+  {
+   "sid": "s0056",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "* Proportion of residents without dementia with antipsychotic prescription,",
+   "is_header": false,
+   "start": 7945,
+   "end": 8020
+  },
+  {
+   "sid": "s0057",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "* Prescription prevalence of other psychotropic drugs (antidepressants, anxiolytic and hypnotic drugs, acetyl-cholinesterase inhibitors),",
+   "is_header": false,
+   "start": 8024,
+   "end": 8161
+  },
+  {
+   "sid": "s0058",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "* Safety parameters are number of falls, fall-related fractures and sutures, fall-related medical attention as well as the proportion of residents with at least one physical restraint (bilateral bedrails, belts, fixed tables, and other measures limiting free body movement), and the number and types of physical restraints.",
+   "is_header": false,
+   "start": 8165,
+   "end": 8488
+  },
+  {
+   "sid": "s0059",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "Additionally, a health economic evaluation will be conducted alongside the study.",
+   "is_header": false,
+   "start": 8490,
+   "end": 8571
+  },
+  {
+   "sid": "s0060",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "A process evaluation will also be performed, aiming to comprehensively analyse the underlying processes as well as the barriers and facilitators of the implementation of this multicomponent intervention, giving special focus to regional differences.",
+   "is_header": false,
+   "start": 8572,
+   "end": 8821
+  },
+  {
+   "sid": "s0061",
+   "section": "Trial objective",
+   "section_path": [
+    "Trial objective"
+   ],
+   "text": "The programme will be implemented in nursing homes in East, North, and West Germany in order to evaluate its supra-regional generalisability.",
+   "is_header": false,
+   "start": 8822,
+   "end": 8963
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design"
+   ],
+   "text": "Methods/design",
+   "is_header": true,
+   "start": 8965,
+   "end": 8982
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design"
+   ],
+   "text": "Study design",
+   "is_header": true,
+   "start": 8984,
+   "end": 9000
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design"
+   ],
+   "text": "The study is a multicentre, cluster-randomised controlled, pragmatic trial using parallel groups with a 1:1 randomisation (on cluster level) and 12 months of follow-up.",
+   "is_header": false,
+   "start": 9002,
+   "end": 9170
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design"
+   ],
+   "text": "Figure 1 displays the study flow.",
+   "is_header": false,
+   "start": 9171,
+   "end": 9204
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design"
+   ],
+   "text": "Fig. 1 Flow chart of EPCentCare",
+   "is_header": false,
+   "start": 9207,
+   "end": 9238
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design"
+   ],
+   "text": "The optimised usual care for both study groups will be a medication review by an experienced geriatrician and/or psychiatrist with feedback to the prescribing physician.",
+   "is_header": false,
+   "start": 9240,
+   "end": 9409
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design"
+   ],
+   "text": "All the general practitioners (GPs), neurologists, and psychiatrists for the study participants will be offered 2 h of continuing medical education on the subject.",
+   "is_header": false,
+   "start": 9410,
+   "end": 9573
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design"
+   ],
+   "text": "For the nursing homes in the intervention group, an educational intervention on PCC and a continuous supervision programme will be conducted.",
+   "is_header": false,
+   "start": 9575,
+   "end": 9716
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Study design"
+   ],
+   "text": "The control group will receive no further intervention other than the optimised usual care.",
+   "is_header": false,
+   "start": 9717,
+   "end": 9808
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment"
+   ],
+   "text": "Participants and recruitment",
+   "is_header": true,
+   "start": 9810,
+   "end": 9842
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "Inclusion and exclusion criteria",
+   "is_header": true,
+   "start": 9844,
+   "end": 9881
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "The study will be performed in 36 nursing homes in the cities/catchment areas of Halle (Saale), Lübeck, and Witten.",
+   "is_header": false,
+   "start": 9883,
+   "end": 9998
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "Individual nursing homes or units working independently within a large nursing home will be defined as a cluster.",
+   "is_header": false,
+   "start": 9999,
+   "end": 10112
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "Inclusion criteria will be nursing homes with at least 50 residents; each participating institution must have sufficient resources (staff, time) to conduct the study, and no special “dementia projects” or other activities potentially influencing the intervention will be allowed.",
+   "is_header": false,
+   "start": 10114,
+   "end": 10393
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "All residents within a cluster will be eligible to participate in the study.",
+   "is_header": false,
+   "start": 10395,
+   "end": 10471
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "Exclusion criteria at the individual level will be:",
+   "is_header": false,
+   "start": 10472,
+   "end": 10523
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "1. Temporary stay in respite care and/or",
+   "is_header": false,
+   "start": 10527,
+   "end": 10567
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Inclusion and exclusion criteria"
+   ],
+   "text": "2. Primary diagnosis of schizophrenia, or bipolar disorder.",
+   "is_header": false,
+   "start": 10571,
+   "end": 10630
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "Recruitment of study centres and study participants",
+   "is_header": true,
+   "start": 10632,
+   "end": 10688
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "In each study region, nursing homes will be randomly selected from the respective nursing home register.",
+   "is_header": false,
+   "start": 10690,
+   "end": 10794
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "These facilities will be invited to take part in the study either via postal mail or telephone.",
+   "is_header": false,
+   "start": 10795,
+   "end": 10890
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "The study will be presented to the directors of the nursing homes, who will decide whether their home will participate.",
+   "is_header": false,
+   "start": 10891,
+   "end": 11010
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "A resident representative or, if not available, a residents’ advocate will be involved in all activities and decisions.",
+   "is_header": false,
+   "start": 11011,
+   "end": 11130
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "All eligible residents or their proxies or legal guardians will receive oral and written information about the aims and purpose of the study as well as all the information required according to good clinical practice (GCP) rules to create informed consent.",
+   "is_header": false,
+   "start": 11132,
+   "end": 11388
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "Questions and additional information about the study will be available from the project staff of the respective study centre, either in person or by phone.",
+   "is_header": false,
+   "start": 11389,
+   "end": 11544
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "Consent may be withdrawn for any reason at any time and without notice, without incurring any disadvantages for the residents.",
+   "is_header": false,
+   "start": 11545,
+   "end": 11671
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "All residents who move into the nursing home during the study period will be eligible to participate too and will be asked for consent.",
+   "is_header": false,
+   "start": 11672,
+   "end": 11807
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "A total of four nursing homes (two facilities each in the intervention group and in the control group) will take part in a controlled pilot study at the study centre in Halle (Saale).",
+   "is_header": false,
+   "start": 11809,
+   "end": 11992
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "The study will be implemented respectively in recruiting phases of four nursing homes per study site with a time shift of 2 months.",
+   "is_header": false,
+   "start": 11993,
+   "end": 12124
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Participants and recruitment",
+    "Recruitment of study centres and study participants"
+   ],
+   "text": "The data collection will end in the last quarter of 2016.",
+   "is_header": false,
+   "start": 12125,
+   "end": 12182
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention"
+   ],
+   "text": "The EPCentCare intervention",
+   "is_header": true,
+   "start": 12184,
+   "end": 12215
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention"
+   ],
+   "text": "The study intervention will consist of four components, depending on group assignment (see Table 1).",
+   "is_header": false,
+   "start": 12217,
+   "end": 12317
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention"
+   ],
+   "text": "Table 1 Components of the study intervention",
+   "is_header": false,
+   "start": 12319,
+   "end": 12367
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "Continuing medical education provided for prescribing physicians (intervention and control group)",
+   "is_header": true,
+   "start": 12369,
+   "end": 12471
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "In Germany, residents of nursing homes have a free choice of medical practitioner.",
+   "is_header": false,
+   "start": 12473,
+   "end": 12555
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "Therefore, the continuing medical education (CME) will address all physicians who are involved in the care of the participating residents of both study groups.",
+   "is_header": false,
+   "start": 12556,
+   "end": 12715
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "The GPs, neurologists, psychiatrists, and geriatricians will take part in a 2-h workshop.",
+   "is_header": false,
+   "start": 12716,
+   "end": 12805
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "Topics of the training will be diagnostics and care for people with dementia as well as non-pharmacological and pharmacological treatment options for people with BPSD.",
+   "is_header": false,
+   "start": 12807,
+   "end": 12974
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "The education content will be prepared in accordance with German national evidence-based clinical practice guidelines [23, 36].",
+   "is_header": false,
+   "start": 12975,
+   "end": 13102
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "Parts of the educational material have been used successfully in former studies [37, 38].",
+   "is_header": false,
+   "start": 13103,
+   "end": 13192
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "The focus will be on psychotropic medications and antipsychotics (e.g. guideline-based recommendations for use, adverse effects/risks, and contraindications).",
+   "is_header": false,
+   "start": 13193,
+   "end": 13351
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "Furthermore, we will present and discuss options for optimising treatment and care for people with BPSD in nursing homes using the example of EPCentCare.",
+   "is_header": false,
+   "start": 13352,
+   "end": 13505
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "All participants will receive written information about the central aspects of the training.",
+   "is_header": false,
+   "start": 13506,
+   "end": 13598
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "Physicians who do not attend the workshop, as well as new physicians joining the project during the study period, will receive written information on the workshop topics.",
+   "is_header": false,
+   "start": 13600,
+   "end": 13770
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Continuing medical education provided for prescribing physicians (intervention and control group)"
+   ],
+   "text": "The workshop will be offered locally at the participating universities.",
+   "is_header": false,
+   "start": 13771,
+   "end": 13842
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Medication review (intervention and control group)"
+   ],
+   "text": "Medication review (intervention and control group)",
+   "is_header": true,
+   "start": 13844,
+   "end": 13899
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Medication review (intervention and control group)"
+   ],
+   "text": "Residents of both study groups with an ongoing antipsychotic prescription will receive a medication review by a consultant psychiatrist or geriatrician.",
+   "is_header": false,
+   "start": 13901,
+   "end": 14053
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Medication review (intervention and control group)"
+   ],
+   "text": "The medication review will be based on residents’ case files and communicated as a written report including specific recommendations to the prescribing physicians.",
+   "is_header": false,
+   "start": 14054,
+   "end": 14217
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Medication review (intervention and control group)"
+   ],
+   "text": "The medication reviews will be carried out at baseline and after 3, 6, and 9 months according to national evidence-based clinical practice guidelines [23, 36], the PRISCUS-list [39] and on the basis of product information documents.",
+   "is_header": false,
+   "start": 14219,
+   "end": 14451
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Medication review (intervention and control group)"
+   ],
+   "text": "The respective relevant data for the psychiatrist/geriatrician will be pseudonymised.",
+   "is_header": false,
+   "start": 14452,
+   "end": 14537
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Medication review (intervention and control group)"
+   ],
+   "text": "The study coordination centre will ensure forwarding of the reviews to the prescribing physicians.",
+   "is_header": false,
+   "start": 14538,
+   "end": 14636
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Information event for the nursing home staff (only intervention group)"
+   ],
+   "text": "Information event for the nursing home staff (only intervention group)",
+   "is_header": true,
+   "start": 14638,
+   "end": 14713
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Information event for the nursing home staff (only intervention group)"
+   ],
+   "text": "All the staff in intervention group homes will receive relevant information about the study in a 60-min presentation.",
+   "is_header": false,
+   "start": 14715,
+   "end": 14832
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Information event for the nursing home staff (only intervention group)"
+   ],
+   "text": "They will get particular information on the topics “antipsychotics for people with BPSD” and “PCC and non- pharmacological interventions”.",
+   "is_header": false,
+   "start": 14833,
+   "end": 14971
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)",
+   "is_header": true,
+   "start": 14973,
+   "end": 15081
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "Based on Fossey et al. [35, 40], selected staff from the nursing homes in the intervention group will be trained and instructed to work as “experts for person-centred care (PCC) for the elderly (EPA)”.",
+   "is_header": false,
+   "start": 15083,
+   "end": 15284
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "The responsibilities of the EPA will be:",
+   "is_header": false,
+   "start": 15285,
+   "end": 15325
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* Identifying organisational needs for change within the institution and opportunities for developing specific aspects of care",
+   "is_header": false,
+   "start": 15329,
+   "end": 15455
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* Planning and supporting the implementation of PCC in the nursing facility.",
+   "is_header": false,
+   "start": 15459,
+   "end": 15535
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* Initiating discussions with colleagues about PCC activities for specific residents.",
+   "is_header": false,
+   "start": 15539,
+   "end": 15624
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* Discussion with colleagues about the medication review or contacting the prescribing physician.",
+   "is_header": false,
+   "start": 15628,
+   "end": 15725
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* Advice and support of colleagues as facilitator and primary contact person for colleagues, relatives, and physicians.",
+   "is_header": false,
+   "start": 15729,
+   "end": 15848
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "The training programme for the EPA will include a 2-day initial workshop on PCC as well as continuous training and support over the 12-month study period.",
+   "is_header": false,
+   "start": 15850,
+   "end": 16004
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "The workshop will take place on two consecutive days at the respective study centre/university.",
+   "is_header": false,
+   "start": 16006,
+   "end": 16101
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "An expert in PCC will present the following content:",
+   "is_header": false,
+   "start": 16102,
+   "end": 16154
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* Introduction to EPCentCare.",
+   "is_header": false,
+   "start": 16158,
+   "end": 16187
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* Antipsychotics in people with BPSD: list of medications, reasons for prescription, side effects, and guideline-based recommendations for use [23, 36, 41].",
+   "is_header": false,
+   "start": 16191,
+   "end": 16347
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* PCC on resident level: according to Kitwood [26, 27], recognising individual residents’ needs and reasons for behaviour [40], dealing with challenging behaviour [25, 29, 40, 42, 43], and reflection of case examples.",
+   "is_header": false,
+   "start": 16351,
+   "end": 16568
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* PCC on institutional level: assessing, supporting, and managing development of PCC in a nursing home [40, 41].",
+   "is_header": false,
+   "start": 16572,
+   "end": 16684
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "* Supervision/support programme [35].",
+   "is_header": false,
+   "start": 16688,
+   "end": 16725
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "The trained experts will be supported during the intervention period by a study nurse specialised in dementia and PCC (continuous in-house training).",
+   "is_header": false,
+   "start": 16727,
+   "end": 16876
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "The supervision may be carried out individually and/or in groups in a minimum time frame of 3 to a maximum of 6 h per month and nursing home.",
+   "is_header": false,
+   "start": 16877,
+   "end": 17018
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "The EPCentCare intervention",
+    "Training and support of “experts for person-centred care for the elderly—EPA” (only intervention group)"
+   ],
+   "text": "As part of the supervision, the EPA will be supported in recognising residents’ needs [40] in implementing PCC plans, in promoting the participation of the residents in activities, and possibly in implementing environmental changes.",
+   "is_header": false,
+   "start": 17019,
+   "end": 17251
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "Cluster-randomisation",
+   "is_header": true,
+   "start": 17253,
+   "end": 17278
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "The randomisation will be carried out on a cluster level.",
+   "is_header": false,
+   "start": 17280,
+   "end": 17337
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "The randomisation list will be computer-generated by an independent external biometrician, who will be blinded to the identity of the participating organisations and residents.",
+   "is_header": false,
+   "start": 17338,
+   "end": 17514
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "Nursing homes will be allocated to the intervention or control group using a balanced block randomisation, stratified by the three regions Halle (Saale), Lübeck, and Witten as well as the time point of the recruiting phase.",
+   "is_header": false,
+   "start": 17515,
+   "end": 17738
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "Because of the low number of homes per stratum (n = 4), no further blocks within the strata are planned.",
+   "is_header": false,
+   "start": 17739,
+   "end": 17843
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "This randomisation list will contain pseudonymous identification numbers for nursing homes and allocation of group A or B.",
+   "is_header": false,
+   "start": 17844,
+   "end": 17966
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "Parallel to this, responsible coordinators of the three study centres will independently determine and document the allocation (intervention group or control group) for group A and group B at study begin, without informing the external biometrician.",
+   "is_header": false,
+   "start": 17968,
+   "end": 18217
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "After completion of the baseline measurement of the corresponding recruiting phase, an independent person from the study centre in Lübeck will electronically (password-protected, encoded https portal) assign the randomisation list and nursing home data for concealed allocation [44] and will inform the nursing homes in written form.",
+   "is_header": false,
+   "start": 18219,
+   "end": 18552
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Cluster-randomisation"
+   ],
+   "text": "After confirmation of group allocation by the nursing homes, the assigning person will inform the coordinator of the respective study centre about the allocation results.",
+   "is_header": false,
+   "start": 18553,
+   "end": 18723
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Blinding"
+   ],
+   "text": "Blinding",
+   "is_header": true,
+   "start": 18725,
+   "end": 18737
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Blinding"
+   ],
+   "text": "Due to the nature of the intervention, blinding of the nursing home staff and the field researchers will not be possible.",
+   "is_header": false,
+   "start": 18739,
+   "end": 18860
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Blinding"
+   ],
+   "text": "However, the biostatistician, who will not be involved in conducting the study, will perform a step-wise statistical analysis blinded towards the group allocation of residents and clusters: (1) A blinded review of data without the nursing home IDs and group allocation will be carried out; depending on data structure, necessary adaptations of statistical analysis procedure will be performed.",
+   "is_header": false,
+   "start": 18861,
+   "end": 19254
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Blinding"
+   ],
+   "text": "(2) Nursing home IDs and group allocation (group A or group B) are added to the data; group specific analyses will be carried out.",
+   "is_header": false,
+   "start": 19255,
+   "end": 19385
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Blinding"
+   ],
+   "text": "(3) A or B will be unblinded after completion of the final analysis.",
+   "is_header": false,
+   "start": 19386,
+   "end": 19454
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Blinding"
+   ],
+   "text": "The psychiatrists/geriatricians performing the medication review are also blinded towards group allocation.",
+   "is_header": false,
+   "start": 19456,
+   "end": 19563
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Blinding"
+   ],
+   "text": "Additionally, research assistants assessing the primary endpoint will be blinded towards group allocation.",
+   "is_header": false,
+   "start": 19564,
+   "end": 19670
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Blinding"
+   ],
+   "text": "Data entry will be carried out without knowledge about the group allocation of the clusters.",
+   "is_header": false,
+   "start": 19671,
+   "end": 19763
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures"
+   ],
+   "text": "Measures",
+   "is_header": true,
+   "start": 19765,
+   "end": 19777
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Institutional level"
+   ],
+   "text": "Institutional level",
+   "is_header": true,
+   "start": 19779,
+   "end": 19803
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Institutional level"
+   ],
+   "text": "The description of the participating nursing homes, data on general characteristics, staff characteristics, characteristics of living environment, and living and care concept according to Palm et al. [45] will be gathered from the nursing home director before randomisation.",
+   "is_header": false,
+   "start": 19805,
+   "end": 20079
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Institutional level"
+   ],
+   "text": "The proportion of eligible residents receiving an antipsychotic prescription will be recorded at baseline and after 12 months.",
+   "is_header": false,
+   "start": 20080,
+   "end": 20206
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "Resident level",
+   "is_header": true,
+   "start": 20208,
+   "end": 20227
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "Five measurement points are scheduled in the study: baseline assessment and measurements after 3, 6, 9, and 12 months (see Table 2).",
+   "is_header": false,
+   "start": 20229,
+   "end": 20361
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "Table 2 Measurements at resident level",
+   "is_header": false,
+   "start": 20363,
+   "end": 20405
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "At baseline (t0), socio-demographic and clinical data will be assessed from all included residents and will be documented in a case report form (CRF).",
+   "is_header": false,
+   "start": 20407,
+   "end": 20557
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "Residents’ QoL will be measured at t0 and t4 using the German version [46] of a QoL instrument which is also suitable for residents with dementia.",
+   "is_header": false,
+   "start": 20559,
+   "end": 20705
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "The validated instrument Quality of life-Alzheimer’s disease—QoL-AD [47, 48] comprises 13 items with 4-point Likert scales for self or proxy assessment (total score ranges from 13 to 52, higher scores mean higher QoL).",
+   "is_header": false,
+   "start": 20706,
+   "end": 20924
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "Self- assessment will be performed by short interviews with the residents; proxy assessment will be conducted by nursing staff.",
+   "is_header": false,
+   "start": 20925,
+   "end": 21052
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "To determine a cut-off point for the QoL-AD self or proxy assessment tool, the validated Dementia Screening Scale (DSS) [49] will be used as a cognition test (internal consistency: Cronbach’s alpha = 0.94).",
+   "is_header": false,
+   "start": 21054,
+   "end": 21260
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "For this purpose, nursing staff will have to evaluate different aspects of cognitive function regarding seven items with 3-point Likert scales in the domains “memory” and “orientation” over the last 4 weeks (total score ranges from 0 to 14; higher scores indicate more severe cognitive impairment).",
+   "is_header": false,
+   "start": 21261,
+   "end": 21559
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "As the test will be used to decide if a QoL-AD self-assessment is feasible, we will use a cut-off point of >4 (specificity 88.8 %, sensitivity 84.2 %) [49].",
+   "is_header": false,
+   "start": 21560,
+   "end": 21716
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "Agitated behaviour as one aspect of BPSD will be assessed with a German version [50] of the Cohen-Mansfield Agitation Inventory (CMAI) [51–53] (measurement points t0 and t4).",
+   "is_header": false,
+   "start": 21718,
+   "end": 21892
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "The CMAI is a caregiver rating instrument with good psychometric properties of the original version [52] and will be performed by interviewing the nursing staff.",
+   "is_header": false,
+   "start": 21893,
+   "end": 22054
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "The scale consists of 25 items of agitated behaviours, each rated on a 7-point scale of frequency of occurrence over the last 2 weeks (total score ranges from 25 to 175, higher scores mean higher frequencies of manifestation).",
+   "is_header": false,
+   "start": 22055,
+   "end": 22281
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "To analyse the proportion of residents receiving an antipsychotic prescription, the median daily dose of antipsychotic drugs in chlorpromazine equivalents, and the prescription prevalence of other psychotropic drugs, the following data will be gathered: (1) prescriptions of antipsychotics (long- term and pro re nata (PRN) medication) from routine documentation at t1, t2, t3, and t4 retrospectively for the last 3 months: registered trade name or agent, dose, and prescription period; (2) current prescriptions of other psychotropic drugs (long-term and PRN medication) from routine documentation at the time point of t1, t2, t3, and t4: registered trade name or agent, and dose.",
+   "is_header": false,
+   "start": 22283,
+   "end": 22964
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "Additionally, safety and/or adverse outcome parameters like falls, fall- related fractures and sutures, fall-related medical attention, as well as the number and types of physical restraints [2] will be documented at t1, t2, t3, and t4 retrospectively for the last 3 months, using data extracted from routine documentation.",
+   "is_header": false,
+   "start": 22966,
+   "end": 23289
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "New participants during the study period will be assessed at the next measurement point after their nursing home admission: socio-demographic and clinical data, QoL and cognition (QoL-AD, DSS), and agitated behaviour (CMAI) at this point will be regarded as baseline data of the new participant.",
+   "is_header": false,
+   "start": 23291,
+   "end": 23586
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Resident level"
+   ],
+   "text": "Medication data and safety parameters since nursing home admission will also be documented retrospectively.",
+   "is_header": false,
+   "start": 23587,
+   "end": 23694
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Data for medication reviews"
+   ],
+   "text": "Data for medication reviews",
+   "is_header": true,
+   "start": 23696,
+   "end": 23728
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Data for medication reviews"
+   ],
+   "text": "For residents with an antipsychotic prescription at the point of measurement (t0 to t3), we will assess all antipsychotic prescriptions during the last 3 months and provide the psychiatrist/geriatrician with this information for the medication review.",
+   "is_header": false,
+   "start": 23730,
+   "end": 23981
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Data for medication reviews"
+   ],
+   "text": "All data for medication reviews are summarised in Table 3.",
+   "is_header": false,
+   "start": 23983,
+   "end": 24041
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Measures",
+    "Data for medication reviews"
+   ],
+   "text": "Table 3 Summary of data for medication reviews",
+   "is_header": false,
+   "start": 24043,
+   "end": 24093
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Process evaluation"
+   ],
+   "text": "Process evaluation",
+   "is_header": true,
+   "start": 24095,
+   "end": 24117
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Process evaluation"
+   ],
+   "text": "Since we will be investigating a complex intervention, a detailed process evaluation is essential [54, 55].",
+   "is_header": false,
+   "start": 24119,
+   "end": 24226
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Process evaluation"
+   ],
+   "text": "Process evaluation outcomes will be collected according to a framework for cluster-randomised trials of complex interventions suggested by Grant et al. [56].",
+   "is_header": false,
+   "start": 24227,
+   "end": 24384
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Process evaluation"
+   ],
+   "text": "Different methods will be used for data collection alongside the study: investigators’ documentation, questionnaires on staff knowledge and self-efficacy, structured interviews, and in-depth interviews with staff, residents, and their relatives.",
+   "is_header": false,
+   "start": 24385,
+   "end": 24630
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Process evaluation"
+   ],
+   "text": "A detailed protocol is under preparation.",
+   "is_header": false,
+   "start": 24631,
+   "end": 24672
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Health economic evaluation"
+   ],
+   "text": "Health economic evaluation",
+   "is_header": true,
+   "start": 24674,
+   "end": 24704
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Health economic evaluation"
+   ],
+   "text": "The objective of the economic evaluation is to estimate the cost-effectiveness of the intervention in terms of additional costs per additional resident not receiving an antipsychotic prescription.",
+   "is_header": false,
+   "start": 24706,
+   "end": 24902
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Health economic evaluation"
+   ],
+   "text": "The economic evaluation will be performed from the perspective of the German social insurance (statutory health insurance and long-term care insurance).",
+   "is_header": false,
+   "start": 24903,
+   "end": 25055
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Health economic evaluation"
+   ],
+   "text": "To this end, an incremental cost-effectiveness ratio (ICER) will be calculated, i.e. the ratio of the difference in costs between intervention and control group divided by the difference in the proportion of residents without a psychotropic medication gained in each group.",
+   "is_header": false,
+   "start": 25056,
+   "end": 25329
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Health economic evaluation"
+   ],
+   "text": "A detailed description of the health economic evaluation can be found in Additional file 1.",
+   "is_header": false,
+   "start": 25331,
+   "end": 25422
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "Sample size calculation",
+   "is_header": true,
+   "start": 25424,
+   "end": 25451
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "The primary endpoint of the study is the proportion of residents with at least one antipsychotic prescription after 12 months (t4).",
+   "is_header": false,
+   "start": 25453,
+   "end": 25584
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "The following sample size estimation was performed as described in Donner & Klar [57] for the cluster- adjusted χ2-test.",
+   "is_header": false,
+   "start": 25585,
+   "end": 25705
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "Based on recent prevalence data, we expect a baseline prevalence of antipsychotic prescription of 30 % [2].",
+   "is_header": false,
+   "start": 25706,
+   "end": 25813
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "Due to the measures of optimised usual care in the control group and based on the study by Fossey et al. [35], we expect the prevalence in the control group to decline slightly to 26 % after 12 months.",
+   "is_header": false,
+   "start": 25814,
+   "end": 26015
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "We expect a relative risk reduction of approximately 50 % regarding antipsychotic prescription in the intervention group.",
+   "is_header": false,
+   "start": 26016,
+   "end": 26137
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "Assuming a significance level of 5 % (α = 0.05), a two-sided test for proportions, and an intra-class correlation coefficient (ICCC) of 0.05, an average cluster size of 65 nursing home residents, 15 clusters are required per group to detect a 12 % difference in proportions from 26 % of the control group at 12 months with 90 % power (β = 0.10).",
+   "is_header": false,
+   "start": 26139,
+   "end": 26484
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "Presuming that six nursing homes might drop out, 36 clusters with a total of 2340 residents will be needed.",
+   "is_header": false,
+   "start": 26485,
+   "end": 26592
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "We expect 25 % of residents with early study termination due to death or moving; the other 75 % of residents of the baseline population we expect to be still living in the nursing home and to be available for the 12-month follow- up assessment.",
+   "is_header": false,
+   "start": 26594,
+   "end": 26838
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "As the outcome, the analyses will focus on the group of residents living in the nursing homes after 12 months.",
+   "is_header": false,
+   "start": 26839,
+   "end": 26949
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Sample size calculation"
+   ],
+   "text": "Assuming that new residents will all be willing to participate in the study, this will not affect the sample size.",
+   "is_header": false,
+   "start": 26950,
+   "end": 27064
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "Statistical analysis",
+   "is_header": true,
+   "start": 27066,
+   "end": 27090
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "No interim analysis will be performed.",
+   "is_header": false,
+   "start": 27092,
+   "end": 27130
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "Analysis will be based on the intention-to-treat principle.",
+   "is_header": false,
+   "start": 27131,
+   "end": 27190
+  },
+  {
+   "sid": "s0201",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "The analysis will be done at the resident level.",
+   "is_header": false,
+   "start": 27191,
+   "end": 27239
+  },
+  {
+   "sid": "s0202",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "For the primary outcome measure, i.e. the proportion of residents with at least one antipsychotic prescription after 12 months, proportions will be compared between the intervention group and control group, using a two-sided cluster-adjusted χ2-test at a level of significance of α = 0.05 [57].",
+   "is_header": false,
+   "start": 27241,
+   "end": 27535
+  },
+  {
+   "sid": "s0203",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "Corresponding cluster-adjusted 95 % confidence intervals will be calculated.",
+   "is_header": false,
+   "start": 27536,
+   "end": 27612
+  },
+  {
+   "sid": "s0204",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "Furthermore, to investigate the time course of the intervention effect, including all the residents observed after 3, 6, 9, or 12 months, drug prescriptions of antipsychotics per resident after 3, 6, 9, and 12 months will be analysed as a dependent variable in a generalised linear mixed (logistic) model with the intervention as a fixed effect, clusters as a random effect, and using covariance patterns to adjust for repeated measurement.",
+   "is_header": false,
+   "start": 27613,
+   "end": 28053
+  },
+  {
+   "sid": "s0205",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "This will be done as a secondary analysis.",
+   "is_header": false,
+   "start": 28054,
+   "end": 28096
+  },
+  {
+   "sid": "s0206",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "For the secondary outcome measures, linear mixed models or generalised linear mixed methods will be used, adjusting for clusters by random effects.",
+   "is_header": false,
+   "start": 28098,
+   "end": 28245
+  },
+  {
+   "sid": "s0207",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "Subgroup analyses using linear mixed models will be performed for gender and cognitive status.",
+   "is_header": false,
+   "start": 28246,
+   "end": 28340
+  },
+  {
+   "sid": "s0208",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "The analysis of all secondary outcomes is interpreted exploratively and not confirmatively.",
+   "is_header": false,
+   "start": 28341,
+   "end": 28432
+  },
+  {
+   "sid": "s0209",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Statistical analysis"
+   ],
+   "text": "A detailed description of the statistical analysis can be found in Additional file 2.",
+   "is_header": false,
+   "start": 28434,
+   "end": 28519
+  },
+  {
+   "sid": "s0210",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "Data management",
+   "is_header": true,
+   "start": 28521,
+   "end": 28540
+  },
+  {
+   "sid": "s0211",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "Study data will be recorded, pseudonymised in paper form in the nursing homes, and electronically stored afterwards.",
+   "is_header": false,
+   "start": 28542,
+   "end": 28658
+  },
+  {
+   "sid": "s0212",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "The personal data of the study participants (name, birthday, etc.) will be kept separately from the study data.",
+   "is_header": false,
+   "start": 28659,
+   "end": 28770
+  },
+  {
+   "sid": "s0213",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "All participating nursing homes will also receive a pseudonymous identification number.",
+   "is_header": false,
+   "start": 28771,
+   "end": 28858
+  },
+  {
+   "sid": "s0214",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "Key lists will be stored separately from the study data and will be deleted after final validation of the analytical data set and data freezing.",
+   "is_header": false,
+   "start": 28859,
+   "end": 29003
+  },
+  {
+   "sid": "s0215",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "Data will be entered electronically at the study centre in Lübeck.",
+   "is_header": false,
+   "start": 29005,
+   "end": 29071
+  },
+  {
+   "sid": "s0216",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "The data matrix will be based on the codebook created prior to the study.",
+   "is_header": false,
+   "start": 29072,
+   "end": 29145
+  },
+  {
+   "sid": "s0217",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "The questionnaires will be read electronically by a scanner-based software (TeleForm®).",
+   "is_header": false,
+   "start": 29146,
+   "end": 29233
+  },
+  {
+   "sid": "s0218",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "During scanning and electronic recording, a plausibility check will be performed.",
+   "is_header": false,
+   "start": 29234,
+   "end": 29315
+  },
+  {
+   "sid": "s0219",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "Written requests will follow in the case of unclear data or lack of data.",
+   "is_header": false,
+   "start": 29316,
+   "end": 29389
+  },
+  {
+   "sid": "s0220",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "Unclearly placed check marks and text fields will be checked and corrected manually.",
+   "is_header": false,
+   "start": 29390,
+   "end": 29474
+  },
+  {
+   "sid": "s0221",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "To ensure data quality, important data (e.g. antipsychotic prescription) will be checked by hand.",
+   "is_header": false,
+   "start": 29475,
+   "end": 29572
+  },
+  {
+   "sid": "s0222",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "Changes and corrections to the database will be clearly documented.",
+   "is_header": false,
+   "start": 29573,
+   "end": 29640
+  },
+  {
+   "sid": "s0223",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "After data freezing, no further data changes will be possible.",
+   "is_header": false,
+   "start": 29641,
+   "end": 29703
+  },
+  {
+   "sid": "s0224",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Data management"
+   ],
+   "text": "Data entry will be performed within 1 month after recording.",
+   "is_header": false,
+   "start": 29704,
+   "end": 29764
+  },
+  {
+   "sid": "s0225",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quality assurance"
+   ],
+   "text": "Quality assurance",
+   "is_header": true,
+   "start": 29766,
+   "end": 29787
+  },
+  {
+   "sid": "s0226",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quality assurance"
+   ],
+   "text": "The study will be planned, implemented, and evaluated in accordance with the principles of good clinical practice (ICH-GCP) [58] and the Declaration of Helsinki [59].",
+   "is_header": false,
+   "start": 29789,
+   "end": 29955
+  },
+  {
+   "sid": "s0227",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quality assurance"
+   ],
+   "text": "A concordant study procedure in all three study centres will be ensured by a central external audit.",
+   "is_header": false,
+   "start": 29957,
+   "end": 30057
+  },
+  {
+   "sid": "s0228",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quality assurance"
+   ],
+   "text": "Data monitoring will increase the credibility of the study and help to improve data collection and archiving procedures.",
+   "is_header": false,
+   "start": 30058,
+   "end": 30178
+  },
+  {
+   "sid": "s0229",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Quality assurance"
+   ],
+   "text": "It will be carried out according to a data-monitoring manual which follows GCP and which has been developed and applied in a former study [60].",
+   "is_header": false,
+   "start": 30179,
+   "end": 30322
+  },
+  {
+   "sid": "s0230",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination policy"
+   ],
+   "text": "Dissemination policy",
+   "is_header": true,
+   "start": 30324,
+   "end": 30348
+  },
+  {
+   "sid": "s0231",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination policy"
+   ],
+   "text": "We plan to publish the study results in a peer-reviewed, Medline-listed journal.",
+   "is_header": false,
+   "start": 30350,
+   "end": 30430
+  },
+  {
+   "sid": "s0232",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination policy"
+   ],
+   "text": "All results will be reported referring to this study protocol and to the CONSORT statement extended to cluster-randomised trials [61] as well as to CReDECI [62].",
+   "is_header": false,
+   "start": 30431,
+   "end": 30592
+  },
+  {
+   "sid": "s0233",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Dissemination policy"
+   ],
+   "text": "We will set up a German-language homepage for reporting the study results and accessing all materials, including the intervention programme, after the end of trial.",
+   "is_header": false,
+   "start": 30594,
+   "end": 30758
+  },
+  {
+   "sid": "s0234",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethical and legal considerations"
+   ],
+   "text": "Ethical and legal considerations",
+   "is_header": true,
+   "start": 30760,
+   "end": 30796
+  },
+  {
+   "sid": "s0235",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethical and legal considerations"
+   ],
+   "text": "This project has received ethical approval from the ethics committee of the Medical Faculty, Martin Luther University Halle-Wittenberg, Germany (no. 2014–101), as well as from the ethics committees of the Universities of Lübeck (no. 14–239) and Witten/Herdecke (no. 133/2014).",
+   "is_header": false,
+   "start": 30798,
+   "end": 31074
+  },
+  {
+   "sid": "s0236",
+   "section": "Methods/design",
+   "section_path": [
+    "Methods/design",
+    "Ethical and legal considerations"
+   ],
+   "text": "All ethics committees will be informed immediately about any protocol amendments and serious or unexpected adverse events as well as a premature end of the study.",
+   "is_header": false,
+   "start": 31075,
+   "end": 31237
+  },
+  {
+   "sid": "s0237",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 31239,
+   "end": 31252
+  },
+  {
+   "sid": "s0238",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Based on previous study results [2, 35], we do not expect any risks for the participating residents.",
+   "is_header": false,
+   "start": 31254,
+   "end": 31354
+  },
+  {
+   "sid": "s0239",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The intervention programme has been tested successfully in the United Kingdom, and the discontinuation of antipsychotics showed no negative consequences [35].",
+   "is_header": false,
+   "start": 31355,
+   "end": 31513
+  },
+  {
+   "sid": "s0240",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Systematic reviews support only a short- term antipsychotic treatment, because of the significant adverse effects and a lack of evidence for prolonged prescription [17, 31].",
+   "is_header": false,
+   "start": 31514,
+   "end": 31687
+  },
+  {
+   "sid": "s0241",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We expect that the intervention programme will reduce the current high prescription rate of antipsychotics in nursing homes.",
+   "is_header": false,
+   "start": 31688,
+   "end": 31812
+  },
+  {
+   "sid": "s0242",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "Trial status",
+   "is_header": true,
+   "start": 31814,
+   "end": 31830
+  },
+  {
+   "sid": "s0243",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "The pilot phase of the study has been started.",
+   "is_header": false,
+   "start": 31832,
+   "end": 31878
+  },
+  {
+   "sid": "s0244",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 31880,
+   "end": 31890
+  },
+  {
+   "sid": "s0245",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "This research is funded by the German Federal Ministry of Education and Research (BMBF grant 01GY1335A, 01GY1335B, 01GY1335C).",
+   "is_header": false,
+   "start": 31892,
+   "end": 32018
+  },
+  {
+   "sid": "s0246",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "The funding institution will not interfere in any part of the study.",
+   "is_header": false,
+   "start": 32019,
+   "end": 32087
+  },
+  {
+   "sid": "s0247",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 32089,
+   "end": 32105
+  },
+  {
+   "sid": "s0248",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "BPSD| Behavioural and psychological symptoms of dementia",
+   "is_header": false,
+   "start": 32106,
+   "end": 32162
+  },
+  {
+   "sid": "s0249",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 32163,
+   "end": 32170
+  },
+  {
+   "sid": "s0250",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CMAI| Cohen-Mansfield Agitation Inventory",
+   "is_header": false,
+   "start": 32171,
+   "end": 32212
+  },
+  {
+   "sid": "s0251",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CME| Continuing medical education",
+   "is_header": false,
+   "start": 32213,
+   "end": 32246
+  },
+  {
+   "sid": "s0252",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CRF| Case report form",
+   "is_header": false,
+   "start": 32247,
+   "end": 32268
+  },
+  {
+   "sid": "s0253",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "DSS| Dementia Screening Scale",
+   "is_header": false,
+   "start": 32269,
+   "end": 32298
+  },
+  {
+   "sid": "s0254",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "EPA| Experts for person-centred care for the elderly",
+   "is_header": false,
+   "start": 32299,
+   "end": 32351
+  },
+  {
+   "sid": "s0255",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "EPCentCare| Effect of person-centred care on antipsychotic drug use in nursing homes (acronym of the study)",
+   "is_header": false,
+   "start": 32352,
+   "end": 32459
+  },
+  {
+   "sid": "s0256",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "GP| General practitioner",
+   "is_header": false,
+   "start": 32460,
+   "end": 32484
+  },
+  {
+   "sid": "s0257",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ICCC| Intra-class correlation coefficient",
+   "is_header": false,
+   "start": 32485,
+   "end": 32526
+  },
+  {
+   "sid": "s0258",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ICER| Incremental cost-effectiveness ratio",
+   "is_header": false,
+   "start": 32527,
+   "end": 32569
+  },
+  {
+   "sid": "s0259",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ICH-GCP| International Conference on Harmonisation—good clinical practice",
+   "is_header": false,
+   "start": 32570,
+   "end": 32643
+  },
+  {
+   "sid": "s0260",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PCC| Person-centred care",
+   "is_header": false,
+   "start": 32644,
+   "end": 32668
+  },
+  {
+   "sid": "s0261",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PRN| Pro re nata (“when required”)",
+   "is_header": false,
+   "start": 32669,
+   "end": 32703
+  },
+  {
+   "sid": "s0262",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "QoL| Quality of life",
+   "is_header": false,
+   "start": 32704,
+   "end": 32724
+  },
+  {
+   "sid": "s0263",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "QoL-AD| Quality of life in Alzheimer’s disease",
+   "is_header": false,
+   "start": 32725,
+   "end": 32771
+  },
+  {
+   "sid": "s0264",
+   "section": "",
+   "section_path": [
+    ""
+   ],
+   "text": "",
+   "is_header": true,
+   "start": 32773,
+   "end": 32775
+  },
+  {
+   "sid": "s0265",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Additional files",
+   "is_header": true,
+   "start": 32777,
+   "end": 32797
+  },
+  {
+   "sid": "s0266",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Additional file 1:(94K, pdf)",
+   "is_header": false,
+   "start": 32799,
+   "end": 32827
+  },
+  {
+   "sid": "s0267",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Detailed description of the health economic evaluation.",
+   "is_header": false,
+   "start": 32829,
+   "end": 32884
+  },
+  {
+   "sid": "s0268",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Additional file 2:(122K, pdf)",
+   "is_header": false,
+   "start": 32886,
+   "end": 32915
+  },
+  {
+   "sid": "s0269",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional files"
+   ],
+   "text": "Detailed description of the statistical analysis.",
+   "is_header": false,
+   "start": 32917,
+   "end": 32966
+  },
+  {
+   "sid": "s0270",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Footnotes",
+   "is_header": true,
+   "start": 32968,
+   "end": 32980
+  },
+  {
+   "sid": "s0271",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Competing interests",
+   "is_header": false,
+   "start": 32982,
+   "end": 33001
+  },
+  {
+   "sid": "s0272",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 33003,
+   "end": 33061
+  },
+  {
+   "sid": "s0273",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": false,
+   "start": 33063,
+   "end": 33085
+  },
+  {
+   "sid": "s0274",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "GM, SK, AS, HCV, and EM initiated the study proposal and obtained funding.",
+   "is_header": false,
+   "start": 33087,
+   "end": 33161
+  },
+  {
+   "sid": "s0275",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "All the authors were responsible for conception and design of the final study protocol.",
+   "is_header": false,
+   "start": 33162,
+   "end": 33249
+  },
+  {
+   "sid": "s0276",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "GM is the coordinator of the multicentre collaboration and is the responsible investigator of the study centre in Halle (Saale), SK is the responsible investigator in Lübeck, and AS in Witten.",
+   "is_header": false,
+   "start": 33250,
+   "end": 33442
+  },
+  {
+   "sid": "s0277",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "CR, AB, and SF will implement the study protocol in Halle (Saale), EMF and KB in Lübeck, and SL in Witten.",
+   "is_header": false,
+   "start": 33443,
+   "end": 33549
+  },
+  {
+   "sid": "s0278",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "HCV, EM, and UW provide scientific advice.",
+   "is_header": false,
+   "start": 33550,
+   "end": 33592
+  },
+  {
+   "sid": "s0279",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "BH is the responsible biostatistician of the study, has conducted the sample size calculation, and planned the statistical analyses.",
+   "is_header": false,
+   "start": 33593,
+   "end": 33725
+  },
+  {
+   "sid": "s0280",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "AI and CMD are responsible for the health economic evaluation.",
+   "is_header": false,
+   "start": 33726,
+   "end": 33788
+  },
+  {
+   "sid": "s0281",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "CR was responsible for the drafting of the manuscript and was supported by AB and SF.",
+   "is_header": false,
+   "start": 33789,
+   "end": 33874
+  },
+  {
+   "sid": "s0282",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "All the authors contributed to refinement of the manuscript and made substantial intellectual contributions, read and approved the final manuscript.",
+   "is_header": false,
+   "start": 33875,
+   "end": 34023
+  },
+  {
+   "sid": "s0283",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 34025,
+   "end": 34051
+  },
+  {
+   "sid": "s0284",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Christin Richter, Email: ed.ellah-inu.nizidem@rethcir.nitsirhc.",
+   "is_header": false,
+   "start": 34053,
+   "end": 34116
+  },
+  {
+   "sid": "s0285",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Almuth Berg, Email: ed.ellah-inu.nizidem@greb.htumla.",
+   "is_header": false,
+   "start": 34118,
+   "end": 34171
+  },
+  {
+   "sid": "s0286",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Steffen Fleischer, Email: ed.ellah-inu.nizidem@rehcsielf.neffets.",
+   "is_header": false,
+   "start": 34173,
+   "end": 34238
+  },
+  {
+   "sid": "s0287",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Sascha Köpke, Email: ed.hsku@ekpeok.ahcsas.",
+   "is_header": false,
+   "start": 34240,
+   "end": 34283
+  },
+  {
+   "sid": "s0288",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Katrin Balzer, Email: ed.hsku@rezlab.nirtak.",
+   "is_header": false,
+   "start": 34285,
+   "end": 34329
+  },
+  {
+   "sid": "s0289",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Eva-Maria Fick, Email: ed.hsku@kcif.airam-ave.",
+   "is_header": false,
+   "start": 34331,
+   "end": 34377
+  },
+  {
+   "sid": "s0290",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Andreas Sönnichsen, Email: ed.hw-inu@neshcinneos.saerdna.",
+   "is_header": false,
+   "start": 34379,
+   "end": 34436
+  },
+  {
+   "sid": "s0291",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Susanne Löscher, Email: ed.hw-inu@rehcseol.ennasus.",
+   "is_header": false,
+   "start": 34438,
+   "end": 34489
+  },
+  {
+   "sid": "s0292",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Horst Christian Vollmar, Email: ed.frodlesseud-inu.dem@ramllov.tsroh.",
+   "is_header": false,
+   "start": 34491,
+   "end": 34560
+  },
+  {
+   "sid": "s0293",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Burkhard Haastert, Email: ed.acitsitatsidem@tretsaah.",
+   "is_header": false,
+   "start": 34562,
+   "end": 34615
+  },
+  {
+   "sid": "s0294",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Andrea Icks, Email: ed.frodlesseud-inu@skci.aerdna.",
+   "is_header": false,
+   "start": 34617,
+   "end": 34668
+  },
+  {
+   "sid": "s0295",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Charalabos-Markos Dintsios, Email: ed.uhh@soistnid.",
+   "is_header": false,
+   "start": 34670,
+   "end": 34721
+  },
+  {
+   "sid": "s0296",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Eva Mann, Email: ta.lov@nnamave.",
+   "is_header": false,
+   "start": 34723,
+   "end": 34755
+  },
+  {
+   "sid": "s0297",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Ursula Wolf, Email: ed.ellah-ku@sbocaj-flow.alusru.",
+   "is_header": false,
+   "start": 34757,
+   "end": 34808
+  },
+  {
+   "sid": "s0298",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Gabriele Meyer, Email: ed.ellah-inu.nizidem@reyem.eleirbag.",
+   "is_header": false,
+   "start": 34810,
+   "end": 34869
+  }
+ ],
+ "title": "Effect of person-centred care on antipsychotic drug use in nursing homes (EPCentCare): study protocol for a cluster-randomised controlled trial"
+}

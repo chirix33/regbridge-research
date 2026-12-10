@@ -1,0 +1,14 @@
+# The API function (vercel.json -> main.py) ships the backend, data/ and the stored results/rg/**.
+# Do not list frontend/ here: the web project deploys from frontend/ with its own vercel.json.
+backend/tests
+paper
+docs
+scripts
+.venv
+.git
+**/__pycache__
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/.vite
+**/node_modules

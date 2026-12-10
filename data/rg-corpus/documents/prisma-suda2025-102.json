@@ -1,0 +1,808 @@
+{
+ "doc_id": "prisma-suda2025-102",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Hydrocortisone for Preventing Adverse Drug Reactions to Snake Antivenom: A Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Suda2025_102",
+  "cohort": "suda2025",
+  "pmcid": "PMC9054406",
+  "doi": "10.1155/2022/6151206",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "22a62be7942ff30a6e53b25a400d279a80e68b806397f924fda4de6ac8f7a9ff",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/suda2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Suda et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "unclear",
+  "prisma_era_basis": "cites neither; published 2021 or later"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Hydrocortisone for Preventing Adverse Drug Reactions to Snake Antivenom: A Meta-Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Objective"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Pretreatment with hydrocortisone (prehydrocortisone) has been used to protect against adverse drug reactions (ADRs) following antivenom administration after snakebite."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "However, controversial results have been reported in studies evaluating its efficacy."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Herein, we conducted a meta-analysis to evaluate the effect of prehydrocortisone on the risk of ADRs."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "We conducted a systematic search of PubMed, Embase, and Cochrane for relevant studies on the literature published up to December 6, 2020, with no language restrictions."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Premedications, including hydrocortisone with or without other drugs, were compared with placebo or no premedication."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Our primary end point was the risk of ADRs, which was reported as the number of patients who developed ADRs divided by the total number of snakebite patients administered with antivenom separately for the prehydrocortisone and control groups for each study."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "We evaluated pooled data using of a random-effects model."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "Results"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Among 831 identified studies, 4 were eligible and included in our analysis (N = 1348 participants)."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "Upon combining all eight comparisons from the four selected studies, the overall pooled odds ratio (OR) for ADRs was 0.47 (95% CI 0.19, 1.17; p=0.11; I2 = 68%)."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "When the analysis was restricted to only articles using hydrocortisone with other drugs, the pooled OR was 0.19 (95% CI 0.05, 0.75; p=0.02; I2 = 55%)."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "The result was not statistically significant when the analysis was restricted to studies using prehydrocortisone alone, or randomized controlled designs, or cohorts."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "Our study was limited by heterogeneity, quality, and a paucity of data."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Conclusions"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "The findings in this study revealed that prehydrocortisone alone was ineffective."
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "text": "However, the substantial beneficial effect of prehydrocortisone combinations with premedications (injectable antihistamines or adrenaline) used against ADRs cannot be excluded."
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "text": "Therefore, the use of prehydrocortisone combinations with premedications (injectable antihistamines or adrenaline) as a prophylaxis may reduce the ADRs to antivenom."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "Snakebite is an important public health issue in many tropical and subtropical agricultural communities in developing countries [1]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "Antivenom has been used to manage snakebites since its development in 1898 by Albert Calmette in Vietnam [2], and effective antivenom remains the only specific therapy for snakebite envenomation."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "However, in addition to the desired therapeutic effects, antivenoms result in adverse drug reactions (ADRs), including life-threatening anaphylaxis and cardiorespiratory emergences [3]."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "Unfortunately, ADRs are unreliable and not predictive based on sensitivity tests for the occurrence of early reactions and severe systemic anaphylaxis [4]."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "Acute ADR rates (ranging within 30%–81%) after antivenom administration are commonly reported in certain parts of the tropics [5–8]."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "Among them, life-threatening ADRs ranged from 13% to 35% [5, 6, 9, 10]."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "In areas, where snakebite is common, qualified workers and equipment are often lacking in health facilities."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "It is desirable to take actions to safely reduce the risk of ADRs of antivenom."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "A safe and efficacious premedication to prevent potentially life-threatening anaphylaxis is important in the management of snakebites in these regions."
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "Premedications, such as hydrocortisone, adrenaline, and antihistamine, have been used to prevent ADRs following antivenom treatments with variable results [3, 6, 7, 11–13]."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "A randomized controlled trial (RCT) has demonstrated the effectiveness of intravenous hydrocortisone infusion in preventing ADRs if administered simultaneously with the antivenom infusion together with chlorpheniramine [6]."
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "text": "Conversely, in another clinical trial, intravenous hydrocortisone alone administered at the starting point of the antivenom infusion did not significantly reduce the ADRs versus placebo [5]."
+  },
+  {
+   "sid": "s0033",
+   "section": "1. Introduction",
+   "text": "In 2011, a meta-analytical review reported that prophylactic adrenaline alone was beneficial, and it was marginally beneficial in combination with other premedications (e.g., injectable hydrocortisone and antihistamines) in the reduction of ADRs [14]."
+  },
+  {
+   "sid": "s0034",
+   "section": "1. Introduction",
+   "text": "In consideration of these developments and subsequent published articles, in the present study, we conducted a meta-analysis addressing the question of whether precaution with hydrocortisone (perhydrocortisone) prevents ADRs following antivenom administration."
+  },
+  {
+   "sid": "s0035",
+   "section": "2. Methods",
+   "text": "2. Methods"
+  },
+  {
+   "sid": "s0036",
+   "section": "2. Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0037",
+   "section": "2. Methods",
+   "text": "Search Strategy"
+  },
+  {
+   "sid": "s0038",
+   "section": "2. Methods",
+   "text": "This systematic review and meta-analysis is reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) statement."
+  },
+  {
+   "sid": "s0039",
+   "section": "2. Methods",
+   "text": "However, the study protocol was not registered."
+  },
+  {
+   "sid": "s0040",
+   "section": "2. Methods",
+   "text": "We selected relevant studies on published literature up to December 6, 2020, by searching PubMed, Embase, and Cochrane."
+  },
+  {
+   "sid": "s0041",
+   "section": "2. Methods",
+   "text": "We applied no language restrictions with no period or regional restrictions."
+  },
+  {
+   "sid": "s0042",
+   "section": "2. Methods",
+   "text": "We used the following combined text and MeSH terms: “Snake Bites,” “Antivenom,” “Anaphylaxis” “Hydrocortisone,” and “Glucocorticoids.” Appendix 1 provides details of the PubMed search strategy."
+  },
+  {
+   "sid": "s0043",
+   "section": "2. Methods",
+   "text": "We considered all potentially eligible studies for review irrespective of the primary outcome or language."
+  },
+  {
+   "sid": "s0044",
+   "section": "2. Methods",
+   "text": "We also performed a manual search using the reference lists of key published articles."
+  },
+  {
+   "sid": "s0045",
+   "section": "2. Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0046",
+   "section": "2. Methods",
+   "text": "Selection Criteria"
+  },
+  {
+   "sid": "s0047",
+   "section": "2. Methods",
+   "text": "We reviewed the full text of all accessible studies evaluating or reporting the prevention of ADRs following antivenom use after snakebite."
+  },
+  {
+   "sid": "s0048",
+   "section": "2. Methods",
+   "text": "We regarded studies as eligible for inclusion if they were RCTs or cohort studies (prospective cohorts, retrospective cohorts, and historical cohorts) conducted in snakebite victims who received antivenoms and prehydrocortisone versus controls (defined as placebo or no premedication)."
+  },
+  {
+   "sid": "s0049",
+   "section": "2. Methods",
+   "text": "The risks of ADRs were then compared."
+  },
+  {
+   "sid": "s0050",
+   "section": "2. Methods",
+   "text": "The exclusion criteria were as follows: studies that did not fulfill the inclusion criteria, had insufficient information, and/or lacked desired information."
+  },
+  {
+   "sid": "s0051",
+   "section": "2. Methods",
+   "text": "The Cochrane Risk of Bias 2.0 (ROB-2) tool and Newcastle-Ottawa Scale (NOS) scores were further calculated to estimate the quality and validity of the studies."
+  },
+  {
+   "sid": "s0052",
+   "section": "2. Methods",
+   "text": "We assessed the evidence for each outcome using the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) approach."
+  },
+  {
+   "sid": "s0053",
+   "section": "2. Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0054",
+   "section": "2. Methods",
+   "text": "Data Extraction"
+  },
+  {
+   "sid": "s0055",
+   "section": "2. Methods",
+   "text": "We extracted the following data from each selected study: study participants, number of participants with ADRs, design, antivenoms administered, premedication intervention-drug regimen, and other outcomes recorded."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Methods",
+   "text": "Two independent investigators (JHF and ZMW) reviewed the study titles and abstracts, and studies that satisfied the inclusion criteria were retrieved for full-text assessment."
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Methods",
+   "text": "Trials selected for detailed analysis and data extraction were analyzed by two investigators (JHF and ZMW) with an agreement value (κ) of 96.5%; disagreements were resolved by a third investigator (JFZ)."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Methods",
+   "text": "Statistical Analysis"
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Methods",
+   "text": "We compared prehydrocortisone with or without other drugs with placebo or no premedication."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Methods",
+   "text": "The outcomes assessed were as follows: risk of ADRs as the number of patients who developed ADRs divided by the total number of snakebite patients administered antivenom separately for the prehydrocortisone and control groups for each study."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Methods",
+   "text": "We calculated pooled estimates of the odds ratio (OR) between prehydrocortisone groups using a random-effects model (REM) of the effect of prehydrocortisone."
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Methods",
+   "text": "Individual studies with data that could be categorized into prehydrocortisone alone, prehydrocortisone with other drugs, or other mutually exclusive premedication groups were analyzed as separate substudies or comparisons as prespecified."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Methods",
+   "text": "In this meta-analysis, all studies were first considered as a single group."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Methods",
+   "text": "Subsequently, four separate meta-analyses were performed with studies restricted to only RCTs, nonrandomized cohort, or comparative studies, studies containing prehydrocortisone alone and studies containing prehydrocortisone with other drug premedications."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Methods",
+   "text": "Preplanned sensitivity analyses were restricted to investigate the influence of a single study by reducing the heterogeneity of the treatment-induced changes in outcomes in the comparator arm seen in the overall analysis."
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Methods",
+   "text": "We investigated the possibility of publication bias by constructing a funnel plot of each trial's effect size against the standard error."
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Methods",
+   "text": "We assessed funnel plot asymmetry using Begg and Egger tests and defined significant publication bias as a p value <0.1."
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Methods",
+   "text": "Given the limitations of the funnel plot, publication bias was only confirmed when detected in both tests used for its assessment."
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Methods",
+   "text": "We used the Cochran Q test to assess heterogeneity between studies."
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Methods",
+   "text": "I2 testing was used to assess the magnitude of the heterogeneity between studies with values greater than 50% regarded as indicating moderate-to-high heterogeneity."
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Methods",
+   "text": "We used Review Manager (version 5.4) and Stata (version 11.0) for all statistical analyses."
+  },
+  {
+   "sid": "s0073",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0074",
+   "section": "3. Results",
+   "text": "We identified 831 articles, of which 4 (with data for 1348 participants) were included in our analysis (Figure 1)."
+  },
+  {
+   "sid": "s0075",
+   "section": "3. Results",
+   "text": "All four studies were published between 2004 and 2011 (Table 1)."
+  },
+  {
+   "sid": "s0076",
+   "section": "3. Results",
+   "text": "Two of the studies were RCTs (low ROB for two RCTs) and two were retrospective cohorts (NOS score of 5 for the two cohorts)."
+  },
+  {
+   "sid": "s0077",
+   "section": "3. Results",
+   "text": "Table 2 presents the pooled outcomes with associated GRADE certainty of evidence."
+  },
+  {
+   "sid": "s0078",
+   "section": "3. Results",
+   "text": "Data extracted from patients in two of the four studies could be categorized into recipients of prehydrocortisone alone or prehydrocortisone with other drug groups."
+  },
+  {
+   "sid": "s0079",
+   "section": "3. Results",
+   "text": "Each study was analyzed as a separate comparison or a substudy identified as (a), (b), (c), and (d) based on their respective interventions."
+  },
+  {
+   "sid": "s0080",
+   "section": "3. Results",
+   "text": "In a pooled analysis of all four studies, the OR of ADRs was 0.47 (95% CI 0.19, 1.17; p=0.11; I2 = 68%) with statistically significant between-study heterogeneity (Figure 2)."
+  },
+  {
+   "sid": "s0081",
+   "section": "3. Results",
+   "text": "In six of eight comparisons, the point estimate of OR was <1."
+  },
+  {
+   "sid": "s0082",
+   "section": "3. Results",
+   "text": "The funnel plot (Appendix 2) suggested that no publication bias was evident (p=0.174 and p=0.121 using Begg's and Egger's tests, respectively)."
+  },
+  {
+   "sid": "s0083",
+   "section": "3. Results",
+   "text": "Sensitivity analysis was performed by excluding each article from the summary results to distinguish the source of heterogeneity and evaluate the robustness of the results."
+  },
+  {
+   "sid": "s0084",
+   "section": "3. Results",
+   "text": "Sensitivity analysis showed that the OR for seven comparisons from three studies combined was 0.98 (95% CI 0.77, 1.25; p=0.87; I2 = 0%) with no significant between-study heterogeneity (Figure 3)."
+  },
+  {
+   "sid": "s0085",
+   "section": "3. Results",
+   "text": "Restricting analysis to studies using prehydrocortisone alone revealed that the summary OR for three comparisons from the three studies combined was 1.09 (95% CI 0.83, 1.43; p=0.54; I2 = 0%) with no significant between-study heterogeneity (Figure 4)."
+  },
+  {
+   "sid": "s0086",
+   "section": "3. Results",
+   "text": "The funnel plot suggested that ublication bias was evident (p=0.296 and p=0.567 using Begg's and Egger's tests, respectively)."
+  },
+  {
+   "sid": "s0087",
+   "section": "3. Results",
+   "text": "When the analysis was restricted to studies using prehydrocortisone with other drugs, the summary OR for five comparisons from three studies combined was 0.19 (95% CI 0.05, 0.75; p=0.02; I2 = 55%) with moderate between-study heterogeneity (Figure 5)."
+  },
+  {
+   "sid": "s0088",
+   "section": "3. Results",
+   "text": "The funnel plot suggested that no publication bias was evident (p=0.462 and p=0.364 using Begg's and Egger's tests, respectively)."
+  },
+  {
+   "sid": "s0089",
+   "section": "3. Results",
+   "text": "Excluding individual studies yielded similar overlapping estimates."
+  },
+  {
+   "sid": "s0090",
+   "section": "3. Results",
+   "text": "Sensitivity analysis showed that the OR for four comparisons from two studies combined was 0.37 (95% CI 0.14, 0.98; p=0.05; I2 = 0%) with no significant between-study heterogeneity (Figure 6)."
+  },
+  {
+   "sid": "s0091",
+   "section": "3. Results",
+   "text": "When the analysis was exclusively restricted to RCTs the summary OR for three comparisons from two studies combined was 0.78 (95% CI 0.35, 1.75; p=0.55; I2 = 40%) with mild between-study heterogeneity (Figure 7)."
+  },
+  {
+   "sid": "s0092",
+   "section": "3. Results",
+   "text": "The funnel plot suggested that no publication bias was evident (p=1.00 and p=0.468 using Begg's and Egger's tests, respectively)."
+  },
+  {
+   "sid": "s0093",
+   "section": "3. Results",
+   "text": "When the analysis was exclusively restricted to cohort studies, the summary OR for five comparisons from two studies combined was 0.29 (95% CI 0.05, 1.80; p=0.18; I2 = 76%) with statistically significant between-study heterogeneity (Figure 8)."
+  },
+  {
+   "sid": "s0094",
+   "section": "3. Results",
+   "text": "The funnel plot suggested that no publication bias was evident (p=0.462 and p=0.251 using Begg's and Egger's tests, respectively)."
+  },
+  {
+   "sid": "s0095",
+   "section": "3. Results",
+   "text": "Excluding individual studies yielded similar overlapping estimates."
+  },
+  {
+   "sid": "s0096",
+   "section": "3. Results",
+   "text": "Sensitivity analysis showed that the combined OR for four comparisons from one study was 0.92 (95% CI 0.38, 2.22; p=0.85; I2 = 0%) with no significant between-study heterogeneity (Figure 9)."
+  },
+  {
+   "sid": "s0097",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0098",
+   "section": "4. Discussion",
+   "text": "The combined summary OR for prehydrocortisone with antihistamines or adrenaline premedication was statistically significant; however, our study highlighted the limitations and paucity of existing data."
+  },
+  {
+   "sid": "s0099",
+   "section": "4. Discussion",
+   "text": "Restricting the analysis to cohorts or RCTs shows a lack of beneficial effects using appropriate statistical methods."
+  },
+  {
+   "sid": "s0100",
+   "section": "4. Discussion",
+   "text": "Hydrocortisone together with antihistamines or adrenaline conferred approximately 81% protection against ADRs, and the benefit was reported in three of the five comparisons [6, 15, 16]."
+  },
+  {
+   "sid": "s0101",
+   "section": "4. Discussion",
+   "text": "Premawardhena et al. reported that the group receiving adrenaline (adrenaline against a saline control) suffered fewer ADRs overall [7]."
+  },
+  {
+   "sid": "s0102",
+   "section": "4. Discussion",
+   "text": "Fan et al. found that the group receiving antihistamineexhibited no differences in ADR compared with the group receiving placebo [11]."
+  },
+  {
+   "sid": "s0103",
+   "section": "4. Discussion",
+   "text": "The overall summary OR for ADRs after treatment with prehydrocortisone combinations was not significant, although the point estimate was 0.47, with boundaries of the 95% CI 0.19 and 1.17."
+  },
+  {
+   "sid": "s0104",
+   "section": "4. Discussion",
+   "text": "The combined summary OR for hydrocortisone premedication alone was not significant, and the point estimate and boundaries of the 95% CI suggested that studies using hydrocortisone premedications alone failed to show any beneficial effects."
+  },
+  {
+   "sid": "s0105",
+   "section": "4. Discussion",
+   "text": "A lack of effectiveness was reported in three of the three comparisons."
+  },
+  {
+   "sid": "s0106",
+   "section": "4. Discussion",
+   "text": "This ineffectiveness was more pronounced than that reported in a previous systematic review and meta-analysis, which was based on fewer studies with hydrocortisone-containing premedication [14]."
+  },
+  {
+   "sid": "s0107",
+   "section": "4. Discussion",
+   "text": "Moreover, in the current study, corticosteroids take longer to act, but Kularatne et al. found that hydrocortisone neither reduces the occurrence nor delays ADR associated with antivenom serum during the first hour and the first 48 h when hydrocortisone prophylaxis was administered 2 h and up to 4 h prior to antivenom serum administration [12]."
+  },
+  {
+   "sid": "s0108",
+   "section": "4. Discussion",
+   "text": "Acute allergic reaction is a predictable toxicity of antivenom serum."
+  },
+  {
+   "sid": "s0109",
+   "section": "4. Discussion",
+   "text": "Antivenoms commonly used in South Asian countries were associated with an incidence of severe ADRs as high as 20 to 40% [10, 17]."
+  },
+  {
+   "sid": "s0110",
+   "section": "4. Discussion",
+   "text": "Variawa et al. reported that 57% of patients who received antivenom suffered from acute anaphylactic reactions in South Africa [18]."
+  },
+  {
+   "sid": "s0111",
+   "section": "4. Discussion",
+   "text": "In addition, recurrent ADRs may relapse acutely when additional doses of antivenom are administered as infusions or intravenous pushes and “accidentally” as biphasic anaphylaxis hours after the prodromal symptoms disappear obviously [19]."
+  },
+  {
+   "sid": "s0112",
+   "section": "4. Discussion",
+   "text": "In addition, despite the initial good clinical response to antivenom serum, patients may experience “accidentally” worsed clinical symptoms because their venom relapses."
+  },
+  {
+   "sid": "s0113",
+   "section": "4. Discussion",
+   "text": "Sanjib et al. reported that acute severe and recurrent antivenom-related anaphylaxis was common and recurrent and exhibited overlapping signs with severe neurotoxic envenomation [9]."
+  },
+  {
+   "sid": "s0114",
+   "section": "4. Discussion",
+   "text": "The main ADRs of the four studies included in our analysis were allergies [5, 6, 15, 16]."
+  },
+  {
+   "sid": "s0115",
+   "section": "4. Discussion",
+   "text": "The mechanisms of action of glucocorticoids are diverse and may persist for a long time."
+  },
+  {
+   "sid": "s0116",
+   "section": "4. Discussion",
+   "text": "These multiple mechanisms include immunosuppressive properties, antiinflammatory activity, and antiproliferative effects."
+  },
+  {
+   "sid": "s0117",
+   "section": "4. Discussion",
+   "text": "Immunosuppressive properties reduce the response to type III and type IV hypersensitivity reactions."
+  },
+  {
+   "sid": "s0118",
+   "section": "4. Discussion",
+   "text": "Glucocorticoids are known as inhibitors of mast cell degranulation."
+  },
+  {
+   "sid": "s0119",
+   "section": "4. Discussion",
+   "text": "Glucocorticoids have been widely used to treat many pathological processes related to mast cell degranulation, including allergic reactions."
+  },
+  {
+   "sid": "s0120",
+   "section": "4. Discussion",
+   "text": "Stone et al. provided a large amount of evidence that the allergic reaction caused by antivenom treatment is mainly due to mast cell degranulation rather than complement activation, as previously mentioned [20]."
+  },
+  {
+   "sid": "s0121",
+   "section": "4. Discussion",
+   "text": "Mast cell degranulation following antivenom treatment is suspected to be related to possible IgG microaggregates in antivenom and may be related to the priming effect of venom-induced complement activation [20]."
+  },
+  {
+   "sid": "s0122",
+   "section": "4. Discussion",
+   "text": "In our study, prehydrocortisone treatment with antihistamines or adrenaline had an OR of 0.19 (95% CI 0.05, 0.75), suggesting that hydrocortisone may play a role in reducing the incidence of ADRs caused by antivenom treatment."
+  },
+  {
+   "sid": "s0123",
+   "section": "4. Discussion",
+   "text": "However, when using prehydrocortisone alone, the OR was 1.09 (95% CI 0.83, 1.43), suggesting that prehydrocortisone alone was ineffective."
+  },
+  {
+   "sid": "s0124",
+   "section": "4. Discussion",
+   "text": "However, our analysis is insufficient based on the available data from only two RCTs and two cohorts; the study findings should be interpreted with caution."
+  },
+  {
+   "sid": "s0125",
+   "section": "4. Discussion",
+   "text": "Publication bias is less likely to have affected the results of this analysis given that most of the articles did not report positive results, which compared with negative articles, are more likely to be published."
+  },
+  {
+   "sid": "s0126",
+   "section": "4. Discussion",
+   "text": "Moreover, using multiple approaches, these analyses implied that publication bias did not affect the pooled estimates."
+  },
+  {
+   "sid": "s0127",
+   "section": "4. Discussion",
+   "text": "However, the level of publication bias due to the lack of literature inclusion is unclear but is likely to be minimal."
+  },
+  {
+   "sid": "s0128",
+   "section": "4. Discussion",
+   "text": "A limitation of this analysis is the insufficiency of existing data as only two RCTs and two cohorts were available for inclusion in this study."
+  },
+  {
+   "sid": "s0129",
+   "section": "4. Discussion",
+   "text": "Second, the articles have some sources of heterogeneity, including differing definitions of reactions severity, manifestations of envenomation among patients, study designs, and premedications."
+  },
+  {
+   "sid": "s0130",
+   "section": "4. Discussion",
+   "text": "This heterogeneity provides some advantages from the view of universality of findings to various patient populations [21, 22]."
+  },
+  {
+   "sid": "s0131",
+   "section": "4. Discussion",
+   "text": "Furthermore, we performed restricted subanalyses on the data obtained from randomized and nonrandomized research using hydrocortisone with (without) antihistamines or adrenaline premedication separately to address these challenges."
+  },
+  {
+   "sid": "s0132",
+   "section": "4. Discussion",
+   "text": "Third, ADRs were perhaps more common in victims with lower levels of venom proteins in the blood."
+  },
+  {
+   "sid": "s0133",
+   "section": "4. Discussion",
+   "text": "Additionally, some differences in ADR rates may have depended on the species of envenoming snake and on the degree of envenomation."
+  },
+  {
+   "sid": "s0134",
+   "section": "4. Discussion",
+   "text": "In this article, these issues were not resolved."
+  },
+  {
+   "sid": "s0135",
+   "section": "4. Discussion",
+   "text": "Fourth, it is also important to recognize that research from Papua New Guinea and Sri Lanka involved high-quality antivenom, and the most of adverse reactions were generally pyrogenic or cutaneous."
+  },
+  {
+   "sid": "s0136",
+   "section": "4. Discussion",
+   "text": "These results suggest that these reactions were less severe than adverse events observed in other settings, where relatively low-quality antivenoms that result in a high proportion of more severe adverse reactions (including anaphylaxis) are used."
+  },
+  {
+   "sid": "s0137",
+   "section": "4. Discussion",
+   "text": "Hence, the effect of premedication in reducing ADRs may have become much less dramatic in the settings using refined antivenoms."
+  },
+  {
+   "sid": "s0138",
+   "section": "4. Discussion",
+   "text": "Caron et al. reported that the slow infusion of antivenom and premedication over 1 h compared with an intravenous push injection reduced both the frequency and severity of ADRs [16]."
+  },
+  {
+   "sid": "s0139",
+   "section": "4. Discussion",
+   "text": "However, Isbister et al. reported that the infusion of antivenom at a slow rate did not reduce the severe ADRs [23]."
+  },
+  {
+   "sid": "s0140",
+   "section": "4. Discussion",
+   "text": "These issues were not solved in our study."
+  },
+  {
+   "sid": "s0141",
+   "section": "4. Discussion",
+   "text": "Finally, the timing for administering premedications before antivenom administration differs."
+  },
+  {
+   "sid": "s0142",
+   "section": "4. Discussion",
+   "text": "Other limitations included poor reporting of ADRs, small sample sizes for most articles, varying methodological quality of research, and study protocols that were not registered."
+  },
+  {
+   "sid": "s0143",
+   "section": "4. Discussion",
+   "text": "A detailed account of such variant methodological and reporting discrepancies in clinical research on snakebites was published in 2010 [24]."
+  },
+  {
+   "sid": "s0144",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0145",
+   "section": "5. Conclusions",
+   "text": "The findings in this study revealed that prehydrocortisone alone was ineffective."
+  },
+  {
+   "sid": "s0146",
+   "section": "5. Conclusions",
+   "text": "However, the substantial beneficial effect of prehydrocortisone combinations with premedications (injectable antihistamines or adrenaline) used against ADRs cannot be excluded."
+  },
+  {
+   "sid": "s0147",
+   "section": "5. Conclusions",
+   "text": "Therefore, the use of prehydrocortisone combinations with premedications (injectable antihistamines or adrenaline) as a prophylaxis may reduce the ADRs to antivenom."
+  },
+  {
+   "sid": "s0148",
+   "section": "Acknowledgments",
+   "text": "This study was supported by the Key Research and Development Project of Guangxi (Grant number: Guike AB17195002), the Highlevel Medical Expert Training Program of Guangxi “139” Plan Funding (Grant number: G201903027), and Guangxi Zhuang Autonomous Region Administration of Traditional Chinese Medicine Self-Funded Research Projects (GXZYZ20210440)."
+  },
+  {
+   "sid": "s0149",
+   "section": "Acknowledgments",
+   "text": "The authors thank Dr. Yan Zhu for her help."
+  },
+  {
+   "sid": "s0150",
+   "section": "Data Availability",
+   "text": "The data supporting this META-ANALYSIS are from previously reported studies and data sets, which have been cited."
+  },
+  {
+   "sid": "s0151",
+   "section": "Data Availability",
+   "text": "The processed data are available in the supplementary files."
+  },
+  {
+   "sid": "s0152",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflicts of interest."
+  },
+  {
+   "sid": "s0153",
+   "section": "Supplementary Materials",
+   "text": "Appendix 1: Details of search strategy for PubMed."
+  },
+  {
+   "sid": "s0154",
+   "section": "Supplementary Materials",
+   "text": "Appendix 2: The funnel plot of eight comparisons from four studies."
+  },
+  {
+   "sid": "s0155",
+   "section": "Supplementary Materials",
+   "text": "Click here for additional data file."
+  }
+ ]
+}

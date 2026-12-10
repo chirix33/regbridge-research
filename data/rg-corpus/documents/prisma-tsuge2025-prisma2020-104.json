@@ -1,0 +1,1208 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-104",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Safety and efficacy of stenting for symptomatic intracranial artery stenosis: a systematic reveiw and meta-analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_104",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC10285394",
+  "doi": "10.3389/fphar.2023.1122842",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "d3ce85e249a1d69236568ab80355b9d6d561c831ebc1a8c370d30c4151c40b87",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Safety and efficacy of stenting for symptomatic intracranial artery stenosis: a systematic reveiw and meta-analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Abstract"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Background: Stroke is currently the second-leading cause of death just behind ischaemic heart disease."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Drug therapy is currently the standard of care for patients with symptomatic intracranial artery stenosis (sICAS)."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Stenting is an important treatment for the prevention and treatment of ischemic stroke."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "It has been suggested that vertebral artery stenting might reduce this risk, but operation-related complications limit the application of stenting in the treatment of ischemic stroke."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "The differences in the safety and efficacy of stenting combined with drugs and drugs alone in the treatment of sICAS are unclear."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "The aim of this study was to assess the impact of both treatment modalities on the prognosis of patients with sICAS through a systematic review and meta-analysis."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Methods: The Chinese databases (CNKI, Wanfang, VIP, CBM, DUXIU) and English databases (Pubmed, Embase, Ovid_medline, Cochrane library, Web of science)were searched to identify all studies describing sICAS."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "The “Risk of Bias Assessment” tool and the “Jadad Scale” provided by the Cochrane Collaboration were used to evaluate the risk of bias and quality of the collected literature."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "The risk ratio (RR) and its 95% confidence interval (CI) were determined using Stata statistical software version 14.0."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "Results: A total of 11 studies were included, comprising a total of 1,915 patients."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "The combined results of the study showed no significant difference between the incidence of transient cerebral ischemia (TIA)and stroke in patients with sICAS treated with drugs in combination with stents versus drugs alone."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "The incidence of death or stroke, cerebral haemorrhage, disabling stroke or death was significantly higher in patients receiving stent-combined drug therapy versus drug therapy alone for sICAS."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "Conclusion: Studies suggest that stenting combined with medication for patients with sICAS may increase the incidence of death or stroke, cerebral haemorrhage, stroke or death, but has no significant effect on the incidence of TIA and stroke."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "The studies report inadequate and conflicting data and therefore the safety and efficacy of stenting for sICAS should be interpreted with caution."
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Systematic Review Registration: https://www.crd.york.ac.uk/prospero/display_record.php?ID=CRD42022377090, identifier CRD42022377090"
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "Keywords: symptomatic intracranial artery stenosis, stenting, systematic review, aggressive medical management, safety and efficacy"
+  },
+  {
+   "sid": "s0018",
+   "section": "1 Introduction",
+   "text": "1 Introduction"
+  },
+  {
+   "sid": "s0019",
+   "section": "1 Introduction",
+   "text": "Stroke is currently the second-leading cause of death just behind ischaemic heart disease."
+  },
+  {
+   "sid": "s0020",
+   "section": "1 Introduction",
+   "text": "Atherosclerotic intracranial artery stenosis (sICAS), one of most common causes of stroke, accounted for 10%–54% (that reflects differences in prevalence in Western and Eastern societies rather than random variability.) of all ischaemic strokes."
+  },
+  {
+   "sid": "s0021",
+   "section": "1 Introduction",
+   "text": "This is particularly true for patients with stroke or transient cerebral ischaemia (TIA) with moderate stenosis, where the 1-year stroke recurrence rate is as high as 23% (Zaidat et al., 2015)."
+  },
+  {
+   "sid": "s0022",
+   "section": "1 Introduction",
+   "text": "Drug therapy is currently the standard of care for patients with sICAS (Wang et al., 2018)."
+  },
+  {
+   "sid": "s0023",
+   "section": "1 Introduction",
+   "text": "Stenting is an important treatment for the prevention and treatment of ischemic stroke."
+  },
+  {
+   "sid": "s0024",
+   "section": "1 Introduction",
+   "text": "It has been suggested that vertebral artery stenting might reduce this risk (Markus et al., 2019), but operation-related complications limit the application of stenting in the treatment of ischemic stroke (Si et al., 2022)."
+  },
+  {
+   "sid": "s0025",
+   "section": "1 Introduction",
+   "text": "Early studies concluded with acceptable perioperative complication rates and potential benefits (Wong et al., 2010; Turan et al., 2014)."
+  },
+  {
+   "sid": "s0026",
+   "section": "1 Introduction",
+   "text": "Aggressive medical management (i.e., dual antiplatelet therapy along with intensive modifiable risk factor management) is supported by the latest studies (Derdeyn et al., 2014; Leung et al., 2015; Zaidat et al., 2015)."
+  },
+  {
+   "sid": "s0027",
+   "section": "1 Introduction",
+   "text": "The differences in the safety and efficacy of stenting combined with drugs and drugs alone in the treatment of sICAS are unclear."
+  },
+  {
+   "sid": "s0028",
+   "section": "1 Introduction",
+   "text": "The aim of this study was to assess the impact of both treatment modalities on the prognosis of patients with sICAS through a systematic review and meta-analysis."
+  },
+  {
+   "sid": "s0029",
+   "section": "2 Methods",
+   "text": "2 Methods"
+  },
+  {
+   "sid": "s0030",
+   "section": "2 Methods",
+   "text": "2.1 Search strategy"
+  },
+  {
+   "sid": "s0031",
+   "section": "2 Methods",
+   "text": "The Chinese databases (CNKI, Wanfang, VIP, CBM, DUXIU) and English databases (Pubmed, Embase, Ovid_medline, Cochrane library, Web of science) were searched to identify all studies describing sICAS."
+  },
+  {
+   "sid": "s0032",
+   "section": "2 Methods",
+   "text": "The search terms used were related to the following key words: “Intracranial artery stenosis,” “Intracranial atherosclerosis,” “Cerebral Infarctions,” “stenting”."
+  },
+  {
+   "sid": "s0033",
+   "section": "2 Methods",
+   "text": "The search string is included in detail in Appendix A. The search was completed on 5 November 2022 and updated on 5 December 2022."
+  },
+  {
+   "sid": "s0034",
+   "section": "2 Methods",
+   "text": "2.2 Inclusion, exclusion and quality evaluation"
+  },
+  {
+   "sid": "s0035",
+   "section": "2 Methods",
+   "text": "The inclusion criteria were as follows: 1."
+  },
+  {
+   "sid": "s0036",
+   "section": "2 Methods",
+   "text": "Randomised controlled trials (RCTs); 2."
+  },
+  {
+   "sid": "s0037",
+   "section": "2 Methods",
+   "text": "Patients with a clinical diagnosis of sICAS; 3. experimental groups treated with stenting combined with pharmacotherapy and control group with pharmacotherapy alone; 4."
+  },
+  {
+   "sid": "s0038",
+   "section": "2 Methods",
+   "text": "Outcomes include defined primary or secondary outcome indicators."
+  },
+  {
+   "sid": "s0039",
+   "section": "2 Methods",
+   "text": "The exclusion criteria were as follows: 1."
+  },
+  {
+   "sid": "s0040",
+   "section": "2 Methods",
+   "text": "Patients with extracranial stenosis; 2."
+  },
+  {
+   "sid": "s0041",
+   "section": "2 Methods",
+   "text": "Outcome variables not reported; 3."
+  },
+  {
+   "sid": "s0042",
+   "section": "2 Methods",
+   "text": "Reviews, animal studies."
+  },
+  {
+   "sid": "s0043",
+   "section": "2 Methods",
+   "text": "2.3 Assignments"
+  },
+  {
+   "sid": "s0044",
+   "section": "2 Methods",
+   "text": "Two authors (TS and SC) independently extracted data from eligible studies and used the Jadad scoring scale (Jadad et al., 1996) for quality assessment and the study was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analysis (PRISMA) guidelines (Page et al., 2021)."
+  },
+  {
+   "sid": "s0045",
+   "section": "2 Methods",
+   "text": "When two investigators disagreed, a third investigator (ZG) was asked to decide on eligibility."
+  },
+  {
+   "sid": "s0046",
+   "section": "2 Methods",
+   "text": "Scoring items included mainly random sequence generation (0–2 points), blinding (0–2 points), allocation and concealment (0–2 points), and withdrawal or loss to follow-up (0-1 point)."
+  },
+  {
+   "sid": "s0047",
+   "section": "2 Methods",
+   "text": "The evaluation score is shown in Table 1."
+  },
+  {
+   "sid": "s0048",
+   "section": "2 Methods",
+   "text": "Characteristics of the studies included in the meta-analysis."
+  },
+  {
+   "sid": "s0049",
+   "section": "2 Methods",
+   "text": "Study data extracted by (TS), including first author, year of publication, country, sample size, gender, age, stent type, follow-up time, hypertension, lipid metabolism disorders, diabetes, coronary heart disease, smoking history, and degree of stenosis."
+  },
+  {
+   "sid": "s0050",
+   "section": "2 Methods",
+   "text": "2.4 Research indicators"
+  },
+  {
+   "sid": "s0051",
+   "section": "2 Methods",
+   "text": "The following indicators were observed in this study: 1."
+  },
+  {
+   "sid": "s0052",
+   "section": "2 Methods",
+   "text": "TIA and stroke rates; 2."
+  },
+  {
+   "sid": "s0053",
+   "section": "2 Methods",
+   "text": "Any stroke and mortality rates 3."
+  },
+  {
+   "sid": "s0054",
+   "section": "2 Methods",
+   "text": "The rate of cerebral haemorrhage 4."
+  },
+  {
+   "sid": "s0055",
+   "section": "2 Methods",
+   "text": "The rate of disabling strokes and mortality."
+  },
+  {
+   "sid": "s0056",
+   "section": "2 Methods",
+   "text": "2.5 Statistical analysis"
+  },
+  {
+   "sid": "s0057",
+   "section": "2 Methods",
+   "text": "The risk ratio (RR) and its 95% confidence interval (CI) were determined using Stata statistical software version 14.0."
+  },
+  {
+   "sid": "s0058",
+   "section": "2 Methods",
+   "text": "The p values were two sided, with an alpha level of 0.05 considered significant."
+  },
+  {
+   "sid": "s0059",
+   "section": "2 Methods",
+   "text": "The heterogeneity across studies was quantified using the I2 statistic (0%–25% low heterogeneity, 25%–50% moderate heterogeneity, 50%–75% substantial heterogeneity, 75%–100% high heterogeneity)."
+  },
+  {
+   "sid": "s0060",
+   "section": "2 Methods",
+   "text": "To identify potential sources of subgroup differences and observed heterogeneity, we performed subgroup analyses on median year of publication (before 2015 vs. after 2015), study population (United States vs. China), and duration of follow-up (long-term vs. short-term)."
+  },
+  {
+   "sid": "s0061",
+   "section": "2 Methods",
+   "text": "To evaluate the robustness of pooled results, we performed sensitivity analyses by excluding studies one by one."
+  },
+  {
+   "sid": "s0062",
+   "section": "2 Methods",
+   "text": "Potential publication bias was assessed by visualisation of asymmetry in funnel plots in combination with both Egger’s test and Begg’s test."
+  },
+  {
+   "sid": "s0063",
+   "section": "3 Result",
+   "text": "3 Result"
+  },
+  {
+   "sid": "s0064",
+   "section": "3 Result",
+   "text": "A total of 893 studies were obtained from the initial search."
+  },
+  {
+   "sid": "s0065",
+   "section": "3 Result",
+   "text": "After excluding duplicate literature, 502 remained."
+  },
+  {
+   "sid": "s0066",
+   "section": "3 Result",
+   "text": "We conducted title/abstract screening and full text reading, resulting in 11 studies (Chimowitz et al., 2011; Zhu, 2011; Miao et al., 2012; Gao and Gao, 2013; Li, 2013; Derdeyn et al., 2014; Zaidat et al., 2015; Ma, 2018; Ding et al., 2021; Gao et al., 2022; Huang et al., 2022) being included in this meta-analysis."
+  },
+  {
+   "sid": "s0067",
+   "section": "3 Result",
+   "text": "The search process is shown in Figure 1."
+  },
+  {
+   "sid": "s0068",
+   "section": "3 Result",
+   "text": "A total of 1915 patients (951 in the stent group and 964 in the drug-only group) with a diagnosis of sICAS were included in this study."
+  },
+  {
+   "sid": "s0069",
+   "section": "3 Result",
+   "text": "Flow chart of drugs in combination with stents versus drugs alone in the treatment of patients with sICAS."
+  },
+  {
+   "sid": "s0070",
+   "section": "3 Result",
+   "text": "3.1 Characteristics of included studies"
+  },
+  {
+   "sid": "s0071",
+   "section": "3 Result",
+   "text": "The basic information of the included studies is detailed in Table 1."
+  },
+  {
+   "sid": "s0072",
+   "section": "3 Result",
+   "text": "Three of the eleven studies were from the United States and 8 from China."
+  },
+  {
+   "sid": "s0073",
+   "section": "3 Result",
+   "text": "Antiplatelet drug doses were mostly Aspirin 100 mg daily (Long-term use) and Clopidogrel 75 mg daily (90 days)."
+  },
+  {
+   "sid": "s0074",
+   "section": "3 Result",
+   "text": "Wingspan stent system was used for most of the US stents, and the majority of stenoses were greater than or equal to 70%."
+  },
+  {
+   "sid": "s0075",
+   "section": "3 Result",
+   "text": "Eleven studies used the rate of transient ischaemia or stroke, any stroke or mortality, cerebral haemorrhage, disabling stroke or death as the primary outcome."
+  },
+  {
+   "sid": "s0076",
+   "section": "3 Result",
+   "text": "Six studies (Zhu, 2011; Miao et al., 2012; Li, 2013; Zaidat et al., 2015; Ma, 2018; Huang et al., 2022) used the rate of TIA or stroke as the primary outcome for 9 effect sizes."
+  },
+  {
+   "sid": "s0077",
+   "section": "3 Result",
+   "text": "Six studies (Chimowitz et al., 2011; Zhu, 2011; Gao and Gao, 2013; Derdeyn et al., 2014; Ding et al., 2021; Gao et al., 2022)used the rate of any stroke or death as the primary outcome for 9 effect sizes."
+  },
+  {
+   "sid": "s0078",
+   "section": "3 Result",
+   "text": "Three studies (Chimowitz et al., 2011; Derdeyn et al., 2014; Zaidat et al., 2015) had cerebral haemorrhage as the primary outcome for 4 effect measures."
+  },
+  {
+   "sid": "s0079",
+   "section": "3 Result",
+   "text": "Five studies (Chimowitz et al., 2011; Miao et al., 2012; Derdeyn et al., 2014; Zaidat et al., 2015; Gao et al., 2022) had either a disabling stroke rate or a death rate as the primary outcome for 6 effect measures."
+  },
+  {
+   "sid": "s0080",
+   "section": "3 Result",
+   "text": "The Chinese literature was low in terms of blinded scores, but the Jadad scale scores were all >3, so all included studies were of high quality (Figure 2)."
+  },
+  {
+   "sid": "s0081",
+   "section": "3 Result",
+   "text": "Summary chart of the risk of bias in patients with sICAS treated with drugs in combination with stents versus drugs alone."
+  },
+  {
+   "sid": "s0082",
+   "section": "3 Result",
+   "text": "3.2 Effect of interventions"
+  },
+  {
+   "sid": "s0083",
+   "section": "3 Result",
+   "text": "Details of outcomes of included studies are shown in Table 2."
+  },
+  {
+   "sid": "s0084",
+   "section": "3 Result",
+   "text": "Results of a subgroup analysis of the safety and efficacy of two treatment modalities in patients with symptomatic intracranial artery stenosis."
+  },
+  {
+   "sid": "s0085",
+   "section": "3 Result",
+   "text": "3.2.1 Stroke or TIA"
+  },
+  {
+   "sid": "s0086",
+   "section": "3 Result",
+   "text": "A total of six studies (Zhu, 2011; Miao et al., 2012; Li, 2013; Zaidat et al., 2015; Ma, 2018; Huang et al., 2022) reported the incidence of TIA or stroke in patients with sICAS treated with stents combined with drugs compared to drugs alone."
+  },
+  {
+   "sid": "s0087",
+   "section": "3 Result",
+   "text": "Label (Figure 3A) and forest plot (Figure 3C) showed a high degree of differentiation between studies (I2 = 78.9%, p < 0.001)."
+  },
+  {
+   "sid": "s0088",
+   "section": "3 Result",
+   "text": "The analysis showed that in six studies with a pooled RR of 0.65 (95% CI 0.29 to 1.44, I2 = 71.8%) (Figure 4A), there was no significant difference in the incidence of transient ischaemia and stroke in patients with sICAS treated with stents in combination with drugs versus drugs alone."
+  },
+  {
+   "sid": "s0089",
+   "section": "3 Result",
+   "text": "Analysis of heterogeneity in the occurrence of Stroke or TIA in patients with sICAS treated with drugs in combination with stents versus drugs alone."
+  },
+  {
+   "sid": "s0090",
+   "section": "3 Result",
+   "text": "(A) Label for stroke or TIA."
+  },
+  {
+   "sid": "s0091",
+   "section": "3 Result",
+   "text": "(B) Sensitivity analysis for stroke or TIA."
+  },
+  {
+   "sid": "s0092",
+   "section": "3 Result",
+   "text": "(C) Fixed effects based on forest diagram for stroke or TIA."
+  },
+  {
+   "sid": "s0093",
+   "section": "3 Result",
+   "text": "Forest plot of the occurrence of Stroke or TIA in patients with sICAS treated with drugs in combination with stents versus drugs alone."
+  },
+  {
+   "sid": "s0094",
+   "section": "3 Result",
+   "text": "(A) Random effects based forest diagram for stroke or TIA."
+  },
+  {
+   "sid": "s0095",
+   "section": "3 Result",
+   "text": "(B) Subgroup analysis based on Country for stroke or TIA."
+  },
+  {
+   "sid": "s0096",
+   "section": "3 Result",
+   "text": "Subgroup analysis by country (Figure 4B) showed that the consolidated risk ratio of the US Asian group is 2.11 (95% CI 1.17 to 3.80, I2 = 0%) and the consolidated risk ratio of the Chinese Asian group is 0.41 (95% CI 0.17 to 1.00, I2 = 71.8%)."
+  },
+  {
+   "sid": "s0097",
+   "section": "3 Result",
+   "text": "The USA subgroup analysis showed that stenting combined with drug therapy significantly increased the incidence of TIA and stroke in patients compared with drug therapy alone."
+  },
+  {
+   "sid": "s0098",
+   "section": "3 Result",
+   "text": "A subgroup analysis based on Year of publication showed (Figure 5A), the risk ratio of the consolidated risk before 2015 is 0.44 (95% CI 0.12 to 1.59, I2 = 72.2%), the risk ratio of the consolidation risk after 2015 is 0.94 (95% CI 0.33 to 2.72, I2 = 73.4%)."
+  },
+  {
+   "sid": "s0099",
+   "section": "3 Result",
+   "text": "There was no significant difference in the incidence of TIA and stroke in patients treated with the stent-drug combination compared with drug therapy alone, either before or after 2015."
+  },
+  {
+   "sid": "s0100",
+   "section": "3 Result",
+   "text": "Subgroup analysis of the incidence of stroke or TIA in patients with sICAS treated with drugs combined with stenting versus drugs alone."
+  },
+  {
+   "sid": "s0101",
+   "section": "3 Result",
+   "text": "(A) Subgroup analysis based on year of publication for stroke or TIA."
+  },
+  {
+   "sid": "s0102",
+   "section": "3 Result",
+   "text": "(B) Subgroup analysis based on follow-up time for stroke or TIA."
+  },
+  {
+   "sid": "s0103",
+   "section": "3 Result",
+   "text": "Subgroup analysis based on follow-up time (Figure 5B) showed that Long-term with pooled risk ratios of 0.46 (95% CI 0.17 to 1.22, I2 = 75.2%), Short-term with pooled risk ratios of 2.01 (95% CI 0.87 to 4.66, I2 = 0%)."
+  },
+  {
+   "sid": "s0104",
+   "section": "3 Result",
+   "text": "There was no significant difference in the incidence of TIA and stroke between patients treated with the combination of drugs in the Long-term and Short-term stents compared to those treated with drugs alone."
+  },
+  {
+   "sid": "s0105",
+   "section": "3 Result",
+   "text": "A funnel plot was drawn to test for the risk of publication bias (Figure 6A). p = 048 < 0.05 for Begg’s test, indicating that there may be some publication bias in the included literature."
+  },
+  {
+   "sid": "s0106",
+   "section": "3 Result",
+   "text": "Funnel plot of drugs in combination with stents versus drugs alone in the treatment of patients with sICAS."
+  },
+  {
+   "sid": "s0107",
+   "section": "3 Result",
+   "text": "(A) Funnel diagram for stroke or TIA."
+  },
+  {
+   "sid": "s0108",
+   "section": "3 Result",
+   "text": "(B) Funnel diagram for Stroke or death."
+  },
+  {
+   "sid": "s0109",
+   "section": "3 Result",
+   "text": "(C) Funnel diagram for Cerebral haemorrhage."
+  },
+  {
+   "sid": "s0110",
+   "section": "3 Result",
+   "text": "(D) Funnel diagram for Disabling stroke or death."
+  },
+  {
+   "sid": "s0111",
+   "section": "3 Result",
+   "text": "3.2.2 Stroke or death"
+  },
+  {
+   "sid": "s0112",
+   "section": "3 Result",
+   "text": "A total of 6 studies (Chimowitz et al., 2011; Zhu, 2011; Gao and Gao, 2013; Derdeyn et al., 2014; Ding et al., 2021; Gao et al., 2022) reported on the incidence of Stroke or death in patients with sICAS treated with stents in combination with drugs compared to drugs alone."
+  },
+  {
+   "sid": "s0113",
+   "section": "3 Result",
+   "text": "Forest plots (Figure 7A) showed a low degree of heterogeneity between studies (I2 = 42.8%, p = 0.082), and effect sizes were combined using a fixed effects model."
+  },
+  {
+   "sid": "s0114",
+   "section": "3 Result",
+   "text": "The analysis showed a pooled RR of 1.33 (95% CI 1.06 to 1.67, p = 0.015) across the six studies (Figure 7A) and a significantly increased incidence of death and stroke in patients with sICAS treated with stenting combined with medication."
+  },
+  {
+   "sid": "s0115",
+   "section": "3 Result",
+   "text": "Forest plot of the occurrence of Stroke or death in patients with sICAS treated with drugs in combination with stents versus drugs alone."
+  },
+  {
+   "sid": "s0116",
+   "section": "3 Result",
+   "text": "(A) Fixed effects based forest diagram for Stroke or death."
+  },
+  {
+   "sid": "s0117",
+   "section": "3 Result",
+   "text": "(B) Subgroup analysis based on Country for Stroke or death."
+  },
+  {
+   "sid": "s0118",
+   "section": "3 Result",
+   "text": "Subgroup analysis by country (Figure 7B) showed that the consolidated risk ratio of the US Asian group is 1.49 (95% CI 1.16 to 1.91, I2 = 31.0%) andthe consolidated risk ratio of the Chinese Asian group is 0.77 (95% CI 0.43 to 1.38, I2 = 36.3%)."
+  },
+  {
+   "sid": "s0119",
+   "section": "3 Result",
+   "text": "The USA subgroup analysis showed that stenting combined with medication significantly increased the incidence of Stroke or death in patients compared to medication alone."
+  },
+  {
+   "sid": "s0120",
+   "section": "3 Result",
+   "text": "Subgroup analysis based on year of publication (Figure 8A) showed a pooled RR of 1.39 (95% CI 1.09 to 1.78, I2 = 26."
+  },
+  {
+   "sid": "s0121",
+   "section": "3 Result",
+   "text": "9%) before 2015 and 0.99 (95% CI 0.52 to 1.89, I2 = 66.2%) after 2015."
+  },
+  {
+   "sid": "s0122",
+   "section": "3 Result",
+   "text": "Befor 2015 stent combination drugs significantly increased the occurrence of stroke or death in patients."
+  },
+  {
+   "sid": "s0123",
+   "section": "3 Result",
+   "text": "Subgroup analysis of the incidence of stroke or death in patients with sICAS treated with drugs combined with stenting versus drugs alone."
+  },
+  {
+   "sid": "s0124",
+   "section": "3 Result",
+   "text": "(A) Subgroup analysis based on year of publication for Stroke or death."
+  },
+  {
+   "sid": "s0125",
+   "section": "3 Result",
+   "text": "(B) Subgroup analysis based on follow-up time for Stroke or death."
+  },
+  {
+   "sid": "s0126",
+   "section": "3 Result",
+   "text": "Subgroup analysis based on follow-up time showed (Figure 8B) that the long-term versus pooled RR was 1.29 (95% CI 1.02 to 1.63, I2 = 58."
+  },
+  {
+   "sid": "s0127",
+   "section": "3 Result",
+   "text": "1%) and the short-term pooled RR was 2.03 (95% CI 0.77 to 5.39, I2 = 0%)."
+  },
+  {
+   "sid": "s0128",
+   "section": "3 Result",
+   "text": "Compared to less than 30 days, stenting combined with drugs significantly increased the incidence of stroke or death at greater than 1 year."
+  },
+  {
+   "sid": "s0129",
+   "section": "3 Result",
+   "text": "A funnel plot was drawn to test for the risk of publication bias (Figure 6B). p = 0.602 > 0.05 for Begg’s test, indicating that the likelihood of publication bias in the included literature was relatively small."
+  },
+  {
+   "sid": "s0130",
+   "section": "3 Result",
+   "text": "3.2.3 Cerebral haemorrhage"
+  },
+  {
+   "sid": "s0131",
+   "section": "3 Result",
+   "text": "A total of 3 studies (9,10,13])reported on the incidence of Cerebral haemorrhage in patients with sICAS treated with stents in combination with drugs compared to drugs alone."
+  },
+  {
+   "sid": "s0132",
+   "section": "3 Result",
+   "text": "Forest plots (Figure 9A) showed a low degree of heterogeneity between studies (I2 = 0%, p = 0.983), and effect sizes were combined using a fixed effects model."
+  },
+  {
+   "sid": "s0133",
+   "section": "3 Result",
+   "text": "Analysis showed that 3 studies, with pooled risk ratios of 12.63 (95% CI 3.93 to 40.58, p < 0.0001) (Figure 9A), stent combined with medication significantly increased the probability of Cerebral haemorrhage in patients with sICAS."
+  },
+  {
+   "sid": "s0134",
+   "section": "3 Result",
+   "text": "Forest plot of the occurrence of Cerebral haemorrhage in patients with sICAS treated with drugs in combination with stents versus drugs alone."
+  },
+  {
+   "sid": "s0135",
+   "section": "3 Result",
+   "text": "(A) Fixed effects based forest diagram for Cerebral haemorrhage."
+  },
+  {
+   "sid": "s0136",
+   "section": "3 Result",
+   "text": "(B) Subgroup analysis based on follow-up time for Cerebral haemorrhage."
+  },
+  {
+   "sid": "s0137",
+   "section": "3 Result",
+   "text": "A subgroup analysis based on follow-up time showed (Figure 9B) that the long-term pooled RR was 11.59 (95% CI 2.76 to 48.77, I2 = 0%) and the short-term pooled RR was 14."
+  },
+  {
+   "sid": "s0138",
+   "section": "3 Result",
+   "text": "64 (95% CI 1.98 to 108.25, I2 = 0%)."
+  },
+  {
+   "sid": "s0139",
+   "section": "3 Result",
+   "text": "Stenting combined with drugs significantly increased the incidence of cerebral haemorrhage in patients at both long-term and short-term follow-up."
+  },
+  {
+   "sid": "s0140",
+   "section": "3 Result",
+   "text": "A funnel plot was drawn to test for the risk of publication bias (Figure 6C). p = 0.172 > 0.05 for Egger’s test, indicating that the likelihood of publication bias in the included literature was relatively small."
+  },
+  {
+   "sid": "s0141",
+   "section": "3 Result",
+   "text": "3.2.4 Disabling stroke or death"
+  },
+  {
+   "sid": "s0142",
+   "section": "3 Result",
+   "text": "A total of 5 studies (Chimowitz et al., 2011; Miao et al., 2012; Derdeyn et al., 2014; Zaidat et al., 2015; Gao et al., 2022) reported on the incidence of Disabling stroke or death in patients with sICAS treated with stents combined with drugs compared to drugs alone."
+  },
+  {
+   "sid": "s0143",
+   "section": "3 Result",
+   "text": "Forest plots (Figure 10A) showed a low degree of heterogeneity between studies (I2 = 0%, p = 0.593), and effect sizes were combined using a fixed effects model."
+  },
+  {
+   "sid": "s0144",
+   "section": "3 Result",
+   "text": "The analysis showed that in 5 studies, with pooled risk ratios of 1.51 (95% CI 1.089 to 2.10, p = 0.013) (Figure 10A), stent combination drugs significantly increased the probability of Disabling stroke or death in patients with sICAS."
+  },
+  {
+   "sid": "s0145",
+   "section": "3 Result",
+   "text": "Forest plot of disabling stroke or death in patients with sICAS treated with drugs in combination with stents versus drugs alone."
+  },
+  {
+   "sid": "s0146",
+   "section": "3 Result",
+   "text": "(A) Fixed effects based forest diagram for disabling stroke or death."
+  },
+  {
+   "sid": "s0147",
+   "section": "3 Result",
+   "text": "(B) Subgroup analysis based on Country for disabling stroke or death."
+  },
+  {
+   "sid": "s0148",
+   "section": "3 Result",
+   "text": "Subgroup analysis by country (Figure 10B) showed that the consolidated risk ratio of the US Asian group is 1.61 (95% CI 1.09 to 2.36, I2 = 5.5%) and he consolidated risk ratio of the Chinese Asian group is 1.28 (95% CI 0.68 to 2.40, I2 = 0%)."
+  },
+  {
+   "sid": "s0149",
+   "section": "3 Result",
+   "text": "The USA subgroup analysis showed that stenting combined with medication significantly increased the incidence of Disabling stroke or death in patients compared to medication alone."
+  },
+  {
+   "sid": "s0150",
+   "section": "3 Result",
+   "text": "A subgroup analysis based on Year of publication showed (Figure 11A), the risk ratio of the consolidated risk before 2015 is 1.58 (95% CI 1.059 to 2.358, I2 = 3.2%), the risk ratio of the consolidation risk after 2015 is 1.38 (95% CI 0.78 to 2.44, I2 = 0%)."
+  },
+  {
+   "sid": "s0151",
+   "section": "3 Result",
+   "text": "Stenting combined with drug treatment before 2015 significantly increased the probability of Disabling stroke or death in patients."
+  },
+  {
+   "sid": "s0152",
+   "section": "3 Result",
+   "text": "Subgroup Analysis of Disabling Stroke or Death in Patients with sICAS Treated with Drug Combination Stents Compared to Drugs Alone."
+  },
+  {
+   "sid": "s0153",
+   "section": "3 Result",
+   "text": "(A) Subgroup analysis based on year of publication for disabling stroke or death."
+  },
+  {
+   "sid": "s0154",
+   "section": "3 Result",
+   "text": "(B) Subgroup analysis based on follow-up time for disabling stroke or death."
+  },
+  {
+   "sid": "s0155",
+   "section": "3 Result",
+   "text": "Subgroup analysis based on follow-up time showed (Figure 11B) that the pooled RR for long-term follow-up was 1.33 (95% CI 0.94 to 1.89, I2 = 0%) and for short-term was 3."
+  },
+  {
+   "sid": "s0156",
+   "section": "3 Result",
+   "text": "53 (95% CI 1.26 to 9.86, I2 = 0%)."
+  },
+  {
+   "sid": "s0157",
+   "section": "3 Result",
+   "text": "Short-term follow-up time stents combined with drugs significantly increased the probability of disabling stroke or death in patients."
+  },
+  {
+   "sid": "s0158",
+   "section": "3 Result",
+   "text": "A funnel plot was drawn to test for the risk of publication bias (Figure 6D). p = 0.260 > 0.05 for Begg’s test, indicating that the likelihood of publication bias in the included literature was relatively small."
+  },
+  {
+   "sid": "s0159",
+   "section": "3 Result",
+   "text": "3.3 Sensitivity analysis"
+  },
+  {
+   "sid": "s0160",
+   "section": "3 Result",
+   "text": "We conducted sensitivity analyses for each outcome (Figure 12)."
+  },
+  {
+   "sid": "s0161",
+   "section": "3 Result",
+   "text": "Removing each study individually did not change the direction of the effect size for any of the results and the validation results were stable."
+  },
+  {
+   "sid": "s0162",
+   "section": "3 Result",
+   "text": "Sensitivity analysis of drugs in combination with stents versus drugs alone in the treatment of patients with sICAS."
+  },
+  {
+   "sid": "s0163",
+   "section": "3 Result",
+   "text": "(A) Sensitivity analysis for stroke or death."
+  },
+  {
+   "sid": "s0164",
+   "section": "3 Result",
+   "text": "(B) Sensitivity analysis for Cerebral haemorrhage."
+  },
+  {
+   "sid": "s0165",
+   "section": "3 Result",
+   "text": "(C) Sensitivity analysis for disabling stroke or death."
+  },
+  {
+   "sid": "s0166",
+   "section": "4 Discussion",
+   "text": "4 Discussion"
+  },
+  {
+   "sid": "s0167",
+   "section": "4 Discussion",
+   "text": "Aggressive medical managemen is recommended as the first-line therapy for symptomatic sICAS by the American Heart Association stroke prevention guidelines (Kernan et al., 2014)."
+  },
+  {
+   "sid": "s0168",
+   "section": "4 Discussion",
+   "text": "Although the results of the Stenting with Aggressive Medical Therapy for Intracranial Artery Stenosis (SAMMPRIS) and Vitesse Intracranial Stenting for Ischemic Stroke Treatment (VISSIT) trials did not favour the use of senting in patients with sICAS, but many neurovascular practitioners and academics continue to believe that there is a role for endovascular treatment of sICAS(1)."
+  },
+  {
+   "sid": "s0169",
+   "section": "4 Discussion",
+   "text": "Recent multicentre clinical studies have shown no significant difference in the risk of stroke or death within 30 days between percutaneous fluoroscopic angioplasty and stenting compared with drug treatment alone in patients with symptoms of severe intracranial atherosclerotic stenosis, nor was there a significant difference in the risk of stroke in the region of the qualifying artery beyond 30 days at 1 year (Gao et al., 2022)."
+  },
+  {
+   "sid": "s0170",
+   "section": "4 Discussion",
+   "text": "The use of stenting for sICAS is technically feasible, but whether patients with severe stenosis are at higher risk of recurrent target lesion-associated ischaemic stroke after stenting, and in particular the near and long-term outcomes of stenting and its comparison with pharmacological treatment alone, remain unclear and lack further evidence to support this."
+  },
+  {
+   "sid": "s0171",
+   "section": "4 Discussion",
+   "text": "Although there are some reports of stenting for sICAS, they are mostly single-centre, small-sample retrospective studies."
+  },
+  {
+   "sid": "s0172",
+   "section": "4 Discussion",
+   "text": "We therefore conducted a systematic evaluation of RCTs of stenting for sICAS in an attempt to clarify the effectiveness and safety of stenting compared with drug-only treatment."
+  },
+  {
+   "sid": "s0173",
+   "section": "4 Discussion",
+   "text": "A total of 11 RCTs comparing the efficacy and safety of stent-combined drug therapy with drug therapy alone for sICAS were included in this pooled analysis by searching the literature."
+  },
+  {
+   "sid": "s0174",
+   "section": "4 Discussion",
+   "text": "Our meta-analysis showed no significant difference in the incidence of TIA and stroke in patients with sICAS treated with stents in combination with drugs versus drugs alone."
+  },
+  {
+   "sid": "s0175",
+   "section": "4 Discussion",
+   "text": "The incidence of death and stroke, cerebral haemorrhage, stroke or death were significantly increased in patients with sICAS treated with stents combined with drugs."
+  },
+  {
+   "sid": "s0176",
+   "section": "4 Discussion",
+   "text": "According to a subgroup analysis conducted by country, the odds of stroke or TIA, stroke or death, and disabling stroke or death were significantly higher in the United States population using stents in combination with drugs for sICAS than drugs alone."
+  },
+  {
+   "sid": "s0177",
+   "section": "4 Discussion",
+   "text": "According to a subgroup analysis conducted by year of publication, the before 2015 study showed that patients treated with stents in combination with drugs for sICAS were significantly more likely to experience stroke or death, disabling stroke or death than drugs alone."
+  },
+  {
+   "sid": "s0178",
+   "section": "4 Discussion",
+   "text": "A subgroup analysis based on follow-up time showed that patients in the Long-term study using stents in combination with drugs for sICAS were significantly more likely to develop stroke or death, cerebral haemorrhage than drugs alone."
+  },
+  {
+   "sid": "s0179",
+   "section": "4 Discussion",
+   "text": "A subgroup analysis based on follow-up time showed that patients in the short-term study using stents in combination with drugs for sICAS were significantly more likely to develop cerebral haemorrhage, disabling stroke or death than drugs alone."
+  },
+  {
+   "sid": "s0180",
+   "section": "4 Discussion",
+   "text": "Subgroup difference tests showed statistically significant subgroup effects for country, year of publication, and follow-up time, suggesting that these factors may have statistically significantly altered the association between these two treatment modalities and recurrence rates."
+  },
+  {
+   "sid": "s0181",
+   "section": "4 Discussion",
+   "text": "The Wingspan (Henkes et al., 2005) study showed that the stent system is clinically effective in treating high-risk symptomatic patients who do not respond well to medication, and the FDA approved the stent system for use in people at high risk of recurrent cerebrovascular events."
+  },
+  {
+   "sid": "s0182",
+   "section": "4 Discussion",
+   "text": "Endovascular stenting is a special umbrella to prevent dislodged blood clots from entering the intracranial vessels, allowing the narrowed and occluded vessels to dilate and recanalize, conforming to the direction of medical development with significant efficacy, minimal trauma and lower risk (Markaki et al., 2013)."
+  },
+  {
+   "sid": "s0183",
+   "section": "4 Discussion",
+   "text": "Previous studies on ischemic Stroke have shown different rates of mortality, probably owing to heterogeneous groups of patients (Kolominsky-Rabas et al., 2001)."
+  },
+  {
+   "sid": "s0184",
+   "section": "4 Discussion",
+   "text": "The results of this pooled analysis based on subgroup analysis of the study countries are likely to be influenced by population heterogeneity."
+  },
+  {
+   "sid": "s0185",
+   "section": "4 Discussion",
+   "text": "Studies from Asia have reported lower rates of symptomatic ISR, consistent with the results of this study (Yu et al., 2014)."
+  },
+  {
+   "sid": "s0186",
+   "section": "4 Discussion",
+   "text": "It has been shown that elevated bilirubin levels are associated with more severe stroke severity (Pineda et al., 2008)."
+  },
+  {
+   "sid": "s0187",
+   "section": "4 Discussion",
+   "text": "In a population-based survey, higher serum total bilirubin levels were associated with lower stroke incidence and improved functional outcome (Perlstein et al., 2008)."
+  },
+  {
+   "sid": "s0188",
+   "section": "4 Discussion",
+   "text": "A study including patients with sICAS treated with balloon angioplasty showed a significantly higher event rate in patients with lengths greater than 10 mm than in other lesion types."
+  },
+  {
+   "sid": "s0189",
+   "section": "4 Discussion",
+   "text": "However, other recent studies, using intracranial stents as primary treatment, did not find a significant correlation between lesion length and risk of perioperative complications (Suh et al., 2008; Kurre et al., 2010; Qureshi et al., 2011)."
+  },
+  {
+   "sid": "s0190",
+   "section": "4 Discussion",
+   "text": "Furthermore, it is possible that the event rates in SAMMPRIS do not reflect current event rates with stenting due to increased operator experience with stenting in general."
+  },
+  {
+   "sid": "s0191",
+   "section": "4 Discussion",
+   "text": "In fact, the 30-day complication rates in the WEAVE trial were much lower than in the SAMMPRIS trial."
+  },
+  {
+   "sid": "s0192",
+   "section": "4 Discussion",
+   "text": "It is very difficult to draw conclusions on the reasons for this, however (Alexander et al., 2019)."
+  },
+  {
+   "sid": "s0193",
+   "section": "4 Discussion",
+   "text": "While operator experience has been suggested, in the SAMMPRIS trial there were no significant differences in event rates among operators with varying degrees of experience with the Wingspan system (Derdeyn et al., 2013)."
+  },
+  {
+   "sid": "s0194",
+   "section": "4 Discussion",
+   "text": "Therefore, it is important that analyses are performed not only for all cases of vertebral stenosis, but also stratified by location."
+  },
+  {
+   "sid": "s0195",
+   "section": "4 Discussion",
+   "text": "Further differences potentially affecting the trials’ results include the use of different stenting devices, and different drug treatment regimens in the stenting and medical treatment arms."
+  },
+  {
+   "sid": "s0196",
+   "section": "4 Discussion",
+   "text": "Recent data emphasize that, whether the patient undergoes stenting or not, intensive medical therapy is important."
+  },
+  {
+   "sid": "s0197",
+   "section": "4 Discussion",
+   "text": "This includes antiplatelet medications, risk factor management, and lifestyle measures (Drazyk and Markus, 2018)."
+  },
+  {
+   "sid": "s0198",
+   "section": "4 Discussion",
+   "text": "A recent meta-analysis (Wong et al., 2013) of studies has shown that dual therapy is more effective than monotherapy in reducing the risk of early recurrence of stroke in patients with acute stroke or TIA."
+  },
+  {
+   "sid": "s0199",
+   "section": "4 Discussion",
+   "text": "We propose that future clinical trials investigating the benefit of stenting in severe ssICAS be based on identifying and selecting a subgroup of patients who are likely to fail aggressive medical treatment and whose risk on medical treatment is higher than the peri-procedural risk of stenting (Yaghi et al., 2020)."
+  },
+  {
+   "sid": "s0200",
+   "section": "5 Limitations",
+   "text": "5 Limitations"
+  },
+  {
+   "sid": "s0201",
+   "section": "5 Limitations",
+   "text": "In the heterogeneity test, we found heterogeneity in some outcomes."
+  },
+  {
+   "sid": "s0202",
+   "section": "5 Limitations",
+   "text": "This was particularly true for the incidence of Stroke or TIA."
+  },
+  {
+   "sid": "s0203",
+   "section": "5 Limitations",
+   "text": "Considering the interference of multiple factors such as country of study population, year of publication, length of follow-up, type of stent, degree of stenosis, diseased vessel, and dose of antiplatelet drugs used, we speculate that the sources of high heterogeneity may be very complex."
+  },
+  {
+   "sid": "s0204",
+   "section": "5 Limitations",
+   "text": "Based on the data from the study, we were unable to complete an analysis of all sources of heterogeneity."
+  },
+  {
+   "sid": "s0205",
+   "section": "5 Limitations",
+   "text": "It had some publication bias in the incidence results for Stroke or TIA, but the Begg’s test of p = 0.048 was very close to the critical value."
+  },
+  {
+   "sid": "s0206",
+   "section": "5 Limitations",
+   "text": "The sensitivity analysis results were all relatively stable."
+  },
+  {
+   "sid": "s0207",
+   "section": "5 Limitations",
+   "text": "Overall, the quality ratings for these studies were relatively reliable."
+  },
+  {
+   "sid": "s0208",
+   "section": "5 Limitations",
+   "text": "Some of the studies we included had unclear randomisation and blinding treatments, which reduced the quality of the literature, but all of the literature quality assessment scores were greater than 4 and were of high quality."
+  },
+  {
+   "sid": "s0209",
+   "section": "5 Limitations",
+   "text": "Six of the studies were single-centre and had a high failure to defend rate, thus having an impact on the strength of evidence for the effectiveness and safety evaluations in this pooled analysis."
+  },
+  {
+   "sid": "s0210",
+   "section": "5 Limitations",
+   "text": "In addition, differences in operator experience with the procedure, site of sICAS, degree of stenosis, drug treatment dose and stent type were not standardised and may also have had some impact on the analysis of the results."
+  },
+  {
+   "sid": "s0211",
+   "section": "5 Limitations",
+   "text": "Future trials of RCTs should take care to use blinding as far as possible, describe the randomisation method in detail and enhance the training of the surgical skills of the doctors included in the study, and conduct multicentre trials with large samples."
+  },
+  {
+   "sid": "s0212",
+   "section": "6 Conclusion",
+   "text": "6 Conclusion"
+  },
+  {
+   "sid": "s0213",
+   "section": "6 Conclusion",
+   "text": "Studies suggest that stenting combined with medication for patients with sICAS may increase the incidence of death or stroke, cerebral haemorrhage, stroke or death, but has no significant effect on the incidence of TIA and stroke."
+  },
+  {
+   "sid": "s0214",
+   "section": "6 Conclusion",
+   "text": "The studies report inadequate and conflicting data and therefore the safety and efficacy of stenting for sICAS should be interpreted with caution."
+  },
+  {
+   "sid": "s0215",
+   "section": "6 Conclusion",
+   "text": "In the current situation, stenting is still not recommended as an initial treatment for patients with sICAS."
+  },
+  {
+   "sid": "s0216",
+   "section": "6 Conclusion",
+   "text": "More scientific conclusions need to be validated by a large amount of multicentre clinical data."
+  },
+  {
+   "sid": "s0217",
+   "section": "Data availability statement",
+   "text": "Data availability statement"
+  },
+  {
+   "sid": "s0218",
+   "section": "Data availability statement",
+   "text": "The original contributions presented in the study are included in the article/Supplementary Materials, further inquiries can be directed to the corresponding author."
+  },
+  {
+   "sid": "s0219",
+   "section": "Author contributions",
+   "text": "Author contributions"
+  },
+  {
+   "sid": "s0220",
+   "section": "Author contributions",
+   "text": "TS and ZG conceived and designed this study; TS completed the literature search and screening; SC and YL included and excluded the literature and completed the quality assessment; SC completed the data extraction; TS and SC completed statistical analysis; TS completed the manuscript."
+  },
+  {
+   "sid": "s0221",
+   "section": "Author contributions",
+   "text": "All authors contributed to the article and approved the submitted version."
+  },
+  {
+   "sid": "s0222",
+   "section": "Conflict of interest",
+   "text": "Conflict of interest"
+  },
+  {
+   "sid": "s0223",
+   "section": "Conflict of interest",
+   "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+  },
+  {
+   "sid": "s0224",
+   "section": "Publisher’s note",
+   "text": "Publisher’s note"
+  },
+  {
+   "sid": "s0225",
+   "section": "Publisher’s note",
+   "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers."
+  },
+  {
+   "sid": "s0226",
+   "section": "Publisher’s note",
+   "text": "Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher."
+  },
+  {
+   "sid": "s0227",
+   "section": "Supplementary material",
+   "text": "Supplementary material"
+  },
+  {
+   "sid": "s0228",
+   "section": "Supplementary material",
+   "text": "The Supplementary Material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fphar.2023.1122842/full#supplementary-material"
+  },
+  {
+   "sid": "s0229",
+   "section": "Supplementary material",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0230",
+   "section": "References",
+   "text": "References"
+  },
+  {
+   "sid": "s0231",
+   "section": "Associated Data",
+   "text": "Associated Data"
+  },
+  {
+   "sid": "s0232",
+   "section": "Associated Data",
+   "text": "Supplementary Materials"
+  },
+  {
+   "sid": "s0233",
+   "section": "Associated Data",
+   "text": "Click here for additional data file."
+  },
+  {
+   "sid": "s0234",
+   "section": "Associated Data",
+   "text": "Data Availability Statement"
+  },
+  {
+   "sid": "s0235",
+   "section": "Associated Data",
+   "text": "The original contributions presented in the study are included in the article/Supplementary Materials, further inquiries can be directed to the corresponding author."
+  }
+ ]
+}

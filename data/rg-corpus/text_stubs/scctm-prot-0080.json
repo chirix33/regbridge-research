@@ -1,0 +1,1927 @@
+{
+ "doc_id": "scctm-prot-0080",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC5838559",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by-nc-nd",
+  "redistributable_text": false,
+  "scctm_pair_id": 80,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0080",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/080_PMC5838559.txt",
+  "text_sha256": "0998de681eeea22d2fc6cba122b70137376e586eafcd2d7f0fd667d8aafa7c87"
+ },
+ "text_removed": "article licence does not allow redistribution; rebuild with release_texts.py rebuild",
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "is_header": false,
+   "start": 0,
+   "end": 197,
+   "text": null,
+   "text_sha256": "a3eaf235ddecc700fe68fa6aa8476786150bba6b14537e5a6a2a4c1ce5981ef7"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": true,
+   "start": 199,
+   "end": 210,
+   "text": null,
+   "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 212,
+   "end": 367,
+   "text": null,
+   "text_sha256": "da542cc6c87a83ec81670ff64946b1c923de9f81c4352df531f1c2d022f569c5"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 368,
+   "end": 692,
+   "text": null,
+   "text_sha256": "91b147018d6d3358b39a97130734d54aa90b7c6cd3961fd1e9670bbe834293da"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 693,
+   "end": 851,
+   "text": null,
+   "text_sha256": "cccc43c900dcf7fa22bd8d50523259190499925b5326c26d435b11e115f204bc"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 852,
+   "end": 1198,
+   "text": null,
+   "text_sha256": "eca30a0c0065cb510128a7e8832d6bac820ef1aace3965fdfb2b3cd6c0b36778"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1199,
+   "end": 1321,
+   "text": null,
+   "text_sha256": "4a727af8bf61573e98167d3d227615acab7f185b5d7738ba9e8d5f58169ac9f9"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1322,
+   "end": 1587,
+   "text": null,
+   "text_sha256": "66ea010281094da6244a4180a953faa5beddfb8c68cab8d044758eda223b5f70"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1588,
+   "end": 1650,
+   "text": null,
+   "text_sha256": "36f0dd0e1dc2c3970d8a36bdc4d8bf9f4fa879ac8d6ee007d30a6cd4b06908b5"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1651,
+   "end": 1813,
+   "text": null,
+   "text_sha256": "b861b29d454c1752c95e23c24bba81c5b006cf93d1b0a2faf64b7ffee199e3c5"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1814,
+   "end": 1941,
+   "text": null,
+   "text_sha256": "93be00f271f8ad9490f7cadb6388a8fa2e0660f164aaf5a658fda3a69914d152"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": false,
+   "start": 1943,
+   "end": 2067,
+   "text": null,
+   "text_sha256": "cf025c3cb5edb499a3290e86f08b1803dfbb15c1195bde1c991c6322b6d1f856"
+  },
+  {
+   "sid": "s0012",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": true,
+   "start": 2069,
+   "end": 2087,
+   "text": null,
+   "text_sha256": "5101191d540db86bf3f6342d07cf147934e1b0c5a62769f3928cad451a2bb56d"
+  },
+  {
+   "sid": "s0013",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2089,
+   "end": 2162,
+   "text": null,
+   "text_sha256": "fa65d6a9e0d01247999b7be89c8d95322f8d8bbe36c8a891b731e619131e4986"
+  },
+  {
+   "sid": "s0014",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2163,
+   "end": 2310,
+   "text": null,
+   "text_sha256": "7611a0bc4720a3a6c5dae16247ab6a35c0ed2182927adf1cc4f9938e2d49ae11"
+  },
+  {
+   "sid": "s0015",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2311,
+   "end": 2365,
+   "text": null,
+   "text_sha256": "6583414bc3ea6a0c45dc5c07a85e03a204901ca7f4a28d203ad4dc16aabeb4f1"
+  },
+  {
+   "sid": "s0016",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2367,
+   "end": 2513,
+   "text": null,
+   "text_sha256": "6a1b1c0383e413b980771b64423a08073b3dce815a8dd5f05e916b2e2c8b85b4"
+  },
+  {
+   "sid": "s0017",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 2514,
+   "end": 3257,
+   "text": null,
+   "text_sha256": "c8a8c226366afa300d566cfd0da72ff941dd68c625d9431703ac3c3e52694952"
+  },
+  {
+   "sid": "s0018",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3258,
+   "end": 3545,
+   "text": null,
+   "text_sha256": "9b0675c879e555b95b95f719146a2272fcf582f61382c1f743eea23a221c92bd"
+  },
+  {
+   "sid": "s0019",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3546,
+   "end": 3815,
+   "text": null,
+   "text_sha256": "4b0c3741e03dcc8768cbdc053c074f6dae62699a548136d0ded9a2f0e41bf28b"
+  },
+  {
+   "sid": "s0020",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 3816,
+   "end": 4071,
+   "text": null,
+   "text_sha256": "81328a8ea8da8e2776dde8271d9ae5d8aaf1378db66cbd5dbfcd0475e67340e8"
+  },
+  {
+   "sid": "s0021",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 4072,
+   "end": 4254,
+   "text": null,
+   "text_sha256": "aba150e5c4b0d687d5cc5ed5fa404e34b88139a348fedf175adcfab90948747f"
+  },
+  {
+   "sid": "s0022",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 4255,
+   "end": 4465,
+   "text": null,
+   "text_sha256": "414d53efad31fea9cc5c3212830c6349466545848d944a5878a9f92341a4bd84"
+  },
+  {
+   "sid": "s0023",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 4469,
+   "end": 4526,
+   "text": null,
+   "text_sha256": "4c789c499e8f3414104e3f1e2377fc2e60f5004074f6a7f9ca05c5e21ef782ee"
+  },
+  {
+   "sid": "s0024",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 4527,
+   "end": 4712,
+   "text": null,
+   "text_sha256": "705a531568915dd652919bc888d2568a6df97082652a8ad952a9ed6cb36effcb"
+  },
+  {
+   "sid": "s0025",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 4713,
+   "end": 4987,
+   "text": null,
+   "text_sha256": "eec0b8a13d973010c95e0a0fba69cee8761df1b569427b2410ab7943ba040f1a"
+  },
+  {
+   "sid": "s0026",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 4988,
+   "end": 5264,
+   "text": null,
+   "text_sha256": "1442134df84d245d88d3e151f6bd33b5b9f84e0f0ab775dca289dee5ea00c43d"
+  },
+  {
+   "sid": "s0027",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 5266,
+   "end": 5532,
+   "text": null,
+   "text_sha256": "842d1e1922a89226a76c09bd412f50f46829ff2052506ce90b2be88af1dbc6f5"
+  },
+  {
+   "sid": "s0028",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 5533,
+   "end": 5699,
+   "text": null,
+   "text_sha256": "70d331034216c2fcb783fdf9e47a0be8cd3a0b38b7756045c4d57877de9cb0cb"
+  },
+  {
+   "sid": "s0029",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 5700,
+   "end": 5996,
+   "text": null,
+   "text_sha256": "19d4370221a1730d052d1f9f5c8f5b73beac94f7ce43ff041a4cf276f3fec1cd"
+  },
+  {
+   "sid": "s0030",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 5997,
+   "end": 6187,
+   "text": null,
+   "text_sha256": "5f9a39567016a9b9a75112f16605bc70467fc5a9b8f8437912360303261141aa"
+  },
+  {
+   "sid": "s0031",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 6189,
+   "end": 6595,
+   "text": null,
+   "text_sha256": "38ae2e63c98855234fbce7fc67b77d78b1d10249da55e09f7ac7ef9c06b7b0b2"
+  },
+  {
+   "sid": "s0032",
+   "section": "1. INTRODUCTION",
+   "section_path": [
+    "1. INTRODUCTION"
+   ],
+   "is_header": false,
+   "start": 6596,
+   "end": 6802,
+   "text": null,
+   "text_sha256": "0cc5f8c5fa8eb7369c67de825665767d3520cbe7a6b7945a7a1391af95095d93"
+  },
+  {
+   "sid": "s0033",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS"
+   ],
+   "is_header": true,
+   "start": 6804,
+   "end": 6817,
+   "text": null,
+   "text_sha256": "6ebd71a531843aee273bc3ff8706adef19f3685ccfc42e99d53249af52b21dfb"
+  },
+  {
+   "sid": "s0034",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": true,
+   "start": 6819,
+   "end": 6840,
+   "text": null,
+   "text_sha256": "2420451239eb8fa750ad03e304cd75a2759ca631b9829f39b423656ac747a598"
+  },
+  {
+   "sid": "s0035",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 6842,
+   "end": 6958,
+   "text": null,
+   "text_sha256": "3085e3a6c2a4f5ba2cdf0745d421a572ab68c5ed2662827950d07d2fc315a6a2"
+  },
+  {
+   "sid": "s0036",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 6959,
+   "end": 7130,
+   "text": null,
+   "text_sha256": "b6b036183bee1b21720a1fcc906b119875db7ddc0a1803425cd0d2557f5e9b98"
+  },
+  {
+   "sid": "s0037",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 7131,
+   "end": 7232,
+   "text": null,
+   "text_sha256": "911d8d9170eadbecebbb62192f62bb47d2e1f7ef011c237eb72ea94f29e1510b"
+  },
+  {
+   "sid": "s0038",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 7234,
+   "end": 7374,
+   "text": null,
+   "text_sha256": "e59fb9da53fa2733c6d0dfcb48b40cd60bc794bf931010bb764c9a8c58eb5944"
+  },
+  {
+   "sid": "s0039",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 7375,
+   "end": 7625,
+   "text": null,
+   "text_sha256": "f3ac1b1334f507cb482d3a3eb38759b19abb922eac8ae24434fb134dc157bbfc"
+  },
+  {
+   "sid": "s0040",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 7626,
+   "end": 7719,
+   "text": null,
+   "text_sha256": "7abc130bf89e7a7142d11c1f1a8b53aebc6ec0f6fe7af8a867e925e6215bd8be"
+  },
+  {
+   "sid": "s0041",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 7720,
+   "end": 7774,
+   "text": null,
+   "text_sha256": "d10f0ae5a1000c3461cffcd3119a3ce08004d80239c901d407305b786c030474"
+  },
+  {
+   "sid": "s0042",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 7775,
+   "end": 7813,
+   "text": null,
+   "text_sha256": "2635ccee901935288d2737c2825f701fa4f1789a30203683dfe188f09575bf76"
+  },
+  {
+   "sid": "s0043",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 7816,
+   "end": 7848,
+   "text": null,
+   "text_sha256": "6678912ff3b2e094bdfe3216a3b9aee1c07a21e2daf8620e463709363fd7cd68"
+  },
+  {
+   "sid": "s0044",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 7849,
+   "end": 8055,
+   "text": null,
+   "text_sha256": "eb131ed529fa334854625cc28e9e19438e64375a91fdd53b18dc473a9350a7a8"
+  },
+  {
+   "sid": "s0045",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 8056,
+   "end": 8193,
+   "text": null,
+   "text_sha256": "6f6bc8829dbbcd1b91abcfb336789e996c3e7aabfe50deca421547d2927a6010"
+  },
+  {
+   "sid": "s0046",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 8194,
+   "end": 8419,
+   "text": null,
+   "text_sha256": "4250917013aa4ad272174ccdcc020fe74657c9591832f5fca0ba954372a3f8e4"
+  },
+  {
+   "sid": "s0047",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 8420,
+   "end": 8552,
+   "text": null,
+   "text_sha256": "1c7b995841a2e69fb5b49c20fb02c3f5b899285da4426ba9ad022ea81cf18467"
+  },
+  {
+   "sid": "s0048",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.1. Study design"
+   ],
+   "is_header": false,
+   "start": 8553,
+   "end": 8771,
+   "text": null,
+   "text_sha256": "e0ee2ced120365e0ad3ba42ec8ec7477fe82e3ba026111d056cff6b0077d33c9"
+  },
+  {
+   "sid": "s0049",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.2. Study population"
+   ],
+   "is_header": true,
+   "start": 8773,
+   "end": 8798,
+   "text": null,
+   "text_sha256": "90610a294c5b7e3e865345380cbecce1a58c11a7020d717af883199401b15e03"
+  },
+  {
+   "sid": "s0050",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.2. Study population"
+   ],
+   "is_header": false,
+   "start": 8800,
+   "end": 8871,
+   "text": null,
+   "text_sha256": "85813aae98f498858bb3635e1c2b21d953a68995833682ad9a9cf04341b89aca"
+  },
+  {
+   "sid": "s0051",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.2. Study population"
+   ],
+   "is_header": false,
+   "start": 8872,
+   "end": 9120,
+   "text": null,
+   "text_sha256": "0ec05cc72356ed569dbe70d4584678ba1b0b090b367e71e99db7c04f61e44faf"
+  },
+  {
+   "sid": "s0052",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.2. Study population"
+   ],
+   "is_header": false,
+   "start": 9121,
+   "end": 9242,
+   "text": null,
+   "text_sha256": "36b61f74bb4b9b78b191456f07550a647e74ab6313f20818d80dbbf3029ad6fb"
+  },
+  {
+   "sid": "s0053",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.2. Study population"
+   ],
+   "is_header": false,
+   "start": 9244,
+   "end": 9302,
+   "text": null,
+   "text_sha256": "89085eea61eb40bafde571db9cb285ee4d0e5503c459024d6f19b9489100eb0a"
+  },
+  {
+   "sid": "s0054",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.3. Study endpoints"
+   ],
+   "is_header": true,
+   "start": 9304,
+   "end": 9328,
+   "text": null,
+   "text_sha256": "3379f49f1dec2201e90304e669c83f29960b5d9c9ceba13dc7d08145c3da093e"
+  },
+  {
+   "sid": "s0055",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.3. Study endpoints"
+   ],
+   "is_header": false,
+   "start": 9330,
+   "end": 9595,
+   "text": null,
+   "text_sha256": "96fe9eee32a30a23ca1184ed0be7bd9cf45ae4a25bd6bc9c298fbbdd79f67fb7"
+  },
+  {
+   "sid": "s0056",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.3. Study endpoints"
+   ],
+   "is_header": false,
+   "start": 9596,
+   "end": 9637,
+   "text": null,
+   "text_sha256": "7c705cf23573b4bc786881e3756fdd435d9af235772569a441dc27e0574d8b5b"
+  },
+  {
+   "sid": "s0057",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.3. Study endpoints"
+   ],
+   "is_header": false,
+   "start": 9638,
+   "end": 9755,
+   "text": null,
+   "text_sha256": "91a7bf8436246c98e5307e91e9bf45c87e30790c7de4eac76bc85ec6b19648ad"
+  },
+  {
+   "sid": "s0058",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.3. Study endpoints"
+   ],
+   "is_header": false,
+   "start": 9757,
+   "end": 9794,
+   "text": null,
+   "text_sha256": "b169980d7992b2bb096810d039aed9160dfd7025407de6b940cf46da01f81c5d"
+  },
+  {
+   "sid": "s0059",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": true,
+   "start": 9796,
+   "end": 9836,
+   "text": null,
+   "text_sha256": "accfbac7392002b2a4a4eef5ab0bbe892c6334ab33abf05a6d40ebd0cf72f6ea"
+  },
+  {
+   "sid": "s0060",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 9838,
+   "end": 10009,
+   "text": null,
+   "text_sha256": "f2bd917b3dbb4e01a6347d3f738c7a3d880de937888b09c9463d52de016c1be7"
+  },
+  {
+   "sid": "s0061",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 10010,
+   "end": 10094,
+   "text": null,
+   "text_sha256": "501ecf690f53bffd3bf7e23dddbdaa4fd41357e330d85163a2f1ba647e15bfe2"
+  },
+  {
+   "sid": "s0062",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 10095,
+   "end": 10256,
+   "text": null,
+   "text_sha256": "7f72a3d5c300f9ef8e344da46370e099e7f3f9509d521e189c398f75ee66714c"
+  },
+  {
+   "sid": "s0063",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 10257,
+   "end": 10545,
+   "text": null,
+   "text_sha256": "a6e3ee44cfbbcce829b71b98dd386d4869b474f78b1174dd746cf6b11931e926"
+  },
+  {
+   "sid": "s0064",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 10546,
+   "end": 10672,
+   "text": null,
+   "text_sha256": "021a599330af09eb4864d63d738ad9b9f4fcf112b99fa99e652e2bffea6581b2"
+  },
+  {
+   "sid": "s0065",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 10673,
+   "end": 11037,
+   "text": null,
+   "text_sha256": "1e43d0da38cd09fb5caf209833a24a66cc5cc869084e912427028238b000e443"
+  },
+  {
+   "sid": "s0066",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 11038,
+   "end": 11457,
+   "text": null,
+   "text_sha256": "9cb8b0247ef898807628fe5e5025c9e8bd65d3d7ab61c8b021f0742668069e6f"
+  },
+  {
+   "sid": "s0067",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 11458,
+   "end": 11639,
+   "text": null,
+   "text_sha256": "bdb2d16da7c1f00b561719752e669bfd3795da11b019ddb8a6526e94a2e4ed88"
+  },
+  {
+   "sid": "s0068",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 11640,
+   "end": 11734,
+   "text": null,
+   "text_sha256": "7af08fe4004e5ff00b495589a412f70c1cf10b3b0d9a6e86f2ed7b8f67faf5f4"
+  },
+  {
+   "sid": "s0069",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 11735,
+   "end": 12223,
+   "text": null,
+   "text_sha256": "c4f41dec1b1e2f413aa0d892e9a420725a54a24faaff81a03782ee71dc147ddf"
+  },
+  {
+   "sid": "s0070",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 12225,
+   "end": 12489,
+   "text": null,
+   "text_sha256": "d8a6fd302f09cc7806918ecab1a46889883c8436c23fbd7a56b631af93ef10e4"
+  },
+  {
+   "sid": "s0071",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 12491,
+   "end": 12645,
+   "text": null,
+   "text_sha256": "8e991249da02abc87e8424977514b6ff67fe056d6fbea26198652962001862f9"
+  },
+  {
+   "sid": "s0072",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 12646,
+   "end": 12717,
+   "text": null,
+   "text_sha256": "6b39e61b5f37feda089a5008fd33671e2adab871ebda3fe132ce1cf261ed4159"
+  },
+  {
+   "sid": "s0073",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 12718,
+   "end": 12790,
+   "text": null,
+   "text_sha256": "1c8afa4ad8ae32d6abbb9bb4a063562fa1c6f0daef7ebed756fe649e1aa9c1be"
+  },
+  {
+   "sid": "s0074",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 12792,
+   "end": 12994,
+   "text": null,
+   "text_sha256": "0ae2de81f424c362835381f322dded3e0b3ea1b4b037e25c49b6d396dadf09a8"
+  },
+  {
+   "sid": "s0075",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 12995,
+   "end": 13247,
+   "text": null,
+   "text_sha256": "15ac31154760569b5239306875f2f3bba44a0719575ef1e73b37c13b7e8ee403"
+  },
+  {
+   "sid": "s0076",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 13248,
+   "end": 13380,
+   "text": null,
+   "text_sha256": "1c7b995841a2e69fb5b49c20fb02c3f5b899285da4426ba9ad022ea81cf18467"
+  },
+  {
+   "sid": "s0077",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 13382,
+   "end": 13512,
+   "text": null,
+   "text_sha256": "41df5effa85b3593970cd5d604cd7abe3e670aec8c3f9d8237f69f8b36769433"
+  },
+  {
+   "sid": "s0078",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 13513,
+   "end": 13735,
+   "text": null,
+   "text_sha256": "a3c4b2a43c13b52bf25258a17297361081280e3e9a57e5f8d00060092b383e78"
+  },
+  {
+   "sid": "s0079",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 13737,
+   "end": 13829,
+   "text": null,
+   "text_sha256": "d95afd3649b79416efbefae1b91b14e83f60401f1041811e5835240f6a4d01cf"
+  },
+  {
+   "sid": "s0080",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 13830,
+   "end": 14024,
+   "text": null,
+   "text_sha256": "9d775f51001300652e5ef874fe17b733f169407ebbfe755a595448a6b806bf13"
+  },
+  {
+   "sid": "s0081",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 14025,
+   "end": 14262,
+   "text": null,
+   "text_sha256": "3fc4ce8901298eff57785411d53374a4469452ecd880a0b7bbf7f6d8065163fe"
+  },
+  {
+   "sid": "s0082",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 14263,
+   "end": 14317,
+   "text": null,
+   "text_sha256": "fbf6503beba483405e8c14e1a65dba2a8c887086d75052e58c966aba4875cc01"
+  },
+  {
+   "sid": "s0083",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 14318,
+   "end": 14384,
+   "text": null,
+   "text_sha256": "d3a10bd6977eb7dd26bf372d5fe119c7c7004a6df1b726c034d654b1f7942561"
+  },
+  {
+   "sid": "s0084",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 14385,
+   "end": 14470,
+   "text": null,
+   "text_sha256": "8548db4d5e3112c6b478763d29bbfa19056c431ff8c245bc34f2e97885f39f71"
+  },
+  {
+   "sid": "s0085",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 14471,
+   "end": 14591,
+   "text": null,
+   "text_sha256": "2388933905f223f246de2cb140a224ffc3eaa246d1336ae9c3bf52a584fd3cad"
+  },
+  {
+   "sid": "s0086",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 14592,
+   "end": 14770,
+   "text": null,
+   "text_sha256": "83f31f25694d841653d1bdb7caa0cd06de4fbdc840c39cf02437c3e3c8ee5045"
+  },
+  {
+   "sid": "s0087",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 14771,
+   "end": 14901,
+   "text": null,
+   "text_sha256": "2798bdc2ca3892e1ca1e33d3757c17401f9284c911328d42b02056563517e0cf"
+  },
+  {
+   "sid": "s0088",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.4. Statistical design and analysis"
+   ],
+   "is_header": false,
+   "start": 14902,
+   "end": 14954,
+   "text": null,
+   "text_sha256": "27356e36f5d277d0e2baecb553ec99bc2b2433e8644257d5d5cd17ee83489f40"
+  },
+  {
+   "sid": "s0089",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.5. Compliance"
+   ],
+   "is_header": true,
+   "start": 14956,
+   "end": 14975,
+   "text": null,
+   "text_sha256": "9a4580f31bc9b4e5f9d45e0efdd0fe0bff2b3b935120a2f7a011a3e3d893f046"
+  },
+  {
+   "sid": "s0090",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.5. Compliance"
+   ],
+   "is_header": false,
+   "start": 14977,
+   "end": 15150,
+   "text": null,
+   "text_sha256": "842260f52cfc985180ce8770c5faf003d60d92d821c7cb9d8cd2fe4f4bc35426"
+  },
+  {
+   "sid": "s0091",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.5. Compliance"
+   ],
+   "is_header": false,
+   "start": 15151,
+   "end": 15254,
+   "text": null,
+   "text_sha256": "0c1240134cb33ed83978941a42e2de041365a24ea09aa416a2c91df3c3949fbe"
+  },
+  {
+   "sid": "s0092",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.6. Ethical considerations and study organization"
+   ],
+   "is_header": true,
+   "start": 15256,
+   "end": 15310,
+   "text": null,
+   "text_sha256": "21d4813688fb61eeefbd82b378c375d13604d07b1430565722692bb588933666"
+  },
+  {
+   "sid": "s0093",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.6. Ethical considerations and study organization"
+   ],
+   "is_header": false,
+   "start": 15312,
+   "end": 15589,
+   "text": null,
+   "text_sha256": "cf4818e0aa8c75e6f0f49bc1d9dfa38d8f96c7bf07cf6edf52bef7142d5a9e51"
+  },
+  {
+   "sid": "s0094",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.6. Ethical considerations and study organization"
+   ],
+   "is_header": false,
+   "start": 15590,
+   "end": 15641,
+   "text": null,
+   "text_sha256": "86d4036736f187b474cb080f52600d6024a7d56c8340d8e2ed76c7422feabfda"
+  },
+  {
+   "sid": "s0095",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.6. Ethical considerations and study organization"
+   ],
+   "is_header": false,
+   "start": 15642,
+   "end": 15754,
+   "text": null,
+   "text_sha256": "70d9231b30ace9cc23bd64f664a179f3bbe50dc9a619e1c4dad5e82943d10252"
+  },
+  {
+   "sid": "s0096",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.6. Ethical considerations and study organization"
+   ],
+   "is_header": false,
+   "start": 15755,
+   "end": 15886,
+   "text": null,
+   "text_sha256": "9b9cc8ced1b1bbbd3c045495cc8efa050d6a42f37bb8fd8f4aedd226a41bef33"
+  },
+  {
+   "sid": "s0097",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.7. Study status"
+   ],
+   "is_header": true,
+   "start": 15888,
+   "end": 15909,
+   "text": null,
+   "text_sha256": "b3fba1818749bfb7e371b596c19f97625652d8b6f7356d469f14119cab794996"
+  },
+  {
+   "sid": "s0098",
+   "section": "2. METHODS",
+   "section_path": [
+    "2. METHODS",
+    "2.7. Study status"
+   ],
+   "is_header": false,
+   "start": 15911,
+   "end": 16059,
+   "text": null,
+   "text_sha256": "88bc3e93e3f0a08e70383b30f0cd8ac731fd5a1d1af30ff8dd0936c6766b7407"
+  },
+  {
+   "sid": "s0099",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": true,
+   "start": 16061,
+   "end": 16077,
+   "text": null,
+   "text_sha256": "05f32aa7a3a11bcebce61410222d52a5e739d47f3e563c6ab0cb90323974ab6e"
+  },
+  {
+   "sid": "s0100",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 16079,
+   "end": 16332,
+   "text": null,
+   "text_sha256": "4f05bbefeeae12e51e9098a73cf31eedfacc6be7ca3c38f91698601e3c62806b"
+  },
+  {
+   "sid": "s0101",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 16333,
+   "end": 16431,
+   "text": null,
+   "text_sha256": "9515295771dda36abb61d5df8bec1bbaa6ffed04e9aefcc3940e857a9c224aad"
+  },
+  {
+   "sid": "s0102",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 16432,
+   "end": 16773,
+   "text": null,
+   "text_sha256": "43b569dfabeeb9514d23b26dba8b8e912703b9fcf013df156cf150e1b6d69ceb"
+  },
+  {
+   "sid": "s0103",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 16775,
+   "end": 16955,
+   "text": null,
+   "text_sha256": "8c71bf5bf20e87d311854f4c0caaa897c833f9002c5565e369115831de6f7c3d"
+  },
+  {
+   "sid": "s0104",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 16956,
+   "end": 17129,
+   "text": null,
+   "text_sha256": "66b2afb696b440ae041928c86461f6553a0961ce32756c9593b2b3d0097ecd5b"
+  },
+  {
+   "sid": "s0105",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 17130,
+   "end": 17279,
+   "text": null,
+   "text_sha256": "3afbc0be865a60de1b2125f66b036aef3eafe6084228247d9047ff74f9ebe310"
+  },
+  {
+   "sid": "s0106",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 17280,
+   "end": 17454,
+   "text": null,
+   "text_sha256": "7ee9be15b92d9fda4788845c707a9f7c31bef0a17ce26c451204718a4b1c0c6d"
+  },
+  {
+   "sid": "s0107",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 17455,
+   "end": 17652,
+   "text": null,
+   "text_sha256": "e4bb336d2ce226c375bef1ca73d6f7df3fc5b9bba2bd2da2cfcabf313010b3e8"
+  },
+  {
+   "sid": "s0108",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 17654,
+   "end": 17992,
+   "text": null,
+   "text_sha256": "f3bf464b06261ba6fd6f2da7db7fc718976b127e8844771210cc5987213c1ecd"
+  },
+  {
+   "sid": "s0109",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 17993,
+   "end": 18196,
+   "text": null,
+   "text_sha256": "c00e9dbaf681c8458e712036b5698c436b3856958f89488f5e56a471274a2750"
+  },
+  {
+   "sid": "s0110",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 18197,
+   "end": 18394,
+   "text": null,
+   "text_sha256": "528955c883a29c374ef12608c2853075ee9b122c1f50091625b5253bf2be35f7"
+  },
+  {
+   "sid": "s0111",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 18395,
+   "end": 18552,
+   "text": null,
+   "text_sha256": "801d8db26cee266f2514c9ad9a1e10615b3a8eac89713f3bad7f25ade538f500"
+  },
+  {
+   "sid": "s0112",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 18553,
+   "end": 18709,
+   "text": null,
+   "text_sha256": "97d184a2ec82609d908b811244aa382b3bbfdf1e28b961e19c8657d91071e336"
+  },
+  {
+   "sid": "s0113",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 18710,
+   "end": 18794,
+   "text": null,
+   "text_sha256": "6a8d458cff3c6790b83845bebf7f12d63b9ed25e5da1090b44a3b73086dc1973"
+  },
+  {
+   "sid": "s0114",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 18795,
+   "end": 19019,
+   "text": null,
+   "text_sha256": "5883081b32ed8c77ae708e0b1be116bebf1a11f291cc208e28744fb6bebda791"
+  },
+  {
+   "sid": "s0115",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 19020,
+   "end": 19086,
+   "text": null,
+   "text_sha256": "17a8206a6c6abd2dd064155c29a4299195428eff25cb19174ee6f0a47f9de388"
+  },
+  {
+   "sid": "s0116",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 19087,
+   "end": 19316,
+   "text": null,
+   "text_sha256": "ec02e3ac5c25dd8914bfe94539e717d780bb30fd4fac0ea010415cd5df60b912"
+  },
+  {
+   "sid": "s0117",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 19317,
+   "end": 19620,
+   "text": null,
+   "text_sha256": "5411fbb48e7285923121f43e45fde393841380678035aeb51bfa088b4a8fde7b"
+  },
+  {
+   "sid": "s0118",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 19622,
+   "end": 19772,
+   "text": null,
+   "text_sha256": "3425c5c5a5b05fc1bcbd6092720eef4d25388b78aeafa3d39f26e772667a5dc9"
+  },
+  {
+   "sid": "s0119",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 19773,
+   "end": 19812,
+   "text": null,
+   "text_sha256": "21fb00c01c7b2c28c28cfedbc59c50080cf73c71bfbb3c5795c6af5c2714319c"
+  },
+  {
+   "sid": "s0120",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 19813,
+   "end": 20010,
+   "text": null,
+   "text_sha256": "5187f913a1693a055188e8bc22d1e31b003553c52e206ae94796b5b7cd860fbb"
+  },
+  {
+   "sid": "s0121",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 20011,
+   "end": 20117,
+   "text": null,
+   "text_sha256": "267fc2e8d45d49c8b1833e1bdcadf7361cd2f02e94d9a14c87902f46411fdc25"
+  },
+  {
+   "sid": "s0122",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 20118,
+   "end": 20328,
+   "text": null,
+   "text_sha256": "57b931deeaedd6e2c28d874f3f0d7ec42a4a0e47e693492c7d75929677f71b2b"
+  },
+  {
+   "sid": "s0123",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 20329,
+   "end": 20417,
+   "text": null,
+   "text_sha256": "975578f6dd7784557bd37ebc0348ac5b2e723837749862c03c2b10e6d6f18515"
+  },
+  {
+   "sid": "s0124",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 20418,
+   "end": 20804,
+   "text": null,
+   "text_sha256": "b803c0da500a780fe0c49525d2dc84db2171ebc506b909140f40077bf3573e6b"
+  },
+  {
+   "sid": "s0125",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 20806,
+   "end": 21237,
+   "text": null,
+   "text_sha256": "5e03a0d64398eadd260ec87c42364d7b0006940dafe2808d9be7624cc6273aae"
+  },
+  {
+   "sid": "s0126",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21238,
+   "end": 21380,
+   "text": null,
+   "text_sha256": "a47c327bf84678d9e3d8576e5df0b8db52faca5d47e8081dbbaf659d07d7f464"
+  },
+  {
+   "sid": "s0127",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21382,
+   "end": 21804,
+   "text": null,
+   "text_sha256": "391a1e0a41d5759f4b1051c5e83b43255e8f7f8a82f068dcd0f599719101e885"
+  },
+  {
+   "sid": "s0128",
+   "section": "3. DISCUSSION",
+   "section_path": [
+    "3. DISCUSSION"
+   ],
+   "is_header": false,
+   "start": 21805,
+   "end": 21941,
+   "text": null,
+   "text_sha256": "804553634c1477f070f28872bd7f97307beeaa3a991cfa29421efe2768b925c0"
+  },
+  {
+   "sid": "s0129",
+   "section": "4. CONCLUSION",
+   "section_path": [
+    "4. CONCLUSION"
+   ],
+   "is_header": true,
+   "start": 21943,
+   "end": 21959,
+   "text": null,
+   "text_sha256": "4fd4de93eb7c8baf4e828cbc7fc9b03744392a8a44771962d4ed52260a6c03a9"
+  },
+  {
+   "sid": "s0130",
+   "section": "4. CONCLUSION",
+   "section_path": [
+    "4. CONCLUSION"
+   ],
+   "is_header": false,
+   "start": 21961,
+   "end": 22266,
+   "text": null,
+   "text_sha256": "bb5f5d007486487028876f168c57b1290aee793f44fc50003c88502296581999"
+  },
+  {
+   "sid": "s0131",
+   "section": "4. CONCLUSION",
+   "section_path": [
+    "4. CONCLUSION"
+   ],
+   "is_header": false,
+   "start": 22267,
+   "end": 22432,
+   "text": null,
+   "text_sha256": "6057127ec34bbddd16d7b65901b8371c3185d028dc11250ff04b4ad95409c0df"
+  },
+  {
+   "sid": "s0132",
+   "section": "4. CONCLUSION",
+   "section_path": [
+    "4. CONCLUSION"
+   ],
+   "is_header": false,
+   "start": 22433,
+   "end": 22532,
+   "text": null,
+   "text_sha256": "c81556dd19a916f015f04b39e2b54e088f8825f3619ded35d1f34b0c121b30b1"
+  },
+  {
+   "sid": "s0133",
+   "section": "Supporting information",
+   "section_path": [
+    "Supporting information"
+   ],
+   "is_header": true,
+   "start": 22534,
+   "end": 22559,
+   "text": null,
+   "text_sha256": "d44e4c29f22a941c5092ac48e09e3b2402fc3e87652cfefc45f7d8bea14f7a39"
+  },
+  {
+   "sid": "s0134",
+   "section": "Supporting information",
+   "section_path": [
+    "Supporting information"
+   ],
+   "is_header": false,
+   "start": 22561,
+   "end": 22591,
+   "text": null,
+   "text_sha256": "f8aa8c764baa73f0ec9ece487e52d12be59fbd289fde2045571500c910a0ecb6"
+  },
+  {
+   "sid": "s0135",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS"
+   ],
+   "is_header": true,
+   "start": 22593,
+   "end": 22611,
+   "text": null,
+   "text_sha256": "e3c34cdc4e6035e05099c7378fbd93f5ee12c027acc313ac882cca5a0d3e79a7"
+  },
+  {
+   "sid": "s0136",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS"
+   ],
+   "is_header": false,
+   "start": 22613,
+   "end": 22767,
+   "text": null,
+   "text_sha256": "f97020dfda177eb31384c9f1ac91e55ab7c844366c4eb67d32d8745ceafdc431"
+  },
+  {
+   "sid": "s0137",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS"
+   ],
+   "is_header": false,
+   "start": 22768,
+   "end": 22950,
+   "text": null,
+   "text_sha256": "95c4dc953b3d0b5a6a5f1312c761f2d91a137539264305226a57c49a4b8dcdde"
+  },
+  {
+   "sid": "s0138",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS"
+   ],
+   "is_header": false,
+   "start": 22951,
+   "end": 23078,
+   "text": null,
+   "text_sha256": "89ae57d58889c077f81689493b95e90ef96ff97258e8354d6940cd151350e3c7"
+  },
+  {
+   "sid": "s0139",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS"
+   ],
+   "is_header": false,
+   "start": 23079,
+   "end": 23233,
+   "text": null,
+   "text_sha256": "bfe24b27c64d25edcf05a4e6314607a3a322b09166b012f79e007c2af14f94cb"
+  },
+  {
+   "sid": "s0140",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS"
+   ],
+   "is_header": false,
+   "start": 23234,
+   "end": 23345,
+   "text": null,
+   "text_sha256": "d993c0a123c144f8f900b98cbfa6c5f3cddfca1522ea5ad6767640408e1d5e3f"
+  },
+  {
+   "sid": "s0141",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS",
+    "Conflicts of interest"
+   ],
+   "is_header": true,
+   "start": 23347,
+   "end": 23372,
+   "text": null,
+   "text_sha256": "9d1c47e25711f8e165294851241958f34ceba2bd8a8e63ac5880acc67b80f79b"
+  },
+  {
+   "sid": "s0142",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS",
+    "Conflicts of interest"
+   ],
+   "is_header": false,
+   "start": 23374,
+   "end": 23413,
+   "text": null,
+   "text_sha256": "a41813fb89489eb8a963bcf49604076587606c385d45832caba602848ee99787"
+  },
+  {
+   "sid": "s0143",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS",
+    "Conflicts of interest"
+   ],
+   "is_header": false,
+   "start": 23414,
+   "end": 23547,
+   "text": null,
+   "text_sha256": "61b01badca926246530d407e264fb75439d8aebbd889fe81cdb89fd7565532ac"
+  },
+  {
+   "sid": "s0144",
+   "section": "ACKNOWLEDGMENTS",
+   "section_path": [
+    "ACKNOWLEDGMENTS",
+    "Conflicts of interest"
+   ],
+   "is_header": false,
+   "start": 23548,
+   "end": 23609,
+   "text": null,
+   "text_sha256": "fa8b33c7dd2c1aebae3f53b60115b8f1abf224eb7b0904d8536063083c5213d5"
+  },
+  {
+   "sid": "s0145",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "is_header": true,
+   "start": 23611,
+   "end": 23619,
+   "text": null,
+   "text_sha256": "8a7525b1492fb84833f5c4a69b30f4bfbb134f9b666b61a2c1872d63d234c085"
+  },
+  {
+   "sid": "s0146",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "is_header": false,
+   "start": 23621,
+   "end": 23683,
+   "text": null,
+   "text_sha256": "0a32e42334da722a749368b861a82ede29a5ba001f5496edf08d825685996c58"
+  },
+  {
+   "sid": "s0147",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "is_header": false,
+   "start": 23684,
+   "end": 23882,
+   "text": null,
+   "text_sha256": "de29cedb9a7e16cf6a14e46b567f61a82a1cb7fc577108245eab9403193f312a"
+  },
+  {
+   "sid": "s0148",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "is_header": false,
+   "start": 23883,
+   "end": 23896,
+   "text": null,
+   "text_sha256": "906f4596c35b6a451d55d74d565dc998f6ef6c5d9808394398723f8066022be9"
+  },
+  {
+   "sid": "s0149",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "is_header": false,
+   "start": 23897,
+   "end": 23911,
+   "text": null,
+   "text_sha256": "dc482838f92e3274cfeffa0011482917f09d05732330e5db8082c17b8d178b44"
+  },
+  {
+   "sid": "s0150",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "is_header": false,
+   "start": 23912,
+   "end": 23931,
+   "text": null,
+   "text_sha256": "994325c5bb0521370cb0c88b5e227856becc73ca9e12332c008b3506019cc090"
+  },
+  {
+   "sid": "s0151",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "is_header": false,
+   "start": 23931,
+   "end": 23985,
+   "text": null,
+   "text_sha256": "45e86b7626231efb1b59efd0bf0e42d22b299a3d90b6f72abdcde61fb452e9bb"
+  },
+  {
+   "sid": "s0152",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "is_header": false,
+   "start": 23987,
+   "end": 24083,
+   "text": null,
+   "text_sha256": "bfcc3a6660dc63ceb01a248a35dbe53e9148fb6afb8fbe4dfc40a87fc8ed85a7"
+  }
+ ],
+ "title_sha256": "a3eaf235ddecc700fe68fa6aa8476786150bba6b14537e5a6a2a4c1ce5981ef7"
+}

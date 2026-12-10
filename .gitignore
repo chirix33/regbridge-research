@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.vite/
+frontend/test-results/
+
+# Local databases and stored live analyses
+results/*.sqlite3
+results/rg/store/
+
+# Local agent and editor settings
+.claude/
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+*.log
+.vercel/

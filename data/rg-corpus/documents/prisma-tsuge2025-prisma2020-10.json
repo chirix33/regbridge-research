@@ -1,0 +1,1613 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-10",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Efficacy of Robot-Assisted Gait Therapy Compared to Conventional Therapy or Treadmill Training in Children with Cerebral Palsy: A Systematic Review with Meta-Analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_10",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9785795",
+  "doi": "10.3390/s22249910",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "c7e26a83fbbef3da0db5ee6bff2086224605c33755cb7a4ee9c4fe0a89a951f2",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Efficacy of Robot-Assisted Gait Therapy Compared to Conventional Therapy or Treadmill Training in Children with Cerebral Palsy: A Systematic Review with Meta-Analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Background: Motor, gait and balance disorders reduce functional capabilities for activities of daily living in children with cerebral palsy (CP)."
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "Robot-assisted gait therapy (RAGT) is being used to complement conventional therapy (CT) or treadmill therapy (TT) in CP rehabilitation."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "The aim of this systematic review is to assess the effect of RAGT on gait, balance and functional independence in CP children, in comparison to CT or TT."
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Methods: We have conducted a systematic review with meta-analysis."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "A search in PubMed Medline, Web of Science, Scopus, CINAHL, PEDro and SciELO has been conducted for articles published until October 2022."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "Controlled clinical trials (CCT), in which RAGT was compared to TT or CT and assessed gait speed, step and stride length, width step, walking distance, cadence, standing ability, walking, running and jumping ability, gross motor function and functional independence in children with CP, have been included."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "Methodological quality was assessed with the PEDro scale and the pooled effect was calculated with Cohen’s Standardized Mean Difference (SMD) and its 95% Confidence Interval (95% CI)."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Results: A total of 15 CCTs have been included, providing data from 413 participants, with an averaged methodological quality of 5.73 ± 1.1 points in PEDro."
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "The main findings of this review are that RAGT shows better results than CT in the post-intervention assessment for gait speed (SMD 0.56; 95% CI 0.03 to 1.1), walking distance (SMD 2; 95% CI 0.36 to 3.65) and walking, running and jumping ability (SMD 0.63; 95% CI 0.12 to 1.14)."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "Conclusions: This study shows that the effect of RAGT is superior to CT on gait speed, walking distance and walking, running and jumping ability in post-intervention, although no differences were found between RAGT and TT or CT for the remaining variables."
+  },
+  {
+   "sid": "s0011",
+   "section": "1. Introduction",
+   "text": "1. Introduction"
+  },
+  {
+   "sid": "s0012",
+   "section": "1. Introduction",
+   "text": "Cerebral palsy (CP) is defined as a group of permanent motor and posture disorders that cause limitations in activity, resulting from non-progressive injuries that occurred in the developing fetal or infant brain [1,2,3]."
+  },
+  {
+   "sid": "s0013",
+   "section": "1. Introduction",
+   "text": "Currently, CP is the most frequent cause of physical disability in childhood [4], reaching about 17 million cases in the world [5], which produces a large socio-economic burden."
+  },
+  {
+   "sid": "s0014",
+   "section": "1. Introduction",
+   "text": "In 2013, its prevalence was 2.1 cases per 1000 live births [6]."
+  },
+  {
+   "sid": "s0015",
+   "section": "1. Introduction",
+   "text": "However medical advancements and socioeconomic development have reduced the prevalence by about 25% to 1.6 per 1000 live births [7], although the prevalence varies according to the country’s development level [5,8]."
+  },
+  {
+   "sid": "s0016",
+   "section": "1. Introduction",
+   "text": "The prevalence in high-income countries is about 1.6 cases per 1000 live births, while for middle-income countries it is doubled, reaching 3 cases per 1000 live births [9]."
+  },
+  {
+   "sid": "s0017",
+   "section": "1. Introduction",
+   "text": "The etiology of CP is multifactorial, it is essential to know its specific origin for appropriate management, prognosis and rehabilitation [10]."
+  },
+  {
+   "sid": "s0018",
+   "section": "1. Introduction",
+   "text": "Causes or risk factors involved in CP can be antenatal and perinatal (prematurity, lower birth weight, brain malformations, or brain hypoxia due to birth asphyxia) [11], or related to the mother (maternal obesity, unhealthy habits and lifestyle or infection during pregnancy) [12], prematurity and birth asphyxia being the most common causes [13]."
+  },
+  {
+   "sid": "s0019",
+   "section": "1. Introduction",
+   "text": "Diagnosis is usually carried out between 12 and 24 months of life, through a clinical evaluation, assessing the presence of clinical risk factors and neuroimaging [14]."
+  },
+  {
+   "sid": "s0020",
+   "section": "1. Introduction",
+   "text": "Latest advances in medical technology have allowed making a diagnosis at 6 months [8]."
+  },
+  {
+   "sid": "s0021",
+   "section": "1. Introduction",
+   "text": "Generally, CP is classified according to its clinical symptoms as ataxic, hypotonic, dyskinectic and spastic, spastic CP being the most common diagnostic (85%–91%) [8]."
+  },
+  {
+   "sid": "s0022",
+   "section": "1. Introduction",
+   "text": "In addition, signs and symptoms can appear unilaterally (monoparesis or hemiparesis), or bilaterally (diparesis, tripparesis and tetraparesis) [15]."
+  },
+  {
+   "sid": "s0023",
+   "section": "1. Introduction",
+   "text": "CP implies the presence of different impairments, such as motor, sensory, cognitive, communicative, perceptual, behavioral, sleep or nutritional and digestive, among other deficits [16,17,18,19,20]."
+  },
+  {
+   "sid": "s0024",
+   "section": "1. Introduction",
+   "text": "Motor disorders are the most common symptoms in these patients and are produced by damage in the motor brain cortex and the descending medullar pathways, particularly the corticospinal tract [21,22]."
+  },
+  {
+   "sid": "s0025",
+   "section": "1. Introduction",
+   "text": "Muscle impairments due to spasticity or hypertonia, stiffness, weakness or hypotonia, reduced strength or muscle pain are some examples of these motor symptoms [23,24], which reduce joint range of motion, selective motor control and gross motor skills [25], impairing the performance of activities of daily living [26,27]."
+  },
+  {
+   "sid": "s0026",
+   "section": "1. Introduction",
+   "text": "In addition, visual or vestibular disturbances produce gait [28] and balance disorders [29], which increase the risk of falls."
+  },
+  {
+   "sid": "s0027",
+   "section": "1. Introduction",
+   "text": "On the one hand, gait is a motor function that makes possible mobility and exploration of the environment."
+  },
+  {
+   "sid": "s0028",
+   "section": "1. Introduction",
+   "text": "It is closely linked to children’s functional capacity and quality of life."
+  },
+  {
+   "sid": "s0029",
+   "section": "1. Introduction",
+   "text": "Thus, its alteration will affect different levels of child development [30]."
+  },
+  {
+   "sid": "s0030",
+   "section": "1. Introduction",
+   "text": "Related to gait disorders, these patients present low gait speed, large individual support, short step length and step width and reduced cadence of gait, producing poor dynamic gait stability [31]."
+  },
+  {
+   "sid": "s0031",
+   "section": "1. Introduction",
+   "text": "These gait impairments are compensated with an increased number of strides and wider stride width [32]."
+  },
+  {
+   "sid": "s0032",
+   "section": "1. Introduction",
+   "text": "On the other hand, children with CP show important difficulties to maintain the balance while they are walking, running or in standing up position."
+  },
+  {
+   "sid": "s0033",
+   "section": "1. Introduction",
+   "text": "Regarding their sitting abilities, these patients develop unsafe and inadequate posture due to the weakness of trunk muscles and poor back motor control [33]."
+  },
+  {
+   "sid": "s0034",
+   "section": "1. Introduction",
+   "text": "The scientific literature published to date indicates that the most appropriate treatments to promote gross motor function in CP are based on functional therapy, which characterizes by the execution of movements proper of motor skills included in activities of daily living [34]."
+  },
+  {
+   "sid": "s0035",
+   "section": "1. Introduction",
+   "text": "In the rehabilitation of gait and balance disorders in children with CP, classical passive conventional therapy and locomotor training using treadmills are the preferred therapies to restore gait and balance."
+  },
+  {
+   "sid": "s0036",
+   "section": "1. Introduction",
+   "text": "However, in the last few years for the rehabilitation of gait, balance and functional upper extremity movements in children with CP, technological advances have introduced new devices such as virtual reality hardware and software, sophisticated balance platforms or kinematic sensors, such as Leap Motion Controller™ with valuable results [35,36,37,38,39]."
+  },
+  {
+   "sid": "s0037",
+   "section": "1. Introduction",
+   "text": "Among these new technological approaches for rehabilitation in adulthood and childhood is the use of robotic devices [40,41], especially for gait training in patients with neurological deficits [42]."
+  },
+  {
+   "sid": "s0038",
+   "section": "1. Introduction",
+   "text": "Robot-assisted gait therapy (RAGT) devices use an orthosis anchored to the body through an adjustable harness, which allows assisted walking on the treadmill [43]."
+  },
+  {
+   "sid": "s0039",
+   "section": "1. Introduction",
+   "text": "These devices, as Lokomat® as an example of one of the most used RAGT devices in these children, is provided by sensors in hips and knees joint that measure the human-machine interaction forces [44], adapting the movement and assisting the children in maintaining the gait trajectory [45]."
+  },
+  {
+   "sid": "s0040",
+   "section": "1. Introduction",
+   "text": "This robotic technology allows longer training at variable speeds, while maintaining the same constant gait pattern [46]."
+  },
+  {
+   "sid": "s0041",
+   "section": "1. Introduction",
+   "text": "Robotic devices allow and provide help to the leg movement during the gait cycle, and facilitate that brain receives sensory signals, which favors gait- and balance-related neuroplasticity [47]."
+  },
+  {
+   "sid": "s0042",
+   "section": "1. Introduction",
+   "text": "RAGT is based on sensorimotor learning principles through intensive and repetitive simulation of different gait phases, along with visual and auditive stimulation."
+  },
+  {
+   "sid": "s0043",
+   "section": "1. Introduction",
+   "text": "It also permits adjustments and modifications of the exercise, adapting the therapy to patient demands and needs [48], helping to reacquire a functional gait."
+  },
+  {
+   "sid": "s0044",
+   "section": "1. Introduction",
+   "text": "Currently, it has acquired good acceptance in the clinical field regarding different neurological disorders such as spinal cord injury [49], stroke [50] or neurodegenerative processes such as Parkinson’s syndrome [51] or multiple sclerosis [52]."
+  },
+  {
+   "sid": "s0045",
+   "section": "1. Introduction",
+   "text": "In the last 15 years, several studies have assessed the usability and effects of RAGT in children with CP, in comparison to CT or TT [53,54,55]."
+  },
+  {
+   "sid": "s0046",
+   "section": "1. Introduction",
+   "text": "There is evidence from three previous published reviews showing that RAGT may be a safe and useful therapy to be used in the recovery of gait, balance and gross motor function disorders in these children."
+  },
+  {
+   "sid": "s0047",
+   "section": "1. Introduction",
+   "text": "However, these reviews do not report substantial variation between RAGT and other therapies, such as CT or TT [56,57,58]."
+  },
+  {
+   "sid": "s0048",
+   "section": "1. Introduction",
+   "text": "In 2021, Cumplido et al. conducted a systematic review that included 21 articles (only five were CP, mixed with spinal muscular atrophy, and not all of them were designed to compare two groups) published until 2020, in which the year of publication filter was included as well as the age of the participants [56]."
+  },
+  {
+   "sid": "s0049",
+   "section": "1. Introduction",
+   "text": "Another study by Volpini et al. conducted a meta-analysis in 2022 including seven studies that analyzed the effect of RAGT on gross motor function and walking distance."
+  },
+  {
+   "sid": "s0050",
+   "section": "1. Introduction",
+   "text": "This was the first meta-analysis suggesting that RAGT could be effective in the management of CP [57]."
+  },
+  {
+   "sid": "s0051",
+   "section": "1. Introduction",
+   "text": "Finally, in 2022, Conner et al. published a meta-analysis including eight studies assessing the effectiveness of RAGT on gross motor function, walking distance and gait speed."
+  },
+  {
+   "sid": "s0052",
+   "section": "1. Introduction",
+   "text": "However, their results did not find a significant difference across therapies (RAGT vs. others) [58]."
+  },
+  {
+   "sid": "s0053",
+   "section": "1. Introduction",
+   "text": "However, these three reviews have some limitations that must be considered: (1) The number of studies published to date and the number of contributing participants was small, which reduces the robustness of the results; and (2) additional gait parameters such as step and stride length, width step or cadence have not been assessed to date."
+  },
+  {
+   "sid": "s0054",
+   "section": "1. Introduction",
+   "text": "Taking into account that new studies have been published recently and the small number of studies included in the previous reviews, we have carried out a bibliographic search devoted to collecting all the scientific evidence available to date in order to assess the effect of RAGT (alone or combined with other therapies) on gait, balance, gross motor function and functional independence in CP children, compared to CT or TT."
+  },
+  {
+   "sid": "s0055",
+   "section": "1. Introduction",
+   "text": "Additionally, we also want to assess the effect of RAGT according to different follow-up times (4–6 weeks and 2 and 3 months)."
+  },
+  {
+   "sid": "s0056",
+   "section": "2. Materials and Methods",
+   "text": "2. Materials and Methods"
+  },
+  {
+   "sid": "s0057",
+   "section": "2. Materials and Methods",
+   "text": "2.1."
+  },
+  {
+   "sid": "s0058",
+   "section": "2. Materials and Methods",
+   "text": "Study Design"
+  },
+  {
+   "sid": "s0059",
+   "section": "2. Materials and Methods",
+   "text": "This systematic review with meta-analysis has been carried out and reported following the recommendations of the Preferred Reporting Items for Systematic Reviews and Meta-Analysis (PRISMA) guidelines [59] and the Cochrane Handbook for Systematic Reviews of Interventions [60]."
+  },
+  {
+   "sid": "s0060",
+   "section": "2. Materials and Methods",
+   "text": "The methodology of this review was previously registered in the International Prospective Register of Systematic Reviews (PROSPERO), under the following number: CRD42022372589."
+  },
+  {
+   "sid": "s0061",
+   "section": "2. Materials and Methods",
+   "text": "2.2."
+  },
+  {
+   "sid": "s0062",
+   "section": "2. Materials and Methods",
+   "text": "Source Data and Search Strategy"
+  },
+  {
+   "sid": "s0063",
+   "section": "2. Materials and Methods",
+   "text": "Two authors (I.C.-P. and H.G.-L.), independently, carried out a bibliographic search in PubMed Medline, Web of Science (WOS), Scopus, CINAHL Complete, PEDro (Physiotherapy Evidence Database) and SciELO up to October 2022."
+  },
+  {
+   "sid": "s0064",
+   "section": "2. Materials and Methods",
+   "text": "The retrieved full-text reference lists and gray literature were screened."
+  },
+  {
+   "sid": "s0065",
+   "section": "2. Materials and Methods",
+   "text": "A third author (E.O.-G.) was in charge of resolving discrepancies in this phase."
+  },
+  {
+   "sid": "s0066",
+   "section": "2. Materials and Methods",
+   "text": "For the search strategy, the PICOS tool proposed by the Cochrane Library [60] was used, identifying those studies susceptible to be included according to population (CP), intervention (RAGT), comparison (CT or TT), outcomes (gait, balance, gross motor function and functional independence) and study design (randomized and non-randomized controlled clinical trials (CCT))."
+  },
+  {
+   "sid": "s0067",
+   "section": "2. Materials and Methods",
+   "text": "The keywords “robotic”, “robotic gait assisted training” and “cerebral palsy” were used in the search strategy."
+  },
+  {
+   "sid": "s0068",
+   "section": "2. Materials and Methods",
+   "text": "Boolean operators “AND/OR” and specific tags were employed to combine these keywords for each database."
+  },
+  {
+   "sid": "s0069",
+   "section": "2. Materials and Methods",
+   "text": "No restrictions related to language, publication data and free-full text access were used."
+  },
+  {
+   "sid": "s0070",
+   "section": "2. Materials and Methods",
+   "text": "Table 1 shows the search strategies used for each database."
+  },
+  {
+   "sid": "s0071",
+   "section": "2. Materials and Methods",
+   "text": "2.3."
+  },
+  {
+   "sid": "s0072",
+   "section": "2. Materials and Methods",
+   "text": "Study Screening: Inclusion and Exclusion Criteria"
+  },
+  {
+   "sid": "s0073",
+   "section": "2. Materials and Methods",
+   "text": "Two blinded authors (I.C.-P. and H.G.-L.), independently, reviewed the titles and abstracts of the records retrieved from databases."
+  },
+  {
+   "sid": "s0074",
+   "section": "2. Materials and Methods",
+   "text": "Doubts were resolved by a third author (E.O.-G.)."
+  },
+  {
+   "sid": "s0075",
+   "section": "2. Materials and Methods",
+   "text": "All the studies selected by at least one of the investigators according to their title or abstract were then examined in detail for inclusion."
+  },
+  {
+   "sid": "s0076",
+   "section": "2. Materials and Methods",
+   "text": "Studies included in the review met all the following inclusion criteria: (1) CCT, pilot CCT or crossover CCT before to first crossover; (2) in which the effect of RAGT was analyzed; (3) compared to other interventions, such as CT or TT; (4) on the outcomes of interest (see Section 2.5); (5) in children with CP; and (6) providing quantitative data of the variables of interest after to finish the intervention."
+  },
+  {
+   "sid": "s0077",
+   "section": "2. Materials and Methods",
+   "text": "Exclusion criteria were (1) Non CCT; and (2) studies in which the sample included a range of neurological pathologies apart from CP and did not present their results disaggregated by pathology."
+  },
+  {
+   "sid": "s0078",
+   "section": "2. Materials and Methods",
+   "text": "2.4."
+  },
+  {
+   "sid": "s0079",
+   "section": "2. Materials and Methods",
+   "text": "Data Extraction"
+  },
+  {
+   "sid": "s0080",
+   "section": "2. Materials and Methods",
+   "text": "This phase was carried out by two authors (N.G.-G. and A.B.P.-R.), who independently, extracted data from studies and compiled it in a standardized Excel sheet form."
+  },
+  {
+   "sid": "s0081",
+   "section": "2. Materials and Methods",
+   "text": "Disagreements were solved with the collaboration of a third author (E.O.-G.)."
+  },
+  {
+   "sid": "s0082",
+   "section": "2. Materials and Methods",
+   "text": "Data referred to: (1) the general characteristics of each study (authorship, study design, country and date of publication); (2) characteristics of the participants (study sample, number of groups, mean age, gender and type of CP); (3) characteristics of the intervention and control groups (type of therapy, type of RAGT device used, duration of the treatment in weeks, number of sessions per week and session duration); (4) post-intervention quantitative data of the variables of interest (mean and standard deviation); and (5) assessment time (post-intervention, follow-up 4–6 weeks and 2 and 3 months after to end the therapy)."
+  },
+  {
+   "sid": "s0083",
+   "section": "2. Materials and Methods",
+   "text": "When a study did not provide standard deviations, they were calculated using standardized transformations through standard error, range, interquartile range and median [60,61]."
+  },
+  {
+   "sid": "s0084",
+   "section": "2. Materials and Methods",
+   "text": "2.5."
+  },
+  {
+   "sid": "s0085",
+   "section": "2. Materials and Methods",
+   "text": "Variables"
+  },
+  {
+   "sid": "s0086",
+   "section": "2. Materials and Methods",
+   "text": "The main variables analyzed in this systematic review were gait, gross motor function and functional independence."
+  },
+  {
+   "sid": "s0087",
+   "section": "2. Materials and Methods",
+   "text": "Related to gait, gait speed, step and stride length, width step, walking distance and cadence were assessed."
+  },
+  {
+   "sid": "s0088",
+   "section": "2. Materials and Methods",
+   "text": "Regarding gross motor function, we assessed the balance for standing position, walking, running and jumping and the total score of the gross motor function."
+  },
+  {
+   "sid": "s0089",
+   "section": "2. Materials and Methods",
+   "text": "2.6."
+  },
+  {
+   "sid": "s0090",
+   "section": "2. Materials and Methods",
+   "text": "Methodological Quality and Quality of Evidence Assessment"
+  },
+  {
+   "sid": "s0091",
+   "section": "2. Materials and Methods",
+   "text": "The methodological quality of the included studies and the quality of evidence of their main findings were assessed by two authors (F.A.N.-E. and N.G.-G.), independently, and the doubts were consulted upon by a third author (H.G.-L.)."
+  },
+  {
+   "sid": "s0092",
+   "section": "2. Materials and Methods",
+   "text": "At first, the methodological quality of the included studies was assessed using the PEDro scale [62]."
+  },
+  {
+   "sid": "s0093",
+   "section": "2. Materials and Methods",
+   "text": "The PEDro scale is an 11-item checklist that can be scored as “yes” if the criterion is met and “no” otherwise."
+  },
+  {
+   "sid": "s0094",
+   "section": "2. Materials and Methods",
+   "text": "The total score can range from 0 (very low methodological quality and high risk of bias) to 10 (excellent methodological quality and very low risk of bias), while item 1 is not used to calculate the total score due to its relationship to external validity [62]."
+  },
+  {
+   "sid": "s0095",
+   "section": "2. Materials and Methods",
+   "text": "The methodological quality of a study is considered “excellent” if it reaches a score of 9 to 10 points; “good” for a score of 6 to 8 points; or “fair” for a score between 4 and 5 points; and “low quality” for a score lower than 3 [63]."
+  },
+  {
+   "sid": "s0096",
+   "section": "2. Materials and Methods",
+   "text": "On the other hand, we used the Grading of Recommendations Assessment, Development and Evaluation (GRADE) to assess the quality or level of evidence in the meta-analysis [64]."
+  },
+  {
+   "sid": "s0097",
+   "section": "2. Materials and Methods",
+   "text": "To assess the quality of evidence we took into account five items: risk of bias present in each study included, heterogeneity or inconsistency, indirect evidence, inaccuracy and risk of publication bias in each meta-analysis."
+  },
+  {
+   "sid": "s0098",
+   "section": "2. Materials and Methods",
+   "text": "All these, except the risk of bias in individual studies, were assessed using the GRADE checklist of Meader et al. (2014) [65]."
+  },
+  {
+   "sid": "s0099",
+   "section": "2. Materials and Methods",
+   "text": "The level of heterogeneity in each meta-analysis was used to assess the inconsistency (see Section 2.7)."
+  },
+  {
+   "sid": "s0100",
+   "section": "2. Materials and Methods",
+   "text": "The precision was estimated taking into account the number of participants in each study (large > 300 participants, moderate 300–100 participants and low < 100 participants) and the number of studies included (large > 10 studies, moderate 10–5 studies and low < 5 studies)."
+  },
+  {
+   "sid": "s0101",
+   "section": "2. Materials and Methods",
+   "text": "Indirect evidence was considered in those articles in which the results were indirectly measured [60]."
+  },
+  {
+   "sid": "s0102",
+   "section": "2. Materials and Methods",
+   "text": "Finally, the level of evidence can be: (1) high, when findings were robust; (2) moderate, if results might change after including new studies; (3) low, if the level of confidence in our original effect was very slight; and (4) very low, when some items from Meader’s checklist were not present."
+  },
+  {
+   "sid": "s0103",
+   "section": "2. Materials and Methods",
+   "text": "2.7."
+  },
+  {
+   "sid": "s0104",
+   "section": "2. Materials and Methods",
+   "text": "Statistical Analysis"
+  },
+  {
+   "sid": "s0105",
+   "section": "2. Materials and Methods",
+   "text": "The meta-analysis was performed by two authors (E.O.-G. and I.C.-P.) using the software Comprehensive Meta-Analysis version 3.0."
+  },
+  {
+   "sid": "s0106",
+   "section": "2. Materials and Methods",
+   "text": "(Biostat, Englewood, NJ, USA, EE."
+  },
+  {
+   "sid": "s0107",
+   "section": "2. Materials and Methods",
+   "text": "UU."
+  },
+  {
+   "sid": "s0108",
+   "section": "2. Materials and Methods",
+   "text": "[66]."
+  },
+  {
+   "sid": "s0109",
+   "section": "2. Materials and Methods",
+   "text": "To perform the meta-analysis for a variable, at least, two comparisons from one or more studies must be reported."
+  },
+  {
+   "sid": "s0110",
+   "section": "2. Materials and Methods",
+   "text": "The pooled effect was calculated using Cohen’s standardized mean difference (SMD) [67] and its 95% confidence interval (95% CI) according to the guidelines established by Cooper et al. [68] in a random effect of DerSimonian and Laird [69]."
+  },
+  {
+   "sid": "s0111",
+   "section": "2. Materials and Methods",
+   "text": "The pooled effect can be interpreted as a four-level effect: no effect (SMD 0), small (SMD 0.2), medium (SMD 0.5) and large (SMD > 0.8) [70]."
+  },
+  {
+   "sid": "s0112",
+   "section": "2. Materials and Methods",
+   "text": "The findings of each meta-analysis were displayed using the forest plots [71]."
+  },
+  {
+   "sid": "s0113",
+   "section": "2. Materials and Methods",
+   "text": "Red diamonds indicate the overall results of the meta-analysis."
+  },
+  {
+   "sid": "s0114",
+   "section": "2. Materials and Methods",
+   "text": "The center of the diamond corresponds to the overall effect value and its width represents the overall confidence interval."
+  },
+  {
+   "sid": "s0115",
+   "section": "2. Materials and Methods",
+   "text": "The difference between the intervention and control groups can be considered statistically significant if the diamond is clearly positioned to one side of the reference line, but if it overlaps or just touches the line, no conclusions can be drawn."
+  },
+  {
+   "sid": "s0116",
+   "section": "2. Materials and Methods",
+   "text": "The p-value for the Egger’s test (p < 0.1 indicating risk of publication bias) [72], the visualization of the funnel plot [73] (asymmetry indicates a possible risk of publication bias), and the trim-and-fill estimation [74] was used to estimate the risk of publication bias."
+  },
+  {
+   "sid": "s0117",
+   "section": "2. Materials and Methods",
+   "text": "When the trim-and-fill estimation reported a variation major than 10% with respect to the original SMD, the level of evidence was downgraded by one level [75]."
+  },
+  {
+   "sid": "s0118",
+   "section": "2. Materials and Methods",
+   "text": "The level of heterogeneity was calculated by using the Q-test and its p-value (p < 0.1 indicates the existence of heterogeneity) and the degree of Inconsistency (I2) established by Higgins [76]."
+  },
+  {
+   "sid": "s0119",
+   "section": "2. Materials and Methods",
+   "text": "So, the level of heterogeneity can be rated as low (I2 < 25%), moderate (I2 between 25–50%), or large (I2 > 50%) [77]."
+  },
+  {
+   "sid": "s0120",
+   "section": "2. Materials and Methods",
+   "text": "For each outcome, a meta-analysis was performed grouping the studies according to specific comparisons: RAGT vs. TT, RAGT vs. CT and RAGT plus CT vs. TT."
+  },
+  {
+   "sid": "s0121",
+   "section": "2. Materials and Methods",
+   "text": "The global effect including all the studies in the same group was not calculated due to the variability in the comparisons."
+  },
+  {
+   "sid": "s0122",
+   "section": "2. Materials and Methods",
+   "text": "Finally, subgroup analyses were performed for the follow-up assessments (4–6 weeks, 2 months and 3 months)."
+  },
+  {
+   "sid": "s0123",
+   "section": "2. Materials and Methods",
+   "text": "Meta-regression was performed to assess differences in the pooled effect according to different study designs (randomized or non-randomized CCT)."
+  },
+  {
+   "sid": "s0124",
+   "section": "3. Results",
+   "text": "3. Results"
+  },
+  {
+   "sid": "s0125",
+   "section": "3. Results",
+   "text": "3.1."
+  },
+  {
+   "sid": "s0126",
+   "section": "3. Results",
+   "text": "Search Results"
+  },
+  {
+   "sid": "s0127",
+   "section": "3. Results",
+   "text": "The initial search identified 1806 potential articles (PubMed Medline n = 311; SCOPUS n = 774; WOS n = 560; CINAHL Complete n = 125; SciELO n = 1; PEDro n = 28; and other sources n = 7)."
+  },
+  {
+   "sid": "s0128",
+   "section": "3. Results",
+   "text": "A total of 612 studies were screened by title and abstract and 433 were excluded for not being relevant."
+  },
+  {
+   "sid": "s0129",
+   "section": "3. Results",
+   "text": "Later, 164 studies that did not meet the inclusion criteria were removed."
+  },
+  {
+   "sid": "s0130",
+   "section": "3. Results",
+   "text": "Finally, 15 studies were included in the meta-analysis [78,79,80,81,82,83,84,85,86,87,88,89,90,91,92]."
+  },
+  {
+   "sid": "s0131",
+   "section": "3. Results",
+   "text": "Figure 1 shows the PRISMA flow diagram corresponding to the study selection process."
+  },
+  {
+   "sid": "s0132",
+   "section": "3. Results",
+   "text": "3.2."
+  },
+  {
+   "sid": "s0133",
+   "section": "3. Results",
+   "text": "Characteristics of the Included Studies"
+  },
+  {
+   "sid": "s0134",
+   "section": "3. Results",
+   "text": "The included studies were carried out in Italy [80,89,91], France [81,82], Poland [85,88], Turkey [79,84], Slovakia [87], Switzerland [78], Australia, Saudi Arabia [92], Korea [86] and the United States [83] during the period between 2011 and 2021."
+  },
+  {
+   "sid": "s0135",
+   "section": "3. Results",
+   "text": "Fourteen CCTs were randomized [78,79,80,81,82,83,85,86,87,88,89,90,91,92] and only one was non-randomized [84]."
+  },
+  {
+   "sid": "s0136",
+   "section": "3. Results",
+   "text": "These studies provided data from 413 participants with a mean age of 10.33 ± 4.1 years old (185 girls and 228 boys)."
+  },
+  {
+   "sid": "s0137",
+   "section": "3. Results",
+   "text": "All subjects were diagnosed with unilateral (hemiplegic) and bilateral (diplegic, triplegic or tetraplegic) spastic CP."
+  },
+  {
+   "sid": "s0138",
+   "section": "3. Results",
+   "text": "According to the Gross Motor Function Classification System (GMFCS), we collected data from participants in GMFCS I, II, III, IV and V, most of the cases being in GMFCS II, III and I (in this order)."
+  },
+  {
+   "sid": "s0139",
+   "section": "3. Results",
+   "text": "A total of 203 participants had been allocated to the experimental intervention groups receiving RAGT; while 210 participants were allocated to the control intervention group receiving CT or TT therapy."
+  },
+  {
+   "sid": "s0140",
+   "section": "3. Results",
+   "text": "Table 2 shows, in detail, the characteristics of the studies included in this review."
+  },
+  {
+   "sid": "s0141",
+   "section": "3. Results",
+   "text": "In the intervention group, the RAGT devices used were: Lokomat® [78,79,81,82,85,87,89,91,92], Walkbot-K [86], EksoGT [88], RT600 [90], Gait Trainer GTI® [80], 3DCaLT® [83] and Innowalk Pro [84]."
+  },
+  {
+   "sid": "s0142",
+   "section": "3. Results",
+   "text": "The duration of the intervention for each study is detailed in Table 3."
+  },
+  {
+   "sid": "s0143",
+   "section": "3. Results",
+   "text": "Regarding the assessment time, all the studies reported data just at the end of the therapy (post-intervention), with 2 studies performing an additional follow-up between 4 and 6 weeks, other 2 studies at 2 months and 3 at 3 months."
+  },
+  {
+   "sid": "s0144",
+   "section": "3. Results",
+   "text": "Finally, six of the studies included in this meta-analysis received external funding [78,86,87,88,90,92]."
+  },
+  {
+   "sid": "s0145",
+   "section": "3. Results",
+   "text": "3.3."
+  },
+  {
+   "sid": "s0146",
+   "section": "3. Results",
+   "text": "Methodological Quality of Included Studies"
+  },
+  {
+   "sid": "s0147",
+   "section": "3. Results",
+   "text": "According to the PEDro scale, the mean score of the included studies was 5.73 ± 1.1, indicating a fair methodological quality."
+  },
+  {
+   "sid": "s0148",
+   "section": "3. Results",
+   "text": "Thirteen studies included in this meta-analysis showed fair methodological quality [78,79,80,81,83,84,85,86,87,88,89,91,92], one study showed low methodological quality [82], and one study showed high methodological quality in this scale [90]."
+  },
+  {
+   "sid": "s0149",
+   "section": "3. Results",
+   "text": "No study met items 5 and 6, which implies a large risk in performance and detection, respectively."
+  },
+  {
+   "sid": "s0150",
+   "section": "3. Results",
+   "text": "Concealed allocation was not met in 11 studies, entailing a selection bias issue."
+  },
+  {
+   "sid": "s0151",
+   "section": "3. Results",
+   "text": "Table 4 shows the score for each item on the PEDro scale."
+  },
+  {
+   "sid": "s0152",
+   "section": "3. Results",
+   "text": "3.4."
+  },
+  {
+   "sid": "s0153",
+   "section": "3. Results",
+   "text": "Quantitative Synthesis"
+  },
+  {
+   "sid": "s0154",
+   "section": "3. Results",
+   "text": "Ten outcomes were assessed in the meta-analysis gait speed, step length, width step, stride length, walking distance, cadence, standing up gross motor function, walking-running and jumping gross motor function, total gross motor function and functional independence."
+  },
+  {
+   "sid": "s0155",
+   "section": "3. Results",
+   "text": "Table 5 shows the main findings of the meta-analysis."
+  },
+  {
+   "sid": "s0156",
+   "section": "3. Results",
+   "text": "3.4.1."
+  },
+  {
+   "sid": "s0157",
+   "section": "3. Results",
+   "text": "Gait Speed"
+  },
+  {
+   "sid": "s0158",
+   "section": "3. Results",
+   "text": "Eleven studies [78,79,80,82,83,84,85,86,88,90,92] provided data to assess the effect of RAGT on gait speed in the post-intervention assessment (just at the end of the intervention)."
+  },
+  {
+   "sid": "s0159",
+   "section": "3. Results",
+   "text": "Three studies with four independent comparisons provided data to compare RAGT vs. TT [79,83,90]; three studies with three independent comparisons compared RAGT vs. CT [78,82,92]; and five studies with five independent comparisons compared RAGT plus CT vs. CT [80,84,85,86,88]."
+  },
+  {
+   "sid": "s0160",
+   "section": "3. Results",
+   "text": "Our findings showed statistically significant differences favoring RAGT (SMD 0.56; 95% CI 0.03 to 1.1; p = 0.04) in comparison to CT (Table 5, Figure 2)."
+  },
+  {
+   "sid": "s0161",
+   "section": "3. Results",
+   "text": "Not statistically significant differences were found between RAGT and TT (SMD 0.25; 95% CI −0.15 to 0.64; p = 0.22) and between RAGT plus CT and CT (SMD −0.1; 95% CI −0.47 to 0.29; p = 0.63)."
+  },
+  {
+   "sid": "s0162",
+   "section": "3. Results",
+   "text": "Heterogeneity and risk of publication were not found when RAGT and CT were compared (details in Table 5)."
+  },
+  {
+   "sid": "s0163",
+   "section": "3. Results",
+   "text": "Sensitivity analysis did not show substantial variations."
+  },
+  {
+   "sid": "s0164",
+   "section": "3. Results",
+   "text": "No differences were found in meta-regression in the comparison of RAGT plus CT vs. CT."
+  },
+  {
+   "sid": "s0165",
+   "section": "3. Results",
+   "text": "Subgroups analysis revealed that 4 or 6 weeks after the end of the intervention RAGT plus CT is more effective (SMD −0.77; 95% CI −0.19 to 1.55; p = 0.067) than CT."
+  },
+  {
+   "sid": "s0166",
+   "section": "3. Results",
+   "text": "Two months later, no differences were found between RAGT and TT (SMD 0.26; 95% CI −0.25 to 0.77; p = 0.32)."
+  },
+  {
+   "sid": "s0167",
+   "section": "3. Results",
+   "text": "3.4.2."
+  },
+  {
+   "sid": "s0168",
+   "section": "3. Results",
+   "text": "Step Length"
+  },
+  {
+   "sid": "s0169",
+   "section": "3. Results",
+   "text": "Five studies [79,80,83,85,88] assessed the effect of RAGT on step length at post-intervention time."
+  },
+  {
+   "sid": "s0170",
+   "section": "3. Results",
+   "text": "Three studies with three independent comparisons compared RAGT plus CT vs. CT [80,85,88] and two studies with three independent comparisons, compared RAGT vs. TT [79,83]."
+  },
+  {
+   "sid": "s0171",
+   "section": "3. Results",
+   "text": "No statistically significant differences were found between RAGT and TT (SMD 0.1; 95% CI −0.41 to 0.6; p = 0.71), and between RAGT plus CT and CT (SMD 0.2; 95% CI −0.28 to 0.67; p = 0.43) (Table 5, Figure 3)."
+  },
+  {
+   "sid": "s0172",
+   "section": "3. Results",
+   "text": "No heterogeneity nor risk of publication bias was found for any comparison (details in Table 5)."
+  },
+  {
+   "sid": "s0173",
+   "section": "3. Results",
+   "text": "At 4–6 weeks, no differences were found between RAGT plus CT vs. CT (SMD 0.34; 95% CI −0.27 to 0.95; p = 0.28)."
+  },
+  {
+   "sid": "s0174",
+   "section": "3. Results",
+   "text": "However, at 2 months follow-up, subgroup analysis reported statistically significant differences in favor of RAGT vs. TT (SMD 0.88; 95% CI 0.32 to 1.43; p = 0.002)."
+  },
+  {
+   "sid": "s0175",
+   "section": "3. Results",
+   "text": "3.4.3."
+  },
+  {
+   "sid": "s0176",
+   "section": "3. Results",
+   "text": "Step Width"
+  },
+  {
+   "sid": "s0177",
+   "section": "3. Results",
+   "text": "Two studies [85,88] with two independent comparisons provided data to assess the effect of RAGT plus CT vs. CT in step width in the post-intervention assessment."
+  },
+  {
+   "sid": "s0178",
+   "section": "3. Results",
+   "text": "No statistically significant differences were found between both therapies (SMD −0.28; 95% CI −0.83 to 0.28; p = 0.33) (Table 5, Figure 4)."
+  },
+  {
+   "sid": "s0179",
+   "section": "3. Results",
+   "text": "Heterogeneity was not present and the risk of publication bias could not be calculated (details in Table 5)."
+  },
+  {
+   "sid": "s0180",
+   "section": "3. Results",
+   "text": "3.4.4."
+  },
+  {
+   "sid": "s0181",
+   "section": "3. Results",
+   "text": "Stride Length"
+  },
+  {
+   "sid": "s0182",
+   "section": "3. Results",
+   "text": "One study [79] with two independent comparisons assessed the effect of RAGT, in comparison to TT, on stride length in the post-intervention assessment."
+  },
+  {
+   "sid": "s0183",
+   "section": "3. Results",
+   "text": "Our findings did not show statistically significant differences between therapies (SMD 0.17; 95% CI −0.46 to 0.8; p = 0.6) (Table 5, Figure 5)."
+  },
+  {
+   "sid": "s0184",
+   "section": "3. Results",
+   "text": "Heterogeneity was not present and the risk of publication bias could not be calculated (details in Table 5)."
+  },
+  {
+   "sid": "s0185",
+   "section": "3. Results",
+   "text": "3.4.5."
+  },
+  {
+   "sid": "s0186",
+   "section": "3. Results",
+   "text": "Walking Distance"
+  },
+  {
+   "sid": "s0187",
+   "section": "3. Results",
+   "text": "Seven studies [78,79,80,83,84,89,91] provided data to assess the effect of RAGT in the post-intervention assessment."
+  },
+  {
+   "sid": "s0188",
+   "section": "3. Results",
+   "text": "Two studies with two independent comparisons provided data from the RAGT vs. CT comparison [78,89]; other two with three independent comparisons for RAGT vs. TT [79,83], and four studies with five independent comparisons for RAGT plus CT vs. CT [80,84,89,91]."
+  },
+  {
+   "sid": "s0189",
+   "section": "3. Results",
+   "text": "Our findings showed statistically significant differences (SMD 2; 95% CI 0.36 to 3.65; p = 0.017) favoring RAGT in comparison to CT (Table 5, Figure 6)."
+  },
+  {
+   "sid": "s0190",
+   "section": "3. Results",
+   "text": "However, no statistically significant differences were found between RAGT and TT (SMD 0.1; 95% CI −1 to 1.2; p = 0.86), and RAGT plus CT vs. CT (SMD 0.35; 95% CI −0.51 to 1.2; p = 0.43)."
+  },
+  {
+   "sid": "s0191",
+   "section": "3. Results",
+   "text": "Moderate heterogeneity was present in the RAGT vs. CT meta-analysis (details in Table 5)."
+  },
+  {
+   "sid": "s0192",
+   "section": "3. Results",
+   "text": "Meta-regression did not report differences."
+  },
+  {
+   "sid": "s0193",
+   "section": "3. Results",
+   "text": "Subgroup analyses revealed no statistically significant differences between RAGT vs. TT (SMD 0.02; 95% CI −0.49 to 0.53; p = 0.941) at 2 months follow-up."
+  },
+  {
+   "sid": "s0194",
+   "section": "3. Results",
+   "text": "At 3 months follow-up, no statistically significant differences were found between RAGT plus CT and CT (SMD 0.07; 95% CI −0.36 to 0.5; p = 0.75)."
+  },
+  {
+   "sid": "s0195",
+   "section": "3. Results",
+   "text": "3.4.6."
+  },
+  {
+   "sid": "s0196",
+   "section": "3. Results",
+   "text": "Cadence"
+  },
+  {
+   "sid": "s0197",
+   "section": "3. Results",
+   "text": "Five studies [79,80,82,88,92] provided data to assess the effect of RAGT on cadence post-intervention."
+  },
+  {
+   "sid": "s0198",
+   "section": "3. Results",
+   "text": "Two studies with two independent comparisons provided data from RAGT vs. CT [82,92]; only one study [79] with two independent comparisons for RAGT vs. TT; and finally other two studies with two independent comparisons for RAGT plus CT vs. CT [80,88]."
+  },
+  {
+   "sid": "s0199",
+   "section": "3. Results",
+   "text": "No statistically significant differences were found for RAGT vs. CT (SMD 0.21; 95% CI −0.4 to 0.82; p = 0.5), RAGT vs. TT (SMD 0.09; 95% CI −0.54 to 0.72; p = 0.79) and RAGT plus CT vs. CT (SMD 0.3; 95% CI −0.31 to 0.92; p = 0.33) (Table 5, Figure 7)."
+  },
+  {
+   "sid": "s0200",
+   "section": "3. Results",
+   "text": "Heterogeneity was not present (details in Table 5)."
+  },
+  {
+   "sid": "s0201",
+   "section": "3. Results",
+   "text": "At 4–6 weeks follow-up, no statistically significant differences were found between RAGT plus CT and CT (SMD −0.06; 95% CI −0.67 to 0.55; p = 0.85)."
+  },
+  {
+   "sid": "s0202",
+   "section": "3. Results",
+   "text": "At 2 months follow-up, no differences were reported between RAGT and TT (SMD 0.11; 95% CI −0.52 to 0.74; p = 0.73)."
+  },
+  {
+   "sid": "s0203",
+   "section": "3. Results",
+   "text": "3.4.7."
+  },
+  {
+   "sid": "s0204",
+   "section": "3. Results",
+   "text": "Standing Ability (GMFM-D Dimension)"
+  },
+  {
+   "sid": "s0205",
+   "section": "3. Results",
+   "text": "Eight studies [78,79,81,83,84,87,89,91] reported data to assess the effect of RAGT on standing ability."
+  },
+  {
+   "sid": "s0206",
+   "section": "3. Results",
+   "text": "Three studies with three independent comparisons provided data on RAGT vs. CT [78,81,89]; two studies with other three independent comparisons regarding RAGT vs. TT [79,83]; and finally four studies with five independent comparisons for RAGT plus CT vs. CT [84,87,89,91]."
+  },
+  {
+   "sid": "s0207",
+   "section": "3. Results",
+   "text": "No statistically significant differences were found between RAGT and CT (SMD −0.12; 95% CI −0.61 to 0.36; p = 0.62) and TT (SMD −0.01; 95% CI −0.52 to 0.5; p = 0.96), respectively; and between RAGT plus CT and CT (SMD 0.22; 95% CI −0.13 to 0.56; p = 0.21) (Table 5, Figure 8)."
+  },
+  {
+   "sid": "s0208",
+   "section": "3. Results",
+   "text": "Heterogeneity and risk of publication bias were only present in the RAGT vs. CT meta-analysis (details in Table 5)."
+  },
+  {
+   "sid": "s0209",
+   "section": "3. Results",
+   "text": "No differences were reported in meta-regression."
+  },
+  {
+   "sid": "s0210",
+   "section": "3. Results",
+   "text": "No statistically significant differences between RAGT and TT were found (SMD −0.01; 95% CI −0.52 to 0.49; p = 0.94) at 2 months follow-up; and between RAGT plus CT and CT (SMD −0.15; 95% CI −0.28 to 0.57; p = 0.5) at 3 months follow-up."
+  },
+  {
+   "sid": "s0211",
+   "section": "3. Results",
+   "text": "3.4.8."
+  },
+  {
+   "sid": "s0212",
+   "section": "3. Results",
+   "text": "Walking, Running and Jumping Ability (GMFM-E Dimension)"
+  },
+  {
+   "sid": "s0213",
+   "section": "3. Results",
+   "text": "Eight studies [78,79,81,83,84,87,89,91] reported data to analyze the effect of RAGT on walking, running and jumping abilities (assessed with the GMFM-E Dimension) at post-intervention."
+  },
+  {
+   "sid": "s0214",
+   "section": "3. Results",
+   "text": "Three studies with three independent comparisons provided data for RAGT vs. CT [78,81,89]; two studies with three independent comparisons for RAGT vs. TT [79,83]; and finally, four studies with five independent comparisons for RAGT plus CT vs. CT [84,87,89,91]."
+  },
+  {
+   "sid": "s0215",
+   "section": "3. Results",
+   "text": "Our findings showed a greater improvement following RAGT (SMD 0.63; 95% CI 0.12 to 1.14; p = 0.015) than CT (Table 5, Figure 9)."
+  },
+  {
+   "sid": "s0216",
+   "section": "3. Results",
+   "text": "No statistically significant differences were found between RAGT and TT (SMD 0.11; 95% CI −0.4 to 0.62; p = 0.67) and between RAGT plus CT and CT (SMD 0.13; 95% CI −0.21 to 0.47; p = 0.46)."
+  },
+  {
+   "sid": "s0217",
+   "section": "3. Results",
+   "text": "Heterogeneity was only present in the comparison between RAGT and TT, and the risk of publication bias was present in RAGT plus CT vs. CT (details in Table 5)."
+  },
+  {
+   "sid": "s0218",
+   "section": "3. Results",
+   "text": "Meta-regression did not show differences in pooled effect."
+  },
+  {
+   "sid": "s0219",
+   "section": "3. Results",
+   "text": "Subgroup analysis reported that at 2 months follow-up, no statistically significant differences were present between RAGT and TT (SMD 0.16; 95% CI −0.35 to 0.7; p = 0.53), nor at 3 months follow-up between RAGT plus CT vs. CT (SMD 0.02; 95% CI −0.41 to 0.44; p = 0.92)."
+  },
+  {
+   "sid": "s0220",
+   "section": "3. Results",
+   "text": "3.4.9."
+  },
+  {
+   "sid": "s0221",
+   "section": "3. Results",
+   "text": "Gross Motor Function (Total Score)"
+  },
+  {
+   "sid": "s0222",
+   "section": "3. Results",
+   "text": "Five studies [83,87,89,90,91] provided data to assess the effect of RAGT on total gross motor function in the post-intervention assessment."
+  },
+  {
+   "sid": "s0223",
+   "section": "3. Results",
+   "text": "Two studies with two independent comparisons reported data for RAGT vs. TT [83,90], and three studies with four independent comparisons for RAGT plus CT vs. CT [87,89,91]."
+  },
+  {
+   "sid": "s0224",
+   "section": "3. Results",
+   "text": "The meta-analysis did not show statistically significant differences between RAGT and TT (SMD 0.15; 95% CI −0.36 to 0.65; p = 0.57) and between RAGT plus CT and CT (SMD 0.18; 95% CI −0.25 to 0.56; p = 0.36) (Table 5, Figure 10)."
+  },
+  {
+   "sid": "s0225",
+   "section": "3. Results",
+   "text": "Heterogeneity was not present and there is a potential risk of publication bias in the RAGT plus CT vs. CT comparison (details in Table 5)."
+  },
+  {
+   "sid": "s0226",
+   "section": "3. Results",
+   "text": "At 3 months follow-up, no statistically significant differences were found between RAGT plus CT and CT (SMD −0.14; 95% CI −0.64 to 0.37; p = 0.6)."
+  },
+  {
+   "sid": "s0227",
+   "section": "3. Results",
+   "text": "3.4.10."
+  },
+  {
+   "sid": "s0228",
+   "section": "3. Results",
+   "text": "Functional Independence"
+  },
+  {
+   "sid": "s0229",
+   "section": "3. Results",
+   "text": "Two studies [80,84] with two independent comparisons assessed the effect of RAGT plus CT vs. CT on functional independence in the post-intervention."
+  },
+  {
+   "sid": "s0230",
+   "section": "3. Results",
+   "text": "No statistically significant differences were found between therapies (SMD 0.14; 95% CI −0.46 to 0.75M p = 0.64) (Table 5, Figure 11)."
+  },
+  {
+   "sid": "s0231",
+   "section": "3. Results",
+   "text": "Heterogeneity was not present and the risk of publication bias could not be calculated (details in Table 5)."
+  },
+  {
+   "sid": "s0232",
+   "section": "3. Results",
+   "text": "No differences were found in meta-regression."
+  },
+  {
+   "sid": "s0233",
+   "section": "4. Discussion",
+   "text": "4. Discussion"
+  },
+  {
+   "sid": "s0234",
+   "section": "4. Discussion",
+   "text": "Motor disabilities experienced by children with CP, such as muscle tone disorders, stiffness, decreased joint range of motion and poor trunk motor control, among others, cause a reduction of their functional mobility, quality of life and personal autonomy or independence [93]."
+  },
+  {
+   "sid": "s0235",
+   "section": "4. Discussion",
+   "text": "Three functions highly affected are gait ability, the capability to maintain posture in seating and standing positions and gross motor skills [94,95,96]."
+  },
+  {
+   "sid": "s0236",
+   "section": "4. Discussion",
+   "text": "Once children receive a diagnosis of CP it is necessary to carry out an early care treatment adapted to the characteristics of their pathology."
+  },
+  {
+   "sid": "s0237",
+   "section": "4. Discussion",
+   "text": "This treatment will be provided by clinicians, parents or professional caregivers during their lifetime [97]."
+  },
+  {
+   "sid": "s0238",
+   "section": "4. Discussion",
+   "text": "Physiotherapy-based conventional approaches and locomotor training using treadmills are the most usual methods administered for the recovery of gait, balance, gross motor functional and independence in these patients."
+  },
+  {
+   "sid": "s0239",
+   "section": "4. Discussion",
+   "text": "Although these approaches have resulted in being effective in these patients, they are passive techniques and sometimes patients report a lack of motivation and monotony."
+  },
+  {
+   "sid": "s0240",
+   "section": "4. Discussion",
+   "text": "In order to favor the active participation of the patient in the therapy, some technological solutions have been used in the last years."
+  },
+  {
+   "sid": "s0241",
+   "section": "4. Discussion",
+   "text": "One of these advances relies on the use of robotic devices that assist patients in gait recovery or the development of activities of daily living."
+  },
+  {
+   "sid": "s0242",
+   "section": "4. Discussion",
+   "text": "Numerous original studies have assessed the effect of RAGT in these patients, reporting a positive effect in gait and balance recovery."
+  },
+  {
+   "sid": "s0243",
+   "section": "4. Discussion",
+   "text": "However, there is no consensus on whether it is a better therapeutic option than CT or TT."
+  },
+  {
+   "sid": "s0244",
+   "section": "4. Discussion",
+   "text": "Thus, the aim of this systematic review with meta-analysis was to retrieve all the scientific evidence available to date to check if RAGT (used as isolated therapy or combined with CT or TT) is more effective than CT or TT for improving gait ability, gross motor function and functional independence in children with CP."
+  },
+  {
+   "sid": "s0245",
+   "section": "4. Discussion",
+   "text": "In addition, we wanted to determine if the effect of RAGT was maintained over time."
+  },
+  {
+   "sid": "s0246",
+   "section": "4. Discussion",
+   "text": "After performing the meta-analysis, our findings showed that RAGT can be better than CT for improving gait speed, walking distance and walking-running and jumping ability in CP children."
+  },
+  {
+   "sid": "s0247",
+   "section": "4. Discussion",
+   "text": "To date, four recent systematic reviews have assessed the effect of RAGT on gait, gross motor and functional disability in children with CP [56,57,58,98]."
+  },
+  {
+   "sid": "s0248",
+   "section": "4. Discussion",
+   "text": "Carvalho and colleagues, in 2017, performed a meta-analysis with 10 studies (including observational and experimental designs) to assess the effect of RAGT vs. other therapies, without reporting statistically significant differences for gait speed, walking distance and gross motor function [98]."
+  },
+  {
+   "sid": "s0249",
+   "section": "4. Discussion",
+   "text": "Cumplido and colleagues compiled 21 studies with different designs, such as case reports, case series, quasi-experimental studies and RCT, which assessed the effect of RAGT in children with CP and spinal muscular atrophy [56]."
+  },
+  {
+   "sid": "s0250",
+   "section": "4. Discussion",
+   "text": "Regarding CP, RAGT seemed to be safe and the qualitative analysis reported positive results."
+  },
+  {
+   "sid": "s0251",
+   "section": "4. Discussion",
+   "text": "Later, Volpini and colleagues assessed the effect of RAGT on gait speed, walking distance and the D and E dimensions of gross motor function collecting data from 7 studies and 77 individuals [57]."
+  },
+  {
+   "sid": "s0252",
+   "section": "4. Discussion",
+   "text": "However, they did not perform specific comparisons, as has been done in the current review."
+  },
+  {
+   "sid": "s0253",
+   "section": "4. Discussion",
+   "text": "They assessed the improvement between pre- and post-RAGT, and in a long-term follow-up, showing that RAGT can be useful to improve waking distance in the short-term, but they did not inform if RAGT is more effective than other therapies."
+  },
+  {
+   "sid": "s0254",
+   "section": "4. Discussion",
+   "text": "Finally, Conner and colleagues compiled 8 RCTs providing data from 188 individuals with CP to assess if RAGT is more effective than other therapies."
+  },
+  {
+   "sid": "s0255",
+   "section": "4. Discussion",
+   "text": "These authors did not discriminate the type of control therapy [58]."
+  },
+  {
+   "sid": "s0256",
+   "section": "4. Discussion",
+   "text": "Their findings showed that RAGT was not better than control therapies in improving walking distance, gait speed and the D and E dimensions of gross motor function."
+  },
+  {
+   "sid": "s0257",
+   "section": "4. Discussion",
+   "text": "It is not easy to compare our results with the previous reviews as our analysis has considered specific control comparisons, the meta-analysis by Carvalho and Corner is the most similar to our study."
+  },
+  {
+   "sid": "s0258",
+   "section": "4. Discussion",
+   "text": "In addition, previous reviews have only considered variables such as walking distance, gait speed or the D and E gross motor dimensions, neglecting that gait is a complex ability and it is important to assess other parameters such as cadence, step and stride length, width step or functional independence, variables that we have assessed here."
+  },
+  {
+   "sid": "s0259",
+   "section": "4. Discussion",
+   "text": "Therefore, our systematic review differentiates itself from previous reviews and completes a gap of knowledge about the effect of RAGT in children with CP, compared to the classical approaches (CT or TT)."
+  },
+  {
+   "sid": "s0260",
+   "section": "4. Discussion",
+   "text": "An additional strength of our review is that the current meta-analysis has included the larger number of CCT published to date, a total of 15 studies including data from 403 participants, which shows the interest of the authors to include all the existing studies and reduce the possibility of risk of publication bias in the review."
+  },
+  {
+   "sid": "s0261",
+   "section": "4. Discussion",
+   "text": "Our meta-analysis has also assessed a larger number of gait-related parameters, such as step and stride length, width step or cadence, apart from classical outcomes like gait speed and walking distance."
+  },
+  {
+   "sid": "s0262",
+   "section": "4. Discussion",
+   "text": "Compared to classical CT, our findings show a large effect in favor of RAGT in improving gait speed, walking distance and walking-running and jumping ability (E dimension of gross motor function) in patients with CP just at the end of the therapy (post-intervention)."
+  },
+  {
+   "sid": "s0263",
+   "section": "4. Discussion",
+   "text": "These findings disagree with Carvalho (2017) and Conner (2022), who did not obtain statistically significant differences between RAGT and other therapies [58,98]."
+  },
+  {
+   "sid": "s0264",
+   "section": "4. Discussion",
+   "text": "However, in our study, we did not find differences between RAGT and CT in improving step and stride length, width step, cadence or standing ability (D dimension of gross motor function)."
+  },
+  {
+   "sid": "s0265",
+   "section": "4. Discussion",
+   "text": "The improvements observed in gait speed, walking distance and the E dimension of gross motor function, in comparison to CT, are clinically relevant regarding the personal autonomy of CP children."
+  },
+  {
+   "sid": "s0266",
+   "section": "4. Discussion",
+   "text": "The RAGT physical exercise approach improves aerobic capacity and increases gait speed and walking distance [99], which allows for performing more activities of daily living requiring movement without getting tired and without needing so much assistance from relatives or caregivers."
+  },
+  {
+   "sid": "s0267",
+   "section": "4. Discussion",
+   "text": "This meta-analysis provides relevant evidence regarding RAGT as the better therapeutic option, compared to CT, for the recovery of the gait speed and dynamic balance associated with locomotion."
+  },
+  {
+   "sid": "s0268",
+   "section": "4. Discussion",
+   "text": "Regarding the comparison between RAGT and TT, our findings showed differences between these therapies in favor of RAGT for step length at a two-month follow-up."
+  },
+  {
+   "sid": "s0269",
+   "section": "4. Discussion",
+   "text": "No differences were found at post-intervention time for any variable."
+  },
+  {
+   "sid": "s0270",
+   "section": "4. Discussion",
+   "text": "Moreover, these findings cannot be compared with previous reviews as this is the first one that has specifically assessed the efficacy of RAGT vs. TT."
+  },
+  {
+   "sid": "s0271",
+   "section": "4. Discussion",
+   "text": "Therefore, we suggest that the main effect of RAGT with respect to classical TT appears at mid-term, although it is not possible to confirm if this effect is maintained for more time because no studies have compared the effect of RAGT vs. TT after two months."
+  },
+  {
+   "sid": "s0272",
+   "section": "4. Discussion",
+   "text": "Nevertheless, these findings must be considered with caution due to the small number of studies included in the review, which reduces the accuracy and quality of the evidence."
+  },
+  {
+   "sid": "s0273",
+   "section": "4. Discussion",
+   "text": "The current findings can be explained by the similarity between RAGT and TT therapies."
+  },
+  {
+   "sid": "s0274",
+   "section": "4. Discussion",
+   "text": "Both require the active participation of the patients and, in both cases, they receive external support, either from the robot or from a suspended load."
+  },
+  {
+   "sid": "s0275",
+   "section": "4. Discussion",
+   "text": "The only difference between them is that RAGT helps to perform the movement, whereas, in TT, it is the subject who starts and stops the movement, increasing fatigue and reducing efficacy."
+  },
+  {
+   "sid": "s0276",
+   "section": "4. Discussion",
+   "text": "One interesting finding of this review is that it suggests that the use of RAGT combined with CT is not superior to CT alone in improving gait, gross motor function and functional independence."
+  },
+  {
+   "sid": "s0277",
+   "section": "4. Discussion",
+   "text": "Sometimes, the combination of two or more therapies in patients with large disabilities can increase muscle fatigue, making it difficult to carry out the therapy, creating a feeling of frustration in these patients, a consequence of not achieving any improvement in the trained skills."
+  },
+  {
+   "sid": "s0278",
+   "section": "4. Discussion",
+   "text": "However, it is necessary to point out that these results present low levels of evidence and precision, especially regarding the functional independence variable, due to the small number of comparisons per meta-analysis and the risk of publication bias that could underestimate the results against RAGT."
+  },
+  {
+   "sid": "s0279",
+   "section": "4. Discussion",
+   "text": "A possible explanation for the lack or reduced difference among the analyzed therapies is the heterogeneity of treatment protocols, as there is uniformity in the number of sessions and time per session."
+  },
+  {
+   "sid": "s0280",
+   "section": "4. Discussion",
+   "text": "This made difficult the comparison among studies, and subgroup analysis according to the treatment dose was considered."
+  },
+  {
+   "sid": "s0281",
+   "section": "4. Discussion",
+   "text": "However, in some cases, the number of comparisons by meta-analysis was only one, which would not provide further evidence than the particular study, with very low-quality evidence."
+  },
+  {
+   "sid": "s0282",
+   "section": "4. Discussion",
+   "text": "Finally, most of the published literature included Lokomat® as the gait assistant robot device, as do most of the studies included in the present review."
+  },
+  {
+   "sid": "s0283",
+   "section": "4. Discussion",
+   "text": "Therefore, this device can be considered the most effective robot assistance device to be used in the gait rehabilitation of CP children."
+  },
+  {
+   "sid": "s0284",
+   "section": "4. Discussion",
+   "text": "Lokomat® is a suitable and safe robot device used in pediatric patients, made by a treadmill, a patient suspension system and lower extremity orthoses electronically controlled by a specific software that synchronizes the treadmill gait, the body weight support and the movement of lower limb orthoses according to the characteristics of each patient, which permits the personalization of the therapy [100]."
+  },
+  {
+   "sid": "s0285",
+   "section": "4. Discussion",
+   "text": "The improvements produced by RAGT can be due to different reasons."
+  },
+  {
+   "sid": "s0286",
+   "section": "4. Discussion",
+   "text": "Firstly, RAGT facilitates patients’ alternate step movements, which would reproduce patterns of physiological muscle activation [101] and increase motor learning as a result of a task-specific repetitive approach [102]."
+  },
+  {
+   "sid": "s0287",
+   "section": "4. Discussion",
+   "text": "A recent study, published in November 2022 by Perpetuini and colleagues, showed that RAGT produces modifications in the motor and pre-frontal brain cortex, improving motor control and attention during RAGT in children with CP [103], showing that neuroplasticity is essential in the recovery of these patients."
+  },
+  {
+   "sid": "s0288",
+   "section": "4. Discussion",
+   "text": "For motor control improvements, RAGT produced bilateral changes in cortical areas BA 1, 6, 9, 11 and 46, which are involved in motor coordination and complex movements (BA 6 and 9), proprioceptive control (BA 1), spatial memory (BA 9) and in attention, self-control and working memory (BA 9 and 46)."
+  },
+  {
+   "sid": "s0289",
+   "section": "4. Discussion",
+   "text": "It could result in higher scores in gross motor function measurement and its sub-dimensions related to gait and balance."
+  },
+  {
+   "sid": "s0290",
+   "section": "4. Discussion",
+   "text": "Secondly, RAGT requires active and total participation of children in the therapy and can be used in combination with other activities of daily living that need standing balance training."
+  },
+  {
+   "sid": "s0291",
+   "section": "4. Discussion",
+   "text": "Moreover, active participation involves attention and engagement in the therapy, which would involve an increase of activity in the pre-frontal cortex [103]."
+  },
+  {
+   "sid": "s0292",
+   "section": "4. Discussion",
+   "text": "RAGT seems to improve cardiopulmonary function, allowing patients to perform activities for more time without experiencing fatigue or tiredness [104]."
+  },
+  {
+   "sid": "s0293",
+   "section": "4. Discussion",
+   "text": "Finally, one of the future objectives is to reduce the energy expenditure when these patients walk with disabilities or train their gait using RAGT."
+  },
+  {
+   "sid": "s0294",
+   "section": "4. Discussion",
+   "text": "In this line, recent studies estimate the gait expenditure during RAGT by collecting data from different reliable, ergonomic and validity body sensors, such as heart rate and inertial wearable sensors [105]."
+  },
+  {
+   "sid": "s0295",
+   "section": "4. Discussion",
+   "text": "Combining reliable sensors with new RAGT devices could increase the effectiveness of this therapy in these children."
+  },
+  {
+   "sid": "s0296",
+   "section": "4. Discussion",
+   "text": "Lastly, although the results reported in this systematic review are of interest in terms of clinical practice, some limitations must be commented on."
+  },
+  {
+   "sid": "s0297",
+   "section": "4. Discussion",
+   "text": "First, it is necessary to highlight the small number of studies included in each meta-analysis, which reduces the generalizability of our findings."
+  },
+  {
+   "sid": "s0298",
+   "section": "4. Discussion",
+   "text": "Second, the impossibility of blinding participants and assessors could have distorted the true effect of the therapy and reduced the accuracy of our findings."
+  },
+  {
+   "sid": "s0299",
+   "section": "4. Discussion",
+   "text": "Third, the risk of publication bias in some meta-analyses, above 10% in Trim-and-fill estimation, could have underestimated the original effect."
+  },
+  {
+   "sid": "s0300",
+   "section": "4. Discussion",
+   "text": "Another limitation is that the follow-up assessment was performed in just a few studies, and it is necessary to assess the effect of RAGT over time."
+  },
+  {
+   "sid": "s0301",
+   "section": "4. Discussion",
+   "text": "Future research must be performed to assess the effect of RAGT on gait, balance, gross motor function and functional independence in these children, with the aim of gaining findings more robust and generalizable."
+  },
+  {
+   "sid": "s0302",
+   "section": "5. Conclusions",
+   "text": "5. Conclusions"
+  },
+  {
+   "sid": "s0303",
+   "section": "5. Conclusions",
+   "text": "This is the first meta-analysis that analyzes and provides evidence about the efficacy of RAGT in comparison to CT or TT."
+  },
+  {
+   "sid": "s0304",
+   "section": "5. Conclusions",
+   "text": "Our results did not show a clear superiority for RAGT (alone or combined with CT) with regard to CT or TT."
+  },
+  {
+   "sid": "s0305",
+   "section": "5. Conclusions",
+   "text": "This meta-analysis has shown that RAGT is more effective than CT in improving gait speed, walking distance and walking-running and jumping abilities (E dimension of gross motor function), just at the end of the therapy (post-intervention)."
+  },
+  {
+   "sid": "s0306",
+   "section": "5. Conclusions",
+   "text": "RAGT only seems to be superior to TT in improving step length at the 2-month follow-up."
+  },
+  {
+   "sid": "s0307",
+   "section": "5. Conclusions",
+   "text": "RAGT was not superior to CT or TT at post-intervention regarding step and stride length, width step, cadence, standing ability, global gross motor function and functional independence."
+  },
+  {
+   "sid": "s0308",
+   "section": "5. Conclusions",
+   "text": "However, these results must be considered with caution independently of their statistical significance, due to the small number of studies and comparisons included in the meta-analysis, with the level of evidence being low."
+  },
+  {
+   "sid": "s0309",
+   "section": "5. Conclusions",
+   "text": "In future research, it is necessary to carry out new RCTs that compare the efficacy of these therapies."
+  },
+  {
+   "sid": "s0310",
+   "section": "5. Conclusions",
+   "text": "This will increase the level of evidence of these results, reducing, as much as possible, performance, detection and selection biases observed in the studies included here."
+  },
+  {
+   "sid": "s0311",
+   "section": "Back matter",
+   "text": "Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+  },
+  {
+   "sid": "s0312",
+   "section": "Author Contributions",
+   "text": "Conceptualization, I.C.-P., N.G.-G., A.B.P.-R., F.A.N.-E., E.O.-G. and H.G.-L.; methodology, E.O.-G., I.C.-P. and H.G.-L.; software, E.O.-G. and I.C.-P.; validation, E.O.-G., H.G.-L. and F.A.N.-E.; formal analysis, E.O.-G. and I.C.-P.; investigation, I.C.-P., N.G.-G., A.B.P.-R., F.A.N.-E., E.O.-G. and H.G.-L.; data curation, N.G.-G. and A.B.P.-R.; writing—original draft preparation, I.C.-P. and H.G.-L.; writing—review and editing, E.O.-G., N.G.-G., A.B.P.-R. and F.A.N.-E.; visualization, I.C.-P., N.G.-G., A.B.P.-R., F.A.N.-E., E.O.-G. and H.G.-L.; supervision, E.O.-G.; project administration, H.G.-L. All authors have read and agreed to the published version of the manuscript."
+  },
+  {
+   "sid": "s0313",
+   "section": "Institutional Review Board Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0314",
+   "section": "Informed Consent Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0315",
+   "section": "Data Availability Statement",
+   "text": "Not applicable."
+  },
+  {
+   "sid": "s0316",
+   "section": "Conflicts of Interest",
+   "text": "The authors declare no conflict of interest."
+  }
+ ]
+}

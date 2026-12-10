@@ -1,0 +1,3256 @@
+{
+ "doc_id": "scctm-prot-0068",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC6180640",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 68,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0068",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/068_PMC6180640.txt",
+  "text_sha256": "d2f4852ccd624994b3ff5aec157cc61053df8cc26b14d368f1313a3e98f98f90"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Improved simplified clinical algorithm for identifying patients eligible for immediate initiation of antiretroviral therapy for HIV (SLATE II): protocol for a randomized evaluation",
+   "is_header": false,
+   "start": 0,
+   "end": 180
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 182,
+   "end": 193
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 195,
+   "end": 209
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The World Health Organization recommends rapid (≤ 7 days) or same-day initiation of antiretroviral treatment (ART) for HIV-positive patients.",
+   "is_header": false,
+   "start": 211,
+   "end": 352
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "South Africa adopted this recommendation in 2017, but multiple clinic visits, long waiting times, and delays for laboratory tests remain common.",
+   "is_header": false,
+   "start": 353,
+   "end": 497
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Streamlined approaches to same-day initiation that allow the majority of patients to start ART immediately, while ensuring that patients who do require additional services receive them, are needed to achieve national and international treatment program goals.",
+   "is_header": false,
+   "start": 498,
+   "end": 757
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Methods/Design",
+   "is_header": true,
+   "start": 759,
+   "end": 777
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "The SLATE II (Simplified Algorithm for Treatment Eligibility) study is an individually randomized evaluation of a clinical algorithm to reliably determine a patient’s eligibility for immediate ART initiation without waiting for laboratory results or additional clinic visits.",
+   "is_header": false,
+   "start": 779,
+   "end": 1054
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "It differs from the earlier SLATE I study in management of patients with symptoms of tuberculosis (under SLATE II these patients may be started on ART immediately) and other criteria for immediate initiation.",
+   "is_header": false,
+   "start": 1055,
+   "end": 1263
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "SLATE II will randomize (1:1) 600 adult, HIV-positive patients who present for HIV testing or care and are not yet on ART in South Africa.",
+   "is_header": false,
+   "start": 1264,
+   "end": 1402
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Patients randomized to the standard arm will receive standard-of-care ART initiation from clinic staff.",
+   "is_header": false,
+   "start": 1403,
+   "end": 1506
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Patients randomized to the intervention arm will be administered a symptom report, medical history, brief physical exam, and readiness assessment.",
+   "is_header": false,
+   "start": 1507,
+   "end": 1653
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Symptomatic patients will also have a tuberculosis (TB) module with lipoarabinomannan antigen of mycobacteria test.",
+   "is_header": false,
+   "start": 1654,
+   "end": 1769
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Patients who have satisfactory results for all four components will be dispensed antiretrovirals (ARVs) immediately, at the same clinic visit.",
+   "is_header": false,
+   "start": 1770,
+   "end": 1912
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Patients who have any negative results will be referred for further investigation, care, counseling, tests, or other services prior to being dispensed ARVs.",
+   "is_header": false,
+   "start": 1913,
+   "end": 2069
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Follow-up will be by passive medical record review.",
+   "is_header": false,
+   "start": 2070,
+   "end": 2121
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "The primary outcomes will be ART initiation in ≤ 7 days and retention in care 8 months after study enrollment.",
+   "is_header": false,
+   "start": 2122,
+   "end": 2232
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 2234,
+   "end": 2248
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "SLATE II improves upon the SLATE I study by reducing the number of reasons for delaying ART initiation and allowing more patients with TB symptoms to start ART on the day of diagnosis.",
+   "is_header": false,
+   "start": 2250,
+   "end": 2434
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "If successful, SLATE II will provide a simple and streamlined approach that can readily be adopted in other settings without investment in additional technology.",
+   "is_header": false,
+   "start": 2435,
+   "end": 2596
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2598,
+   "end": 2620
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "ClinicalTrials.gov,  NCT03315013.",
+   "is_header": false,
+   "start": 2622,
+   "end": 2655
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Registered on 19 October 2017.",
+   "is_header": false,
+   "start": 2656,
+   "end": 2686
+  },
+  {
+   "sid": "s0023",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Electronic supplementary material",
+   "is_header": true,
+   "start": 2688,
+   "end": 2725
+  },
+  {
+   "sid": "s0024",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "The online version of this article (10.1186/s13063-018-2928-5) contains supplementary material, which is available to authorized users.",
+   "is_header": false,
+   "start": 2727,
+   "end": 2862
+  },
+  {
+   "sid": "s0025",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Keywords: Antiretroviral therapy, Same-day, Treatment initiation, Africa, South Africa, Protocol, Randomized trial",
+   "is_header": false,
+   "start": 2864,
+   "end": 2978
+  },
+  {
+   "sid": "s0026",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2980,
+   "end": 2993
+  },
+  {
+   "sid": "s0027",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In its 2017 revision of the global guidelines for HIV care and treatment, the World Health Organization (WHO) called for rapid or same-day initiation of antiretroviral treatment (ART) for eligible patients testing positive for HIV, with rapid initiation defined as starting treatment within 7 days of diagnosis [1].",
+   "is_header": false,
+   "start": 2995,
+   "end": 3310
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "South Africa, with the world’s largest national ART program, adopted this recommendation in October 2017 [2].",
+   "is_header": false,
+   "start": 3311,
+   "end": 3420
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Neighboring countries such as Zambia [3] and Kenya [4] also allow for same-day initiation in their most recent national guidelines, though they do not recommend it as the default procedure.",
+   "is_header": false,
+   "start": 3421,
+   "end": 3610
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The WHO’s justification for its recommendation was to increase the number of patients starting ART, in particular by reducing loss to care between diagnosis and treatment initiation [1].",
+   "is_header": false,
+   "start": 3612,
+   "end": 3798
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In many countries, standard procedures for initiation of HIV-infected patients onto treatment remain slow and cumbersome, deterring some patients from starting ART entirely and leading to long delays for others.",
+   "is_header": false,
+   "start": 3799,
+   "end": 4010
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Anecdotal field reports suggest that there has been some recent improvement in accelerating ART initiation, but multiple pre- initiation visits, long waiting times, stock-outs of supplies, staff absences, and poor communication between staff and patients remain common [5–7].",
+   "is_header": false,
+   "start": 4011,
+   "end": 4286
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "We previously conducted two studies on same-day treatment initiation in South Africa.",
+   "is_header": false,
+   "start": 4288,
+   "end": 4373
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The first was the RapIT trial, which relied on point-of-care test instruments to determine patient eligibility under the prevailing CD4 count threshold.",
+   "is_header": false,
+   "start": 4374,
+   "end": 4526
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "RapIT demonstrated that offering same-day initiation could meaningfully increase uptake of ART and viral suppression [8], but the equipment required for RapIT was not feasible for routine care [9].",
+   "is_header": false,
+   "start": 4527,
+   "end": 4724
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The second trial, SLATE I, was an evaluation of a clinical algorithm that allowed a clinician to determine eligibility for immediate (same-day) dispensing of antiretroviral (ARV) medications.",
+   "is_header": false,
+   "start": 4725,
+   "end": 4916
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "To be eligible under the SLATE I algorithm, patients could not have any symptoms of tuberculosis (TB)(i.e., any cough, fever, night sweats, or weight loss, or other opportunistic infections); a medical history that indicated previous defaulting from ART, recreational drug use, recent initiation of TB treatment (< 14 days), or specific concurrent medications; physical examination findings that called for additional care; or negative answers to a short readiness screen.",
+   "is_header": false,
+   "start": 4917,
+   "end": 5389
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "SLATE I is being conducted in South Africa and Kenya; the protocol has been described in detail previously [10].",
+   "is_header": false,
+   "start": 5390,
+   "end": 5502
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Enrollment for SLATE I was completed in July 2017 in South Africa and April 2018 in Kenya.",
+   "is_header": false,
+   "start": 5504,
+   "end": 5594
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "While follow-up to primary outcomes for that study is still underway, the baseline results indicated a number of potential improvements to the original algorithm.",
+   "is_header": false,
+   "start": 5595,
+   "end": 5757
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Most important, under SLATE I, exactly half (149/298) of intervention arm patients in South Africa (and 40% in Kenya) were deemed not eligible for same-day initiation for one or more of the reasons mentioned above.",
+   "is_header": false,
+   "start": 5758,
+   "end": 5972
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Of the 149 South African patients not eligible, nearly three quarters (109, 73%), and 83% of ineligibles in Kenya, had at least one symptom of TB [11], with or without other reasons for screening out.",
+   "is_header": false,
+   "start": 5973,
+   "end": 6173
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Patients with ≥1 TB symptom were all referred back to standard care for further investigation for TB if regular clinic staff thought it warranted.",
+   "is_header": false,
+   "start": 6174,
+   "end": 6320
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The study clinics in South Africa diagnosed 8 cases of TB in the intervention arm, resulting in 101 TB- negative patients—roughly a third of the entire intervention arm sample—facing an unnecessary delay in ART initiation.",
+   "is_header": false,
+   "start": 6321,
+   "end": 6543
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Among the 8 patients diagnosed with TB, all had at least two TB symptoms, and most (7/8) had three or all four symptoms, as well as examination findings indicative of TB.",
+   "is_header": false,
+   "start": 6544,
+   "end": 6714
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "We thus concluded that screening a patient out for mild TB symptoms, without further complications, was too stringent a requirement.",
+   "is_header": false,
+   "start": 6715,
+   "end": 6847
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Other aspects of the SLATE I algorithm that were identified as overly restrictive included screening patients out for any self-reported use of recreational drugs, any previous default from ART, or self-reported logistical barriers to maintaining adherence.",
+   "is_header": false,
+   "start": 6849,
+   "end": 7105
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Each of these criteria ended up screening out patients whom study clinicians believed could safely have been offered same-day initiation.",
+   "is_header": false,
+   "start": 7106,
+   "end": 7243
+  },
+  {
+   "sid": "s0049",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "SLATE I was designed to address the concerns of clinicians and program managers in 2015, when the algorithm was first proposed [12].",
+   "is_header": false,
+   "start": 7245,
+   "end": 7377
+  },
+  {
+   "sid": "s0050",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In view of both the WHO’s 2017 recommendation and our experience with SLATE I enrollment, we revised the algorithm to incorporate fewer reasons for referring patients back to standard care.",
+   "is_header": false,
+   "start": 7378,
+   "end": 7567
+  },
+  {
+   "sid": "s0051",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "We are now beginning implementation of the SLATE II study.",
+   "is_header": false,
+   "start": 7568,
+   "end": 7626
+  },
+  {
+   "sid": "s0052",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In this paper, we describe the protocol for a pragmatic, individually randomized evaluation of the effectiveness of the SLATE II algorithm in increasing ART uptake and retention in care in South Africa, compared to standard care.",
+   "is_header": false,
+   "start": 7627,
+   "end": 7856
+  },
+  {
+   "sid": "s0053",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The purpose of the SLATE II algorithm is to allow clinics to initiate ART in a streamlined, patient-centered way that minimizes the time required for both patients and staff, reduces loss to follow-up prior to treatment initiation, and increases the proportion of patients who are eligible for same-day initiation.",
+   "is_header": false,
+   "start": 7858,
+   "end": 8172
+  },
+  {
+   "sid": "s0054",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "For those who would benefit from additional care or support, the algorithm remains conservative in referring these patients back to standard care, where additional services can be provided.",
+   "is_header": false,
+   "start": 8173,
+   "end": 8362
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design"
+   ],
+   "text": "Methods/Design",
+   "is_header": true,
+   "start": 8364,
+   "end": 8381
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design"
+   ],
+   "text": "SLATE II is an individually randomized, non-blinded, pragmatic evaluation of the effect of the revised SLATE algorithm on ART initiation and retention in care compared to routine standard care, conducted at primary health clinics in South Africa.",
+   "is_header": false,
+   "start": 8383,
+   "end": 8629
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design"
+   ],
+   "text": "Many of the procedures are identical to those in SLATE I, which is described in detail elsewhere [10].",
+   "is_header": false,
+   "start": 8630,
+   "end": 8732
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design"
+   ],
+   "text": "Here we focus mainly on the differences between the SLATE I and SLATE II studies.",
+   "is_header": false,
+   "start": 8733,
+   "end": 8814
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Intervention: the SLATE algorithm II",
+   "is_header": true,
+   "start": 8816,
+   "end": 8856
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Like SLATE I, SLATE II tests a clinical algorithm that streamlines and structures the information required from patients before ARVs are dispensed for the first time.",
+   "is_header": false,
+   "start": 8858,
+   "end": 9024
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "The algorithm consists of four “screens”: symptom report, medical history, brief physical examination, and readiness assessment.",
+   "is_header": false,
+   "start": 9025,
+   "end": 9153
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Patients who “screen in”—have satisfactory responses to all four screens—can then be dispensed ARV medications on the spot, without any further steps or delays.",
+   "is_header": false,
+   "start": 9154,
+   "end": 9314
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Initiation of ART immediately after completing the four SLATE screens, without any further services required, is labeled “immediate” initiation in this study.",
+   "is_header": false,
+   "start": 9315,
+   "end": 9473
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Patients who screen out, i.e., have at least one unsatisfactory response on a screen, are referred for further services, such as a laboratory test, more intensive physical examination, or counseling, before ARVs are dispensed.",
+   "is_header": false,
+   "start": 9474,
+   "end": 9700
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Table 1 and Fig. 1 describe the SLATE II algorithm and screens in detail, with differences between SLATE II and SLATE I shown in the far right column of Table 1.",
+   "is_header": false,
+   "start": 9702,
+   "end": 9863
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "The questions in the SLATE II screening instruments used in the study are available in Additional file 1.",
+   "is_header": false,
+   "start": 9864,
+   "end": 9969
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Further information about the screens can be found in our previous publication [10].",
+   "is_header": false,
+   "start": 9970,
+   "end": 10054
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Table 1 SLATE II algorithm screens and differences between SLATE I and SLATE II",
+   "is_header": false,
+   "start": 10056,
+   "end": 10139
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "Fig. 1 The SLATE II algorithm.",
+   "is_header": false,
+   "start": 10141,
+   "end": 10171
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Intervention: the SLATE algorithm II"
+   ],
+   "text": "TB tuberculosis, LAM lipoarabinomannan antigen of mycobacteria, ART antiretroviral therapy, CrAg cryptococcal antigen, IPT isoniazid preventive therapy, CPT cotrimoxazole preventive therapy",
+   "is_header": false,
+   "start": 10172,
+   "end": 10361
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "TB screening under SLATE II",
+   "is_header": true,
+   "start": 10363,
+   "end": 10394
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "The most important difference between the SLATE II and SLATE I algorithms concerns the detection of tuberculosis.",
+   "is_header": false,
+   "start": 10396,
+   "end": 10509
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "As explained above, a large proportion of SLATE I patients who would otherwise have been eligible for immediate ART initiation screened out due to the presence of TB symptoms and the fear that starting ART in patients with active TB would cause unmasking of immune reconstitution inflammatory syndrome (IRIS) [13, 14].",
+   "is_header": false,
+   "start": 10510,
+   "end": 10828
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Very few SLATE I patients were found to have TB, however.",
+   "is_header": false,
+   "start": 10829,
+   "end": 10886
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Upon closer examination of the data and discussion with the study team and local clinicians, and based on new WHO guidelines recommending starting ART immediately in patients with low CD4 counts [1], we concluded that those who screened out due to a passing cough or fever, or due to HIV-related (rather than TB-related) weight loss, were in fact among the patients who would benefit most from immediate ART initiation.",
+   "is_header": false,
+   "start": 10887,
+   "end": 11306
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Data from SLATE I also suggested that the patients who did have TB had multiple symptoms that were evident in the symptom report and physical examination.",
+   "is_header": false,
+   "start": 11307,
+   "end": 11461
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Finally, published evidence and the experience of study clinicians suggest that patients with milder TB symptoms who do have TB are also less likely to develop serious complications even if they start ART with undetected TB [15].",
+   "is_header": false,
+   "start": 11462,
+   "end": 11691
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "We thus decided to take a different approach in SLATE II, in the hope of allowing a much larger proportion of patients to start ART on the same day.",
+   "is_header": false,
+   "start": 11692,
+   "end": 11840
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "As described in the shaded boxes in Fig. 1, there is now an additional module for patients who report any TB symptom(s) during the symptom report.",
+   "is_header": false,
+   "start": 11842,
+   "end": 11988
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Symptomatic patients are tested using a lipoarabinomannan antigen of mycobacteria (LAM) test, which is a point-of-care urine test that requires approximately 25 min to administer [16].",
+   "is_header": false,
+   "start": 11989,
+   "end": 12173
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "LAM has been evaluated in multiple settings [16–20] and is recommended for patients with low CD4 counts [21].",
+   "is_header": false,
+   "start": 12174,
+   "end": 12283
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Research in Kenya found that clinical signs plus LAM identified 84% of TB cases in a population of HIV-infected outpatients with CD4 counts below 200 cells/μl [19].",
+   "is_header": false,
+   "start": 12284,
+   "end": 12448
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "The LAM test has been found to be far more sensitive among very ill patients, typically those who are hospitalized or have CD4 counts < 200 cells/μl, than among healthier patients.",
+   "is_header": false,
+   "start": 12449,
+   "end": 12629
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "These are also the patients who are most likely to have more severe immune reconstitution reactions to ART if it is initiated before or at the same time as TB treatment, as lower CD4 counts are strongly correlated with risk of IRIS.",
+   "is_header": false,
+   "start": 12630,
+   "end": 12862
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "LAM is thus most effective in the population that is most at risk of IRIS.",
+   "is_header": false,
+   "start": 12863,
+   "end": 12937
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "It is also inexpensive—less than US$3 per test [22]—and easy to use at point of care, requiring less than half an hour to run and no capital equipment.",
+   "is_header": false,
+   "start": 12938,
+   "end": 13089
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "LAM is not currently in use for routine TB screening or diagnosis in South Africa, but the National Department of Health of South Africa has indicated that it intends to incorporate LAM into national guidelines as soon as more operational research is available to guide how best to utilize the test [23].",
+   "is_header": false,
+   "start": 13090,
+   "end": 13394
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "We thus judged it appropriate to include as a component of the SLATE II algorithm.",
+   "is_header": false,
+   "start": 13395,
+   "end": 13477
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "In addition to having a LAM test, symptomatic patients are also asked in-depth questions about the duration and severity of their symptoms, and concerns are investigated during the physical exam.",
+   "is_header": false,
+   "start": 13479,
+   "end": 13674
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Any patient with a positive LAM test, TB symptoms that are severe or of long duration, or other clinical indications of TB is screened out and referred back to standard care for further TB testing.",
+   "is_header": false,
+   "start": 13675,
+   "end": 13872
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Patients who have negative LAM results and milder symptoms are not screened out due to TB but are given an information card about TB that reminds them to return to the clinic right away if their TB symptoms worsen or new symptoms appear.",
+   "is_header": false,
+   "start": 13873,
+   "end": 14110
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "After completing all four SLATE II screens, all intervention arm patients, symptomatic or not, are asked for a sputum sample for TB testing.",
+   "is_header": false,
+   "start": 14112,
+   "end": 14252
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "In South Africa, samples are sent to a National Health Laboratory Service (NHLS) lab on the day they are provided, and results from Xpert Mycobacterium tuberculosis (MTB)/resistance to rifampicin (RIF) testing are available electronically the next day, though it is typically several days before clinics receive and record these results.",
+   "is_header": false,
+   "start": 14253,
+   "end": 14590
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "For SLATE II intervention arm patients, study staff access the electronic NHLS portal the next working morning to check results.",
+   "is_header": false,
+   "start": 14591,
+   "end": 14719
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "TB screening under SLATE II"
+   ],
+   "text": "Any patient with a positive test is then contacted by study or clinic staff (up to three attempts by phone, followed by a home visit) and asked to return to the clinic to initiate TB treatment as soon as possible.",
+   "is_header": false,
+   "start": 14720,
+   "end": 14933
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Outcomes, randomization, and sample size",
+   "is_header": true,
+   "start": 14935,
+   "end": 14979
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "SLATE II has two primary outcomes.",
+   "is_header": false,
+   "start": 14981,
+   "end": 15015
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "For primary outcome 1, we will estimate the proportion of patients in each arm (baseline and intervention) who initiate ART within 7 days of study enrollment.",
+   "is_header": false,
+   "start": 15016,
+   "end": 15174
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "SLATE I allowed up to 28 days to achieve this outcome, but current global and South African recommendations both call for initiation within 1 week of a patient’s first clinic visit.",
+   "is_header": false,
+   "start": 15175,
+   "end": 15356
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "A patient who has not initiated within 7 days will be regarded as failing to achieve this primary outcome.",
+   "is_header": false,
+   "start": 15357,
+   "end": 15463
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Secondary outcomes, as described below, will also allow proportions of patients initiating ART at any interval after study enrollment to be assessed.",
+   "is_header": false,
+   "start": 15464,
+   "end": 15613
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "For primary outcome 2, we will estimate the proportion of all patients in each arm who initiate ART within one month (28 days) and are alive, in care, and retained on ART 8 months after study enrollment.",
+   "is_header": false,
+   "start": 15615,
+   "end": 15818
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Eight months was selected for SLATE I to allow up to 1 month to initiate ART, 6 months of follow-up after treatment initiation, and up to 1 month to return for the 6 months routine clinic visit.",
+   "is_header": false,
+   "start": 15819,
+   "end": 16013
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "We retained the full 8-month period for SLATE II to allow comparison of results between the two studies.",
+   "is_header": false,
+   "start": 16014,
+   "end": 16118
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Although viral suppression is preferable to retention in care as a measure of ART success, we are not confident that all the study sites will consistently perform routine viral load tests at 6 months, and viral suppression will be considered as a secondary outcome.",
+   "is_header": false,
+   "start": 16120,
+   "end": 16385
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "To allow for the irregularity of clinic visits, we will allow any clinic visit between 5 and 7 months after treatment initiation (or between 6 and 8 months after study enrollment, taking into account the month allowed for treatment initiation) to represent the 6 months visit.",
+   "is_header": false,
+   "start": 16386,
+   "end": 16662
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Other secondary outcomes are described in Table 2.",
+   "is_header": false,
+   "start": 16663,
+   "end": 16713
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Most are similar to those for SLATE I but are now stratified by TB symptom status.",
+   "is_header": false,
+   "start": 16714,
+   "end": 16796
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Table 2 Outcomes of the SLATE II study",
+   "is_header": false,
+   "start": 16798,
+   "end": 16840
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Study patients will be randomized 1:1, using block randomization in blocks of six, to the intervention arm or standard care arm.",
+   "is_header": false,
+   "start": 16842,
+   "end": 16970
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Blinding is not possible in a pragmatic evaluation such as SLATE, as each arm will follow very different procedures post-randomization.",
+   "is_header": false,
+   "start": 16971,
+   "end": 17106
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "SLATE II is powered on the first primary outcome (initiation within 7 days) but will allow enrollment to increase as needed to achieve the first secondary outcome (initiation within 14 days for TB suspects).",
+   "is_header": false,
+   "start": 17108,
+   "end": 17315
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Using results of the SLATE I study and conservatively assuming that time to initiation will decrease under standard care in response to the new WHO and South African guidelines mentioned above, we estimate that 60% of treatment-eligible patients will be initiated on ART within 7 days in the standard arm, and we consider an increase to 75% to be programmatically important.",
+   "is_header": false,
+   "start": 17316,
+   "end": 17690
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "Using an α of 0.05, power of 90%, 1:1 randomization, and an uncorrected Fisher’s exact test will require a minimum sample size of 200 patients per arm.",
+   "is_header": false,
+   "start": 17691,
+   "end": 17842
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Outcomes, randomization, and sample size"
+   ],
+   "text": "We increased our total sample size to 600 to ensure sufficient power if our estimate for the standard group is too low and to allow stratification in the analysis.",
+   "is_header": false,
+   "start": 17843,
+   "end": 18006
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Study sites and ethics review"
+   ],
+   "text": "Study sites and ethics review",
+   "is_header": true,
+   "start": 18008,
+   "end": 18041
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Study sites and ethics review"
+   ],
+   "text": "SLATE II will be conducted in the same three public sector clinics in Gauteng Province of South Africa as was done in SLATE I.",
+   "is_header": false,
+   "start": 18043,
+   "end": 18169
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Study sites and ethics review"
+   ],
+   "text": "All three serve urban informal settlements typical of peri-urban settings.",
+   "is_header": false,
+   "start": 18170,
+   "end": 18244
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Study sites and ethics review"
+   ],
+   "text": "Under our local partner, the Health Economics and Epidemiology Research Office (HE2RO) of the University of Witwatersrand, the study will employ at each site a Public Health Nurse; this is the professional cadre that initiates patients onto ART in South Africa.",
+   "is_header": false,
+   "start": 18245,
+   "end": 18506
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Study sites and ethics review"
+   ],
+   "text": "Study nurses will be trained on study procedures but have no additional clinical training or qualifications beyond what is typical in routine clinic settings.",
+   "is_header": false,
+   "start": 18507,
+   "end": 18665
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Study sites and ethics review"
+   ],
+   "text": "Each site will also have two study assistants, who will be responsible for screening for study eligibility, obtaining informed consent, administering the baseline questionnaire, and performing other non- clinical tasks.",
+   "is_header": false,
+   "start": 18666,
+   "end": 18885
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Study sites and ethics review"
+   ],
+   "text": "The study protocol, which is available as an additional file (Additional file 2), has been approved by the Boston University Institutional Review Board and the University of the Witwatersrand Human Research Ethics Committee (Medical) (Additional file 3).",
+   "is_header": false,
+   "start": 18887,
+   "end": 19141
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Study sites and ethics review"
+   ],
+   "text": "It is registered with ClinicalTrials.gov as NCT03315013.",
+   "is_header": false,
+   "start": 19142,
+   "end": 19198
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Screening and enrollment",
+   "is_header": true,
+   "start": 19200,
+   "end": 19228
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "At each site, we will recruit approximately 200 adult patients (≥ 18 years) who have tested positive for HIV, either at the current clinic visit or previously, and have not yet initiated ART.",
+   "is_header": false,
+   "start": 19230,
+   "end": 19421
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Pregnant women will be excluded, as procedures for initiating and managing pregnant women on ART differ from those for non-pregnant adults.",
+   "is_header": false,
+   "start": 19422,
+   "end": 19561
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Patients who intend to receive further HIV care at a different clinic rather than the study site will also be excluded, as will those who are determined by study staff to be physically, mentally, or emotionally unable to consent.",
+   "is_header": false,
+   "start": 19562,
+   "end": 19791
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "We note that these study eligibility criteria will allow enrollment of patients at varying points in the HIV care cascade.",
+   "is_header": false,
+   "start": 19792,
+   "end": 19914
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Some will be enrolled a few moments after having their first positive HIV test, while others will have been aware of their HIV status and potentially attending pre-ART monitoring visits for several years.",
+   "is_header": false,
+   "start": 19915,
+   "end": 20119
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "The study sample will thus reflect the full range of ART-eligible patients presenting at South African clinics.",
+   "is_header": false,
+   "start": 20120,
+   "end": 20231
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Site staff will refer patients with HIV to the study assistant for study screening and consent.",
+   "is_header": false,
+   "start": 20233,
+   "end": 20328
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Patients will be screened consecutively in the order in which they are referred.",
+   "is_header": false,
+   "start": 20329,
+   "end": 20409
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "All patients who are found eligible for the study will be asked for written informed consent (Additional file 4) and enrolled in the study.",
+   "is_header": false,
+   "start": 20410,
+   "end": 20549
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Following consent, female patients will be asked to complete a pregnancy test, and any who are found to be pregnant will be withdrawn from the study and escorted to the site’s antenatal clinic to enroll in antenatal care and prevention of mother-to-child transmission care.",
+   "is_header": false,
+   "start": 20550,
+   "end": 20823
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Enrollment in SLATE II is expected to be completed in a 6-month period in 2018.",
+   "is_header": false,
+   "start": 20825,
+   "end": 20904
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "The first primary outcome can then be estimated just 7 days after the last patient has been enrolled, while the second primary outcome will require 8 months of follow-up.",
+   "is_header": false,
+   "start": 20905,
+   "end": 21075
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "Each outcome may then take a month or more to be recorded in the electronic record system.",
+   "is_header": false,
+   "start": 21076,
+   "end": 21166
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Screening and enrollment"
+   ],
+   "text": "We thus expect most study results to be available by the end of 2019.",
+   "is_header": false,
+   "start": 21167,
+   "end": 21236
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Procedures",
+   "is_header": true,
+   "start": 21238,
+   "end": 21252
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "With the exception of the TB module described above, study procedures for SLATE II are identical to those in SLATE I.",
+   "is_header": false,
+   "start": 21254,
+   "end": 21371
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Procedures are summarized in Fig. 2 and in the Standard Protocol Items: Recommendations for Interventional Trials (SPIRIT) checklist (Additional file 5), and a full description is available in our earlier publication.",
+   "is_header": false,
+   "start": 21372,
+   "end": 21589
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "SLATE II procedures are summarized more briefly here, with an emphasis on differences between the two protocols.",
+   "is_header": false,
+   "start": 21590,
+   "end": 21702
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Fig. 2 SPIRIT figure",
+   "is_header": false,
+   "start": 21704,
+   "end": 21724
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Prior to randomization, participants will be administered a baseline questionnaire, with sections on demographic and socioeconomic status, costs incurred per clinic visit, preferences for the timing and speed of ART initiation, and TB symptoms.",
+   "is_header": false,
+   "start": 21726,
+   "end": 21970
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "By inquiring about TB symptoms prior to randomization, something not done in SLATE I, we will be able to compare rates and outcomes of symptoms between the study arms.",
+   "is_header": false,
+   "start": 21971,
+   "end": 22138
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "We were not able to do this in SLATE I because TB symptom status is not routinely recorded in standard arm patients’ clinic records.",
+   "is_header": false,
+   "start": 22139,
+   "end": 22271
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Randomization assignments will be kept in sequential order in sealed envelopes and conveyed to participants by the study assistants after completion of the questionnaire.",
+   "is_header": false,
+   "start": 22273,
+   "end": 22443
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Patients allocated to the standard arm will receive a payment equivalent in value to US$12 to thank them for participating and compensate them for their time.",
+   "is_header": false,
+   "start": 22444,
+   "end": 22602
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "The study assistant will then escort standard arm patients back to the appropriate location in the clinic to follow the clinic’s regular schedule of procedures and visits for ART initiation.",
+   "is_header": false,
+   "start": 22603,
+   "end": 22793
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Most standard arm patients will have no further interaction with study staff after this point.",
+   "is_header": false,
+   "start": 22794,
+   "end": 22888
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "The exception will be any who are identified too far back in the study clinic’s queue to have a blood draw completed before the final laboratory sample pickup from the clinic on that day.",
+   "is_header": false,
+   "start": 22889,
+   "end": 23076
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Because the time required for study enrollment may have pushed these patients farther back in the queue, the SLATE II study nurse will draw a blood sample from any such standard arm patients.",
+   "is_header": false,
+   "start": 23077,
+   "end": 23268
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Patients allocated to the intervention arm will be introduced to the study nurse, who will administer the four SLATE screens.",
+   "is_header": false,
+   "start": 23270,
+   "end": 23395
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "TB symptom questions will be asked again, as part of the symptom report.",
+   "is_header": false,
+   "start": 23396,
+   "end": 23468
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Most patients are expected to complete all four screens in 15–20 min, with the exception of those with TB symptoms, who will be administered the TB module.",
+   "is_header": false,
+   "start": 23469,
+   "end": 23624
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Following administration of the four screens, intervention arm patients will have a blood draw for a CD4 count and creatinine clearance test.",
+   "is_header": false,
+   "start": 23626,
+   "end": 23767
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Blood samples will be sent for processing at the same laboratories used in routine care.",
+   "is_header": false,
+   "start": 23768,
+   "end": 23856
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Although baseline CD4 counts are no longer used to establish ART eligibility in South Africa, they continue to be performed for all patients initiating ART.",
+   "is_header": false,
+   "start": 23857,
+   "end": 24013
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Baseline CD4 count remains a strong indicator of early outcomes on ART and is therefore an important variable for the study analysis [24, 25].",
+   "is_header": false,
+   "start": 24014,
+   "end": 24156
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "At this time, patients in the intervention arm will also be given instructions for producing a sputum sample and asked to provide a sample for TB testing, regardless of symptom status—this was not done in SLATE I.",
+   "is_header": false,
+   "start": 24157,
+   "end": 24370
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "The results of the four screens will indicate whether a patient has either screened in or screened out of the SLATE II algorithm.",
+   "is_header": false,
+   "start": 24372,
+   "end": 24501
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Findings in any of the four screens that suggest that further clinical investigation, counseling, laboratory tests, or other services are advisable prior to dispensing ARVs will cause a patient to screen out.",
+   "is_header": false,
+   "start": 24502,
+   "end": 24710
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Patients who screen out will be referred for the suggested follow-up services and escorted to the appropriate clinic location for follow-up as soon as possible.",
+   "is_header": false,
+   "start": 24711,
+   "end": 24871
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Unlike SLATE I, the SLATE II algorithm encourages the study nurses to use their own clinical judgment in assessing seriousness of reasons for screening out.",
+   "is_header": false,
+   "start": 24872,
+   "end": 25028
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "If, for example, a patient is a previous defaulter and seems likely to continue to face challenges with adherence, the nurse may opt to initiate ART immediately and refer the patient for additional counseling after starting ART.",
+   "is_header": false,
+   "start": 25029,
+   "end": 25257
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "This contrasts with SLATE I, where previous default would automatically have caused the patient to screen out.",
+   "is_header": false,
+   "start": 25258,
+   "end": 25368
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "As with SLATE I, screening out of the SLATE II algorithm will not necessarily preclude same-day ART initiation.",
+   "is_header": false,
+   "start": 25370,
+   "end": 25481
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Some patients who screen out will receive the additional service at the same clinic visit and can still be prescribed ARVs by the clinic before completing the visit.",
+   "is_header": false,
+   "start": 25482,
+   "end": 25647
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "We anticipate that this will happen less frequently in SLATE II, however, as patients who screen out of the SLATE II algorithm are likely to have more serious barriers to ART initiation than did those in SLATE I.",
+   "is_header": false,
+   "start": 25648,
+   "end": 25860
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Patients who “screen in”—have satisfactory responses to all four SLATE screens, do not require any additional services, and are eligible for immediate dispensing of ARVs—will have a brief conversation with the study nurse to confirm that the patient remains ready to start ART, understands what happens next in the study, and has no further questions or concerns.",
+   "is_header": false,
+   "start": 25862,
+   "end": 26225
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "The nurse will then write a prescription for an initial supply of medications and dispense the medications directly from the nurse’s room.",
+   "is_header": false,
+   "start": 26226,
+   "end": 26364
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Procedures"
+   ],
+   "text": "Patients in the intervention arm will then receive the same token of appreciation as was provided to patients in the standard arm.",
+   "is_header": false,
+   "start": 26365,
+   "end": 26495
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "Data collection and management",
+   "is_header": true,
+   "start": 26497,
+   "end": 26531
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "For the primary analysis, the two main sources of study data will be case report forms (CRFs) and patients’ routine medical records.",
+   "is_header": false,
+   "start": 26533,
+   "end": 26665
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "The SLATE CRF will be programmed in REDCap Mobile (https://www.project- redcap.org/software/mobile-app/) and completed on tablet computers.",
+   "is_header": false,
+   "start": 26666,
+   "end": 26805
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "All data for the follow-up period, until all primary and secondary outcomes are reached, will come from routinely collected medical records, primarily TIER.Net, South Africa’s national HIV monitoring system [26].",
+   "is_header": false,
+   "start": 26807,
+   "end": 27019
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "To complete missing fields in TIER.Net, we will also search patients’ paper files and clinic registers as needed.",
+   "is_header": false,
+   "start": 27020,
+   "end": 27133
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "To allow linking of data between the CRF and medical records and tracing of patients with positive lab results, a separate linking form with identifiers will be completed for each patient immediately after consent.",
+   "is_header": false,
+   "start": 27134,
+   "end": 27348
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "Further details about individual and aggregate data collection, quality review, and access are described in our previous publication [10].",
+   "is_header": false,
+   "start": 27349,
+   "end": 27487
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "Data generated by the study (CRFs) will be made available in de-identified format following closure of the protocol in a publicly available repository, to be identified in papers published from the study.",
+   "is_header": false,
+   "start": 27489,
+   "end": 27693
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data collection and management"
+   ],
+   "text": "Data obtained from the study sites (routinely generated medical record data) will not be owned by the study and cannot be made publicly available by the authors.",
+   "is_header": false,
+   "start": 27694,
+   "end": 27855
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "Data analysis",
+   "is_header": true,
+   "start": 27857,
+   "end": 27874
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "Our primary analysis will be an intention-to treat comparison of treatment initiation ≤ 7 days and retention at 8 months by study arm.",
+   "is_header": false,
+   "start": 27876,
+   "end": 28010
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "We will first look for baseline differences between treatment arms in characteristics that predict the outcome to ensure baseline comparability.",
+   "is_header": false,
+   "start": 28011,
+   "end": 28155
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "We will then compare the intervention to the standard arm as a simple comparison of proportions and calculate risk differences with corresponding 95% confidence intervals.",
+   "is_header": false,
+   "start": 28156,
+   "end": 28327
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "If we identify any baseline imbalances, we will use adjusted log-binomial and linear regression models to control for any potential confounding.",
+   "is_header": false,
+   "start": 28328,
+   "end": 28472
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "We will also look for absolute effect measure modification by important potential modifiers.",
+   "is_header": false,
+   "start": 28474,
+   "end": 28566
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "The main modifier of interest for SLATE II is baseline TB symptoms.",
+   "is_header": false,
+   "start": 28567,
+   "end": 28634
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "We will also look for modification by demographic and clinical characteristics (e.g., age, sex, baseline body mass index (BMI), CD4 count, site).",
+   "is_header": false,
+   "start": 28635,
+   "end": 28780
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "Our analysis for effect modification will use a simple stratification of the primary analysis by the potential modifier and report crude risk differences and risk ratios and their corresponding 95% confidence intervals.",
+   "is_header": false,
+   "start": 28781,
+   "end": 29000
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Data analysis"
+   ],
+   "text": "Analytic methods for secondary outcomes are described in Table 2.",
+   "is_header": false,
+   "start": 29002,
+   "end": 29067
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "Limitations",
+   "is_header": true,
+   "start": 29069,
+   "end": 29084
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "We anticipate that the SLATE II study will have four main limitations.",
+   "is_header": false,
+   "start": 29086,
+   "end": 29156
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "First, in order to reach the target sample size in the desired timeframe, there will be heterogeneity in the population enrolled, with some patients who have already made several pre-ART visits and others who were diagnosed with HIV on the day of study enrollment.",
+   "is_header": false,
+   "start": 29157,
+   "end": 29421
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "Second, ART-eligible patients who visit the study clinics but are determined by study staff to be too emotionally distraught (e.g., by just having learned of their HIV diagnosis) or physically ill to be asked to participate in a study will be excluded, which may shift the study sample toward patients who are physically or emotionally healthier than the overall population.",
+   "is_header": false,
+   "start": 29422,
+   "end": 29796
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "Third, by drawing blood samples for standard arm patients who would otherwise be too far back in the clinic queue, we are slightly enhancing standard care.",
+   "is_header": false,
+   "start": 29797,
+   "end": 29952
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "We expect this to affect a very small number of patients, however, and the degree of enhancement is minimal.",
+   "is_header": false,
+   "start": 29953,
+   "end": 30061
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "And fourth, as in most operational research studies, we will have little control over what happens in the non-intervention arm.",
+   "is_header": false,
+   "start": 30062,
+   "end": 30189
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "With the advent of the recommendation of same-day initiation in November 2017 and the introduction of “fast track” initiation under the 2015 National Adherence Guidelines [27, 28], there is general momentum to accelerate the initiation process in South Africa.",
+   "is_header": false,
+   "start": 30190,
+   "end": 30450
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods/Design",
+   "section_path": [
+    "Methods/Design",
+    "Limitations"
+   ],
+   "text": "However, enrollment into SLATE II is expected to take only 6 months; therefore, we do not expect major changes in standard care during enrollment.",
+   "is_header": false,
+   "start": 30451,
+   "end": 30597
+  },
+  {
+   "sid": "s0201",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 30599,
+   "end": 30612
+  },
+  {
+   "sid": "s0202",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "With global funding for HIV control plateauing [29] but the number of people eligible for antiretroviral therapy continuing to rise [30], finding innovative approaches to improving the efficiency of HIV service delivery is a high priority.",
+   "is_header": false,
+   "start": 30614,
+   "end": 30853
+  },
+  {
+   "sid": "s0203",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "One step in the HIV care cascade that still requires optimization is ART initiation.",
+   "is_header": false,
+   "start": 30854,
+   "end": 30938
+  },
+  {
+   "sid": "s0204",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Building and improving on our experience in SLATE I, the SLATE II algorithm aims to maximize the number of patients who qualify for same-day initiation, while still identifying those who require additional care prior to initiation.",
+   "is_header": false,
+   "start": 30939,
+   "end": 31170
+  },
+  {
+   "sid": "s0205",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "If successful, SLATE II will provide a simple and streamlined approach that can readily be adopted in other settings without investment in additional technology.",
+   "is_header": false,
+   "start": 31171,
+   "end": 31332
+  },
+  {
+   "sid": "s0206",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The SLATE II algorithm improves on SLATE I by attempting to distinguish between TB-symptomatic patients who do have TB and those who do not.",
+   "is_header": false,
+   "start": 31334,
+   "end": 31474
+  },
+  {
+   "sid": "s0207",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The existing TB symptom screen is both non-sensitive and non-specific, resulting in delays in ART initiation for a large number of patients who do not have TB and failing to identify a small number of patients who do.",
+   "is_header": false,
+   "start": 31475,
+   "end": 31692
+  },
+  {
+   "sid": "s0208",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "SLATE II addresses these limitations with detailed questions and a LAM test for patients with symptoms and by requesting a sputum sample from all patients, regardless of symptoms.",
+   "is_header": false,
+   "start": 31693,
+   "end": 31872
+  },
+  {
+   "sid": "s0209",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "To minimize any risk of IRIS created by initiating mildly symptomatic patients on ART before TB test results are available, the study includes both additional information for symptomatic patients and active tracing of anyone with a positive TB test.",
+   "is_header": false,
+   "start": 31873,
+   "end": 32122
+  },
+  {
+   "sid": "s0210",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "SLATE II also allows immediate initiation for some categories of patients who automatically screened out under SLATE I but may be among those who can benefit most from same-day initiation, such as previous defaulters and those reporting logistical problems in making clinic visits.",
+   "is_header": false,
+   "start": 32123,
+   "end": 32404
+  },
+  {
+   "sid": "s0211",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Like SLATE I, SLATE II has the potential to reduce the time and resources that both providers and patients must invest in ART initiation, while also diminishing the likelihood that patients will be lost from care between diagnosis and treatment initiation.",
+   "is_header": false,
+   "start": 32406,
+   "end": 32662
+  },
+  {
+   "sid": "s0212",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "If it can do so without jeopardizing outcomes after starting ART, then SLATE II will offer national HIV programs and providers an improved and easily adapted approach to an important component of HIV care.",
+   "is_header": false,
+   "start": 32663,
+   "end": 32868
+  },
+  {
+   "sid": "s0213",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "Trial status",
+   "is_header": true,
+   "start": 32870,
+   "end": 32886
+  },
+  {
+   "sid": "s0214",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "The trial status details are as follows: Protocol Version 1.0, October 5, 2017; enrollment start date March 14, 2018; enrollment completion date September 18, 2018.",
+   "is_header": false,
+   "start": 32888,
+   "end": 33052
+  },
+  {
+   "sid": "s0215",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "ClinicalTrials.gov  NCT03315013, registered October 19, 2017,",
+   "is_header": false,
+   "start": 33053,
+   "end": 33114
+  },
+  {
+   "sid": "s0216",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "https://clinicaltrials.gov/ct2/show/ NCT03315013.",
+   "is_header": false,
+   "start": 33116,
+   "end": 33165
+  },
+  {
+   "sid": "s0217",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "Additional files",
+   "is_header": true,
+   "start": 33167,
+   "end": 33186
+  },
+  {
+   "sid": "s0218",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "Additional file 1:(67K, pdf)",
+   "is_header": false,
+   "start": 33188,
+   "end": 33216
+  },
+  {
+   "sid": "s0219",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "SLATE II screens.",
+   "is_header": false,
+   "start": 33218,
+   "end": 33235
+  },
+  {
+   "sid": "s0220",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "(PDF 67 kb)",
+   "is_header": false,
+   "start": 33236,
+   "end": 33247
+  },
+  {
+   "sid": "s0221",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "Additional file 2:(2.2M, pdf)",
+   "is_header": false,
+   "start": 33249,
+   "end": 33278
+  },
+  {
+   "sid": "s0222",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "SLATE II protocol.",
+   "is_header": false,
+   "start": 33280,
+   "end": 33298
+  },
+  {
+   "sid": "s0223",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "(PDF 2300 kb)",
+   "is_header": false,
+   "start": 33299,
+   "end": 33312
+  },
+  {
+   "sid": "s0224",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "Additional file 3:(554K, pdf)",
+   "is_header": false,
+   "start": 33314,
+   "end": 33343
+  },
+  {
+   "sid": "s0225",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "Ethics approvals.",
+   "is_header": false,
+   "start": 33345,
+   "end": 33362
+  },
+  {
+   "sid": "s0226",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "(PDF 553 kb)",
+   "is_header": false,
+   "start": 33363,
+   "end": 33375
+  },
+  {
+   "sid": "s0227",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "Additional file 4:(134K, pdf)",
+   "is_header": false,
+   "start": 33377,
+   "end": 33406
+  },
+  {
+   "sid": "s0228",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "Informed consent form.",
+   "is_header": false,
+   "start": 33408,
+   "end": 33430
+  },
+  {
+   "sid": "s0229",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "(PDF 134 kb)",
+   "is_header": false,
+   "start": 33431,
+   "end": 33443
+  },
+  {
+   "sid": "s0230",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "Additional file 5:(508K, pdf)",
+   "is_header": false,
+   "start": 33445,
+   "end": 33474
+  },
+  {
+   "sid": "s0231",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "SPIRIT checklist.",
+   "is_header": false,
+   "start": 33476,
+   "end": 33493
+  },
+  {
+   "sid": "s0232",
+   "section": "Additional files",
+   "section_path": [
+    "Additional files"
+   ],
+   "text": "(PDF 507 kb)",
+   "is_header": false,
+   "start": 33494,
+   "end": 33506
+  },
+  {
+   "sid": "s0233",
+   "section": "Funding",
+   "section_path": [
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 33508,
+   "end": 33518
+  },
+  {
+   "sid": "s0234",
+   "section": "Funding",
+   "section_path": [
+    "Funding",
+    ""
+   ],
+   "text": "",
+   "is_header": true,
+   "start": 33520,
+   "end": 33523
+  },
+  {
+   "sid": "s0235",
+   "section": "Funding",
+   "section_path": [
+    "Funding",
+    ""
+   ],
+   "text": "Funding for the work presented here was provided by the Bill & Melinda Gates Foundation under the terms of OPP1136158 to Boston University.",
+   "is_header": false,
+   "start": 33525,
+   "end": 33664
+  },
+  {
+   "sid": "s0236",
+   "section": "Funding",
+   "section_path": [
+    "Funding",
+    ""
+   ],
+   "text": "A funding agency staff member (PDE) is a co-author of the manuscript.",
+   "is_header": false,
+   "start": 33665,
+   "end": 33734
+  },
+  {
+   "sid": "s0237",
+   "section": "Funding",
+   "section_path": [
+    "Funding",
+    ""
+   ],
+   "text": "The funders had no separate role, beyond that of other authors, in study design, data collection and analysis, decision to publish, or preparation of the manuscript.",
+   "is_header": false,
+   "start": 33735,
+   "end": 33900
+  },
+  {
+   "sid": "s0238",
+   "section": "Funding",
+   "section_path": [
+    "Funding",
+    "Availability of data and materials"
+   ],
+   "text": "Availability of data and materials",
+   "is_header": true,
+   "start": 33902,
+   "end": 33940
+  },
+  {
+   "sid": "s0239",
+   "section": "Funding",
+   "section_path": [
+    "Funding",
+    "Availability of data and materials"
+   ],
+   "text": "Data generated by the study (case report forms) will be made available in de- identified format following protocol closure in a publicly available repository, to be identified in papers published from this study.",
+   "is_header": false,
+   "start": 33942,
+   "end": 34154
+  },
+  {
+   "sid": "s0240",
+   "section": "Funding",
+   "section_path": [
+    "Funding",
+    "Availability of data and materials"
+   ],
+   "text": "Data obtained from the study sites (routinely generated medical record data) will not be owned by the authors and cannot be made available by them.",
+   "is_header": false,
+   "start": 34155,
+   "end": 34302
+  },
+  {
+   "sid": "s0241",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 34304,
+   "end": 34320
+  },
+  {
+   "sid": "s0242",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ART| Antiretroviral treatment",
+   "is_header": false,
+   "start": 34321,
+   "end": 34350
+  },
+  {
+   "sid": "s0243",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 34351,
+   "end": 34358
+  },
+  {
+   "sid": "s0244",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "BMI| Body mass index",
+   "is_header": false,
+   "start": 34359,
+   "end": 34379
+  },
+  {
+   "sid": "s0245",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "CrAg| Cryptococcal antigen",
+   "is_header": false,
+   "start": 34380,
+   "end": 34406
+  },
+  {
+   "sid": "s0246",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "LAM| Lipoarabinomannan antigen of mycobacteria",
+   "is_header": false,
+   "start": 34407,
+   "end": 34453
+  },
+  {
+   "sid": "s0247",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SLATE| Simplified Algorithm for Treatment Eligibility",
+   "is_header": false,
+   "start": 34454,
+   "end": 34507
+  },
+  {
+   "sid": "s0248",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "TB| Tuberculosis",
+   "is_header": false,
+   "start": 34508,
+   "end": 34524
+  },
+  {
+   "sid": "s0249",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "WHO| World Health Organization",
+   "is_header": false,
+   "start": 34525,
+   "end": 34555
+  },
+  {
+   "sid": "s0250",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 34557,
+   "end": 34582
+  },
+  {
+   "sid": "s0251",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "SR, MPF, PDE, ATB, and MM conceived and designed the work.",
+   "is_header": false,
+   "start": 34584,
+   "end": 34642
+  },
+  {
+   "sid": "s0252",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "LV and WDFV contributed to designing the work.",
+   "is_header": false,
+   "start": 34643,
+   "end": 34689
+  },
+  {
+   "sid": "s0253",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "SR wrote the first draft of the manuscript.",
+   "is_header": false,
+   "start": 34690,
+   "end": 34733
+  },
+  {
+   "sid": "s0254",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors reviewed and revised the manuscript.",
+   "is_header": false,
+   "start": 34734,
+   "end": 34782
+  },
+  {
+   "sid": "s0255",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors read and approved the manuscript’s results and conclusions.",
+   "is_header": false,
+   "start": 34783,
+   "end": 34854
+  },
+  {
+   "sid": "s0256",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors have read, and confirm that they meet, International Committee of Medical Journal Editors (ICMJE) criteria for authorship.",
+   "is_header": false,
+   "start": 34855,
+   "end": 34989
+  },
+  {
+   "sid": "s0257",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "text": "Notes",
+   "is_header": true,
+   "start": 34991,
+   "end": 34999
+  },
+  {
+   "sid": "s0258",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval and consent to participate",
+   "is_header": true,
+   "start": 35001,
+   "end": 35046
+  },
+  {
+   "sid": "s0259",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "The SLATE II study protocol has been approved by the Boston University Institutional Review Board (H-37010) and the University of the Witwatersrand Human Research Ethics Committee (Medical) (171011).",
+   "is_header": false,
+   "start": 35048,
+   "end": 35247
+  },
+  {
+   "sid": "s0260",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Written informed consent was obtained from all study subjects prior to enrollment.",
+   "is_header": false,
+   "start": 35248,
+   "end": 35330
+  },
+  {
+   "sid": "s0261",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Consent for publication",
+   "is_header": true,
+   "start": 35332,
+   "end": 35358
+  },
+  {
+   "sid": "s0262",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 35360,
+   "end": 35375
+  },
+  {
+   "sid": "s0263",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 35377,
+   "end": 35399
+  },
+  {
+   "sid": "s0264",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "PDE is an employee of the Bill & Melinda Gates Foundation, which is funding this work.",
+   "is_header": false,
+   "start": 35401,
+   "end": 35487
+  },
+  {
+   "sid": "s0265",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "WDFV sits on antiretroviral initiation guideline committees, both South African and international.",
+   "is_header": false,
+   "start": 35488,
+   "end": 35586
+  },
+  {
+   "sid": "s0266",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "WDFV has accepted speaking honoraria from multiple manufacturers of antiretrovirals and is on several of their advisory boards.",
+   "is_header": false,
+   "start": 35587,
+   "end": 35714
+  },
+  {
+   "sid": "s0267",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The remaining authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 35715,
+   "end": 35783
+  },
+  {
+   "sid": "s0268",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Publisher’s Note",
+   "is_header": true,
+   "start": 35785,
+   "end": 35804
+  },
+  {
+   "sid": "s0269",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 35806,
+   "end": 35924
+  },
+  {
+   "sid": "s0270",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 35926,
+   "end": 35952
+  },
+  {
+   "sid": "s0271",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "S Rosen, Phone: +1 617 414 1273, Email: ude.ub@nesorbs.",
+   "is_header": false,
+   "start": 35954,
+   "end": 36009
+  },
+  {
+   "sid": "s0272",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "M Maskew, Email: gro.azoreh@weksamm.",
+   "is_header": false,
+   "start": 36011,
+   "end": 36047
+  },
+  {
+   "sid": "s0273",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "A T Brennan, Email: ude.ub@nannerba.",
+   "is_header": false,
+   "start": 36049,
+   "end": 36085
+  },
+  {
+   "sid": "s0274",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "M P Fox, Email: ude.ub@xofm.",
+   "is_header": false,
+   "start": 36087,
+   "end": 36115
+  },
+  {
+   "sid": "s0275",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "L Vezi, Email: gro.azoreh@izevl.",
+   "is_header": false,
+   "start": 36117,
+   "end": 36149
+  },
+  {
+   "sid": "s0276",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "P D Ehrenkranz, Email: gro.noitadnuofsetag@znarknerhE.reteP.",
+   "is_header": false,
+   "start": 36151,
+   "end": 36211
+  },
+  {
+   "sid": "s0277",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "W D F Venter, Email: az.ca.ihrw@retnevf.",
+   "is_header": false,
+   "start": 36213,
+   "end": 36253
+  }
+ ],
+ "title": "Improved simplified clinical algorithm for identifying patients eligible for immediate initiation of antiretroviral therapy for HIV (SLATE II): protocol for a randomized evaluation"
+}

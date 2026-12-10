@@ -1,0 +1,92 @@
+{
+ "packets_read": 36,
+ "labellings_expected": 36,
+ "documents_with_labels": 24,
+ "errors": [],
+ "agreement_double_docs": {
+  "ADDED": {
+   "n_item_pairs": 60,
+   "kappa_4class": 0.8756,
+   "kappa_binary_adequate": 0.9306,
+   "raw_agreement": 0.9167,
+   "mean_evidence_jaccard": 0.7509
+  },
+  "ALL": {
+   "n_item_pairs": 144,
+   "kappa_4class": 0.8802,
+   "kappa_binary_adequate": 0.8901,
+   "raw_agreement": 0.9236,
+   "mean_evidence_jaccard": 0.752
+  },
+  "REVISED": {
+   "n_item_pairs": 84,
+   "kappa_4class": 0.8705,
+   "kappa_binary_adequate": 0.8523,
+   "raw_agreement": 0.9286,
+   "mean_evidence_jaccard": 0.7526
+  }
+ },
+ "gold_rows": 288,
+ "adjudication_queue": 0,
+ "decisions": {
+  "REUSE_WITH_NEW_CONTEXT": 90,
+  "ADD_REQUIRED_CONTENT": 193,
+  "HUMAN_EXPERT_REVIEW": 5
+ },
+ "tier_h_items_sha256": "4d943399df8feafe541f0005a5377b8c4faf5c4aba2200ca37e674d888379837",
+ "returned_forms_sha256": {
+  "A1/A1__scctm-prot-0010.xlsx": "3a7d4bb1041066ab425a37f4e01e791d7ef65e2f53af27db3775668bbaf06c9d",
+  "A1/A1__scctm-prot-0027.xlsx": "d38116b410e6d741b5d6360da1da22b10f41636bfbbbba3b042f2826b0c0569f",
+  "A1/A1__scctm-prot-0034.xlsx": "7b7f3b51ced37700cfb9ad177fb848de3d2546b86c492a748a0344f10facccbe",
+  "A1/A1__scctm-prot-0050.xlsx": "6b39fbebe2500a90f7fa4edab4a40fd6e73a138820d3fd937ac22a50f021fc1a",
+  "A1/A1__scctm-prot-0085.xlsx": "863e43afc80586287b5b7f6688001de917f552f798191fe973e5ec1c00853bc2",
+  "A1/A1__scctm-res-0006.xlsx": "27406923180bebe307a986831d6e7f326237f996d490702a3f8cf19a858d7fc9",
+  "A1/A1__scctm-res-0034.xlsx": "5ad0cf28895e15a9e2e5c6b51a47e64d455f4d7bf5316592c8b5d094412fc8c1",
+  "A1/A1__scctm-res-0039.xlsx": "965e0a47dfad4b46741abe55c369eb1c6c3b91a1acf95ebc51a18e48b24ba6cd",
+  "A1/A1__scctm-res-0042.xlsx": "aefa9981e4332aab4657340a37f8e71b1d2c462aa8b190b0ad5b5a077c7c234b",
+  "A2/A2__scctm-prot-0010.xlsx": "0f1eeea0e5837e04dec8ac991dd7dab5886389b6819d6428a9f208f4b8e536db",
+  "A2/A2__scctm-prot-0030.xlsx": "7b4e0935c107f0332cffd6210cf2c2d16a4c09fa01f4ccce14c5a2d35bcb8db9",
+  "A2/A2__scctm-prot-0062.xlsx": "00d8ab3ab148e3e8f35ebdb59f8cac5ddcaf958d72cc9175a40599e9c93663ce",
+  "A2/A2__scctm-prot-0071.xlsx": "ff4bab176a1bf0f196a3aa3f28322b049382858b2a6b60485cf0fba9bd033b89",
+  "A2/A2__scctm-prot-0098.xlsx": "ce72896ee3f2d16f403bf9814435ae4967a147e1f88c4aeca41baac16739378d",
+  "A2/A2__scctm-res-0006.xlsx": "dcd4e184d131e7ced18ac263521a0e71471cf291e0761657337acb421d9809b9",
+  "A2/A2__scctm-res-0066.xlsx": "de6862f2adc52c8e7dafee7d1613154310f9c2589950c3429817f9c0af63c139",
+  "A2/A2__scctm-res-0085.xlsx": "249e144d65b46c7f2383ee92b546da2d3d314ad86c506335c0d96b31e115e357",
+  "A2/A2__scctm-res-0091.xlsx": "435657f9b9500d2af19f0f07428a47362aa722df06d35b89e4ecb15794008975",
+  "A3/A3__scctm-prot-0034.xlsx": "d17fdec09ffa85ec6348731b36fcab6e94e38b6375c0fef691f6b3632993c3ae",
+  "A3/A3__scctm-prot-0039.xlsx": "289dabf9d3152f69da64a046a6e95196e3cfe88e81b093655761194387f907d7",
+  "A3/A3__scctm-prot-0062.xlsx": "98af0a4ff7c3fb3d484635fcf9893c7cad8f607612048d24cc98a1be0bab75ff",
+  "A3/A3__scctm-prot-0079.xlsx": "e853038204df5512a0da30c9fb8b6db3d3f402bf417c82e4843ac14c01539219",
+  "A3/A3__scctm-res-0027.xlsx": "2884718a41bd72a3115af9434478881f5f1bd4378d822f495acc8ef46e75f7a5",
+  "A3/A3__scctm-res-0039.xlsx": "ea81224723ba2862c81ca097f1f4204e5f60bcfc2ad2bc738445d45f2db553f5",
+  "A3/A3__scctm-res-0071.xlsx": "117d8dfd7a92e14db77a339097511c285f2f15c7b3d2a593b10bd0fe801456a0",
+  "A3/A3__scctm-res-0085.xlsx": "1749a44aa5cec14c164baa484514bf0be27fe86deb883abe52d3a5a1421a1bc9",
+  "A3/A3__scctm-res-0098.xlsx": "b82f436625eaf8e87bbfd26fb9b883655b80bba205d0703de5224333e9412370",
+  "A4/A4__scctm-prot-0050.xlsx": "119f54f8748430a41bc96c9ee9159cc55850ef99dc7356f13dc363faecfe36be",
+  "A4/A4__scctm-prot-0066.xlsx": "2959eedb6bd44a0e2020f1b03c801ea59e91dd154fd636fe8e5129ff2aa91a30",
+  "A4/A4__scctm-prot-0071.xlsx": "07c8c9a3d3e1096a6d6a04a475c14a468ddbfe677123344ac5b0a302b5a8c77a",
+  "A4/A4__scctm-prot-0079.xlsx": "da5c002e11e16a04a072a6b5ba76eabbdab8577ae0716d30e9fe1ea336e3fcf7",
+  "A4/A4__scctm-res-0030.xlsx": "9b5701807b93a17d09f93dd5f5c79003a82022e4ab244dde972e5f45bfce4c2b",
+  "A4/A4__scctm-res-0042.xlsx": "d3f95c636c9aa687c436e9cda15ada94fad0d229ae5be73e00b23166323d376d",
+  "A4/A4__scctm-res-0079.xlsx": "28bc21d7e27d5d3d456e71db64f7e112738211980329d59e48ed37263d2dc5a1",
+  "A4/A4__scctm-res-0091.xlsx": "7c8cd4e9a9fd48311bef74046421ab8d0e3536f07d61758065add1d8bc3d6bca",
+  "A4/A4__scctm-res-0098.xlsx": "62b51e21860be1536949c1c2ee64fbeb0166d9dbeb0b0c90466cd24b5632a2d0"
+ },
+ "adjudication": {
+  "csv": "adjudication.csv",
+  "csv_sha256": "840a3d7c4e9307eadf6a1e7d972c0c7c9d90946def306a058896a34f8c0d7d12",
+  "rows_applied": 11,
+  "decided_on": "2026-12-09",
+  "note": "user (research lead) approved the coordinating session's suggested label for each of the 11 disagreements; rationale per row in adjudication.csv",
+  "agreement_basis": "kappa and Jaccard are computed on the annotators' labels before adjudication"
+ },
+ "label_provenance": {
+  "source": "trained graduate annotators A1-A4 (pseudonyms), docs/annotation/guideline.md v1",
+  "review_status": "candidate",
+  "expert_validated": false,
+  "received_utc": "2026-12-10T04:19:44Z",
+  "gold_freeze_utc": "2026-12-09T18:00:00Z",
+  "late_addition": true,
+  "note": "Received after the noon 9 Dec 2026 gold freeze: a late addition. No frozen file, split or label was changed; the frozen benchmark held no human SPIRIT/CONSORT labels."
+ }
+}

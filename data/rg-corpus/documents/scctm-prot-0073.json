@@ -1,0 +1,4319 @@
+{
+ "doc_id": "scctm-prot-0073",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC5765655",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 73,
+  "scctm_split": "test",
+  "paired_doc_id": "scctm-res-0073",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/073_PMC5765655.txt",
+  "text_sha256": "269d3a924589a71fb2dbe058cb3bb7f247aa589d8c2bccd5c2e5b385ff6107cc"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "An integrated-delivery-of-care approach to improve patient reported physical function and mental wellbeing after orthopedic trauma: study protocol for a randomized controlled trial",
+   "is_header": false,
+   "start": 0,
+   "end": 180
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 182,
+   "end": 193
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 195,
+   "end": 209
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Orthopedic trauma injury impacts nearly 2.8 million people each year.",
+   "is_header": false,
+   "start": 211,
+   "end": 280
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Despite surgical improvements and excellent survivorship rates, many patients experience poor quality of life (QOL) outcomes years later.",
+   "is_header": false,
+   "start": 281,
+   "end": 418
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Psychological distress commonly occurs after injury.",
+   "is_header": false,
+   "start": 419,
+   "end": 471
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Distressed patients more frequently experience rehospitalizations, pain medication dependence, and low QOL.",
+   "is_header": false,
+   "start": 472,
+   "end": 579
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "This study was developed to test whether an integrative care approach (IntCare; ten-step program of emotional support, education, customized resources, and medical care) was superior to usual care (UsCare).",
+   "is_header": false,
+   "start": 580,
+   "end": 786
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The primary aim was to assess patient functional QOL (objective and patient-reported outcomes) with secondary objectives encompassing emotional wellbeing and hospital outcomes.",
+   "is_header": false,
+   "start": 787,
+   "end": 963
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "The primary outcome was the Lower Extremity Gain Scale score.",
+   "is_header": false,
+   "start": 964,
+   "end": 1025
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Methods/design",
+   "is_header": true,
+   "start": 1027,
+   "end": 1045
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "A single-blinded, single-center, repeated measures, randomized controlled study is being conducted with 112 orthopedic trauma patients aged 18–85 years.",
+   "is_header": false,
+   "start": 1047,
+   "end": 1199
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Patients randomized to the IntCare group have completed or are receiving a guided ten-step support program during acute care and at follow-up outpatient visits.",
+   "is_header": false,
+   "start": 1200,
+   "end": 1360
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The UsCare group is being provided the standard of care.",
+   "is_header": false,
+   "start": 1361,
+   "end": 1417
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Patient- reported outcomes and objective functional measures are collected at the hospital and at weeks 2, 6, and 12 and months 6 and 12 post surgery.",
+   "is_header": false,
+   "start": 1418,
+   "end": 1568
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "The main study outcomes are changes in Patient-Reported Outcomes Measurement Information System (PROMIS) questionnaires of Physical Function quality of life, Satisfaction with Social Roles, and Positive-Illness Impact, Post- Traumatic Stress Disorder Check List, and the Tampa Scale of Kinesiophobia-11 from baseline to month 12.",
+   "is_header": false,
+   "start": 1569,
+   "end": 1898
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Secondary outcomes are changes in objective functional measures of the Lower Extremity Gain Scale, handgrip strength, and range of motion of major joints from week 2 to month 12 post surgery.",
+   "is_header": false,
+   "start": 1899,
+   "end": 2090
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "Clinical outcomes include hospital length of stay, medical complications, rehospitalizations, psychological measures, and use of pain medications.",
+   "is_header": false,
+   "start": 2091,
+   "end": 2237
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/design"
+   ],
+   "text": "A mixed model repeated measures approach assesses the main effects of treatment and time on outcomes, as well as their interaction (treatment × time).",
+   "is_header": false,
+   "start": 2238,
+   "end": 2388
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 2390,
+   "end": 2404
+  },
+  {
+   "sid": "s0020",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "The results from this study will help determine whether an integrative care approach during recovery from traumatic orthopedic injury can improve the patient perceptions of physical function and emotional wellbeing compared to usual trauma care.",
+   "is_header": false,
+   "start": 2406,
+   "end": 2651
+  },
+  {
+   "sid": "s0021",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Additionally, this study will assess the ability to reduce the incidence or severity of psychological distress and mitigate medical complications, readmissions, and reduction of QOL after injury.",
+   "is_header": false,
+   "start": 2652,
+   "end": 2847
+  },
+  {
+   "sid": "s0022",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2849,
+   "end": 2871
+  },
+  {
+   "sid": "s0023",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "ClinicalTrials.gov,  NCT02591472.",
+   "is_header": false,
+   "start": 2873,
+   "end": 2906
+  },
+  {
+   "sid": "s0024",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Registered on 28 October 2015.",
+   "is_header": false,
+   "start": 2907,
+   "end": 2937
+  },
+  {
+   "sid": "s0025",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Electronic supplementary material",
+   "is_header": true,
+   "start": 2939,
+   "end": 2976
+  },
+  {
+   "sid": "s0026",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "The online version of this article 10.1186/s13063-017-2430-5) contains supplementary material, which is available to authorized users.",
+   "is_header": false,
+   "start": 2978,
+   "end": 3112
+  },
+  {
+   "sid": "s0027",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Electronic supplementary material"
+   ],
+   "text": "Keywords: Orthopedic trauma, Psychosocial, Physical function, Emotional wellbeing",
+   "is_header": false,
+   "start": 3114,
+   "end": 3195
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 3197,
+   "end": 3210
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Trauma resulting in musculoskeletal injury is an unforeseen life-changing event.",
+   "is_header": false,
+   "start": 3212,
+   "end": 3292
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Nearly 2.8 million Americans sustain traumatic orthopedic injuries such as major fractures or amputation each year [1].",
+   "is_header": false,
+   "start": 3293,
+   "end": 3412
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Severe injuries often require prolonged hospital stays with multiple reconstructive surgeries [2, 3].",
+   "is_header": false,
+   "start": 3413,
+   "end": 3514
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Once the acuity of the injury is over, patients are left with the nebulous task of reintegrating into their lives.",
+   "is_header": false,
+   "start": 3515,
+   "end": 3629
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Although medical advances have dramatically improved survivorship, these injuries nevertheless result in poor quality of life (QOL)-related outcomes in otherwise healthy people [4].",
+   "is_header": false,
+   "start": 3630,
+   "end": 3811
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Concomitantly, 50–90% of patients develop severe psychological distress such as post- traumatic stress disorder (PTSD), depression, or anxiety [5–7].",
+   "is_header": false,
+   "start": 3812,
+   "end": 3961
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "One exacerbating factor for this pattern is that patients are typically not provided comprehensive support and resources that are necessary to successfully cope with psychological distress [8].",
+   "is_header": false,
+   "start": 3962,
+   "end": 4155
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "This is a serious issue because high distress levels predict poor physical function, use of pain medications and low QOL [9, 10].",
+   "is_header": false,
+   "start": 4156,
+   "end": 4285
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Trauma survivors often cannot return to work, [11] have persistent pain [12], and experience social isolation.",
+   "is_header": false,
+   "start": 4286,
+   "end": 4396
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Distress worsens the self-perceptions of functional gain and efficacy [13] and decreases personal fulfillment.",
+   "is_header": false,
+   "start": 4397,
+   "end": 4507
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Lingering psychological distress contributes to the development of other health problems [14, 15].",
+   "is_header": false,
+   "start": 4508,
+   "end": 4606
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The lack of psychosocial support contributes to injury reoccurrence, injury recidivism, [16] rehospitalizations and longer hospitalization, [17] and higher personal and societal healthcare costs [18].",
+   "is_header": false,
+   "start": 4607,
+   "end": 4807
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Development of programs that can help reduce psychological distress and provide focus to patients may help fully engage patients in therapeutic activity and ease the transition from hospital to home.",
+   "is_header": false,
+   "start": 4809,
+   "end": 5008
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "There is currently a lack of rigorous comparative efficacy trials to determine whether programs like this can impact functional QOL and emotional wellbeing.",
+   "is_header": false,
+   "start": 5009,
+   "end": 5165
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Currently, usual trauma care focuses on the medical and anatomical restoration of the patient.",
+   "is_header": false,
+   "start": 5166,
+   "end": 5260
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "It does not, however, provide the simultaneous psychosocial and emotional support that patients need early in the care process to cope with their injuries, stress, and understand the recovery process.",
+   "is_header": false,
+   "start": 5261,
+   "end": 5461
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "This communication and support gap in care worsens the psychopathology of orthopedic trauma.",
+   "is_header": false,
+   "start": 5462,
+   "end": 5554
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The patient, while receiving the latest medical care for their injuries, does not receive the overall care needed to treat the entire person.",
+   "is_header": false,
+   "start": 5555,
+   "end": 5696
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "An integrative care approach, which involves a facilitator-driven ten-step support program, may help patients develop focus, engage in the recovery process, and set up supportive networks before leaving the hospital.",
+   "is_header": false,
+   "start": 5697,
+   "end": 5913
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In so doing, trauma survivors may better cope with the hardships after hospital discharge and into their recovery process.",
+   "is_header": false,
+   "start": 5914,
+   "end": 6036
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 6038,
+   "end": 6048
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives"
+   ],
+   "text": "Objectives",
+   "is_header": true,
+   "start": 6050,
+   "end": 6064
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives",
+    "Primary objective"
+   ],
+   "text": "Primary objective",
+   "is_header": true,
+   "start": 6066,
+   "end": 6088
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives",
+    "Primary objective"
+   ],
+   "text": "The primary objective is to determine if IntCare (integrated care) improves functional QOL better than UsCare (usual care) in patients receiving care for an orthopedic trauma injury.",
+   "is_header": false,
+   "start": 6090,
+   "end": 6272
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives",
+    "Secondary objectives"
+   ],
+   "text": "Secondary objectives",
+   "is_header": true,
+   "start": 6274,
+   "end": 6299
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives",
+    "Secondary objectives"
+   ],
+   "text": "Secondary objectives include: (1) determining whether IntCare improves markers of emotional wellbeing more than UsCare; and (2) comparing the prevalence of medical complications, rehospitalizations, and co-morbid disease up to 12 months after surgery.",
+   "is_header": false,
+   "start": 6301,
+   "end": 6552
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives",
+    "Secondary objectives"
+   ],
+   "text": "First, we hypothesize that IntCare will improve functional QOL and emotional wellbeing after hospital discharge more than UsCare [8, 19, 20].",
+   "is_header": false,
+   "start": 6554,
+   "end": 6695
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Objectives",
+    "Secondary objectives"
+   ],
+   "text": "Second, we hypothesize that patients with IntCare will have fewer rehospitalizations, medical complications, and co-morbid psychological illness compared to patients with UsCare.",
+   "is_header": false,
+   "start": 6696,
+   "end": 6874
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Design",
+   "is_header": true,
+   "start": 6876,
+   "end": 6886
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "This is a single-center, single-blinded, repeated measures, randomized exploratory controlled study with parallel 1:1 allocation in which the research and care teams, including the physicians, know which patients are receiving the integrated medical care or usual medical care [21].",
+   "is_header": false,
+   "start": 6888,
+   "end": 7170
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Figure 1 provides the study flow diagram of this ongoing study, for which there are two study arms: the IntCare arm and UsCare arm.",
+   "is_header": false,
+   "start": 7171,
+   "end": 7302
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "We are executing this study under the Consolidated Standards of Reporting Trials (CONSORT) Statement [21] for randomized controlled trials with the Patient-Reported Outcomes extension [22].",
+   "is_header": false,
+   "start": 7303,
+   "end": 7492
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "This is an Investigator Initiated Trial that was registered with ClinicalTrials.gov ( NCT02591472) on 28 October 2015, before patient enrollment was initiated.",
+   "is_header": false,
+   "start": 7493,
+   "end": 7652
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "The Institutional Review Board for the Protection of Human Subjects at the University of Florida approved all study procedures.",
+   "is_header": false,
+   "start": 7653,
+   "end": 7780
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "The project was launched in November 2015.",
+   "is_header": false,
+   "start": 7781,
+   "end": 7823
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "The trial is financially supported in part by the Foundation for Physical Medicine & Rehabilitation (internal funding reference number 00098192), the National Athletic Trainers’ Association Research & Education Foundation (grant number 15DGP012), and the W.",
+   "is_header": false,
+   "start": 7824,
+   "end": 8081
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Martin Smith Interdisciplinary Patient Quality and Safety Award.",
+   "is_header": false,
+   "start": 8082,
+   "end": 8146
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "The trial meets the criteria described in the Standard Protocol Item: Recommendations for Interventional Trials (SPIRIT) checklist (Additional file 1).",
+   "is_header": false,
+   "start": 8147,
+   "end": 8298
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Fig. 1 Study flow diagram following the CONSORT guidelines for randomized controlled trials with the Patient-Reported Outcomes extension",
+   "is_header": false,
+   "start": 8300,
+   "end": 8436
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Patients"
+   ],
+   "text": "Patients",
+   "is_header": true,
+   "start": 8438,
+   "end": 8450
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Patients",
+    "Inclusion criteria"
+   ],
+   "text": "Inclusion criteria",
+   "is_header": true,
+   "start": 8452,
+   "end": 8475
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Patients",
+    "Inclusion criteria"
+   ],
+   "text": "The inclusion criteria were as follows: aged 18–85 years; admitted with severe or multiple orthopedic trauma (any major bone fractures that impairs mobility and/or participation in activities of daily living and self-care); and have received or will receive one or more surgical procedure for their orthopedic injuries.",
+   "is_header": false,
+   "start": 8477,
+   "end": 8796
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Patients",
+    "Exclusion criteria"
+   ],
+   "text": "Exclusion criteria",
+   "is_header": true,
+   "start": 8798,
+   "end": 8821
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Patients",
+    "Exclusion criteria"
+   ],
+   "text": "The exclusion criteria were: presence of a traumatic brain injury; inability to communicate effectively (e.g. at a level where self-report measures could not be answered completely such as medicated state or mechanically ventilated); currently using psychotropic medications; or have psychotic, suicidal, or homicidal ideations.",
+   "is_header": false,
+   "start": 8823,
+   "end": 9151
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Patients",
+    "Exclusion criteria"
+   ],
+   "text": "All participants provided written consent on an institution approved consent document.",
+   "is_header": false,
+   "start": 9152,
+   "end": 9238
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment"
+   ],
+   "text": "Recruitment",
+   "is_header": true,
+   "start": 9240,
+   "end": 9255
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment"
+   ],
+   "text": "Study recruitment began in November 2015.",
+   "is_header": false,
+   "start": 9257,
+   "end": 9298
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment"
+   ],
+   "text": "Patients were initially approached by their orthopedic trauma physician after admission to the Orthopedic Trauma service at UF Health at Shands Hospital in conjunction with the University of Florida (UF).",
+   "is_header": false,
+   "start": 9299,
+   "end": 9503
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment"
+   ],
+   "text": "To ensure adequate recruitment, the trauma physicians screened all persons admitted to their care.",
+   "is_header": false,
+   "start": 9504,
+   "end": 9602
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "Registration and consent",
+   "is_header": true,
+   "start": 9604,
+   "end": 9632
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "Patients were medically stable before initiation of recruitment by the physician and/or the research team.",
+   "is_header": false,
+   "start": 9634,
+   "end": 9740
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "The patients’ orthopedic trauma physician provided patients and family (as appropriate) with a brief overview and explanation as to why they were conducting the trial.",
+   "is_header": false,
+   "start": 9741,
+   "end": 9908
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "If a patient expressed interest in participating, study personnel then met with the patient to cover all study-related information and to address questions the patent or their family may have about study participation.",
+   "is_header": false,
+   "start": 9909,
+   "end": 10127
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "The physician and study team made a concerted effort to explain the voluntary nature of the study and that their decision to participate would have no impact on their medical care.",
+   "is_header": false,
+   "start": 10128,
+   "end": 10308
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "Patients were informed that at any time they could withdraw themselves from the study as well as the study staff could with draw them if it became apparent continued participation was not in their best interest.",
+   "is_header": false,
+   "start": 10309,
+   "end": 10520
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "A signed and dated copy of the consent form was provided to participants.",
+   "is_header": false,
+   "start": 10522,
+   "end": 10595
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "A second signed and dated copy of the consent form was retained by the study staff.",
+   "is_header": false,
+   "start": 10596,
+   "end": 10679
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Registration and consent"
+   ],
+   "text": "These records are stored in a locked file cabinet and locked office within the lab located in the University of Florida Orthopedic and Sports Medicine Institute, the outpatient facility.",
+   "is_header": false,
+   "start": 10680,
+   "end": 10866
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Locations"
+   ],
+   "text": "Locations",
+   "is_header": true,
+   "start": 10868,
+   "end": 10881
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Locations"
+   ],
+   "text": "UF Health at Shands Hospital is located Gainesville, Florida, USA.",
+   "is_header": false,
+   "start": 10883,
+   "end": 10949
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Locations"
+   ],
+   "text": "This is a level 1 trauma center with a catchment area of 18 urban and rural counties comprising two million people.",
+   "is_header": false,
+   "start": 10950,
+   "end": 11065
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Locations"
+   ],
+   "text": "Approximately 2500 patients with traumatic injuries are admitted annually.",
+   "is_header": false,
+   "start": 11066,
+   "end": 11140
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Locations"
+   ],
+   "text": "Consent and baseline data were collected at the level 1 trauma center.",
+   "is_header": false,
+   "start": 11141,
+   "end": 11211
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Locations"
+   ],
+   "text": "After discharge, patients are followed up with at the University of Florida Orthopedic and Sports Medicine Institute.",
+   "is_header": false,
+   "start": 11212,
+   "end": 11329
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Locations"
+   ],
+   "text": "This facility houses the outpatient orthopedic clinics and is where all patients receive their follow-up care.",
+   "is_header": false,
+   "start": 11330,
+   "end": 11440
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "Trial intervention",
+   "is_header": true,
+   "start": 11442,
+   "end": 11464
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "Dr. Sadasivan’s previous work with a doctoral student in psychology revealed the strong need for psychosocial care in acute care after orthopedic trauma [8].",
+   "is_header": false,
+   "start": 11466,
+   "end": 11623
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "A subsequent pilot study was conducted to evaluate feasibility of performing research with orthopedic trauma patients in the acute setting and the outpatient clinic.",
+   "is_header": false,
+   "start": 11624,
+   "end": 11789
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "The present trial is the result of many years of working with orthopedic trauma patients and identifying the need for more comprehensive care and developing work flow patterns.",
+   "is_header": false,
+   "start": 11790,
+   "end": 11966
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "The pilot study occurred over the course of one year and with follow-up up to three months and only a select number of survey instruments utilized.",
+   "is_header": false,
+   "start": 11967,
+   "end": 12114
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "The State-Trait Anxiety Inventory (STAI) and Beck Depression Inventory-II (BDI-II) were used in the pilot and were then used to help conduct our power analysis for the present trial design.",
+   "is_header": false,
+   "start": 12115,
+   "end": 12304
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "During the course of the pilot study, our research group relied on our institutional Orthopaedic Trauma Patient Advisory Panel for input on patient needs and appropriate ways to measure better outcomes.",
+   "is_header": false,
+   "start": 12305,
+   "end": 12507
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "Dr. Vincent used the panel’s input to create the interactive folder.",
+   "is_header": false,
+   "start": 12508,
+   "end": 12576
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "Dr. Zdziarski- Horodyski developed a resource manual, such as pet care services, for patients (Table 1).",
+   "is_header": false,
+   "start": 12577,
+   "end": 12681
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention"
+   ],
+   "text": "Table 1 Excerpts from the manual containing resources that can be recommended to trauma patients by the study facilitators. The content of the resource manual should be specific to the geographic location of the trauma center",
+   "is_header": false,
+   "start": 12683,
+   "end": 12912
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Usual care (UsCare)"
+   ],
+   "text": "Usual care (UsCare)",
+   "is_header": true,
+   "start": 12914,
+   "end": 12938
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Usual care (UsCare)"
+   ],
+   "text": "Postoperative care is based on widely accepted recommendations [8] and on the current understanding of injury treatment.",
+   "is_header": false,
+   "start": 12940,
+   "end": 13060
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Usual care (UsCare)"
+   ],
+   "text": "The key components of UsCare include medical stabilization, injury repair, discharge planning, and acute care therapies.",
+   "is_header": false,
+   "start": 13061,
+   "end": 13181
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Usual care (UsCare)"
+   ],
+   "text": "Participants randomized to the UsCare group receive medical care from a standard orthopedic medical team without the presence of a facilitator.",
+   "is_header": false,
+   "start": 13182,
+   "end": 13325
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Usual care (UsCare)"
+   ],
+   "text": "All other routine care from the physical therapist and discharge planner occur as would usually transpire at all level one trauma facilities across the United States.",
+   "is_header": false,
+   "start": 13326,
+   "end": 13492
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Usual care (UsCare)"
+   ],
+   "text": "Baseline measurements for all study instruments (described in the next section) are administered after consent and at the subsequent follow-up appointments at the Orthopaedic and Sports Medicine Institute by the research team.",
+   "is_header": false,
+   "start": 13493,
+   "end": 13719
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Usual care (UsCare)"
+   ],
+   "text": "At the participant’s 12-month follow-up visit, all educational materials are provided and a single meeting with one of the facilitators to go over the “Transform 10” is offered.",
+   "is_header": false,
+   "start": 13720,
+   "end": 13897
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Integrated care (IntCare)",
+   "is_header": true,
+   "start": 13899,
+   "end": 13929
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "IntCare provides all UsCare processes as described above, plus psychosocial support via a ten-step transformative program (“Transform 10”).",
+   "is_header": false,
+   "start": 13931,
+   "end": 14070
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Psychosocial components and resource content are included to help patients focus on the positive and productive pathways necessary to cope with stress and achieve a high QOL.",
+   "is_header": false,
+   "start": 14071,
+   "end": 14245
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Facilitators help patients identify the immediate concerns and help identify solutions to address them.",
+   "is_header": false,
+   "start": 14246,
+   "end": 14349
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Common concerns include loss of job, child care, obtaining food or medicine, transportation to appointments, and wheelchair access to the home environment.",
+   "is_header": false,
+   "start": 14350,
+   "end": 14505
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "The steps of this program are shown in Fig. 2 [23–32].",
+   "is_header": false,
+   "start": 14506,
+   "end": 14560
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Key components can be adapted for different hospital settings, geographical locations, and available resources when implemented in a larger scale.",
+   "is_header": false,
+   "start": 14561,
+   "end": 14707
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Facilitators help patients develop productive focus on the short-term goals (e.g. acknowledging that they are a survivor, developing the mindset to move forward with surgeries, and rehabilitation that will help improve their physical status, decrease stressors, and set goals for recovery) and long-term goals (e.g. be wheelchair-independent by month 3, able to pick up child on own by month 4, get back to work as fast as possible).",
+   "is_header": false,
+   "start": 14708,
+   "end": 15141
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "The program provides information and customized resources needed to help patients empower themselves to achieve these goals, optimize physical and mental health, and develop resilience.",
+   "is_header": false,
+   "start": 15142,
+   "end": 15327
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Fig. 2 The ten steps of the Transformative Coaching Program.",
+   "is_header": false,
+   "start": 15329,
+   "end": 15389
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "The order of the steps may be adjusted as needed based on the status of the patient",
+   "is_header": false,
+   "start": 15390,
+   "end": 15473
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "The facilitator provides a folder containing the “Transform 10” program, pen and notepad, and spaces to record appropriate resources that the patient believes would be helpful for them.",
+   "is_header": false,
+   "start": 15475,
+   "end": 15660
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "A view of the opened patient folder is shown in Fig. 3.",
+   "is_header": false,
+   "start": 15661,
+   "end": 15716
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "The study team compiled a large regional resource list; a sample is shown in Table 1.",
+   "is_header": false,
+   "start": 15717,
+   "end": 15802
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Specific resources are recommended to patients depending on their needs.",
+   "is_header": false,
+   "start": 15803,
+   "end": 15875
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Lastly, patients within this group receive a structured, physician-approved exercise program at follow-up visits to promote movement and strength before beginning supervised physical therapy.",
+   "is_header": false,
+   "start": 15876,
+   "end": 16067
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "While the patient is hospitalized, daily interactions occur with patients by facilitators to promote the “Transform 10” steps and when needed provide information to the attending orthopedic surgeon.",
+   "is_header": false,
+   "start": 16068,
+   "end": 16266
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "As many steps as possible are initiated with each patient during acute care.",
+   "is_header": false,
+   "start": 16267,
+   "end": 16343
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Before beginning new steps, previous steps are reviewed.",
+   "is_header": false,
+   "start": 16344,
+   "end": 16400
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "At the outpatient follow-up visits, the patient is asked to bring their folder to review any steps as needed and present any steps that were not presented in acute care.",
+   "is_header": false,
+   "start": 16401,
+   "end": 16570
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Facilitators help patients self- manage any confounding issues or barriers to reaching their goals.",
+   "is_header": false,
+   "start": 16571,
+   "end": 16670
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Integrated care (IntCare)"
+   ],
+   "text": "Fig. 3 Images of trifold patient folder containing the 10-step program, goal setting space, pre-discharge checklist, space for customized resources and space for paper and pen",
+   "is_header": false,
+   "start": 16672,
+   "end": 16847
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "Facilitators",
+   "is_header": true,
+   "start": 16849,
+   "end": 16866
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "All facilitators utilized in this trial had at minimum a college level degree in a health-related field.",
+   "is_header": false,
+   "start": 16868,
+   "end": 16972
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "The two primary facilitators were athletic trainers, one with a EdD in Kinesiology and the second a PhDc in Rehabilitation Sciences.",
+   "is_header": false,
+   "start": 16973,
+   "end": 17105
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "The other facilitators had varying levels of training from bachelors in Sport Psychology to masters in Health and Human Performance.",
+   "is_header": false,
+   "start": 17106,
+   "end": 17238
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "The two primary facilitators received training and oversight from Dr. Sadasivan and the clinical psychologist (mainly in how to refer patients in destress, see “Distress referral protocol”), as well as played an integral role in creating training materials for future facilitators.",
+   "is_header": false,
+   "start": 17239,
+   "end": 17520
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "All other facilitators first were interviewed to assess their abilities and desire to work with this population.",
+   "is_header": false,
+   "start": 17521,
+   "end": 17633
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "Next, facilitators were provided the scientific literature for each of the ten steps, had an observation period with one of the two primary facilitators, practiced scenarios, and supervised intervention administration before administering the intervention on their own.",
+   "is_header": false,
+   "start": 17634,
+   "end": 17903
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "Additionally, every week the entire study team (facilitators, researchers, and physicians) would meet and discuss any difficulties encountered earlier in the week or provide feedback on various observations of the intervention.",
+   "is_header": false,
+   "start": 17904,
+   "end": 18131
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "Every IntCare patient was progressed through all ten steps; however, every patients’ needs are different and therefore the specifics discussed under each step may be different.",
+   "is_header": false,
+   "start": 18132,
+   "end": 18308
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "The weekly meetings allow for continuous facilitator development.",
+   "is_header": false,
+   "start": 18309,
+   "end": 18374
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "The facilitators were also responsible for encouraging and monitoring adherence to the intervention.",
+   "is_header": false,
+   "start": 18376,
+   "end": 18476
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "This is achieved through the interactive folder provided to the patients where goals and other needs can be recorded.",
+   "is_header": false,
+   "start": 18477,
+   "end": 18594
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "Facilitators recorded the patient’s goals in the associated study folder as well as any other notes as they found necessary when covering a step, so that when the patient returns for follow-up visits accountability can be achieved.",
+   "is_header": false,
+   "start": 18595,
+   "end": 18826
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Trial intervention",
+    "Facilitators"
+   ],
+   "text": "All of this information is recorded on data collection forms within the study folders.",
+   "is_header": false,
+   "start": 18827,
+   "end": 18913
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization"
+   ],
+   "text": "Randomization",
+   "is_header": true,
+   "start": 18915,
+   "end": 18932
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization",
+    "Allocation and concealment"
+   ],
+   "text": "Allocation and concealment",
+   "is_header": true,
+   "start": 18934,
+   "end": 18965
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization",
+    "Allocation and concealment"
+   ],
+   "text": "All eligible participants were consecutively randomized to either the IntCare or UsCare groups.",
+   "is_header": false,
+   "start": 18967,
+   "end": 19062
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization",
+    "Allocation and concealment"
+   ],
+   "text": "Randomization process was conducted using a computer- generated random number list and consecutively numbered opaque envelopes containing the group allocation.",
+   "is_header": false,
+   "start": 19063,
+   "end": 19222
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization",
+    "Allocation and concealment"
+   ],
+   "text": "These were prepared by a Clinical Coordinator not involved in the testing.",
+   "is_header": false,
+   "start": 19223,
+   "end": 19297
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization",
+    "Allocation and concealment"
+   ],
+   "text": "Every study participant’s folder was prefilled by the Clinical Coordinator with all materials for the study, randomization envelope, consent forms, supplemental materials, and all data collection forms regardless of group assignment.",
+   "is_header": false,
+   "start": 19298,
+   "end": 19531
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Randomization",
+    "Allocation and concealment"
+   ],
+   "text": "This ensured that study staff would not know which group the patient would be assigned to before opening the envelope.",
+   "is_header": false,
+   "start": 19532,
+   "end": 19650
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Blinding"
+   ],
+   "text": "Blinding",
+   "is_header": true,
+   "start": 19652,
+   "end": 19664
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Blinding"
+   ],
+   "text": "Patients were blinded to which treatment group they were randomized.",
+   "is_header": false,
+   "start": 19666,
+   "end": 19734
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Blinding"
+   ],
+   "text": "Study staff opened the randomization envelope in the study office at the hospital, outside of the patient’s room after obtaining consent.",
+   "is_header": false,
+   "start": 19735,
+   "end": 19872
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Blinding"
+   ],
+   "text": "The patient was never explicitly told to which group they had been assigned.",
+   "is_header": false,
+   "start": 19873,
+   "end": 19949
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Blinding"
+   ],
+   "text": "After the research staff members opened the envelope, they promptly returned to the patient’s room with the iPad and other data collection materials to begin data collection.",
+   "is_header": false,
+   "start": 19950,
+   "end": 20124
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Data collection",
+   "is_header": true,
+   "start": 20126,
+   "end": 20145
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "The study team is following a systematic process for data collection using electronic case report forms (CRFs) that follow Good Clinical Practice rules.",
+   "is_header": false,
+   "start": 20147,
+   "end": 20299
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Electronic CRFs are managed using the Research Electronic Data Capture (REDCap) [33].",
+   "is_header": false,
+   "start": 20300,
+   "end": 20385
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Data are validated at the time of input by computerized controls that ensure validity and quality.",
+   "is_header": false,
+   "start": 20386,
+   "end": 20484
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "REDCap contains system integrity measures to guarantee the integrity of the system and to protect against data loss.",
+   "is_header": false,
+   "start": 20485,
+   "end": 20601
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "On a weekly basis, all records are reviewed by the study team.",
+   "is_header": false,
+   "start": 20602,
+   "end": 20664
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "All participant data is de-identified and stored under a consecutively numbered study code.",
+   "is_header": false,
+   "start": 20665,
+   "end": 20756
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Consent forms are the only document that have patient names and are immediately removed from the study folder after signing.",
+   "is_header": false,
+   "start": 20757,
+   "end": 20881
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "The consent forms are then stored in the study binder locked in the PI’s office; no study code is associated with the consent forms.",
+   "is_header": false,
+   "start": 20882,
+   "end": 21014
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "All study-related data and materials will be kept the minimum number of years after study closure, per government standards, in a locked cabinet and incinerated after the period of time.",
+   "is_header": false,
+   "start": 21015,
+   "end": 21201
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "Per several of the funding mechanisms, quarterly reports on trial progress are generated and serve as an internal data monitoring process.",
+   "is_header": false,
+   "start": 21203,
+   "end": 21341
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "No external agency will monitor the data, outside the University’s IRB if necessary.",
+   "is_header": false,
+   "start": 21342,
+   "end": 21426
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection"
+   ],
+   "text": "The study team and physicians will have access to the quarterly report generated, should anything in the data suggest that the trial be stopped the physicians will be able to provide judgement.",
+   "is_header": false,
+   "start": 21427,
+   "end": 21620
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "Patient timeline",
+   "is_header": true,
+   "start": 21622,
+   "end": 21643
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "Baseline measurements for all patient-reported outcomes, measures of psychological distress, and handgrip strength were collected while the patient was receiving acute care.",
+   "is_header": false,
+   "start": 21645,
+   "end": 21818
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "After discharge from acute care, patients return to the outpatient orthopedic trauma clinic for regular follow-ups.",
+   "is_header": false,
+   "start": 21819,
+   "end": 21934
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "The study team is minimizing the patient burden by collecting data at the normal outpatient visits which occur at weeks 2, 6, and 12 and at months 6 and 12 post surgery.",
+   "is_header": false,
+   "start": 21935,
+   "end": 22104
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "Patients were asked for email addresses after consenting so that surveys may be emailed, if the patient prefers and based upon patients’ resources.",
+   "is_header": false,
+   "start": 22105,
+   "end": 22252
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "Therefore, patients may complete the surveys at home before their follow-up visits.",
+   "is_header": false,
+   "start": 22253,
+   "end": 22336
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "For patients not using email, study staff may conduct the surveys over the phone if the patient indicated the desire.",
+   "is_header": false,
+   "start": 22337,
+   "end": 22454
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "If surveys are not completed before their visit, the patient will be met once they have checked in and then provided an iPad to complete the electronic surveys.",
+   "is_header": false,
+   "start": 22455,
+   "end": 22615
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "All functional measures are obtained in the Human Dynamics Laboratory, located on the first floor of the outpatient clinic.",
+   "is_header": false,
+   "start": 22616,
+   "end": 22739
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "At the 12-month follow-up (in some special cases where the patient’s orthopedic care was complete, at the six-month follow-up) an exit survey is given.",
+   "is_header": false,
+   "start": 22741,
+   "end": 22892
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "This survey aims to understand the patient’s experiences throughout the study and their care.",
+   "is_header": false,
+   "start": 22893,
+   "end": 22986
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "The study team recognizes that patient responses may be influenced by their perception of care given.",
+   "is_header": false,
+   "start": 22987,
+   "end": 23088
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "Additionally, the survey will help ensure no cross-contamination of study participants.",
+   "is_header": false,
+   "start": 23089,
+   "end": 23176
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "A majority of orthopedic trauma patients are cared for on the same floor; therefore, patients have the potential to interact with each other in the common spaces (all patient rooms are single occupancy).",
+   "is_header": false,
+   "start": 23177,
+   "end": 23380
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "At this 12-month time point, the UsCare group is notified as to their randomization.",
+   "is_header": false,
+   "start": 23381,
+   "end": 23465
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "Individuals assigned to this group will be given the opportunity to receive all the materials the IntCare group received.",
+   "is_header": false,
+   "start": 23466,
+   "end": 23587
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "The study schedule overview is shown in Fig. 4.",
+   "is_header": false,
+   "start": 23588,
+   "end": 23635
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "Fig. 4",
+   "is_header": false,
+   "start": 23639,
+   "end": 23645
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data collection",
+    "Patient timeline"
+   ],
+   "text": "Schedule of study enrollment, interventions, and assessments",
+   "is_header": false,
+   "start": 23647,
+   "end": 23707
+  },
+  {
+   "sid": "s0191",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures"
+   ],
+   "text": "Outcome measures",
+   "is_header": true,
+   "start": 23709,
+   "end": 23728
+  },
+  {
+   "sid": "s0192",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures"
+   ],
+   "text": "Primary outcome measures",
+   "is_header": true,
+   "start": 23730,
+   "end": 23758
+  },
+  {
+   "sid": "s0193",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Physical function",
+   "is_header": true,
+   "start": 23760,
+   "end": 23782
+  },
+  {
+   "sid": "s0194",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Objective clinical measures of physical function complement the patient- reported outcomes.",
+   "is_header": false,
+   "start": 23784,
+   "end": 23875
+  },
+  {
+   "sid": "s0195",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Three key measures are being collected: the Lower Extremity Gain Scale (LEGS); handgrip strength; and joint range of motion (ROM) [34].",
+   "is_header": false,
+   "start": 23876,
+   "end": 24011
+  },
+  {
+   "sid": "s0196",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "LEGS was the primary outcome of this study.",
+   "is_header": false,
+   "start": 24012,
+   "end": 24055
+  },
+  {
+   "sid": "s0197",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "First, the LEGS assessment consists of several lower body movements that occur in daily life [35], including a 3-m walk, putting on a sock, putting on a shoe, rising from an armless chair, stepping up and down stairs, getting on and off the commode, and reaching from a sitting position to an object on the ground.",
+   "is_header": false,
+   "start": 24056,
+   "end": 24370
+  },
+  {
+   "sid": "s0198",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "In people with traumatic fractures, LEGS has high internal consistency and the content, concurrent, and construct validity are high [35].",
+   "is_header": false,
+   "start": 24371,
+   "end": 24508
+  },
+  {
+   "sid": "s0199",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "The clinical relevance of better physical function and ambulation scores is a reduced risk of infection, delirium, and prolonged hospital stay [36].",
+   "is_header": false,
+   "start": 24509,
+   "end": 24657
+  },
+  {
+   "sid": "s0200",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Second, isometric handgrip strength is a valid predictor of mobility and QOL and is being measured using a hand-held hydraulic dynamometer [37].",
+   "is_header": false,
+   "start": 24658,
+   "end": 24802
+  },
+  {
+   "sid": "s0201",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Handgrip strength is clinically important as it strongly predicts long-term function capability after orthopedic trauma [37].",
+   "is_header": false,
+   "start": 24803,
+   "end": 24928
+  },
+  {
+   "sid": "s0202",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "The intraclass coefficient (ICC) for handgrip strength testing is 0.95.",
+   "is_header": false,
+   "start": 24929,
+   "end": 25000
+  },
+  {
+   "sid": "s0203",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Third, the use of active ROM (AROM) as a measure of functionality is common across multiple disciplines, including orthopedics, physical therapy, and athletic training.",
+   "is_header": false,
+   "start": 25001,
+   "end": 25169
+  },
+  {
+   "sid": "s0204",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Establishing early and appropriate AROM within and at the joints above and below the injury site in the subacute/pre-structured physical therapy phase is significantly correlated [38] with increased functional outcomes [39].",
+   "is_header": false,
+   "start": 25170,
+   "end": 25394
+  },
+  {
+   "sid": "s0205",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "AROM is being measured with a goniometer and a digital inclinometer [40].",
+   "is_header": false,
+   "start": 25395,
+   "end": 25468
+  },
+  {
+   "sid": "s0206",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Lower extremity ROM will be collected for hip flexion, knee flexion/extension, and ankle plantar/dorsiflexion.",
+   "is_header": false,
+   "start": 25469,
+   "end": 25579
+  },
+  {
+   "sid": "s0207",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Primary outcome measures",
+    "Physical function"
+   ],
+   "text": "Upper extremity ROM joints will include: shoulder flexion/extension, abduction, and internal/external rotation; elbow flexion/extension; and wrist flexion/extension.",
+   "is_header": false,
+   "start": 25580,
+   "end": 25745
+  },
+  {
+   "sid": "s0208",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures"
+   ],
+   "text": "Secondary outcome measures",
+   "is_header": true,
+   "start": 25747,
+   "end": 25777
+  },
+  {
+   "sid": "s0209",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Patient-reported outcomes"
+   ],
+   "text": "Patient-reported outcomes",
+   "is_header": true,
+   "start": 25779,
+   "end": 25809
+  },
+  {
+   "sid": "s0210",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Patient-reported outcomes"
+   ],
+   "text": "Patient-reported outcomes are the primary measures of the study.",
+   "is_header": false,
+   "start": 25811,
+   "end": 25875
+  },
+  {
+   "sid": "s0211",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Patient-reported outcomes"
+   ],
+   "text": "Patients are the most important source of information regarding the outcomes of interest, because this study focuses on patient perceptions of functional QOL and emotional wellbeing.",
+   "is_header": false,
+   "start": 25876,
+   "end": 26058
+  },
+  {
+   "sid": "s0212",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Patient-reported outcomes"
+   ],
+   "text": "Patient-Reported Outcomes Measurement Information System (PROMIS™) assessments are administered using computer adaptive tests [41].",
+   "is_header": false,
+   "start": 26059,
+   "end": 26190
+  },
+  {
+   "sid": "s0213",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Patient-reported outcomes"
+   ],
+   "text": "Testing of PROMIS™ domains has been performed in patients with various upper and lower body orthopedic injuries [42, 43].",
+   "is_header": false,
+   "start": 26191,
+   "end": 26312
+  },
+  {
+   "sid": "s0214",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Patient-reported outcomes"
+   ],
+   "text": "As indicators of functional QOL and emotional wellbeing, the PROMIS measures of Physical Function, Psychosocial Illness Impact Positive, and Satisfaction with Social Roles and Activities are being administered.",
+   "is_header": false,
+   "start": 26313,
+   "end": 26523
+  },
+  {
+   "sid": "s0215",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "Clinical outcomes",
+   "is_header": true,
+   "start": 26525,
+   "end": 26547
+  },
+  {
+   "sid": "s0216",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "Electronic medical records are being used to obtain information on patients, including sociodemographic and socioeconomic characteristics, trauma injury type and severity, location, and additional soft-tissue injuries.",
+   "is_header": false,
+   "start": 26549,
+   "end": 26767
+  },
+  {
+   "sid": "s0217",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "Information about the nature of the trauma is being obtained including issues that may have precipitated their orthopedic injury (e.g. drunk driving, drug use, if other individuals were injured/ killed in the accident).",
+   "is_header": false,
+   "start": 26768,
+   "end": 26987
+  },
+  {
+   "sid": "s0218",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "The prevalence of medical complications, rehospitalizations, and co-morbid disease is also being captured in two ways: (1) using data extraction methods from electronic medical records; and (2) directly from patients during their follow-up visits in the outpatient clinics.",
+   "is_header": false,
+   "start": 26988,
+   "end": 27261
+  },
+  {
+   "sid": "s0219",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "The number of readmissions (and length of the readmissions), reasons for readmissions, the number and type of complications are being collected.",
+   "is_header": false,
+   "start": 27262,
+   "end": 27406
+  },
+  {
+   "sid": "s0220",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "The onset of new co-morbid diseases, with particular emphasis on psychological illnesses, is also being collected using these following tools that have been validated for use in the trauma population.",
+   "is_header": false,
+   "start": 27408,
+   "end": 27608
+  },
+  {
+   "sid": "s0221",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "These include the PTSD Checklist, with high temporal and internal consistency and high content validity [44], the BDI-II, with high reliability and consistency [45], and the STAI, with high internal consistency in the range of 0.86–0.95, and construct and concurrent validity [46].",
+   "is_header": false,
+   "start": 27609,
+   "end": 27890
+  },
+  {
+   "sid": "s0222",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "Kinesiophobia is the psychosocial, somatosensory neuronal feedback, manifestation of fear of movement due a belief it will induce pain or injury [47, 48].",
+   "is_header": false,
+   "start": 27891,
+   "end": 28045
+  },
+  {
+   "sid": "s0223",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Clinical outcomes"
+   ],
+   "text": "To assess the pain-related fear in orthopedic trauma the Tampa Scale of Kinesiophobia-11 in being used, with an interclass correlation of 0.81 [48].",
+   "is_header": false,
+   "start": 28046,
+   "end": 28194
+  },
+  {
+   "sid": "s0224",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Distress referral protocol"
+   ],
+   "text": "Distress referral protocol",
+   "is_header": true,
+   "start": 28196,
+   "end": 28227
+  },
+  {
+   "sid": "s0225",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Distress referral protocol"
+   ],
+   "text": "We acknowledge that for some patients the level of psychological distress is beyond the capability of this program to provide the support necessary.",
+   "is_header": false,
+   "start": 28229,
+   "end": 28377
+  },
+  {
+   "sid": "s0226",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Distress referral protocol"
+   ],
+   "text": "In these cases, we will enact a distress referral protocol.",
+   "is_header": false,
+   "start": 28378,
+   "end": 28437
+  },
+  {
+   "sid": "s0227",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Distress referral protocol"
+   ],
+   "text": "Patients, who have BDI-II, STAI, and/or PTSD scores > 2 standard deviations (SD) from the population norm will be referred for further evaluation by the Psychology Service via the electronic medical record (EPIC) referral process.",
+   "is_header": false,
+   "start": 28438,
+   "end": 28668
+  },
+  {
+   "sid": "s0228",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Distress referral protocol"
+   ],
+   "text": "Those services will include a formal clinical interview, development of a diagnostic conceptualization, development of a treatment plan, and provision of treatment designed to reduce the patient’s distress and improve coping.",
+   "is_header": false,
+   "start": 28669,
+   "end": 28894
+  },
+  {
+   "sid": "s0229",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Distress referral protocol"
+   ],
+   "text": "Treatment will usually consist of cognitive-behavioral interventions with strong scientific support for their efficacy.",
+   "is_header": false,
+   "start": 28895,
+   "end": 29014
+  },
+  {
+   "sid": "s0230",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Secondary outcome measures",
+    "Distress referral protocol"
+   ],
+   "text": "Additionally, if the patient answers the STAI question about suicide with any response other than, “I do not have any thoughts of killing myself,” their physician is immediately notified to further assess the situation.",
+   "is_header": false,
+   "start": 29015,
+   "end": 29234
+  },
+  {
+   "sid": "s0231",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis"
+   ],
+   "text": "Analysis",
+   "is_header": true,
+   "start": 29236,
+   "end": 29248
+  },
+  {
+   "sid": "s0232",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Sample size"
+   ],
+   "text": "Sample size",
+   "is_header": true,
+   "start": 29250,
+   "end": 29266
+  },
+  {
+   "sid": "s0233",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Sample size"
+   ],
+   "text": "A sample size of 100 was determined in an a priori manner using the G*Power software program [49, 50].",
+   "is_header": false,
+   "start": 29268,
+   "end": 29370
+  },
+  {
+   "sid": "s0234",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Sample size"
+   ],
+   "text": "Anticipating that the study population will be younger but otherwise similarly distributed as that of Zimmerman et al. [35], the sample size, n = 100, was determined to be sufficient to have a medium effect size (Cohen’s d = 0.60, power of 0.80, and alpha of 0.05).",
+   "is_header": false,
+   "start": 29371,
+   "end": 29636
+  },
+  {
+   "sid": "s0235",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Sample size"
+   ],
+   "text": "Data from Zimmerman et al.’s [35] study validating the established the LEGS was used as the primary measure to power for the study.",
+   "is_header": false,
+   "start": 29637,
+   "end": 29768
+  },
+  {
+   "sid": "s0236",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Sample size"
+   ],
+   "text": "This analysis then translates into variable detectable mean differences depending on the outcome.",
+   "is_header": false,
+   "start": 29769,
+   "end": 29866
+  },
+  {
+   "sid": "s0237",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Sample size"
+   ],
+   "text": "For example, a 6.4-point difference in the STAI (one of the psychological measures for the study) can be detected assuming a SD of 10.0; for AROM, 8.3° difference with a 12.0° SD.",
+   "is_header": false,
+   "start": 29867,
+   "end": 30046
+  },
+  {
+   "sid": "s0238",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Sample size"
+   ],
+   "text": "This sample size is therefore expected to be sufficient to determine if differences in functional QOL and emotional wellbeing occurred.",
+   "is_header": false,
+   "start": 30047,
+   "end": 30182
+  },
+  {
+   "sid": "s0239",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Statistical analysis",
+   "is_header": true,
+   "start": 30184,
+   "end": 30209
+  },
+  {
+   "sid": "s0240",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "The Statistical package for the Social Sciences (SPSS, v 24.0; Chicago, IL, USA) will be used for analysis.",
+   "is_header": false,
+   "start": 30211,
+   "end": 30318
+  },
+  {
+   "sid": "s0241",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Descriptive statistics will be calculated on categorical study variables and demographics (means and SD for continuous variables, frequencies and percentages for categorical variables).",
+   "is_header": false,
+   "start": 30319,
+   "end": 30504
+  },
+  {
+   "sid": "s0242",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Chi-square for frequency distributions will be used for patient satisfaction to test main effects of time and treatment and their interaction.",
+   "is_header": false,
+   "start": 30505,
+   "end": 30647
+  },
+  {
+   "sid": "s0243",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "The primary analyses for all aims will utilize a mixed model repeated measures approach.",
+   "is_header": false,
+   "start": 30648,
+   "end": 30736
+  },
+  {
+   "sid": "s0244",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "These analyses can assess the main effects of treatment and time on outcomes, as well as their interaction (treatment × time).",
+   "is_header": false,
+   "start": 30737,
+   "end": 30863
+  },
+  {
+   "sid": "s0245",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Specifically, independent variables will include care approach (integrated vs standard) and time point (baseline, weeks 2, 6, 12, months 6 and 12 post surgery).",
+   "is_header": false,
+   "start": 30864,
+   "end": 31024
+  },
+  {
+   "sid": "s0246",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Dependent variables will include all PROMIS™ and functional measures.",
+   "is_header": false,
+   "start": 31025,
+   "end": 31094
+  },
+  {
+   "sid": "s0247",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Mixed models are the preferred approach to analyze data with repeated measures; these models can account to for correlation among repeated measurements, flexible time effects, and can handle missing data.",
+   "is_header": false,
+   "start": 31095,
+   "end": 31299
+  },
+  {
+   "sid": "s0248",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Significant interactions between treatment and time would indicate that the change in the outcomes (i.e. slope) was dependent on the patient’s treatment group.",
+   "is_header": false,
+   "start": 31300,
+   "end": 31459
+  },
+  {
+   "sid": "s0249",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "If a significant interaction is identified, the Preacher method will be used to estimate the magnitude and direction of the interaction.",
+   "is_header": false,
+   "start": 31460,
+   "end": 31596
+  },
+  {
+   "sid": "s0250",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "A p value will be established a priori at < 0.05 for all statistical tests.",
+   "is_header": false,
+   "start": 31597,
+   "end": 31672
+  },
+  {
+   "sid": "s0251",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Continuous data that are not normally distributed will be transformed before analysis.",
+   "is_header": false,
+   "start": 31673,
+   "end": 31759
+  },
+  {
+   "sid": "s0252",
+   "section": "Outcome measures",
+   "section_path": [
+    "Outcome measures",
+    "Analysis",
+    "Statistical analysis"
+   ],
+   "text": "Appropriate multiple testing corrections will be performed to limit Type I errors.",
+   "is_header": false,
+   "start": 31760,
+   "end": 31842
+  },
+  {
+   "sid": "s0253",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 31844,
+   "end": 31857
+  },
+  {
+   "sid": "s0254",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "At present, there is a lack of rigorous, high-quality, comparative effectiveness research to determine whether a comprehensive care approach for both physical and emotional health produces greater improvements in the key outcomes functional QOL and emotional wellbeing.",
+   "is_header": false,
+   "start": 31859,
+   "end": 32128
+  },
+  {
+   "sid": "s0255",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This study tests the hypotheses that IntCare can improve patient-reported outcomes of functional QOL and emotional wellbeing more than UsCare, and that IntCare will result in fewer medical complications and hospital readmissions, and a lower incidence of psychological illness onset in patients recovering from orthopedic trauma.",
+   "is_header": false,
+   "start": 32129,
+   "end": 32458
+  },
+  {
+   "sid": "s0256",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "A combination of subjective and objective assessments is being used to test these hypotheses.",
+   "is_header": false,
+   "start": 32459,
+   "end": 32552
+  },
+  {
+   "sid": "s0257",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "While some psychosocial support is typically available in the hospital, it is often reserved for patients with acute crisis or if deemed a threat to themselves or others.",
+   "is_header": false,
+   "start": 32554,
+   "end": 32724
+  },
+  {
+   "sid": "s0258",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "As such, psychosocial support is not typically addressed at all during acute trauma care.",
+   "is_header": false,
+   "start": 32725,
+   "end": 32814
+  },
+  {
+   "sid": "s0259",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Support is more likely obtained by patient’s months after they are at home trying to cope with the adjustment to life.",
+   "is_header": false,
+   "start": 32815,
+   "end": 32933
+  },
+  {
+   "sid": "s0260",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The Trauma Survivors Network (TSN) and other research groups have proposed steps to provide IntCare systems in real-life settings [51, 52].",
+   "is_header": false,
+   "start": 32934,
+   "end": 33073
+  },
+  {
+   "sid": "s0261",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The TSN is a public-health approach (consisting of peer support, self-management help, information, and resources) that was designed to help trauma patients overcome challenges in recovery and increase self-efficacy, functional outcomes, and wellbeing.",
+   "is_header": false,
+   "start": 33074,
+   "end": 33326
+  },
+  {
+   "sid": "s0262",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Limited evidence has revealed significant improvements in perceived health and lower rates of depression in the TSN service group compared to UsCare [4].",
+   "is_header": false,
+   "start": 33327,
+   "end": 33480
+  },
+  {
+   "sid": "s0263",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Early IntCare can empower the patients to become resilient, active participants in their care.",
+   "is_header": false,
+   "start": 33481,
+   "end": 33575
+  },
+  {
+   "sid": "s0264",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "A smaller randomized controlled trial showed that an early focus on patient motivation with aspects of psychosocial support reduces the length of hospital stay and improves the trajectory of recovery after hip fracture [53].",
+   "is_header": false,
+   "start": 33576,
+   "end": 33800
+  },
+  {
+   "sid": "s0265",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Compared to patients with high stress, patients with low stress levels achieved greater functional status levels and resilience in recovery [52].",
+   "is_header": false,
+   "start": 33801,
+   "end": 33946
+  },
+  {
+   "sid": "s0266",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The use of various psychosocial support such as counseling, pastoral care, coping skills for pain, meditation, and mindfulness can reduce patient anxiety and depression at one month post discharge by 16–66% [54].",
+   "is_header": false,
+   "start": 33947,
+   "end": 34159
+  },
+  {
+   "sid": "s0267",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Support intervention compared to usual care improved QOL domains of physical function, vitality, physical role limitation, and mental health by 34–95% and reduced the need for pain medications in people with hip fracture [55].",
+   "is_header": false,
+   "start": 34160,
+   "end": 34386
+  },
+  {
+   "sid": "s0268",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Early administration of an educational intervention (breathing exercise, education on pain management, relaxation techniques) reduced anxiety, improved self- efficacy, and reduced hospital length of stay by 20% compared to UsCare in patients with various trauma injuries [56].",
+   "is_header": false,
+   "start": 34387,
+   "end": 34663
+  },
+  {
+   "sid": "s0269",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The use of facilitators with non-mental healthcare backgrounds is a novel method of providing patients emotional support, patient education, focus, and a connection to resources that may help patients reach their recovery goals.",
+   "is_header": false,
+   "start": 34665,
+   "end": 34893
+  },
+  {
+   "sid": "s0270",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Hence, this study will help determine if support provided by facilitators with allied health training, non-psychology trained personnel, can positively impact patient outcomes.",
+   "is_header": false,
+   "start": 34894,
+   "end": 35070
+  },
+  {
+   "sid": "s0271",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This will add to the feasibility of developing these intervention models in other healthcare systems and will empower orthopedic care teams by giving them a toolkit that does not rely heavily on mental healthcare services.",
+   "is_header": false,
+   "start": 35071,
+   "end": 35293
+  },
+  {
+   "sid": "s0272",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The evidence generated from this study will help provide future framework to better empower patients to participate more effectively in their care and recovery and achievement of personal goals for recovery.",
+   "is_header": false,
+   "start": 35294,
+   "end": 35501
+  },
+  {
+   "sid": "s0273",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This research should assist clinicians and healthcare system managers to make informed decisions about implementation of a system that produces the best outcomes for their patients.",
+   "is_header": false,
+   "start": 35502,
+   "end": 35683
+  },
+  {
+   "sid": "s0274",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Potential limitations"
+   ],
+   "text": "Potential limitations",
+   "is_header": true,
+   "start": 35685,
+   "end": 35710
+  },
+  {
+   "sid": "s0275",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Potential limitations"
+   ],
+   "text": "Potential limitations to the present trial design include interference with the control group and a stringent monitoring policy for intervention adherence.",
+   "is_header": false,
+   "start": 35712,
+   "end": 35867
+  },
+  {
+   "sid": "s0276",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Potential limitations"
+   ],
+   "text": "While the research team has taken very cautious measures with a control group, it has become apparent that the simple interaction of asking orthopedic trauma patients to complete surveys about how they are feeling and functional tests may give the perception that they are receiving additional “care.”",
+   "is_header": false,
+   "start": 35868,
+   "end": 36169
+  },
+  {
+   "sid": "s0277",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Potential limitations"
+   ],
+   "text": "The research team recognizes that the interactions to collect data from the control group at present are necessary and unavoidable, but may be positively influencing this group’s outcomes.",
+   "is_header": false,
+   "start": 36170,
+   "end": 36358
+  },
+  {
+   "sid": "s0278",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Potential limitations"
+   ],
+   "text": "In future study design, a control group with limited time points for follow-up could be utilized.",
+   "is_header": false,
+   "start": 36359,
+   "end": 36456
+  },
+  {
+   "sid": "s0279",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Potential limitations"
+   ],
+   "text": "Patients agreeing to participate in this trial are not receiving clinical mental healthcare and their participation is strictly voluntary.",
+   "is_header": false,
+   "start": 36457,
+   "end": 36595
+  },
+  {
+   "sid": "s0280",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Potential limitations"
+   ],
+   "text": "Therefore, ensuring strict adherence to the intervention may be a limitation to the trial design.",
+   "is_header": false,
+   "start": 36596,
+   "end": 36693
+  },
+  {
+   "sid": "s0281",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Potential limitations"
+   ],
+   "text": "The use of the interactive folder is one mechanism in place to address adherence; however, participants do not receive compensation and thus repercussion for non-adherence is not feasible.",
+   "is_header": false,
+   "start": 36694,
+   "end": 36882
+  },
+  {
+   "sid": "s0282",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Dissemination plans"
+   ],
+   "text": "Dissemination plans",
+   "is_header": true,
+   "start": 36884,
+   "end": 36907
+  },
+  {
+   "sid": "s0283",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Dissemination plans"
+   ],
+   "text": "The authors plan to publish a manuscript focusing on the primary and secondary objectives in the Journal of Orthopaedic Trauma at the completion of the trial.",
+   "is_header": false,
+   "start": 36909,
+   "end": 37067
+  },
+  {
+   "sid": "s0284",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Dissemination plans"
+   ],
+   "text": "Furthermore, data will be presented at various conferences in an effort to target all areas of healthcare.",
+   "is_header": false,
+   "start": 37068,
+   "end": 37174
+  },
+  {
+   "sid": "s0285",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Dissemination plans"
+   ],
+   "text": "In the immediate future, data will be shared and the themes learned from the trial communicated with the house staff within the university hospital.",
+   "is_header": false,
+   "start": 37175,
+   "end": 37323
+  },
+  {
+   "sid": "s0286",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "Trial status",
+   "is_header": true,
+   "start": 37325,
+   "end": 37341
+  },
+  {
+   "sid": "s0287",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "Enrollment of patients was initiated in November of 2015 and data collection and analyses are expected to be completed in November of 2018.",
+   "is_header": false,
+   "start": 37343,
+   "end": 37482
+  },
+  {
+   "sid": "s0288",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Trial status"
+   ],
+   "text": "Data collection is ongoing.",
+   "is_header": false,
+   "start": 37483,
+   "end": 37510
+  },
+  {
+   "sid": "s0289",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 37512,
+   "end": 37531
+  },
+  {
+   "sid": "s0290",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 37533,
+   "end": 37548
+  },
+  {
+   "sid": "s0291",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 37550,
+   "end": 37561
+  },
+  {
+   "sid": "s0292",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "This project has received support from the Foundation for Physical Medicine & Rehabilitation (internal funding reference number 00098192), the National Athletic Trainers’ Association Research & Education Foundation (grant number 15DGP012), and the W.",
+   "is_header": false,
+   "start": 37563,
+   "end": 37813
+  },
+  {
+   "sid": "s0293",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Martin Smith Interdisciplinary Patient Quality and Safety Award.",
+   "is_header": false,
+   "start": 37814,
+   "end": 37878
+  },
+  {
+   "sid": "s0294",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "These funding mechanisms provided monetary support only towards the completion of this project.",
+   "is_header": false,
+   "start": 37879,
+   "end": 37974
+  },
+  {
+   "sid": "s0295",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "The agencies listed had no involvement in study design or data collection and will not have input in future data analysis, interpretation, or manuscript writing.",
+   "is_header": false,
+   "start": 37975,
+   "end": 38136
+  },
+  {
+   "sid": "s0296",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "Availability of data and materials",
+   "is_header": true,
+   "start": 38138,
+   "end": 38176
+  },
+  {
+   "sid": "s0297",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 38178,
+   "end": 38193
+  },
+  {
+   "sid": "s0298",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "Upon completion of trial data will be made available per the requirements of all registered clinical trials at clinicaltrials.gov.",
+   "is_header": false,
+   "start": 38194,
+   "end": 38324
+  },
+  {
+   "sid": "s0299",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Availability of data and materials"
+   ],
+   "text": "Program materials are provided as figures associated with this manuscript.",
+   "is_header": false,
+   "start": 38325,
+   "end": 38399
+  },
+  {
+   "sid": "s0300",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 38401,
+   "end": 38417
+  },
+  {
+   "sid": "s0301",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "AROM| Active range of motion",
+   "is_header": false,
+   "start": 38418,
+   "end": 38446
+  },
+  {
+   "sid": "s0302",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 38447,
+   "end": 38454
+  },
+  {
+   "sid": "s0303",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "BDI-II| Beck Depression Inventory second version",
+   "is_header": false,
+   "start": 38455,
+   "end": 38503
+  },
+  {
+   "sid": "s0304",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "ICC| Intraclass correlation coefficient",
+   "is_header": false,
+   "start": 38504,
+   "end": 38543
+  },
+  {
+   "sid": "s0305",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "IntCare| Integrated care treatment group",
+   "is_header": false,
+   "start": 38544,
+   "end": 38584
+  },
+  {
+   "sid": "s0306",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "LEGS| Lower Extremity Gain Scale",
+   "is_header": false,
+   "start": 38585,
+   "end": 38617
+  },
+  {
+   "sid": "s0307",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PhDc| Doctorate of Philosophy Candidate (a term used in the United States higher education system to indicate that a PhD student has passed their qualifying exams and successfully proposed their dissertation topic)",
+   "is_header": false,
+   "start": 38618,
+   "end": 38832
+  },
+  {
+   "sid": "s0308",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PROMIS| Patient Reported Outcome Measurement Information System",
+   "is_header": false,
+   "start": 38833,
+   "end": 38896
+  },
+  {
+   "sid": "s0309",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PTSD| Post-traumatic stress disorder",
+   "is_header": false,
+   "start": 38897,
+   "end": 38933
+  },
+  {
+   "sid": "s0310",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "QOL| Quality of life",
+   "is_header": false,
+   "start": 38934,
+   "end": 38954
+  },
+  {
+   "sid": "s0311",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SD| Standard deviation",
+   "is_header": false,
+   "start": 38955,
+   "end": 38977
+  },
+  {
+   "sid": "s0312",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SPSS| Statistical Package for the Social Sciences",
+   "is_header": false,
+   "start": 38978,
+   "end": 39027
+  },
+  {
+   "sid": "s0313",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "STAI| State Trait Anxiety Inventory",
+   "is_header": false,
+   "start": 39028,
+   "end": 39063
+  },
+  {
+   "sid": "s0314",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "TNS| Trauma Survivors Network",
+   "is_header": false,
+   "start": 39064,
+   "end": 39093
+  },
+  {
+   "sid": "s0315",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "UsCare| Usual care treatment group",
+   "is_header": false,
+   "start": 39094,
+   "end": 39128
+  },
+  {
+   "sid": "s0316",
+   "section": "",
+   "section_path": [
+    ""
+   ],
+   "text": "",
+   "is_header": true,
+   "start": 39130,
+   "end": 39132
+  },
+  {
+   "sid": "s0317",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional file"
+   ],
+   "text": "Additional file",
+   "is_header": true,
+   "start": 39134,
+   "end": 39153
+  },
+  {
+   "sid": "s0318",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional file"
+   ],
+   "text": "Additional file 1:(121K, doc)",
+   "is_header": false,
+   "start": 39155,
+   "end": 39184
+  },
+  {
+   "sid": "s0319",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional file"
+   ],
+   "text": "SPIRIT 2013 Checklist: Recommended items to address in a clinical trial protocol and related documents.",
+   "is_header": false,
+   "start": 39186,
+   "end": 39289
+  },
+  {
+   "sid": "s0320",
+   "section": "",
+   "section_path": [
+    "",
+    "Additional file"
+   ],
+   "text": "(DOC 120 kb)",
+   "is_header": false,
+   "start": 39290,
+   "end": 39302
+  },
+  {
+   "sid": "s0321",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 39304,
+   "end": 39329
+  },
+  {
+   "sid": "s0322",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "MBH, KKS, and HKV conceived the study.",
+   "is_header": false,
+   "start": 39331,
+   "end": 39369
+  },
+  {
+   "sid": "s0323",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "LZH, MBH, KKS, TV, RG, and HKV designed the study.",
+   "is_header": false,
+   "start": 39370,
+   "end": 39420
+  },
+  {
+   "sid": "s0324",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "HKV, LZH, and MBH wrote the study protocol.",
+   "is_header": false,
+   "start": 39421,
+   "end": 39464
+  },
+  {
+   "sid": "s0325",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "TV and LZH provided sample size and statistical power analysis for study protocol.",
+   "is_header": false,
+   "start": 39465,
+   "end": 39547
+  },
+  {
+   "sid": "s0326",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "JE and MP contributed to study protocol amendments and conducted patient recruitment, along with KKS.",
+   "is_header": false,
+   "start": 39548,
+   "end": 39649
+  },
+  {
+   "sid": "s0327",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "RG provided clinical services as part of the distress protocol.",
+   "is_header": false,
+   "start": 39650,
+   "end": 39713
+  },
+  {
+   "sid": "s0328",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "HKV and LZH drafted the manuscript.",
+   "is_header": false,
+   "start": 39714,
+   "end": 39749
+  },
+  {
+   "sid": "s0329",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "MBH, JE, TV, and MP provided edits to manuscript.",
+   "is_header": false,
+   "start": 39750,
+   "end": 39799
+  },
+  {
+   "sid": "s0330",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors reviewed and approved the final version of the manuscript.",
+   "is_header": false,
+   "start": 39800,
+   "end": 39870
+  },
+  {
+   "sid": "s0331",
+   "section": "Notes",
+   "section_path": [
+    "Notes"
+   ],
+   "text": "Notes",
+   "is_header": true,
+   "start": 39872,
+   "end": 39880
+  },
+  {
+   "sid": "s0332",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Ethics approval and consent to participate",
+   "is_header": true,
+   "start": 39882,
+   "end": 39927
+  },
+  {
+   "sid": "s0333",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Before any study-related procedures occurred, the IRB for the protection of human rights at the University of Florida approved the study protocol (study number 201500753).",
+   "is_header": false,
+   "start": 39929,
+   "end": 40100
+  },
+  {
+   "sid": "s0334",
+   "section": "Ethics approval and consent to participate",
+   "section_path": [
+    "Ethics approval and consent to participate"
+   ],
+   "text": "Additionally, informed consent was obtained from every participant before randomization into the study.",
+   "is_header": false,
+   "start": 40101,
+   "end": 40204
+  },
+  {
+   "sid": "s0335",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Consent for publication",
+   "is_header": true,
+   "start": 40206,
+   "end": 40232
+  },
+  {
+   "sid": "s0336",
+   "section": "Consent for publication",
+   "section_path": [
+    "Consent for publication"
+   ],
+   "text": "Not applicable.",
+   "is_header": false,
+   "start": 40234,
+   "end": 40249
+  },
+  {
+   "sid": "s0337",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 40251,
+   "end": 40273
+  },
+  {
+   "sid": "s0338",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 40275,
+   "end": 40333
+  },
+  {
+   "sid": "s0339",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Publisher’s Note",
+   "is_header": true,
+   "start": 40335,
+   "end": 40354
+  },
+  {
+   "sid": "s0340",
+   "section": "Publisher’s Note",
+   "section_path": [
+    "Publisher’s Note"
+   ],
+   "text": "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+   "is_header": false,
+   "start": 40356,
+   "end": 40474
+  },
+  {
+   "sid": "s0341",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Footnotes",
+   "is_header": true,
+   "start": 40476,
+   "end": 40488
+  },
+  {
+   "sid": "s0342",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Electronic supplementary material",
+   "is_header": false,
+   "start": 40490,
+   "end": 40523
+  },
+  {
+   "sid": "s0343",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "The online version of this article 10.1186/s13063-017-2430-5) contains supplementary material, which is available to authorized users.",
+   "is_header": false,
+   "start": 40525,
+   "end": 40659
+  },
+  {
+   "sid": "s0344",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Contributor Information",
+   "is_header": true,
+   "start": 40661,
+   "end": 40687
+  },
+  {
+   "sid": "s0345",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Laura Zdziarski-Horodyski, Email: ude.hatu.csh@iksraizdz.arual.",
+   "is_header": false,
+   "start": 40689,
+   "end": 40752
+  },
+  {
+   "sid": "s0346",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "MaryBeth Horodyski, Email: ude.lfu.ohtro@bmdoroh.",
+   "is_header": false,
+   "start": 40754,
+   "end": 40803
+  },
+  {
+   "sid": "s0347",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Kalia K.",
+   "is_header": false,
+   "start": 40805,
+   "end": 40813
+  },
+  {
+   "sid": "s0348",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Sadasivan, Email: ude.lfu.ohtro@kksadas.",
+   "is_header": false,
+   "start": 40814,
+   "end": 40854
+  },
+  {
+   "sid": "s0349",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Jennifer Hagen, Email: ude.lfu.ohtro@ejnegah.",
+   "is_header": false,
+   "start": 40856,
+   "end": 40901
+  },
+  {
+   "sid": "s0350",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Terrie Vasilopoulos, Email: ude.lfu.tsena@soluopolisaVT.",
+   "is_header": false,
+   "start": 40903,
+   "end": 40959
+  },
+  {
+   "sid": "s0351",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Matthew Patrick, Email: ude.lfu.ohtro@rmirtap.",
+   "is_header": false,
+   "start": 40961,
+   "end": 41007
+  },
+  {
+   "sid": "s0352",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Robert Guenther, Email: ude.lfu.phhp@ehtneugr.",
+   "is_header": false,
+   "start": 41009,
+   "end": 41055
+  },
+  {
+   "sid": "s0353",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Heather K.",
+   "is_header": false,
+   "start": 41057,
+   "end": 41067
+  },
+  {
+   "sid": "s0354",
+   "section": "Contributor Information",
+   "section_path": [
+    "Contributor Information"
+   ],
+   "text": "Vincent, Phone: 352-273-7461, Email: ude.lfu.ohtro@khecniv.",
+   "is_header": false,
+   "start": 41068,
+   "end": 41127
+  }
+ ],
+ "title": "An integrated-delivery-of-care approach to improve patient reported physical function and mental wellbeing after orthopedic trauma: study protocol for a randomized controlled trial"
+}

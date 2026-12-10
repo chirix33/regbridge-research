@@ -1,0 +1,4007 @@
+{
+ "doc_id": "scctm-prot-0097",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC4827169",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 97,
+  "scctm_split": "train",
+  "paired_doc_id": "scctm-res-0097",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/097_PMC4827169.txt",
+  "text_sha256": "bddb6b6a33020149a4ac98f2df6b186453a6ce12da5b73de422f98f507ab2231"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Rationale and design of a randomized controlled trial examining the effect of classroom-based physical activity on math achievement",
+   "is_header": false,
+   "start": 0,
+   "end": 131
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 133,
+   "end": 144
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 146,
+   "end": 160
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Integration of physical activity (PA) into the classroom may be an effective way of promoting the learning and academic achievement of children at elementary school.",
+   "is_header": false,
+   "start": 162,
+   "end": 327
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "This paper describes the research design and methodology of an intervention study examining the effect of classroom-based PA on mathematical achievement, creativity, executive function, body mass index and aerobic fitness.",
+   "is_header": false,
+   "start": 328,
+   "end": 550
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 552,
+   "end": 563
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "The study was designed as a school-based cluster-randomized controlled trial targeting schoolchildren in 1st grade, and was carried out between August 2012 and June 2013.",
+   "is_header": false,
+   "start": 565,
+   "end": 735
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Eligible schools in two municipalities in the Region of Southern Denmark were invited to participate in the study.",
+   "is_header": false,
+   "start": 736,
+   "end": 850
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "After stratification by municipality, twelve schools were randomized to either an intervention group or a control group, comprising a total of 505 children with mean age 7.2 ± 0.3 years.",
+   "is_header": false,
+   "start": 851,
+   "end": 1037
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "The intervention was a 9-month classroom-based PA program that involved integration of PA into the math lessons delivered by the schools’ math teachers.",
+   "is_header": false,
+   "start": 1038,
+   "end": 1190
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "The primary study outcome was change in math achievement, measured by a 45-minute standardized math test.",
+   "is_header": false,
+   "start": 1191,
+   "end": 1296
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Secondary outcomes were change in executive function (using a modified Eriksen flanker task and the Behavior Rating Inventory of Executive Function (BRIEF) questionnaire filled out by the parents), creativity (using the Torrance Tests of Creative Thinking, TTCT), aerobic fitness (by the Andersen intermittent shuttle-run test) and body mass index.",
+   "is_header": false,
+   "start": 1297,
+   "end": 1645
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "PA during math lessons and total PA (including time spent outside school) were assessed using accelerometry.",
+   "is_header": false,
+   "start": 1646,
+   "end": 1754
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Math teachers used Short Message Service (SMS)-tracking to report on compliance with the PA intervention and on their motivation for implementing PA in math lessons.",
+   "is_header": false,
+   "start": 1755,
+   "end": 1920
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "text": "Parents used SMS-tracking to register their children’s PA behavior in leisure time.",
+   "is_header": false,
+   "start": 1921,
+   "end": 2004
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 2006,
+   "end": 2020
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "The results of this randomized controlled trial are expected to provide schools and policy-makers with significant new insights into the potential of classroom-based PA to improve cognition and academic achievement in children.",
+   "is_header": false,
+   "start": 2022,
+   "end": 2249
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2251,
+   "end": 2273
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Clinicaltrials.gov:  NCT02488460 (06/29/2015)",
+   "is_header": false,
+   "start": 2275,
+   "end": 2320
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Keywords: RCT, Classroom-based PA, School children, Academic achievement, Executive Functions, Embodied cognition, Methods",
+   "is_header": false,
+   "start": 2322,
+   "end": 2444
+  },
+  {
+   "sid": "s0020",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2446,
+   "end": 2459
+  },
+  {
+   "sid": "s0021",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Physical activity (PA) in schools has historically received little attention and, in many countries, economic concerns and a greater focus on standardized testing have reduced the time spent on physical activity in favor of academic classes [1–4].",
+   "is_header": false,
+   "start": 2461,
+   "end": 2708
+  },
+  {
+   "sid": "s0022",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A regular school day often includes very little PA and children are required to sit quietly in the same position for long periods of time [5–7].",
+   "is_header": false,
+   "start": 2709,
+   "end": 2853
+  },
+  {
+   "sid": "s0023",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "However, this may not be the most effective way of enhancing children’s academic achievement.",
+   "is_header": false,
+   "start": 2854,
+   "end": 2947
+  },
+  {
+   "sid": "s0024",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Breaking up the sitting periods with physical activity might be a better approach to promote learning [8, 9].",
+   "is_header": false,
+   "start": 2948,
+   "end": 3057
+  },
+  {
+   "sid": "s0025",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "PA has several cognitive and physiological benefits [10, 11].",
+   "is_header": false,
+   "start": 3059,
+   "end": 3120
+  },
+  {
+   "sid": "s0026",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A meta-analysis showed a significant positive relationship between PA in general and cognition in children [12].",
+   "is_header": false,
+   "start": 3121,
+   "end": 3233
+  },
+  {
+   "sid": "s0027",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "This is consistent with the “executive function hypothesis”, in which PA is believed to enhance executive functions that are crucial to the learning process, such as organization and integration of information, and modulation of behavior through selective attention (e.g. [13–16]).",
+   "is_header": false,
+   "start": 3234,
+   "end": 3515
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Studies report clear acute cognitive benefits of PA, typically increased information processing speed or response accuracy [17–19].",
+   "is_header": false,
+   "start": 3516,
+   "end": 3647
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Early experiments on the effects of regular PA showed either no effect of PA on cognitive outcomes [20] or limited improvements [21, 22].",
+   "is_header": false,
+   "start": 3648,
+   "end": 3785
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "However, recent studies report positive effects of regular PA on the structures and functions of the brain [14, 23–25].",
+   "is_header": false,
+   "start": 3786,
+   "end": 3905
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Possible neurophysiological mechanisms of PA include changes in brain blood flow and arousal level, improved conduction of information due to increased concentration of neurotransmitters and receptors, as well as increased concentrations of growth factors important for the development of new brain cells [26].",
+   "is_header": false,
+   "start": 3906,
+   "end": 4216
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In addition, regular PA may increase brain volume (e.g. the volume of the anterior hippocampus), leading to improved spatial and relational memory [14, 27, 28].",
+   "is_header": false,
+   "start": 4217,
+   "end": 4377
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Lastly, a recent study demonstrated a positive relation between mathematic achievement and decreased gray matter thickness in the superior frontal cortex, superior temporal areas, and lateral occipital cortex, in more fit children [29].",
+   "is_header": false,
+   "start": 4378,
+   "end": 4614
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "This suggests that aerobic fitness is essential for the normal thinning of the cortical gray matter during brain maturation, thus providing us with a predictor of math performance that could in turn help educators to identify interventions that can enhance learning.",
+   "is_header": false,
+   "start": 4615,
+   "end": 4881
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Despite the increasing evidence for an association between PA or fitness and cognitive performance [30–35], few high-quality longitudinal studies have examined the effect of PA on academic performance (rather than cognitive control or other educational outcomes) [8, 14].",
+   "is_header": false,
+   "start": 4883,
+   "end": 5154
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Furthermore, to the best of our knowledge, only three studies have assessed academic outcomes following the integration of PA into the classroom.",
+   "is_header": false,
+   "start": 5155,
+   "end": 5300
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "A study conducted among US elementary school children reported that children with 90 min/week of moderate to vigorous physical activity in academic lessons over three years showed greater academic improvement than controls [36].",
+   "is_header": false,
+   "start": 5301,
+   "end": 5529
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "However, these results were considered secondary and were based on a small subsample (n = 203) of the study.",
+   "is_header": false,
+   "start": 5530,
+   "end": 5638
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Another small-scale randomized experiment from the US conducted among 3rd grade children showed that integrating 30 min of PA three days per week for three months gave mixed results for academic improvement compared with controls [37].",
+   "is_header": false,
+   "start": 5639,
+   "end": 5874
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Finally, a recent study showed that physically active academic lessons significantly improved mathematics and spelling performance of elementary school children [38].",
+   "is_header": false,
+   "start": 5875,
+   "end": 6041
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Even the studies investigating the link between PA and cognition have typically examined cognition and PA separately, possibly due to a commonly held view that the mind and body function separately.",
+   "is_header": false,
+   "start": 6043,
+   "end": 6241
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "However, recent theories of embodied cognition have emerged in several disciplines to challenge this traditional dualistic approach [39–46].",
+   "is_header": false,
+   "start": 6242,
+   "end": 6382
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "These theories consider the body to be a key factor in shaping our cognition, where ‘non-cognitive’ processes of acting and perceiving providing bodily experience are fundamental to and inseparable from the development of important cognitive functions.",
+   "is_header": false,
+   "start": 6383,
+   "end": 6635
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "This emphasizes the importance of sensory–motor interactions with our environment during learning, resulting in more endurable and richer consolidation of knowledge [47].",
+   "is_header": false,
+   "start": 6636,
+   "end": 6806
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "This psychological and neuroscientific research has implications for education as it emphasizes the importance of suitable sensory and motor interactions during learning for the development of human cognition [47].",
+   "is_header": false,
+   "start": 6807,
+   "end": 7021
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "We designed a randomized controlled trial with the primary aim of investigating the effect on mathematical achievement of incorporating physical activity in math teaching for 7-year-old schoolchildren.",
+   "is_header": false,
+   "start": 7023,
+   "end": 7224
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Secondary aims of the study were to investigate effects on executive function, and the longitudinal associations between PA and creativity, math, executive function, body mass index and aerobic fitness.",
+   "is_header": false,
+   "start": 7225,
+   "end": 7427
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The hypothesis was that PA integrated into classroom teaching would be superior to traditional, physically inactive classroom teaching in facilitating learning, and would be associated with a greater improvement in academic skills.",
+   "is_header": false,
+   "start": 7428,
+   "end": 7659
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 7661,
+   "end": 7671
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design"
+   ],
+   "text": "Study design",
+   "is_header": true,
+   "start": 7673,
+   "end": 7689
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design"
+   ],
+   "text": "The study was designed as a cluster-randomized controlled trial with two arms.",
+   "is_header": false,
+   "start": 7691,
+   "end": 7769
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design"
+   ],
+   "text": "In two municipalities in the southern part of Denmark, twelve elementary schools were randomized to either active math intervention (n = 7) or control (n = 5) (Fig. 1).",
+   "is_header": false,
+   "start": 7770,
+   "end": 7938
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design"
+   ],
+   "text": "Randomization was performed by random selection of sealed envelopes containing the intervention allocation stratified by municipality, in the presence of school leaders, municipality representatives and study researchers.",
+   "is_header": false,
+   "start": 7939,
+   "end": 8160
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Study design"
+   ],
+   "text": "Fig. 1 Flowchart of recruitment and randomization of schools in the study",
+   "is_header": false,
+   "start": 8162,
+   "end": 8235
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "Recruitment of participants",
+   "is_header": true,
+   "start": 8237,
+   "end": 8268
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "We approached three municipalities in the Region of Southern Denmark with the aim of recruiting schools and 1st grade children to the study.",
+   "is_header": false,
+   "start": 8270,
+   "end": 8410
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "One municipality (15 schools) declined to participate.",
+   "is_header": false,
+   "start": 8411,
+   "end": 8465
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "We hypothesized that children in this age group would particularly benefit from a classroom-based PA intervention, as they were likely to be struggling to sit in the same position in lessons for the majority of the day.",
+   "is_header": false,
+   "start": 8466,
+   "end": 8685
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "Schools in these municipalities were eligible if they did not have a structured program that incorporated PA in the classroom.",
+   "is_header": false,
+   "start": 8686,
+   "end": 8812
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "Out of the 48 eligible schools that were invited to participate in the study, 12 schools accepted (7 in Svendborg municipality and 5 in Kolding municipality).",
+   "is_header": false,
+   "start": 8814,
+   "end": 8972
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "The 1st grade children in these schools were invited to participate in a letter describing the study, measurement methods, randomization procedure and consent form.",
+   "is_header": false,
+   "start": 8973,
+   "end": 9137
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "The children, parents and teachers were then invited to a meeting at the school, where a full description of the scientific background and the study was given.",
+   "is_header": false,
+   "start": 9138,
+   "end": 9297
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "After this, 90.7 % of parents gave consent for their child to participate in the study, corresponding to 505 out of 557 students in 26 different classes.",
+   "is_header": false,
+   "start": 9298,
+   "end": 9451
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "The excluded children received the same intervention as their classmates but did not participate in testing.",
+   "is_header": false,
+   "start": 9452,
+   "end": 9560
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "A flowchart illustrating the recruitment and randomization process is shown in Fig. 1.",
+   "is_header": false,
+   "start": 9561,
+   "end": 9647
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "In Svendborg municipality, the participating schools were all part of an existing intervention study that had been initiated in 2008 (the CHAMPS-study DK).",
+   "is_header": false,
+   "start": 9650,
+   "end": 9805
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "This intervention consisted of four extra lessons of physical education (PE) each week, in addition to the two compulsory lessons, resulting in a total of 4.5 h extra per week, divided over at least three weekly sessions of at least 60 min (a more detailed description of the CHAMPS-study DK can be found in [48]).",
+   "is_header": false,
+   "start": 9806,
+   "end": 10120
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "To ensure that the extra PE lessons in Svendborg municipality did not bias the results of the present study, randomization to the intervention was stratified by municipality.",
+   "is_header": false,
+   "start": 10121,
+   "end": 10295
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "All schools were co-educational schools, with gender integrated classes in all subjects, which is typical for the Danish educational system.",
+   "is_header": false,
+   "start": 10297,
+   "end": 10437
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "Written parental consent was requested from parents in the included schools.",
+   "is_header": false,
+   "start": 10439,
+   "end": 10515
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "Exclusion criteria were physical disability or no written parental consent.",
+   "is_header": false,
+   "start": 10516,
+   "end": 10591
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Recruitment of participants"
+   ],
+   "text": "The trial protocol was approved by the ethics committee of the Region of Southern Denmark (S-20140105) and registered at clinicaltrials.gov ( NCT02488460).",
+   "is_header": false,
+   "start": 10592,
+   "end": 10747
+  },
+  {
+   "sid": "s0073",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "The classroom-based PA intervention",
+   "is_header": true,
+   "start": 10749,
+   "end": 10787
+  },
+  {
+   "sid": "s0074",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "The active math intervention consisted of math teaching that implemented PA in the classroom as a facilitating instrument.",
+   "is_header": false,
+   "start": 10789,
+   "end": 10911
+  },
+  {
+   "sid": "s0075",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "The intervention period lasted one school year, during which the students received on average 6 math lessons of 45 min per week with physically active teaching.",
+   "is_header": false,
+   "start": 10912,
+   "end": 11072
+  },
+  {
+   "sid": "s0076",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "PA in this math intervention was defined as any bodily movement produced by skeletal muscles that resulted in increased energy expenditure [49].",
+   "is_header": false,
+   "start": 11073,
+   "end": 11217
+  },
+  {
+   "sid": "s0077",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "This is similar to the definition known as movement integration (MI) [50].",
+   "is_header": false,
+   "start": 11218,
+   "end": 11292
+  },
+  {
+   "sid": "s0078",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "Each 45-minute lesson consisted of at least 15 min of PA spread over the lesson.",
+   "is_header": false,
+   "start": 11294,
+   "end": 11374
+  },
+  {
+   "sid": "s0079",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "Math lessons usually took place in the classroom, but were also held in other school areas such as corridors and surrounding outdoor areas.",
+   "is_header": false,
+   "start": 11375,
+   "end": 11514
+  },
+  {
+   "sid": "s0080",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "Sedentary activities were limited to periods of maximum 20 min, given that most students are unable to sustain attention on one thing for more than about 20 min at a time [51].",
+   "is_header": false,
+   "start": 11515,
+   "end": 11691
+  },
+  {
+   "sid": "s0081",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "The rationale behind the active math was that if an abstract phenomenon is connected to a concrete bodily experience other than just seeing or hearing it, the comprehension and memory of the given phenomenon could be optimized (e.g. [52, 53]).",
+   "is_header": false,
+   "start": 11692,
+   "end": 11935
+  },
+  {
+   "sid": "s0082",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "In addition, we expected that breaking up the cognitive load imposed by a learning task would limit overload of working memory in the children and thus help maintain focus [54].",
+   "is_header": false,
+   "start": 11936,
+   "end": 12113
+  },
+  {
+   "sid": "s0083",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "Studies have detected limited working memory capacity in children, and spreading the load across different working memory subsystems might prevent overload in one specific subsystem [55–57].",
+   "is_header": false,
+   "start": 12114,
+   "end": 12304
+  },
+  {
+   "sid": "s0084",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "The active math lessons followed the principles of “learning by doing” and the development of practical life skills that are crucial to children’s education [58].",
+   "is_header": false,
+   "start": 12305,
+   "end": 12467
+  },
+  {
+   "sid": "s0085",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "This is related to experiential learning theory, i.e. learning through action and experience as opposed to through repetition [59, 60].",
+   "is_header": false,
+   "start": 12468,
+   "end": 12603
+  },
+  {
+   "sid": "s0086",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "The active math approach was adopted for all math lessons for the entire school year.",
+   "is_header": false,
+   "start": 12604,
+   "end": 12689
+  },
+  {
+   "sid": "s0087",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "Appendix 1 provides examples from the active math intervention.",
+   "is_header": false,
+   "start": 12690,
+   "end": 12753
+  },
+  {
+   "sid": "s0088",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "Children in the control schools received regular classroom instruction, also with an average of 6 math lessons of 45 min per week.",
+   "is_header": false,
+   "start": 12755,
+   "end": 12885
+  },
+  {
+   "sid": "s0089",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "The math teachers in the control schools were asked not to make any changes to their usual teaching methods before the study endpoint measurements.",
+   "is_header": false,
+   "start": 12886,
+   "end": 13033
+  },
+  {
+   "sid": "s0090",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention"
+   ],
+   "text": "This was accepted with the agreement that at the end of the study, these teachers would receive the same training in physically active math teaching as the teachers in the intervention group.",
+   "is_header": false,
+   "start": 13034,
+   "end": 13225
+  },
+  {
+   "sid": "s0091",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "Teacher training for the intervention",
+   "is_header": true,
+   "start": 13227,
+   "end": 13268
+  },
+  {
+   "sid": "s0092",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "Teachers in the intervention schools attended a 4-day mandatory course on how to integrate active math into the Danish curriculum for mathematics in public schools.",
+   "is_header": false,
+   "start": 13270,
+   "end": 13434
+  },
+  {
+   "sid": "s0093",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "The aim of the course was to provide the teachers with the skills to implement physically active math lessons, i.e. to use suggested methods and develop new ways of integrating physical activity into lessons, to organize the activities and to report on intensity of PA (for an overview of the course plan, see Appendix 2).",
+   "is_header": false,
+   "start": 13435,
+   "end": 13757
+  },
+  {
+   "sid": "s0094",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "The research group developed the training course and the associated training material that included specific instructions and inspiration for how teachers could integrate PA as an element of academic instruction in math lessons.",
+   "is_header": false,
+   "start": 13759,
+   "end": 13987
+  },
+  {
+   "sid": "s0095",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "Examples from this material were used to help illustrate the practical dimensions of the active math lessons.",
+   "is_header": false,
+   "start": 13988,
+   "end": 14097
+  },
+  {
+   "sid": "s0096",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "It should be noted that the focus of the course was on developing the teacher’s own abilities to design active math lessons and thus their own pedagogical skills and knowledge rather than handing out a complete manual with activities for the math lessons.",
+   "is_header": false,
+   "start": 14098,
+   "end": 14353
+  },
+  {
+   "sid": "s0097",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "The course included an introduction to the study context and aims, with emphasis on creating high motivation among the teachers for the intervention by explaining the numerous potential positive cognitive effects of learning through action and describing previous findings related to PA in general.",
+   "is_header": false,
+   "start": 14354,
+   "end": 14652
+  },
+  {
+   "sid": "s0098",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "The teacher’s motivation for implementing PA in the classroom and their involvement are highly relevant matters for math achievement [61], and could influence the outcome of the study.",
+   "is_header": false,
+   "start": 14653,
+   "end": 14837
+  },
+  {
+   "sid": "s0099",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "The teachers thus played an active role in creating and developing the activities for the math lessons.",
+   "is_header": false,
+   "start": 14838,
+   "end": 14941
+  },
+  {
+   "sid": "s0100",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "Furthermore, several theories of how to develop activities in the classroom were presented e.g. the ‘Activity-wheel’ [62], with the purpose of creating activities that would help the children to reach the desired learning objectives.",
+   "is_header": false,
+   "start": 14942,
+   "end": 15175
+  },
+  {
+   "sid": "s0101",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "On the last course day, active teaching techniques were discussed and related to motivational, organizational and management techniques.",
+   "is_header": false,
+   "start": 15177,
+   "end": 15313
+  },
+  {
+   "sid": "s0102",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "Several teachers attending the course highlighted the challenges they expected to face when implementing PA in math.",
+   "is_header": false,
+   "start": 15314,
+   "end": 15430
+  },
+  {
+   "sid": "s0103",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "This initiated an internet-based intra-school communication forum in each of the two municipalities, where the teachers shared activities, experiences and advice for the active math intervention.",
+   "is_header": false,
+   "start": 15431,
+   "end": 15626
+  },
+  {
+   "sid": "s0104",
+   "section": "The classroom-based PA intervention",
+   "section_path": [
+    "The classroom-based PA intervention",
+    "Teacher training for the intervention"
+   ],
+   "text": "The teachers received normal salary for attending the course, as compensation for their time.",
+   "is_header": false,
+   "start": 15627,
+   "end": 15720
+  },
+  {
+   "sid": "s0105",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "Baseline and follow-up assessments",
+   "is_header": true,
+   "start": 15722,
+   "end": 15759
+  },
+  {
+   "sid": "s0106",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "The study was carried out over nine months from August 2012 to May/June 2013.",
+   "is_header": false,
+   "start": 15761,
+   "end": 15838
+  },
+  {
+   "sid": "s0107",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "Unfortunately during this period, all Danish schools were closed for a month due to a teacher lockout as a result of a union-employer dispute.",
+   "is_header": false,
+   "start": 15839,
+   "end": 15981
+  },
+  {
+   "sid": "s0108",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "Thus in the final period of the intervention, participants did not attend school for 25 days during April/May 2013.",
+   "is_header": false,
+   "start": 15982,
+   "end": 16097
+  },
+  {
+   "sid": "s0109",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "This period ended 4 weeks prior to the end of the intervention.",
+   "is_header": false,
+   "start": 16098,
+   "end": 16161
+  },
+  {
+   "sid": "s0110",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "The test battery included measurements of math skills, cognitive function, creativity, aerobic fitness, anthropometrics and level of PA.",
+   "is_header": false,
+   "start": 16163,
+   "end": 16299
+  },
+  {
+   "sid": "s0111",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "Prior to testing, the research assistants (i.e. master’s and PhD students) were thoroughly trained in conduction of the test battery to ensure valid and uniform data collection.",
+   "is_header": false,
+   "start": 16300,
+   "end": 16477
+  },
+  {
+   "sid": "s0112",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "The training included several test trials with feedback and was performed at the University of Southern Denmark by a researcher experienced in the techniques.",
+   "is_header": false,
+   "start": 16478,
+   "end": 16636
+  },
+  {
+   "sid": "s0113",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "The research assistants were blinded to the randomization result for measurement of the outcomes and for data entry.",
+   "is_header": false,
+   "start": 16637,
+   "end": 16753
+  },
+  {
+   "sid": "s0114",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "All tests were performed at the participating schools either in the classrooms or a gym, except for the assessment of executive function (Flanker task), which was performed in smaller rooms with a maximum of two students present at the same time.",
+   "is_header": false,
+   "start": 16754,
+   "end": 17000
+  },
+  {
+   "sid": "s0115",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "Each outcome measure was assessed at baseline and follow-up using the methods described below.",
+   "is_header": false,
+   "start": 17001,
+   "end": 17095
+  },
+  {
+   "sid": "s0116",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments"
+   ],
+   "text": "The tests applied at baseline and follow-up were identical.",
+   "is_header": false,
+   "start": 17096,
+   "end": 17155
+  },
+  {
+   "sid": "s0117",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Mathematical skills test"
+   ],
+   "text": "Mathematical skills test",
+   "is_header": true,
+   "start": 17157,
+   "end": 17185
+  },
+  {
+   "sid": "s0118",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Mathematical skills test"
+   ],
+   "text": "Math skills were evaluated using a 45-minute standardized math test (MG) that was specifically designed for this age group by the developer of the Danish national tests (Hoegrefe Forlag) [63].",
+   "is_header": false,
+   "start": 17187,
+   "end": 17379
+  },
+  {
+   "sid": "s0119",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Mathematical skills test"
+   ],
+   "text": "It consisted of 24 tasks assessing calculus and math in terms of the understanding of quantity and numbers, relations, addition, subtraction and geometry, with the final score ranging between 0 and 24.",
+   "is_header": false,
+   "start": 17380,
+   "end": 17581
+  },
+  {
+   "sid": "s0120",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Mathematical skills test"
+   ],
+   "text": "MG is a common test material in Danish primary schools and has been used for more than 25 years [63].",
+   "is_header": false,
+   "start": 17582,
+   "end": 17683
+  },
+  {
+   "sid": "s0121",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Mathematical skills test"
+   ],
+   "text": "It is based on multiple-choice questions, and the different response options were selected in such a way that incorrect options related to typical mistakes made by students in 1st grade.",
+   "is_header": false,
+   "start": 17684,
+   "end": 17870
+  },
+  {
+   "sid": "s0122",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Mathematical skills test"
+   ],
+   "text": "The test provides a score reflecting the participant’s math skills and was conducted individually with paper and pencil in a classroom, with no aids permitted.",
+   "is_header": false,
+   "start": 17871,
+   "end": 18030
+  },
+  {
+   "sid": "s0123",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Mathematical skills test"
+   ],
+   "text": "Following a general presentation of the test, the participants were presented with each task separately and given 1 min to answer.",
+   "is_header": false,
+   "start": 18031,
+   "end": 18161
+  },
+  {
+   "sid": "s0124",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Mathematical skills test"
+   ],
+   "text": "The number of correct answers was used for further analysis.",
+   "is_header": false,
+   "start": 18162,
+   "end": 18222
+  },
+  {
+   "sid": "s0125",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "Flanker test",
+   "is_header": true,
+   "start": 18224,
+   "end": 18240
+  },
+  {
+   "sid": "s0126",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "Executive functions were identified as working memory, inhibition, and cognitive flexibility, which were evaluated using a computer-based modified Erickson Flanker task [64].",
+   "is_header": false,
+   "start": 18242,
+   "end": 18416
+  },
+  {
+   "sid": "s0127",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "Modified versions of the Flanker task have been used in previous studies indicating that the test is sensitive enough to detect changes in cognitive function associated with exercise [65].",
+   "is_header": false,
+   "start": 18417,
+   "end": 18605
+  },
+  {
+   "sid": "s0128",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "The tests were conducted with the child seated at a 15” laptop with an external keyboard on which the corner keys with right and left arrows were clearly marked.",
+   "is_header": false,
+   "start": 18606,
+   "end": 18767
+  },
+  {
+   "sid": "s0129",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "The task was to focus on a target stimulus ignoring other distracting stimuli.",
+   "is_header": false,
+   "start": 18769,
+   "end": 18847
+  },
+  {
+   "sid": "s0130",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "In this version, the stimuli were pictograms of fish, and the child was instructed to “feed” the fish by pressing the arrow in the direction the target stimulus (fish) was facing (Fig. 2).",
+   "is_header": false,
+   "start": 18848,
+   "end": 19036
+  },
+  {
+   "sid": "s0131",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "The test consisted of three conditions: (a) standard flanker, (b) reverse flanker, and (c) mixed trials.",
+   "is_header": false,
+   "start": 19037,
+   "end": 19141
+  },
+  {
+   "sid": "s0132",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "In the standard flanker condition, fish were blue and subjects were instructed to press the arrow that pointed in the direction the middle fish was facing (target stimulus), ignoring the distractor fish on either side.",
+   "is_header": false,
+   "start": 19142,
+   "end": 19360
+  },
+  {
+   "sid": "s0133",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "This task required remembering the rule for the task, paying attention to the task, and inhibiting distraction from the flanker fish on either side of the target stimulus.",
+   "is_header": false,
+   "start": 19361,
+   "end": 19532
+  },
+  {
+   "sid": "s0134",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "In the reverse flanker condition, the fish were pink.",
+   "is_header": false,
+   "start": 19533,
+   "end": 19586
+  },
+  {
+   "sid": "s0135",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "In contrast to the previous task, the child was now instructed to press the arrow that pointed in the direction the fish on either side (target stimulus) of the central fish were facing.",
+   "is_header": false,
+   "start": 19587,
+   "end": 19773
+  },
+  {
+   "sid": "s0136",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "Not only did this task require remembering the new rule for the task and selective attention, it also required cognitive flexibility to change from the strategy used for the standard flanker task.",
+   "is_header": false,
+   "start": 19774,
+   "end": 19970
+  },
+  {
+   "sid": "s0137",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "In the third condition of mixed trials, standard flanker (blue fish) and reverse flanker (pink fish) tasks were randomly intermingled, requiring flexible application of the rules for each task.",
+   "is_header": false,
+   "start": 19971,
+   "end": 20164
+  },
+  {
+   "sid": "s0138",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "This made a heavy demand on all three core executive functions and was expected to detect small individual and group differences.",
+   "is_header": false,
+   "start": 20165,
+   "end": 20294
+  },
+  {
+   "sid": "s0139",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "Fig. 2 Stimuli in Flanker test for executive function.",
+   "is_header": false,
+   "start": 20296,
+   "end": 20350
+  },
+  {
+   "sid": "s0140",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "Examples of the four types of stimulus in the standard flanker (target stimulus: middle fish) and reverse flanker (target stimulus: ‘non-middle’ fish) conditions respectively",
+   "is_header": false,
+   "start": 20351,
+   "end": 20525
+  },
+  {
+   "sid": "s0141",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "The child was thoroughly instructed in the test by one of the research assistants, and made two familiarization rounds with blue and pink fish to ensure understanding of the task.",
+   "is_header": false,
+   "start": 20527,
+   "end": 20706
+  },
+  {
+   "sid": "s0142",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "Familiarization rounds consisted of four ‘habituation tasks’ where the child received verbal feedback from the test administrator, and then 17 further tasks.",
+   "is_header": false,
+   "start": 20707,
+   "end": 20864
+  },
+  {
+   "sid": "s0143",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "The child was instructed to respond as quickly and as accurately as possibly by pressing the left or right arrow on the keyboard.",
+   "is_header": false,
+   "start": 20865,
+   "end": 20994
+  },
+  {
+   "sid": "s0144",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "Each task was shown on the screen until an answer was given.",
+   "is_header": false,
+   "start": 20995,
+   "end": 21055
+  },
+  {
+   "sid": "s0145",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "The test itself consisted of 45 tasks, with the first one not included in the analysis to exclude possible delay in the start-up.",
+   "is_header": false,
+   "start": 21057,
+   "end": 21186
+  },
+  {
+   "sid": "s0146",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "To test the child’s ability to focus and exclude interfering stimuli, the flankers were divided into four categories: 1) ‘congruent’ stimuli in which the flanking stimuli were identical to the target stimulus, 2) ‘incongruent’ stimuli in which the flanking stimuli were the opposite of the target stimulus, 3) ‘No distractors’ with no flanking stimuli and 4) ‘Neutrals’ in which the flanking stimuli were neither identical nor opposite of the primary stimuli but were vertically placed.",
+   "is_header": false,
+   "start": 21187,
+   "end": 21673
+  },
+  {
+   "sid": "s0147",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "The 44 tasks were divided equally between flanker conditions and contained 12 congruent, 16 incongruent, 8 no-distracter and 8 neutral tasks.",
+   "is_header": false,
+   "start": 21674,
+   "end": 21815
+  },
+  {
+   "sid": "s0148",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "These were also evenly divided between right and left as the correct answer.",
+   "is_header": false,
+   "start": 21816,
+   "end": 21892
+  },
+  {
+   "sid": "s0149",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "The stimulus presentation time was 1500 ms, the feedback interval was 1000 ms, and the interstimulus interval was 500 ms. The response time of the different tasks were recorded and the following variables were calculated: i) % accurate congruent answers, ii) % accurate incongruent answers, iii) the reaction time for correct congruent answers, and iv) the reaction time for correct incongruent answers.",
+   "is_header": false,
+   "start": 21893,
+   "end": 22296
+  },
+  {
+   "sid": "s0150",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Flanker test"
+   ],
+   "text": "These parameters have previously been related to high levels of physical activity and fitness [66].",
+   "is_header": false,
+   "start": 22297,
+   "end": 22396
+  },
+  {
+   "sid": "s0151",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "BRIEF questionnaire"
+   ],
+   "text": "BRIEF questionnaire",
+   "is_header": true,
+   "start": 22398,
+   "end": 22421
+  },
+  {
+   "sid": "s0152",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "BRIEF questionnaire"
+   ],
+   "text": "The Behavior Rating Inventory of Executive Function (BRIEF) is an assessment of behaviors at home for children and adolescents aged 5–18 years [67].",
+   "is_header": false,
+   "start": 22423,
+   "end": 22571
+  },
+  {
+   "sid": "s0153",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "BRIEF questionnaire"
+   ],
+   "text": "One parent or guardian for each child was asked to answer the questionnaire.",
+   "is_header": false,
+   "start": 22572,
+   "end": 22648
+  },
+  {
+   "sid": "s0154",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "BRIEF questionnaire"
+   ],
+   "text": "After 3–4 weeks, parents were reminded to return the questionnaire via a message on the school’s intranet.",
+   "is_header": false,
+   "start": 22649,
+   "end": 22755
+  },
+  {
+   "sid": "s0155",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "BRIEF questionnaire"
+   ],
+   "text": "Parents rated their child’s behavior on a three-point Likert scale (never, sometimes, and often).",
+   "is_header": false,
+   "start": 22756,
+   "end": 22853
+  },
+  {
+   "sid": "s0156",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "BRIEF questionnaire"
+   ],
+   "text": "Eight scales were obtained (Initiate, Working Memory, Plan/Organize, Organization of Materials, Monitor, Inhibit, Shift, Emotional Control), along with a metacognition index (MCI), a behavior regulation index (BRI), and a global executive composite (GEC).",
+   "is_header": false,
+   "start": 22854,
+   "end": 23109
+  },
+  {
+   "sid": "s0157",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "BRIEF questionnaire"
+   ],
+   "text": "The BRIEF Parent Form was normed on 1419 control children and 852 children from referred clinical groups; the Cronbach coefficient measure of internal consistency ranged from 0.80 to 0.98 for the parent and teacher form in clinical and normative samples [67].",
+   "is_header": false,
+   "start": 23110,
+   "end": 23369
+  },
+  {
+   "sid": "s0158",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "Creativity",
+   "is_header": true,
+   "start": 23371,
+   "end": 23385
+  },
+  {
+   "sid": "s0159",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "Creativity was assessed because of a potential executive involvement in creative thought.",
+   "is_header": false,
+   "start": 23387,
+   "end": 23476
+  },
+  {
+   "sid": "s0160",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "We used the 30-minute standardized Figural Torrance Tests of Creative Thinking (TTCT): Thinking Creatively with Pictures, which requires the subject to reflect upon their life experiences.",
+   "is_header": false,
+   "start": 23477,
+   "end": 23665
+  },
+  {
+   "sid": "s0161",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "It is the most widely used test of creativity [68] and the most referenced creativity test [69].",
+   "is_header": false,
+   "start": 23666,
+   "end": 23762
+  },
+  {
+   "sid": "s0162",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "The child was given three different activities and asked to draw and title one drawing to each task (pictures).",
+   "is_header": false,
+   "start": 23763,
+   "end": 23874
+  },
+  {
+   "sid": "s0163",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "Due to the mean child age of 7.2 ± 0.3 years, the Figural TTCT was chosen over the Verbal TTCT in liaison with the developer (Scholastic Testing Service) to avoid test results being influenced by writing skills.",
+   "is_header": false,
+   "start": 23875,
+   "end": 24086
+  },
+  {
+   "sid": "s0164",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "The Figural TTCT assesses the following mental characteristics: i) Fluency, a measure of the total number of interpretable, meaningful, and relevant ideas generated in response to the stimulus ii) Flexibility, related to the number of different categories of relevant responses iii) Originality, a measure of the statistical rarity of the responses, iv) Elaboration, related to the number of added ideas.",
+   "is_header": false,
+   "start": 24087,
+   "end": 24491
+  },
+  {
+   "sid": "s0165",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "The test was conducted according to the developer’s manual.",
+   "is_header": false,
+   "start": 24492,
+   "end": 24551
+  },
+  {
+   "sid": "s0166",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "It was completed individually with paper and pencil in a classroom, but was administered as a group test.",
+   "is_header": false,
+   "start": 24552,
+   "end": 24657
+  },
+  {
+   "sid": "s0167",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "After a general presentation of the test, the children were presented to each of the three tasks separately.",
+   "is_header": false,
+   "start": 24658,
+   "end": 24766
+  },
+  {
+   "sid": "s0168",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "Ten minutes were given to complete each activity.",
+   "is_header": false,
+   "start": 24767,
+   "end": 24816
+  },
+  {
+   "sid": "s0169",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "In Activity I, the child constructed a picture using a pear or jellybean shape provided on the page as a stimulus.",
+   "is_header": false,
+   "start": 24818,
+   "end": 24932
+  },
+  {
+   "sid": "s0170",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "The stimulus was required to be an integral part of the picture construction.",
+   "is_header": false,
+   "start": 24933,
+   "end": 25010
+  },
+  {
+   "sid": "s0171",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "Activity II required the child to use 10 incomplete figures to make an object or picture.",
+   "is_header": false,
+   "start": 25011,
+   "end": 25100
+  },
+  {
+   "sid": "s0172",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "Activity III, was composed of three pages of lines or circles which the child should use as a part of the picture [70].",
+   "is_header": false,
+   "start": 25101,
+   "end": 25220
+  },
+  {
+   "sid": "s0173",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Creativity"
+   ],
+   "text": "No aids were permitted.",
+   "is_header": false,
+   "start": 25221,
+   "end": 25244
+  },
+  {
+   "sid": "s0174",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Aerobic fitness"
+   ],
+   "text": "Aerobic fitness",
+   "is_header": true,
+   "start": 25246,
+   "end": 25265
+  },
+  {
+   "sid": "s0175",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Aerobic fitness"
+   ],
+   "text": "Aerobic fitness was assessed using the Andersen test, an intermittent shuttle run test [71] that has previously been shown to be easy applicable and valid (r = 0.68) for measuring aerobic fitness in younger study populations.",
+   "is_header": false,
+   "start": 25267,
+   "end": 25492
+  },
+  {
+   "sid": "s0176",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Aerobic fitness"
+   ],
+   "text": "The children were instructed to run as far as possible in 10 min back and forth between two lines 20 m apart.",
+   "is_header": false,
+   "start": 25493,
+   "end": 25602
+  },
+  {
+   "sid": "s0177",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Aerobic fitness"
+   ],
+   "text": "This was performed in bouts of 15 s running followed by 15 s rest before the next bout.",
+   "is_header": false,
+   "start": 25603,
+   "end": 25690
+  },
+  {
+   "sid": "s0178",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Aerobic fitness"
+   ],
+   "text": "Participants were carefully instructed to take no more than two steps to stop after each bout of running and to sit down after the last bout facing the running direction to allow measurement of the distance of the last incomplete 2x20m round.",
+   "is_header": false,
+   "start": 25691,
+   "end": 25933
+  },
+  {
+   "sid": "s0179",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Aerobic fitness"
+   ],
+   "text": "Test personnel controlled the time and used a whistle to start and stop the participants.",
+   "is_header": false,
+   "start": 25934,
+   "end": 26023
+  },
+  {
+   "sid": "s0180",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Aerobic fitness"
+   ],
+   "text": "The test result was total distance in meters which has been validated against direct measures of maximal VO2-uptake [71, 72].",
+   "is_header": false,
+   "start": 26024,
+   "end": 26149
+  },
+  {
+   "sid": "s0181",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Aerobic fitness"
+   ],
+   "text": "The Andersen test was found to be reproducible and valid (r2 = 0.53, n = 32, p < 0.001) for determining intermittent exercise capacity and estimating maximal oxygen uptake for children aged 6–9 years [72].",
+   "is_header": false,
+   "start": 26150,
+   "end": 26355
+  },
+  {
+   "sid": "s0182",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Anthropometric measures"
+   ],
+   "text": "Anthropometric measures",
+   "is_header": true,
+   "start": 26357,
+   "end": 26384
+  },
+  {
+   "sid": "s0183",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Anthropometric measures"
+   ],
+   "text": "Body height was measured without shoes to the nearest 0.5 cm using a Harpenden stadiometer (West Sussex, UK).",
+   "is_header": false,
+   "start": 26386,
+   "end": 26495
+  },
+  {
+   "sid": "s0184",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Anthropometric measures"
+   ],
+   "text": "Body mass was measured in light clothing to the nearest 0.1 kg using an electronic scale (Tanita BWB-800, Tokyo, Japan).",
+   "is_header": false,
+   "start": 26496,
+   "end": 26616
+  },
+  {
+   "sid": "s0185",
+   "section": "Baseline and follow-up assessments",
+   "section_path": [
+    "Baseline and follow-up assessments",
+    "Anthropometric measures"
+   ],
+   "text": "Body mass index was calculated as body mass (kg) divided by height (m) squared.",
+   "is_header": false,
+   "start": 26617,
+   "end": 26696
+  },
+  {
+   "sid": "s0186",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity"
+   ],
+   "text": "Assessment of classroom physical activity and total physical activity",
+   "is_header": true,
+   "start": 26698,
+   "end": 26770
+  },
+  {
+   "sid": "s0187",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity"
+   ],
+   "text": "Intervention compliance was assessed using different methods targeting teachers and parents as well as the children.",
+   "is_header": false,
+   "start": 26772,
+   "end": 26888
+  },
+  {
+   "sid": "s0188",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity"
+   ],
+   "text": "This included video analysis of lessons, SMS-tracking, and accelerometry.",
+   "is_header": false,
+   "start": 26889,
+   "end": 26962
+  },
+  {
+   "sid": "s0189",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Video analysis"
+   ],
+   "text": "Video analysis",
+   "is_header": true,
+   "start": 26964,
+   "end": 26982
+  },
+  {
+   "sid": "s0190",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Video analysis"
+   ],
+   "text": "Math lessons were video-filmed for one week halfway during the intervention.",
+   "is_header": false,
+   "start": 26984,
+   "end": 27060
+  },
+  {
+   "sid": "s0191",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Video analysis"
+   ],
+   "text": "The video camera (Mini DV DVR AVI Hidden Spy Video Camera & Voice recorder, AEE, China) was hidden to avoid behavioral change due to the camera attention.",
+   "is_header": false,
+   "start": 27061,
+   "end": 27215
+  },
+  {
+   "sid": "s0192",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Video analysis"
+   ],
+   "text": "The teacher was asked to start and stop the camera at the beginning and end of the lesson.",
+   "is_header": false,
+   "start": 27216,
+   "end": 27306
+  },
+  {
+   "sid": "s0193",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "SMS-tracking"
+   ],
+   "text": "SMS-tracking",
+   "is_header": true,
+   "start": 27308,
+   "end": 27324
+  },
+  {
+   "sid": "s0194",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "SMS-tracking"
+   ],
+   "text": "Short Message Service (SMS)-tracking was used to collect data from teachers about types and frequency of classroom PA elements.",
+   "is_header": false,
+   "start": 27326,
+   "end": 27453
+  },
+  {
+   "sid": "s0195",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "SMS-tracking"
+   ],
+   "text": "Each month, the math teachers received an SMS every day for one week asking about length, intensity of the PA (with specific examples of the three different intensities) and the teacher’s motivation for implementing PA in the math lessons.",
+   "is_header": false,
+   "start": 27454,
+   "end": 27693
+  },
+  {
+   "sid": "s0196",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "SMS-tracking"
+   ],
+   "text": "SMS-tracking was also used to assess the child’s leisure PA and school transport.",
+   "is_header": false,
+   "start": 27694,
+   "end": 27775
+  },
+  {
+   "sid": "s0197",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "SMS-tracking"
+   ],
+   "text": "This was accomplished by asking the parents to answer three questions.",
+   "is_header": false,
+   "start": 27776,
+   "end": 27846
+  },
+  {
+   "sid": "s0198",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "SMS-tracking"
+   ],
+   "text": "Parents received an SMS once a week during the entire intervention (see Appendix 3 for questions to teachers and parents).",
+   "is_header": false,
+   "start": 27847,
+   "end": 27969
+  },
+  {
+   "sid": "s0199",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "Classroom PA and total PA by students using accelerometry",
+   "is_header": true,
+   "start": 27971,
+   "end": 28032
+  },
+  {
+   "sid": "s0200",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "The level of PA during math lessons and total daily PA were assessed using accelerometry (ActiGraph, GT3X and GT3X+, ActiGraph LLC, Pensacola, FL, USA).",
+   "is_header": false,
+   "start": 28034,
+   "end": 28186
+  },
+  {
+   "sid": "s0201",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "PA data were collected for eight days at baseline and again just before follow-up measurements.",
+   "is_header": false,
+   "start": 28187,
+   "end": 28282
+  },
+  {
+   "sid": "s0202",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "The accelerometers were randomly distributed by the research staff to all participants, who were instructed to wear the monitor during waking hours for at least eight consecutive days.",
+   "is_header": false,
+   "start": 28283,
+   "end": 28467
+  },
+  {
+   "sid": "s0203",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "Assessment periods were balanced between control and intervention schools.",
+   "is_header": false,
+   "start": 28468,
+   "end": 28542
+  },
+  {
+   "sid": "s0204",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "To eliminate reactivity bias, the monitors started recording the day after distribution.",
+   "is_header": false,
+   "start": 28543,
+   "end": 28631
+  },
+  {
+   "sid": "s0205",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "Epoch length was set to 2 s but subsequently downloaded in 10-s epochs.",
+   "is_header": false,
+   "start": 28632,
+   "end": 28703
+  },
+  {
+   "sid": "s0206",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "A sequence of more than 60 min of consecutive zeros was considered non-wear time and eliminated from the analysis.",
+   "is_header": false,
+   "start": 28704,
+   "end": 28818
+  },
+  {
+   "sid": "s0207",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "To account for children who failed to remove the monitor at night, only activity recorded between 6 am and 10 pm was analyzed.",
+   "is_header": false,
+   "start": 28819,
+   "end": 28945
+  },
+  {
+   "sid": "s0208",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "A valid measurement of total PA was defined as a minimum of four days with at least 10 h of recorded activity each day.",
+   "is_header": false,
+   "start": 28946,
+   "end": 29065
+  },
+  {
+   "sid": "s0209",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "For PA levels during math lessons only one valid day of measurement was required for inclusion in the analysis.",
+   "is_header": false,
+   "start": 29066,
+   "end": 29177
+  },
+  {
+   "sid": "s0210",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "Propero software (University of Southern Denmark, Odense, Denmark) was used to prepare the data for further analysis and to specify the time-points at which, according to the class schedule, math lessons took place.",
+   "is_header": false,
+   "start": 29178,
+   "end": 29393
+  },
+  {
+   "sid": "s0211",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "Total PA was expressed as mean counts per minute (cpm) and mean minutes in moderate-to-vigorous physical activity (MVPA) per day.",
+   "is_header": false,
+   "start": 29394,
+   "end": 29523
+  },
+  {
+   "sid": "s0212",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Classroom PA and total PA by students using accelerometry"
+   ],
+   "text": "Intensity cut-off points by Evenson et al. were used to define MVPA [73].",
+   "is_header": false,
+   "start": 29524,
+   "end": 29597
+  },
+  {
+   "sid": "s0213",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Statistics"
+   ],
+   "text": "Statistics",
+   "is_header": true,
+   "start": 29599,
+   "end": 29613
+  },
+  {
+   "sid": "s0214",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Statistics"
+   ],
+   "text": "Descriptive statistics according to outcome measures and relevant baseline characteristics will be calculated and compared across allocation groups.",
+   "is_header": false,
+   "start": 29615,
+   "end": 29763
+  },
+  {
+   "sid": "s0215",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Statistics"
+   ],
+   "text": "Using conventional two-sided levels of significance (0.05) and statistical power (0.8) and given a sample size of 550 children from 12 different schools, the minimum detectable difference in the change in math score between the intervention and control group will be 0.9 points, assuming a standard deviation of the change in math score of 3.6 points.",
+   "is_header": false,
+   "start": 29765,
+   "end": 30116
+  },
+  {
+   "sid": "s0216",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Statistics"
+   ],
+   "text": "If a school-level cluster effect of 0.07 is taken into account, the minimum detectable difference in the change in math score will be 1.9 points.",
+   "is_header": false,
+   "start": 30117,
+   "end": 30262
+  },
+  {
+   "sid": "s0217",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Statistics"
+   ],
+   "text": "The effect of the intervention will be tested using mixed effects regression models adjusted for relevant potential confounding factors that were not randomly distributed in children from the intervention and control schools (i.e. gender, age, baseline value of the variable, socioeconomic status).",
+   "is_header": false,
+   "start": 30264,
+   "end": 30562
+  },
+  {
+   "sid": "s0218",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Statistics"
+   ],
+   "text": "Because of the clustered nature of the data, schools will be included as random effects in the analyses.",
+   "is_header": false,
+   "start": 30563,
+   "end": 30667
+  },
+  {
+   "sid": "s0219",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Statistics"
+   ],
+   "text": "All data will be entered twice and thereafter checked manually for outliers.",
+   "is_header": false,
+   "start": 30668,
+   "end": 30744
+  },
+  {
+   "sid": "s0220",
+   "section": "Assessment of classroom physical activity and total physical activity",
+   "section_path": [
+    "Assessment of classroom physical activity and total physical activity",
+    "Statistics"
+   ],
+   "text": "Analyses will be performed with statistical software STATA version 14.",
+   "is_header": false,
+   "start": 30745,
+   "end": 30815
+  },
+  {
+   "sid": "s0221",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 30817,
+   "end": 30830
+  },
+  {
+   "sid": "s0222",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The literature lacks well-designed large-scaled randomized controlled trials on the effect of classroom-based physical activity on academic achievement and cognition.",
+   "is_header": false,
+   "start": 30832,
+   "end": 30998
+  },
+  {
+   "sid": "s0223",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The present study will contribute to the field by generating detailed knowledge about the relationship between physical experiences that are combined with abstract math information and the acquisition of math skills.",
+   "is_header": false,
+   "start": 30999,
+   "end": 31215
+  },
+  {
+   "sid": "s0224",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We expect the study results to provide schools and education policy- makers with an evidence base for implementing physical activity in daily school life, as a change from schoolchildren sitting still much of the day.",
+   "is_header": false,
+   "start": 31216,
+   "end": 31433
+  },
+  {
+   "sid": "s0225",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Apart from the large sample size and the comprehensive follow-up of children’s learning experiences and physical behavior over nine months, this study includes detailed measurement of the primary and secondary outcomes using well-validated methods.",
+   "is_header": false,
+   "start": 31435,
+   "end": 31683
+  },
+  {
+   "sid": "s0226",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The math test applied in this study has been used for over 25 years to assess the math skills of Danish schoolchildren.",
+   "is_header": false,
+   "start": 31684,
+   "end": 31803
+  },
+  {
+   "sid": "s0227",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The complex flanker task that assesses the three core executive functions will allow us to verify the few previous research findings concerning the association between a change in physical activity level and the ability to focus on a target stimulus and inhibit distractions [14, 74].",
+   "is_header": false,
+   "start": 31804,
+   "end": 32088
+  },
+  {
+   "sid": "s0228",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Furthermore, we expect the combination of SMS-tracking and accelerometry to be an excellent solution for measuring physical activity in large cohort studies.",
+   "is_header": false,
+   "start": 32089,
+   "end": 32246
+  },
+  {
+   "sid": "s0229",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This makes it possible to compensate for some of the problems associated with accelerometry measurements, for example by using SMS-tracking to ask questions about specific activities, including water activities, and to allow more precise measurement of exercise intensity during cycling.",
+   "is_header": false,
+   "start": 32247,
+   "end": 32534
+  },
+  {
+   "sid": "s0230",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "When all this information is coupled to the class school timetable, then we can analyze the physical activity undertaken in specific time periods such as lunch breaks or during the math lessons.",
+   "is_header": false,
+   "start": 32535,
+   "end": 32729
+  },
+  {
+   "sid": "s0231",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "However, accelerometry does not provide any qualitative detail about the types or modes of activity being undertaken.",
+   "is_header": false,
+   "start": 32730,
+   "end": 32847
+  },
+  {
+   "sid": "s0232",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "For this reason accelerometry measurements were combined with video recordings of math lessons.",
+   "is_header": false,
+   "start": 32848,
+   "end": 32943
+  },
+  {
+   "sid": "s0233",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "An important limitation of this study is the lack of qualitative data collection.",
+   "is_header": false,
+   "start": 32945,
+   "end": 33026
+  },
+  {
+   "sid": "s0234",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "This could have been used to further describe the various interventions and the complexity of the social contexts in which the active math was tested, (i.e. through case studies of a specific child/teacher or a specific context, observations of classroom activities, or qualitative interviews with children, teachers, and parents).",
+   "is_header": false,
+   "start": 33027,
+   "end": 33358
+  },
+  {
+   "sid": "s0235",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Due to economic reasons, qualitative assessment was not performed since the main objective of the study was of quantitative character.",
+   "is_header": false,
+   "start": 33359,
+   "end": 33493
+  },
+  {
+   "sid": "s0236",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "In conclusion, the results of this study will expand the current evidence on the relationship between physical activity and academic achievement in schoolchildren.",
+   "is_header": false,
+   "start": 33495,
+   "end": 33658
+  },
+  {
+   "sid": "s0237",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "We expect the results to stimulate the debate about whether the integration of physical activity into the classroom can enhance children’s cognitive skills and creativity, and will help educational practitioners to design learning environments that are optimal for cognitive development and academic achievement.",
+   "is_header": false,
+   "start": 33659,
+   "end": 33971
+  },
+  {
+   "sid": "s0238",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Approval and registration"
+   ],
+   "text": "Approval and registration",
+   "is_header": true,
+   "start": 33973,
+   "end": 34002
+  },
+  {
+   "sid": "s0239",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Approval and registration"
+   ],
+   "text": "Ethics: Ethics committee of the Region of Southern Denmark (S-20140105)",
+   "is_header": false,
+   "start": 34004,
+   "end": 34075
+  },
+  {
+   "sid": "s0240",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion",
+    "Approval and registration"
+   ],
+   "text": "Trial registration: clinicaltrials.gov ( NCT02488460).",
+   "is_header": false,
+   "start": 34077,
+   "end": 34131
+  },
+  {
+   "sid": "s0241",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 34133,
+   "end": 34152
+  },
+  {
+   "sid": "s0242",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "We thank the schoolchildren and their families and schoolteachers for their participation, and the education administrative personnel and research staff for their support and efforts during the study.",
+   "is_header": false,
+   "start": 34154,
+   "end": 34354
+  },
+  {
+   "sid": "s0243",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "We also thank secretaries Charlotte Dickmeiss and Birgitte Laursen and the Ib Michael Kristiansen (IMK) Almene Foundation for providing financial support for the study.",
+   "is_header": false,
+   "start": 34355,
+   "end": 34523
+  },
+  {
+   "sid": "s0244",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "Funding",
+   "is_header": true,
+   "start": 34525,
+   "end": 34536
+  },
+  {
+   "sid": "s0245",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements",
+    "Funding"
+   ],
+   "text": "This research was funded by the IMK foundation, Copenhagen and the University of Southern Denmark, Odense.",
+   "is_header": false,
+   "start": 34538,
+   "end": 34644
+  },
+  {
+   "sid": "s0246",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 34646,
+   "end": 34662
+  },
+  {
+   "sid": "s0247",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "---|---",
+   "is_header": false,
+   "start": 34663,
+   "end": 34670
+  },
+  {
+   "sid": "s0248",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "BRI| behavior regulating index",
+   "is_header": false,
+   "start": 34671,
+   "end": 34701
+  },
+  {
+   "sid": "s0249",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "BRIEF| behavior rating inventory of executive function",
+   "is_header": false,
+   "start": 34702,
+   "end": 34756
+  },
+  {
+   "sid": "s0250",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "cpm| counts per minute",
+   "is_header": false,
+   "start": 34757,
+   "end": 34779
+  },
+  {
+   "sid": "s0251",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "GEC| global executive composite",
+   "is_header": false,
+   "start": 34780,
+   "end": 34811
+  },
+  {
+   "sid": "s0252",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "IMK| Ib Michael Kristiansen Almene Foundation",
+   "is_header": false,
+   "start": 34812,
+   "end": 34857
+  },
+  {
+   "sid": "s0253",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "kg| kilograms",
+   "is_header": false,
+   "start": 34858,
+   "end": 34871
+  },
+  {
+   "sid": "s0254",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "m| meters",
+   "is_header": false,
+   "start": 34872,
+   "end": 34881
+  },
+  {
+   "sid": "s0255",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MCI| metacognition index",
+   "is_header": false,
+   "start": 34882,
+   "end": 34906
+  },
+  {
+   "sid": "s0256",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MG| matematik grundlæggende",
+   "is_header": false,
+   "start": 34907,
+   "end": 34934
+  },
+  {
+   "sid": "s0257",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MI| movement integration",
+   "is_header": false,
+   "start": 34935,
+   "end": 34959
+  },
+  {
+   "sid": "s0258",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "msec| milliseconds",
+   "is_header": false,
+   "start": 34960,
+   "end": 34978
+  },
+  {
+   "sid": "s0259",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "MVPA| moderate-to-vigorous physical activity",
+   "is_header": false,
+   "start": 34979,
+   "end": 35023
+  },
+  {
+   "sid": "s0260",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PA| physical activity",
+   "is_header": false,
+   "start": 35024,
+   "end": 35045
+  },
+  {
+   "sid": "s0261",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "PE| physical education",
+   "is_header": false,
+   "start": 35046,
+   "end": 35068
+  },
+  {
+   "sid": "s0262",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "RT| reaction time",
+   "is_header": false,
+   "start": 35069,
+   "end": 35086
+  },
+  {
+   "sid": "s0263",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SD| standard deviation",
+   "is_header": false,
+   "start": 35087,
+   "end": 35109
+  },
+  {
+   "sid": "s0264",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "SMS| short message service",
+   "is_header": false,
+   "start": 35110,
+   "end": 35136
+  },
+  {
+   "sid": "s0265",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "TTCT| torrance tests of creative thinking",
+   "is_header": false,
+   "start": 35137,
+   "end": 35178
+  },
+  {
+   "sid": "s0266",
+   "section": "",
+   "section_path": [
+    ""
+   ],
+   "text": "",
+   "is_header": true,
+   "start": 35180,
+   "end": 35182
+  },
+  {
+   "sid": "s0267",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1"
+   ],
+   "text": "Appendix 1",
+   "is_header": true,
+   "start": 35184,
+   "end": 35198
+  },
+  {
+   "sid": "s0268",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts"
+   ],
+   "text": "Active math intervention - Example 1: Mathematics darts",
+   "is_header": true,
+   "start": 35200,
+   "end": 35260
+  },
+  {
+   "sid": "s0269",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Aim"
+   ],
+   "text": "Aim",
+   "is_header": true,
+   "start": 35262,
+   "end": 35271
+  },
+  {
+   "sid": "s0270",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Aim"
+   ],
+   "text": "The aim of this activity is to rehearse simple mental arithmetic, i.e. to become familiar with numbers, addition, subtraction and mixed operations.",
+   "is_header": false,
+   "start": 35273,
+   "end": 35420
+  },
+  {
+   "sid": "s0271",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Materials"
+   ],
+   "text": "Materials",
+   "is_header": true,
+   "start": 35422,
+   "end": 35437
+  },
+  {
+   "sid": "s0272",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Materials"
+   ],
+   "text": "Balls or small sandbags to throw.",
+   "is_header": false,
+   "start": 35439,
+   "end": 35472
+  },
+  {
+   "sid": "s0273",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Materials"
+   ],
+   "text": "Plates (approximately 1 x 1 m) with painted numbers and arithmetic operators (+, −, x,/), or you could draw these on the blackboard or outside on the floor/ground.",
+   "is_header": false,
+   "start": 35473,
+   "end": 35636
+  },
+  {
+   "sid": "s0274",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Materials"
+   ],
+   "text": "The plates are divided into different sections (plus, times, minus, divide, etc. and various numbers 0 to 9).",
+   "is_header": false,
+   "start": 35637,
+   "end": 35746
+  },
+  {
+   "sid": "s0275",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Process"
+   ],
+   "text": "Process",
+   "is_header": true,
+   "start": 35748,
+   "end": 35761
+  },
+  {
+   "sid": "s0276",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Process"
+   ],
+   "text": "Students paired two and two are equipped with the balls and throw them one at a time at the numbers and operators.",
+   "is_header": false,
+   "start": 35763,
+   "end": 35877
+  },
+  {
+   "sid": "s0277",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Process"
+   ],
+   "text": "The aim is to be the couple who “reach” a predetermined number, such as “300” as fast as possible with the fewest throws.",
+   "is_header": false,
+   "start": 35878,
+   "end": 35999
+  },
+  {
+   "sid": "s0278",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Process"
+   ],
+   "text": "If the first of a pair of students throws three balls and hits “4”, “9” and “time sign”, they can form the equation 4x9 = 36, and have earned 36 points.",
+   "is_header": false,
+   "start": 36000,
+   "end": 36152
+  },
+  {
+   "sid": "s0279",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Process"
+   ],
+   "text": "If the student only hits numbers and no operators, then it can be agreed that the numbers must be added, or that no points are achieved in that round.",
+   "is_header": false,
+   "start": 36153,
+   "end": 36303
+  },
+  {
+   "sid": "s0280",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Process"
+   ],
+   "text": "The second student then takes their turn, and they continue to alternate until someone reaches the agreed total score.",
+   "is_header": false,
+   "start": 36304,
+   "end": 36422
+  },
+  {
+   "sid": "s0281",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Variation and progression"
+   ],
+   "text": "Variation and progression",
+   "is_header": true,
+   "start": 36424,
+   "end": 36455
+  },
+  {
+   "sid": "s0282",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Variation and progression"
+   ],
+   "text": "This task is quite versatile and the students can work with elementary multiplication and simple division or they can work with more complicated math questions, decimals and fractions.",
+   "is_header": false,
+   "start": 36457,
+   "end": 36641
+  },
+  {
+   "sid": "s0283",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Variation and progression"
+   ],
+   "text": "They can also bring paper or chalk to write down the calculations and remember them.",
+   "is_header": false,
+   "start": 36642,
+   "end": 36726
+  },
+  {
+   "sid": "s0284",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Variation and progression"
+   ],
+   "text": "* The operator signs can be varied (e.g. plus, minus, multiply, divide, power, square root, parentheses)",
+   "is_header": false,
+   "start": 36730,
+   "end": 36834
+  },
+  {
+   "sid": "s0285",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Variation and progression"
+   ],
+   "text": "* The numbers on the plates can be varied (e.g. natural numbers, integers, fractions, decimals)",
+   "is_header": false,
+   "start": 36838,
+   "end": 36933
+  },
+  {
+   "sid": "s0286",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Variation and progression"
+   ],
+   "text": "* The students can do the task individually, in pairs, or in groups with or without timed competition",
+   "is_header": false,
+   "start": 36937,
+   "end": 37038
+  },
+  {
+   "sid": "s0287",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 1: Mathematics darts",
+    "Variation and progression"
+   ],
+   "text": "* The number of balls thrown in each round can be varied.",
+   "is_header": false,
+   "start": 37042,
+   "end": 37099
+  },
+  {
+   "sid": "s0288",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 2: Skipping rope"
+   ],
+   "text": "Active math intervention - Example 2: Skipping rope",
+   "is_header": true,
+   "start": 37101,
+   "end": 37157
+  },
+  {
+   "sid": "s0289",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 2: Skipping rope"
+   ],
+   "text": "In this activity, the children are divided into pairs and they skip calculations to each other.",
+   "is_header": false,
+   "start": 37159,
+   "end": 37254
+  },
+  {
+   "sid": "s0290",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 2: Skipping rope"
+   ],
+   "text": "One child skips while the other counts.",
+   "is_header": false,
+   "start": 37255,
+   "end": 37294
+  },
+  {
+   "sid": "s0291",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 2: Skipping rope"
+   ],
+   "text": "If the child skips on two legs, one skip counts for 10, and a one-legged skip counts for 1.",
+   "is_header": false,
+   "start": 37295,
+   "end": 37386
+  },
+  {
+   "sid": "s0292",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 2: Skipping rope"
+   ],
+   "text": "Thus if a child jumps three times with both legs and two times with one leg, the answer will be 32.",
+   "is_header": false,
+   "start": 37387,
+   "end": 37486
+  },
+  {
+   "sid": "s0293",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 1",
+    "Active math intervention - Example 2: Skipping rope"
+   ],
+   "text": "This activity can also be made with ‘minus’, by skipping backwards and ‘multiply’ by skipping once with arms crossed.",
+   "is_header": false,
+   "start": 37487,
+   "end": 37604
+  },
+  {
+   "sid": "s0294",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 2"
+   ],
+   "text": "Appendix 2",
+   "is_header": true,
+   "start": 37606,
+   "end": 37620
+  },
+  {
+   "sid": "s0295",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 2"
+   ],
+   "text": "Fig. 3 Teacher course goal hierarchy.",
+   "is_header": false,
+   "start": 37622,
+   "end": 37659
+  },
+  {
+   "sid": "s0296",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 2"
+   ],
+   "text": "Goal hierarchy explaining learning purpose, goals and aims for the teacher course on integrating movement into academic school lessons.",
+   "is_header": false,
+   "start": 37660,
+   "end": 37795
+  },
+  {
+   "sid": "s0297",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 2"
+   ],
+   "text": "The content is organized hierarchically so that moving down answers ‘how’ and moving up answers ‘why’.",
+   "is_header": false,
+   "start": 37796,
+   "end": 37898
+  },
+  {
+   "sid": "s0298",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 2"
+   ],
+   "text": "Thus goals answers how the purpose is achieved, and aims answers how goals are achieved.",
+   "is_header": false,
+   "start": 37899,
+   "end": 37987
+  },
+  {
+   "sid": "s0299",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 2"
+   ],
+   "text": "Furthermore goals answer why aims are relevant and should be achieved, and the purpose answers why goals should be achieved.",
+   "is_header": false,
+   "start": 37988,
+   "end": 38112
+  },
+  {
+   "sid": "s0300",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 2"
+   ],
+   "text": "Colored arrows depicts which aim that were in focus in the different workshops",
+   "is_header": false,
+   "start": 38113,
+   "end": 38191
+  },
+  {
+   "sid": "s0301",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3"
+   ],
+   "text": "Appendix 3",
+   "is_header": true,
+   "start": 38193,
+   "end": 38207
+  },
+  {
+   "sid": "s0302",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for teachers"
+   ],
+   "text": "Short message service (SMS)-tracking for teachers",
+   "is_header": true,
+   "start": 38209,
+   "end": 38263
+  },
+  {
+   "sid": "s0303",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for teachers"
+   ],
+   "text": "* How many times have you started an activity where the students have gone from sitting still to being active (that is, where they get away from their chairs)?",
+   "is_header": false,
+   "start": 38267,
+   "end": 38426
+  },
+  {
+   "sid": "s0304",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for teachers"
+   ],
+   "text": "* How many minutes has the class been active at low, moderate and high intensity?",
+   "is_header": false,
+   "start": 38430,
+   "end": 38511
+  },
+  {
+   "sid": "s0305",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for teachers"
+   ],
+   "text": "One Friday every month, the teachers answered the following questions on motivation:",
+   "is_header": false,
+   "start": 38513,
+   "end": 38597
+  },
+  {
+   "sid": "s0306",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for teachers"
+   ],
+   "text": "* How important do you think physical activity is to promote students’ acquisition of math on a scale of 1 to 6, where 6 is most important?",
+   "is_header": false,
+   "start": 38601,
+   "end": 38740
+  },
+  {
+   "sid": "s0307",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for teachers"
+   ],
+   "text": "* How motivated were you this week to implement physical activity in math lessons on a scale of 1 to 6, where 6 is extremely high motivation?",
+   "is_header": false,
+   "start": 38744,
+   "end": 38885
+  },
+  {
+   "sid": "s0308",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "Short message service (SMS)-tracking for parents",
+   "is_header": true,
+   "start": 38887,
+   "end": 38940
+  },
+  {
+   "sid": "s0309",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "1. “How many times did [NAME OF CHILD] engage in sports during the last week”?",
+   "is_header": false,
+   "start": 38944,
+   "end": 39022
+  },
+  {
+   "sid": "s0310",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "The parents were instructed to answer with the relevant number between 0 and 8.",
+   "is_header": false,
+   "start": 39024,
+   "end": 39103
+  },
+  {
+   "sid": "s0311",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "The answers 0 to 7 reflected the unique number of times engaging in sports, while 8 stood for ‘more than 7 times’.",
+   "is_header": false,
+   "start": 39104,
+   "end": 39218
+  },
+  {
+   "sid": "s0312",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "* 2)",
+   "is_header": false,
+   "start": 39222,
+   "end": 39226
+  },
+  {
+   "sid": "s0313",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "Which type of sports did [NAME OF CHILD] undertake?",
+   "is_header": false,
+   "start": 39228,
+   "end": 39279
+  },
+  {
+   "sid": "s0314",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "The parents were instructed to answer with a number between 0 and 10.",
+   "is_header": false,
+   "start": 39281,
+   "end": 39350
+  },
+  {
+   "sid": "s0315",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "The answers 0 to 9 each represented a unique type of sport, while 10 stood for ‘something else’.",
+   "is_header": false,
+   "start": 39351,
+   "end": 39447
+  },
+  {
+   "sid": "s0316",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "* 3)",
+   "is_header": false,
+   "start": 39451,
+   "end": 39455
+  },
+  {
+   "sid": "s0317",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "How many times has [NAME OF CHILD] cycled to school in the last week?",
+   "is_header": false,
+   "start": 39457,
+   "end": 39526
+  },
+  {
+   "sid": "s0318",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "The returned answers were automatically recorded and inserted into a database.",
+   "is_header": false,
+   "start": 39528,
+   "end": 39606
+  },
+  {
+   "sid": "s0319",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "To improve compliance rates, the responders were contacted by telephone if the answer did not fit with the instructions.",
+   "is_header": false,
+   "start": 39607,
+   "end": 39727
+  },
+  {
+   "sid": "s0320",
+   "section": "",
+   "section_path": [
+    "",
+    "Appendix 3",
+    "Short message service (SMS)-tracking for parents"
+   ],
+   "text": "Furthermore, a reminder was automatically sent if a participant had not responded within 72 h and, if necessary, again within 120 h of receiving the message.",
+   "is_header": false,
+   "start": 39728,
+   "end": 39885
+  },
+  {
+   "sid": "s0321",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Footnotes",
+   "is_header": true,
+   "start": 39887,
+   "end": 39899
+  },
+  {
+   "sid": "s0322",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Competing interests",
+   "is_header": false,
+   "start": 39901,
+   "end": 39920
+  },
+  {
+   "sid": "s0323",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 39922,
+   "end": 39980
+  },
+  {
+   "sid": "s0324",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": false,
+   "start": 39982,
+   "end": 40004
+  },
+  {
+   "sid": "s0325",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "MH designed and conducted the study, designed, planned, coordinated and supervised the data collection, drafted the initial manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 40006,
+   "end": 40189
+  },
+  {
+   "sid": "s0326",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "AKG supervised the data collection, critically reviewed the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 40190,
+   "end": 40309
+  },
+  {
+   "sid": "s0327",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "JHN helped design the study, planned and coordinated the data collection and critically reviewed the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 40310,
+   "end": 40470
+  },
+  {
+   "sid": "s0328",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "JTS helped design the study, reviewed the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 40471,
+   "end": 40572
+  },
+  {
+   "sid": "s0329",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "MTE revised the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 40573,
+   "end": 40648
+  },
+  {
+   "sid": "s0330",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "AG supervised the statistical considerations, critically reviewed the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 40649,
+   "end": 40778
+  },
+  {
+   "sid": "s0331",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "PLK supervised the statistical considerations, critically reviewed the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 40779,
+   "end": 40909
+  },
+  {
+   "sid": "s0332",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "KF helped design the study, critically reviewed the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 40910,
+   "end": 41021
+  },
+  {
+   "sid": "s0333",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "SLD revised the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 41022,
+   "end": 41097
+  },
+  {
+   "sid": "s0334",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "NW revised the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 41098,
+   "end": 41172
+  },
+  {
+   "sid": "s0335",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "CG revised the manuscript, and approved the final manuscript as submitted.",
+   "is_header": false,
+   "start": 41173,
+   "end": 41247
+  },
+  {
+   "sid": "s0336",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "text": "All authors have approved the final manuscript as submitted and agree to be accountable for all aspects of the work.",
+   "is_header": false,
+   "start": 41248,
+   "end": 41364
+  }
+ ],
+ "title": "Rationale and design of a randomized controlled trial examining the effect of classroom-based physical activity on math achievement"
+}

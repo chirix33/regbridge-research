@@ -1,0 +1,3470 @@
+{
+ "scctm": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "repo": "https://github.com/ScienceNLP-Lab/RCT-Transparency.git",
+  "commit": "152ca898647e396b4b63798f71cb1fc0ecbb3959",
+  "paper": "Jiang et al., Sci Data 12:355 (2025), PMC11871027, doi:10.1038/s41597-025-04629-1",
+  "osf": "https://osf.io/8rg4h/",
+  "license_data": "CC-BY-4.0",
+  "license_code": "MIT",
+  "files_sha256": {
+   "data/articles.csv": "6db47c4c141965127b9458f6ca8e3d6eb558bfe704c4404ab7eda5b84ed033f7",
+   "data/sentences.csv": "f4e0d52c743426332e40a15c7670c73f361741d1e890473271c58a4c473070fe",
+   "src_sentence_level/mapping.csv": "493810a67cdb49f5d48374d789b61f13694d3be468b13d9558802f97c330cf15"
+  },
+  "retrieved_at": "2026-12-06T23:56:30Z"
+ },
+ "prisma_ai": {
+  "dataset": "PRISMA-AI",
+  "repo": "https://github.com/youkiti/PRISMA-AI-Share.git",
+  "commit": "ba62ca8e41afa0d27733a4e37c6f39782187fac7",
+  "zenodo": "https://doi.org/10.5281/zenodo.17547700 (files access-restricted on 2026-12-06)",
+  "paper": "Kataoka et al., arXiv:2511.16707; Int J Med Inform doi:10.1016/j.ijmedinf.2026.106561",
+  "license_annotations": "CC-BY-SA-4.0",
+  "license_code": "MIT",
+  "files_sha256": {
+   "results/license_filter/enriched/suda2025_merged_with_cc.json": "4fc0abc180b5d195c4568408de1dc247265a032d862e8e46b6e7df29e1c118ec",
+   "results/license_filter/enriched/tsuge2025_merged_with_cc.json": "d28e3a375ea477fccf96476d98bd46840b28816fe865c89fbbd7f8e1f94fa4cf",
+   "checklists/canonical/PRISMA_2020_checklist.json": "24e9250aba85285e0037fcdc1d799851417ef1725b3af6cd938f1036e63d212b",
+   "checklists/canonical/PRISMA_2020_abstract_checklist.json": "69f9ac0c45def4c98a2c7a7511c0a6930bc3b541fdd990ace8991ef54ad1ae1e",
+   "LICENSE": "a09d15198b3717cbc009f4b7c211e6abcecfed85f0d0e41996480f3b0a552dc8",
+   "CITATION.cff": "68ecbb45e9cf82ac9b3e20c7a4e030e21895eb0bc8a69d0108b8945b59f12b7d"
+  },
+  "retrieved_at": "2026-12-06T23:56:31Z"
+ },
+ "prisma_text": {
+  "source": "Europe PMC REST fullTextXML (PMC open-access copies)",
+  "retrieved_at": "2026-12-07T00:20:24Z",
+  "n_cc_entries": 144,
+  "n_with_pmcid": 123,
+  "n_with_fulltext": 123,
+  "records": {
+   "10.1002/emp2.12886": {
+    "doi": "10.1002/emp2.12886",
+    "pmcid": "PMC9867878",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-01-22",
+     "doi": "10.1002/emp2.12886"
+    },
+    "xml_path": "prisma-pmc/PMC9867878.xml",
+    "sha256": "e511d90aea1da684b5baf1afaf16286f69be32471060557e0c2dd7b13808fef2"
+   },
+   "10.1002/ijgo.15000": {
+    "doi": "10.1002/ijgo.15000",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1007/s00068-021-01606-2": {
+    "doi": "10.1007/s00068-021-01606-2",
+    "pmcid": "PMC7866961",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2021-02-06",
+     "doi": "10.1007/s00068-021-01606-2"
+    },
+    "xml_path": "prisma-pmc/PMC7866961.xml",
+    "sha256": "3ee980a87a743eaa591f2f69afe1991fa71e4be3dc774f5612ee4849b9059fbc"
+   },
+   "10.1007/s00068-021-01679-z": {
+    "doi": "10.1007/s00068-021-01679-z",
+    "pmcid": "PMC9712287",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2021-05-19",
+     "doi": "10.1007/s00068-021-01679-z"
+    },
+    "xml_path": "prisma-pmc/PMC9712287.xml",
+    "sha256": "ba945deab4c2e690f6dce7f46f4bddde7a2335fc0bcfa74be0dd469430e18ae5"
+   },
+   "10.1007/s00068-021-01728-7": {
+    "doi": "10.1007/s00068-021-01728-7",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1007/s00068-021-01752-7": {
+    "doi": "10.1007/s00068-021-01752-7",
+    "pmcid": "PMC9532337",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2021-08-02",
+     "doi": "10.1007/s00068-021-01752-7"
+    },
+    "xml_path": "prisma-pmc/PMC9532337.xml",
+    "sha256": "8d86a6a146bf096daead61c5d09a00a95a7427c82937f9388f82305a772de72d"
+   },
+   "10.1007/s00068-021-01762-5": {
+    "doi": "10.1007/s00068-021-01762-5",
+    "pmcid": "PMC9192420",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2021-07-31",
+     "doi": "10.1007/s00068-021-01762-5"
+    },
+    "xml_path": "prisma-pmc/PMC9192420.xml",
+    "sha256": "b41724edbffa5197b2f6209efa71123d13a563d975afde5c50a17879898a1919"
+   },
+   "10.1007/s00068-022-01919-w": {
+    "doi": "10.1007/s00068-022-01919-w",
+    "pmcid": "PMC9532312",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-03-03",
+     "doi": "10.1007/s00068-022-01919-w"
+    },
+    "xml_path": "prisma-pmc/PMC9532312.xml",
+    "sha256": "c932b2514bedbb6f53720fc0462410b0adda9efc801a85c55e929620c991cae1"
+   },
+   "10.1007/s00068-022-02070-2": {
+    "doi": "10.1007/s00068-022-02070-2",
+    "pmcid": "PMC10520076",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2022-09-02",
+     "doi": "10.1007/s00068-022-02070-2"
+    },
+    "xml_path": "prisma-pmc/PMC10520076.xml",
+    "sha256": "3e84272529fdf9a3101dece30ceb4157c0e41d4605f95a4e11761b4953964c02"
+   },
+   "10.1007/s00068-022-02169-6": {
+    "doi": "10.1007/s00068-022-02169-6",
+    "pmcid": "PMC10520166",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2022-11-16",
+     "doi": "10.1007/s00068-022-02169-6"
+    },
+    "xml_path": "prisma-pmc/PMC10520166.xml",
+    "sha256": "72d80557e6b7338ef6440ffd611389ba702a206ba303e91851501f1846d51b20"
+   },
+   "10.1007/s00068-022-02176-7": {
+    "doi": "10.1007/s00068-022-02176-7",
+    "pmcid": "PMC10924018",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2022-11-24",
+     "doi": "10.1007/s00068-022-02176-7"
+    },
+    "xml_path": "prisma-pmc/PMC10924018.xml",
+    "sha256": "bcf8364ad1b1b6fd27abe88af9c7b2bb8482f371b0f1a5d3aa70020ebd56781b"
+   },
+   "10.1007/s00068-022-02185-6": {
+    "doi": "10.1007/s00068-022-02185-6",
+    "pmcid": "PMC10229449",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2022-12-16",
+     "doi": "10.1007/s00068-022-02185-6"
+    },
+    "xml_path": "prisma-pmc/PMC10229449.xml",
+    "sha256": "892b51dec52aa6798a74be81d09f275401b7601cf451b167c7700998852ef66a"
+   },
+   "10.1007/s00484-024-02732-3": {
+    "doi": "10.1007/s00484-024-02732-3",
+    "pmcid": "PMC11493822",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-07-15",
+     "doi": "10.1007/s00484-024-02732-3"
+    },
+    "xml_path": "prisma-pmc/PMC11493822.xml",
+    "sha256": "67d00472c5105cc1907a454480945a85b3a75498f5503bc6590a4275919a3cde"
+   },
+   "10.1007/s10103-022-03518-y": {
+    "doi": "10.1007/s10103-022-03518-y",
+    "pmcid": "PMC9148274",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-02-05",
+     "doi": "10.1007/s10103-022-03518-y"
+    },
+    "xml_path": "prisma-pmc/PMC9148274.xml",
+    "sha256": "c4b0e893cd64b1a5bf04dfcd3e8014447a8028bdc590bf37389bde5e2f7741e1"
+   },
+   "10.1007/s11065-023-09625-z": {
+    "doi": "10.1007/s11065-023-09625-z",
+    "pmcid": "PMC11606985",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2023-11-13",
+     "doi": "10.1007/s11065-023-09625-z"
+    },
+    "xml_path": "prisma-pmc/PMC11606985.xml",
+    "sha256": "1fa2e02b71fcf9d222b33a812c06a49a8662e51209401bb0264a72320cdb0875"
+   },
+   "10.1007/s40279-021-01627-2": {
+    "doi": "10.1007/s40279-021-01627-2",
+    "pmcid": "PMC9213388",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-01-13",
+     "doi": "10.1007/s40279-021-01627-2"
+    },
+    "xml_path": "prisma-pmc/PMC9213388.xml",
+    "sha256": "25cb8651afeb3112a5fdd9eda116d5210fb35a825269621676e30304067888ca"
+   },
+   "10.1007/s40477-022-00684-1": {
+    "doi": "10.1007/s40477-022-00684-1",
+    "pmcid": "PMC10468470",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2022-05-06",
+     "doi": "10.1007/s40477-022-00684-1"
+    },
+    "xml_path": "prisma-pmc/PMC10468470.xml",
+    "sha256": "827c4b9e28ebea49b55ec82abc98784b66d1aed7a80c3012b453b534116c1c77"
+   },
+   "10.1016/j.ajem.2021.05.007": {
+    "doi": "10.1016/j.ajem.2021.05.007",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.ajem.2023.05.027": {
+    "doi": "10.1016/j.ajem.2023.05.027",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.arrct.2020.100065": {
+    "doi": "10.1016/j.arrct.2020.100065",
+    "pmcid": "PMC7853376",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2020",
+     "firstPublicationDate": "2020-06-20",
+     "doi": "10.1016/j.arrct.2020.100065"
+    },
+    "xml_path": "prisma-pmc/PMC7853376.xml",
+    "sha256": "1c114b18048fc8e7a28f89eca235e7f6d9756d227b098140d4a470b6fbf112b3"
+   },
+   "10.1016/j.ctim.2021.102725": {
+    "doi": "10.1016/j.ctim.2021.102725",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.ctim.2022.102809": {
+    "doi": "10.1016/j.ctim.2022.102809",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.ctim.2022.102811": {
+    "doi": "10.1016/j.ctim.2022.102811",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.ctim.2022.102833": {
+    "doi": "10.1016/j.ctim.2022.102833",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.ctim.2022.102882": {
+    "doi": "10.1016/j.ctim.2022.102882",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.ebiom.2024.105091": {
+    "doi": "10.1016/j.ebiom.2024.105091",
+    "pmcid": "PMC11002812",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-04-05",
+     "doi": "10.1016/j.ebiom.2024.105091"
+    },
+    "xml_path": "prisma-pmc/PMC11002812.xml",
+    "sha256": "3fcf5030145b25c7f9aadac3e5fa09b1d110e13191a97812643275a80b730165"
+   },
+   "10.1016/j.eclinm.2021.101193": {
+    "doi": "10.1016/j.eclinm.2021.101193",
+    "pmcid": "PMC8741480",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-01-03",
+     "doi": "10.1016/j.eclinm.2021.101193"
+    },
+    "xml_path": "prisma-pmc/PMC8741480.xml",
+    "sha256": "329e7ce390d1281c726b5ceccb64f6e372dbda564c35cb8bb23043e335d2d9db"
+   },
+   "10.1016/j.heliyon.2022.e10986": {
+    "doi": "10.1016/j.heliyon.2022.e10986",
+    "pmcid": "PMC9568842",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-10-08",
+     "doi": "10.1016/j.heliyon.2022.e10986"
+    },
+    "xml_path": "prisma-pmc/PMC9568842.xml",
+    "sha256": "b846feabe45ddf5f84e3c395bcabae5855c4318e947d9981948b79e6c3b96fc2"
+   },
+   "10.1016/j.heliyon.2022.e12695": {
+    "doi": "10.1016/j.heliyon.2022.e12695",
+    "pmcid": "PMC9849940",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2022-12-29",
+     "doi": "10.1016/j.heliyon.2022.e12695"
+    },
+    "xml_path": "prisma-pmc/PMC9849940.xml",
+    "sha256": "406493c94679bb50a9f20b3653500b80c89a6bc8cfe9282e3c542fc0f052f238"
+   },
+   "10.1016/j.jbmt.2022.09.028": {
+    "doi": "10.1016/j.jbmt.2022.09.028",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.jpedsurg.2022.11.017": {
+    "doi": "10.1016/j.jpedsurg.2022.11.017",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.jseint.2022.11.002": {
+    "doi": "10.1016/j.jseint.2022.11.002",
+    "pmcid": "PMC9998734",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2022-12-10",
+     "doi": "10.1016/j.jseint.2022.11.002"
+    },
+    "xml_path": "prisma-pmc/PMC9998734.xml",
+    "sha256": "3025cad805096f55af6e8d10e1b8eeb140bb8c9709cf558a16f3f148eb35ccee"
+   },
+   "10.1016/j.pmn.2022.10.003": {
+    "doi": "10.1016/j.pmn.2022.10.003",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1016/j.xagr.2022.100123": {
+    "doi": "10.1016/j.xagr.2022.100123",
+    "pmcid": "PMC9664020",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-10-21",
+     "doi": "10.1016/j.xagr.2022.100123"
+    },
+    "xml_path": "prisma-pmc/PMC9664020.xml",
+    "sha256": "10df42b7d3e19055b06f2f866a92b6ffa6b458b9e3a2faccfbce9bf33e1f7c55"
+   },
+   "10.1017/s2045796022000300": {
+    "doi": "10.1017/s2045796022000300",
+    "pmcid": "PMC9281491",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-07-11",
+     "doi": "10.1017/s2045796022000300"
+    },
+    "xml_path": "prisma-pmc/PMC9281491.xml",
+    "sha256": "9bc8b5b3ee2017edeb626bf15a78a134d24229b9eefff123d6f8694739bbe29f"
+   },
+   "10.1080/07853890.2022.2140453": {
+    "doi": "10.1080/07853890.2022.2140453",
+    "pmcid": "PMC9639467",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-12-01",
+     "doi": "10.1080/07853890.2022.2140453"
+    },
+    "xml_path": "prisma-pmc/PMC9639467.xml",
+    "sha256": "522a5a63060e985ee60863744213d53ebf3fdf9d2dd2d8164068f6c22bab4952"
+   },
+   "10.1097/md.0000000000019062": {
+    "doi": "10.1097/md.0000000000019062",
+    "pmcid": "PMC7015581",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2020",
+     "firstPublicationDate": "2020-02-01",
+     "doi": "10.1097/md.0000000000019062"
+    },
+    "xml_path": "prisma-pmc/PMC7015581.xml",
+    "sha256": "305ea49eab448107186b1a0360c73491644ed94e5088679ca602acdda7f76e64"
+   },
+   "10.1097/md.0000000000024166": {
+    "doi": "10.1097/md.0000000000024166",
+    "pmcid": "PMC7939162",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-03-01",
+     "doi": "10.1097/md.0000000000024166"
+    },
+    "xml_path": "prisma-pmc/PMC7939162.xml",
+    "sha256": "f9d51f6bbe895533da89eecd25bbae3c7196ed03ab7812d03b79f13d616711bf"
+   },
+   "10.1097/md.0000000000028090": {
+    "doi": "10.1097/md.0000000000028090",
+    "pmcid": "PMC9575722",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-10-01",
+     "doi": "10.1097/md.0000000000028090"
+    },
+    "xml_path": "prisma-pmc/PMC9575722.xml",
+    "sha256": "bd2e8403e79a63c1e346405936f38b61b27814cb003cb521f78c9a546ad2f8ce"
+   },
+   "10.1097/md.0000000000032247": {
+    "doi": "10.1097/md.0000000000032247",
+    "pmcid": "PMC9771204",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-12-01",
+     "doi": "10.1097/md.0000000000032247"
+    },
+    "xml_path": "prisma-pmc/PMC9771204.xml",
+    "sha256": "620414865eba4c41e3396185c89e52dcb523a0fa25594dc459af1110ab01394f"
+   },
+   "10.1097/md.0000000000033018": {
+    "doi": "10.1097/md.0000000000033018",
+    "pmcid": "PMC9981398",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-03-01",
+     "doi": "10.1097/md.0000000000033018"
+    },
+    "xml_path": "prisma-pmc/PMC9981398.xml",
+    "sha256": "82f99de34aed14afb98bde288bd9860c2dde8ff72818a8efbfc739a3bdb088f3"
+   },
+   "10.1097/md.0000000000037324": {
+    "doi": "10.1097/md.0000000000037324",
+    "pmcid": "PMC11309731",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-02-01",
+     "doi": "10.1097/md.0000000000037324"
+    },
+    "xml_path": "prisma-pmc/PMC11309731.xml",
+    "sha256": "8be91078faf9a8562e2f16cbb10489fe3355a24d8efb00917d8ed3ea885c187e"
+   },
+   "10.1097/md.0000000000038403": {
+    "doi": "10.1097/md.0000000000038403",
+    "pmcid": "PMC11155524",
+    "epmc": null,
+    "xml_path": "prisma-pmc/PMC11155524.xml",
+    "sha256": "d19156004cbdf0cd5a3f3a8d5011cd93ee3fa07b3e452d02a1df52f895ff3a1a"
+   },
+   "10.1111/acem.14457": {
+    "doi": "10.1111/acem.14457",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1111/acem.14790": {
+    "doi": "10.1111/acem.14790",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1136/bmjopen-2019-036089": {
+    "doi": "10.1136/bmjopen-2019-036089",
+    "pmcid": "PMC7282413",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2020",
+     "firstPublicationDate": "2020-06-07",
+     "doi": "10.1136/bmjopen-2019-036089"
+    },
+    "xml_path": "prisma-pmc/PMC7282413.xml",
+    "sha256": "ef695ec80771da86d1d947a6aa5a0bf332154d2e0b8a8ca4945ca2b5945b6d80"
+   },
+   "10.1136/bmjopen-2022-069966": {
+    "doi": "10.1136/bmjopen-2022-069966",
+    "pmcid": "PMC10347518",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-07-11",
+     "doi": "10.1136/bmjopen-2022-069966"
+    },
+    "xml_path": "prisma-pmc/PMC10347518.xml",
+    "sha256": "989a0b3e8c639efd7032ba562a251ba03f2339f57bd882e8032aa596b4c7f9ba"
+   },
+   "10.1136/bmjresp-2021-000948": {
+    "doi": "10.1136/bmjresp-2021-000948",
+    "pmcid": "PMC8422488",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-09-01",
+     "doi": "10.1136/bmjresp-2021-000948"
+    },
+    "xml_path": "prisma-pmc/PMC8422488.xml",
+    "sha256": "243501477048c56a8067028f4593080b6a25cd0e4c815ecc3604d0df51ec01f0"
+   },
+   "10.1155/2020/5816717": {
+    "doi": "10.1155/2020/5816717",
+    "pmcid": "PMC7036136",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2020",
+     "firstPublicationDate": "2020-02-11",
+     "doi": "10.1155/2020/5816717"
+    },
+    "xml_path": "prisma-pmc/PMC7036136.xml",
+    "sha256": "88aaecf88500f63479890cdc04c8473df7136a1c50ef79658f84caece9d2452d"
+   },
+   "10.1155/2020/6174936": {
+    "doi": "10.1155/2020/6174936",
+    "pmcid": "PMC7411485",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2020",
+     "firstPublicationDate": "2020-07-28",
+     "doi": "10.1155/2020/6174936"
+    },
+    "xml_path": "prisma-pmc/PMC7411485.xml",
+    "sha256": "f2b8eb09206518929d0ec465c25d54fc92413f743bbab694ca05c3fb02a484ec"
+   },
+   "10.1155/2021/4558279": {
+    "doi": "10.1155/2021/4558279",
+    "pmcid": "PMC8612794",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-11-17",
+     "doi": "10.1155/2021/4558279"
+    },
+    "xml_path": "prisma-pmc/PMC8612794.xml",
+    "sha256": "3edb0079dc923e383979b3bb4512f07790fec208c31e65733ff67c35c2542a63"
+   },
+   "10.1155/2021/5937250": {
+    "doi": "10.1155/2021/5937250",
+    "pmcid": "PMC8617566",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-11-15",
+     "doi": "10.1155/2021/5937250"
+    },
+    "xml_path": "prisma-pmc/PMC8617566.xml",
+    "sha256": "b0356ff9ae08b7987526ce4ba16e431c4aa3e058fb663ff58d61ef9e88ac2430"
+   },
+   "10.1155/2021/6679153": {
+    "doi": "10.1155/2021/6679153",
+    "pmcid": "PMC8360724",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-08-05",
+     "doi": "10.1155/2021/6679153"
+    },
+    "xml_path": "prisma-pmc/PMC8360724.xml",
+    "sha256": "8c36a20a9cdac8351d77dba478cf593875085529736ad0025a0e2b561ac8043e"
+   },
+   "10.1155/2021/7586338": {
+    "doi": "10.1155/2021/7586338",
+    "pmcid": "PMC8612789",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-11-17",
+     "doi": "10.1155/2021/7586338"
+    },
+    "xml_path": "prisma-pmc/PMC8612789.xml",
+    "sha256": "1dd87d1b045f063397772006f8cd0c408a20eb9aedd255d0caf90dbd31c72ed1"
+   },
+   "10.1155/2022/2759977": {
+    "doi": "10.1155/2022/2759977",
+    "pmcid": "PMC8843943",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-02-07",
+     "doi": "10.1155/2022/2759977"
+    },
+    "xml_path": "prisma-pmc/PMC8843943.xml",
+    "sha256": "355e8f7adb80440d45038331b81f0baae63295a4d56ce089375a464e8da31d4e"
+   },
+   "10.1155/2022/4133237": {
+    "doi": "10.1155/2022/4133237",
+    "pmcid": "PMC9122671",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-03-28",
+     "doi": "10.1155/2022/4133237"
+    },
+    "xml_path": "prisma-pmc/PMC9122671.xml",
+    "sha256": "bf2a406bb20fb9866e02e1d4fd8a35bb9fcd40ef1f94b3fa40b328957dffe39c"
+   },
+   "10.1155/2022/5670303": {
+    "doi": "10.1155/2022/5670303",
+    "pmcid": "PMC9239808",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-06-21",
+     "doi": "10.1155/2022/5670303"
+    },
+    "xml_path": "prisma-pmc/PMC9239808.xml",
+    "sha256": "49c717aa17555cd534bf3379d0cccebb9ef9ab9169650bb2d4d74ee1242e3504"
+   },
+   "10.1155/2022/6151206": {
+    "doi": "10.1155/2022/6151206",
+    "pmcid": "PMC9054406",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-04-22",
+     "doi": "10.1155/2022/6151206"
+    },
+    "xml_path": "prisma-pmc/PMC9054406.xml",
+    "sha256": "22a62be7942ff30a6e53b25a400d279a80e68b806397f924fda4de6ac8f7a9ff"
+   },
+   "10.1155/2022/6297484": {
+    "doi": "10.1155/2022/6297484",
+    "pmcid": "PMC9417762",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-08-19",
+     "doi": "10.1155/2022/6297484"
+    },
+    "xml_path": "prisma-pmc/PMC9417762.xml",
+    "sha256": "266777d185d2758fbd9816b40db2e6e53f22effaa2ece39240ef777b9c453750"
+   },
+   "10.1155/2022/8490462": {
+    "doi": "10.1155/2022/8490462",
+    "pmcid": "PMC9259292",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-06-29",
+     "doi": "10.1155/2022/8490462"
+    },
+    "xml_path": "prisma-pmc/PMC9259292.xml",
+    "sha256": "ca86520cc831a14542bf6f3e90728f849a70845aad73a2bb0e3882b529c57791"
+   },
+   "10.1159/000526470": {
+    "doi": "10.1159/000526470",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.1177/03000605221134467": {
+    "doi": "10.1177/03000605221134467",
+    "pmcid": "PMC9720824",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-11-01",
+     "doi": "10.1177/03000605221134467"
+    },
+    "xml_path": "prisma-pmc/PMC9720824.xml",
+    "sha256": "def0016d583ffd5f6dc484a476e92b1bfa06fa50df2046c85ae9b81c70b5eb7d"
+   },
+   "10.1177/20552076241256861": {
+    "doi": "10.1177/20552076241256861",
+    "pmcid": "PMC11146002",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-01-01",
+     "doi": "10.1177/20552076241256861"
+    },
+    "xml_path": "prisma-pmc/PMC11146002.xml",
+    "sha256": "ffc76d9546dcc02ea8a878ee4dba29d1c7bc34b22738b694ab9e1d2563ad98b4"
+   },
+   "10.1186/s12245-021-00344-x": {
+    "doi": "10.1186/s12245-021-00344-x",
+    "pmcid": "PMC8042972",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-04-13",
+     "doi": "10.1186/s12245-021-00344-x"
+    },
+    "xml_path": "prisma-pmc/PMC8042972.xml",
+    "sha256": "95e5ae73363334c5d30dc66c93e812855bc7464e63f81554b9e180b55165ae61"
+   },
+   "10.1186/s12873-020-00398-9": {
+    "doi": "10.1186/s12873-020-00398-9",
+    "pmcid": "PMC7845034",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-01-29",
+     "doi": "10.1186/s12873-020-00398-9"
+    },
+    "xml_path": "prisma-pmc/PMC7845034.xml",
+    "sha256": "efdad1a6c3a60afc9a91e48d4551b39cabc3cc1bac127162ce3a370d82cefb11"
+   },
+   "10.1186/s12873-022-00568-x": {
+    "doi": "10.1186/s12873-022-00568-x",
+    "pmcid": "PMC8785536",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-01-24",
+     "doi": "10.1186/s12873-022-00568-x"
+    },
+    "xml_path": "prisma-pmc/PMC8785536.xml",
+    "sha256": "0f1c4104bae5f9f3965b976aaeb10509f119c4aa5d445f013aedb26e5f2a96b6"
+   },
+   "10.1186/s12891-021-04397-0": {
+    "doi": "10.1186/s12891-021-04397-0",
+    "pmcid": "PMC8310609",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-07-24",
+     "doi": "10.1186/s12891-021-04397-0"
+    },
+    "xml_path": "prisma-pmc/PMC8310609.xml",
+    "sha256": "ebe311839dd40d3ccfc75d725908e5d69b9f377f562be644af7b2c138f75ae0c"
+   },
+   "10.1186/s12891-022-05270-4": {
+    "doi": "10.1186/s12891-022-05270-4",
+    "pmcid": "PMC8976404",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-04-02",
+     "doi": "10.1186/s12891-022-05270-4"
+    },
+    "xml_path": "prisma-pmc/PMC8976404.xml",
+    "sha256": "f9ab24b2362aaf3030ca7a5b04ff5c8c8368c11d02f35d16ad4fee32f987ee6a"
+   },
+   "10.1186/s12891-024-07220-8": {
+    "doi": "10.1186/s12891-024-07220-8",
+    "pmcid": "PMC10983729",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-04-01",
+     "doi": "10.1186/s12891-024-07220-8"
+    },
+    "xml_path": "prisma-pmc/PMC10983729.xml",
+    "sha256": "d2963d8fd317f89063b690637b8a7b86992183d7b8cf39641ae07689ed604fac"
+   },
+   "10.1186/s12891-024-07676-8": {
+    "doi": "10.1186/s12891-024-07676-8",
+    "pmcid": "PMC11245794",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-07-13",
+     "doi": "10.1186/s12891-024-07676-8"
+    },
+    "xml_path": "prisma-pmc/PMC11245794.xml",
+    "sha256": "901a3be8338324c545dd66458c5ffe83faad4a904fb0fede76537864bb67e95e"
+   },
+   "10.1186/s12984-022-01058-8": {
+    "doi": "10.1186/s12984-022-01058-8",
+    "pmcid": "PMC9306153",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-07-21",
+     "doi": "10.1186/s12984-022-01058-8"
+    },
+    "xml_path": "prisma-pmc/PMC9306153.xml",
+    "sha256": "66d36bc60652c80f74250f1ca53c7f60041e6d5c16e1259d40af5ac11c9050da"
+   },
+   "10.1186/s12984-023-01129-4": {
+    "doi": "10.1186/s12984-023-01129-4",
+    "pmcid": "PMC9837916",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-01-12",
+     "doi": "10.1186/s12984-023-01129-4"
+    },
+    "xml_path": "prisma-pmc/PMC9837916.xml",
+    "sha256": "bbf66c8dc8b09910838d1cba729b1fc28d9544341fbeb8ae8d9bb695ef1c3e0e"
+   },
+   "10.1186/s12984-023-01266-w": {
+    "doi": "10.1186/s12984-023-01266-w",
+    "pmcid": "PMC10594930",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-10-24",
+     "doi": "10.1186/s12984-023-01266-w"
+    },
+    "xml_path": "prisma-pmc/PMC10594930.xml",
+    "sha256": "e2d389b95751e0e32afbcaa4c85bf3b3422afbae7fc8fc5699660e91236cafea"
+   },
+   "10.1186/s13017-021-00360-5": {
+    "doi": "10.1186/s13017-021-00360-5",
+    "pmcid": "PMC7992835",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-03-25",
+     "doi": "10.1186/s13017-021-00360-5"
+    },
+    "xml_path": "prisma-pmc/PMC7992835.xml",
+    "sha256": "a4a4aff0629294a19b8068660942db56ad537e18ab7dbce0edff5ed34b42c338"
+   },
+   "10.1186/s13017-021-00386-9": {
+    "doi": "10.1186/s13017-021-00386-9",
+    "pmcid": "PMC8358549",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-08-12",
+     "doi": "10.1186/s13017-021-00386-9"
+    },
+    "xml_path": "prisma-pmc/PMC8358549.xml",
+    "sha256": "89e62a728eb72b9cbe712b0e8152cebc69d94cc523761758a7233ac457c61338"
+   },
+   "10.1186/s13017-021-00391-y": {
+    "doi": "10.1186/s13017-021-00391-y",
+    "pmcid": "PMC8419906",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-09-06",
+     "doi": "10.1186/s13017-021-00391-y"
+    },
+    "xml_path": "prisma-pmc/PMC8419906.xml",
+    "sha256": "338bd6ca0552fb1f65a4163084f338b281c1b96e2a24602ea71d599760d2a522"
+   },
+   "10.1186/s13017-022-00431-1": {
+    "doi": "10.1186/s13017-022-00431-1",
+    "pmcid": "PMC9137214",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-05-26",
+     "doi": "10.1186/s13017-022-00431-1"
+    },
+    "xml_path": "prisma-pmc/PMC9137214.xml",
+    "sha256": "00a85d3e78870ebb5ab872d7422a6e27fa1535012df50b94c93881cec6db743c"
+   },
+   "10.1186/s13017-023-00487-7": {
+    "doi": "10.1186/s13017-023-00487-7",
+    "pmcid": "PMC10012735",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-03-14",
+     "doi": "10.1186/s13017-023-00487-7"
+    },
+    "xml_path": "prisma-pmc/PMC10012735.xml",
+    "sha256": "2d0eeaff8cb54be55b485c2740db92c8eefa0b684545e962d6b99bbd767d8068"
+   },
+   "10.1186/s13017-023-00490-y": {
+    "doi": "10.1186/s13017-023-00490-y",
+    "pmcid": "PMC10040118",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-03-25",
+     "doi": "10.1186/s13017-023-00490-y"
+    },
+    "xml_path": "prisma-pmc/PMC10040118.xml",
+    "sha256": "d1672450ca5df651c37f57a17634e9a7626dcf213404a8268e95136191bfc794"
+   },
+   "10.1186/s13017-023-00496-6": {
+    "doi": "10.1186/s13017-023-00496-6",
+    "pmcid": "PMC10061899",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-03-29",
+     "doi": "10.1186/s13017-023-00496-6"
+    },
+    "xml_path": "prisma-pmc/PMC10061899.xml",
+    "sha256": "c2ae4fb3857b2a1229d13be5f88ca14cf7a4c4f4e1402e159ea472704fc30f70"
+   },
+   "10.1186/s13017-023-00497-5": {
+    "doi": "10.1186/s13017-023-00497-5",
+    "pmcid": "PMC10061696",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-03-30",
+     "doi": "10.1186/s13017-023-00497-5"
+    },
+    "xml_path": "prisma-pmc/PMC10061696.xml",
+    "sha256": "8bf221f3723845bbf63c88569676f7cc0b4c9b63e56a49db594f6d12d12670f3"
+   },
+   "10.1186/s13017-023-00498-4": {
+    "doi": "10.1186/s13017-023-00498-4",
+    "pmcid": "PMC10111768",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-04-17",
+     "doi": "10.1186/s13017-023-00498-4"
+    },
+    "xml_path": "prisma-pmc/PMC10111768.xml",
+    "sha256": "bf09d4590a0803c2d74c2b846b069cf2b4f5773b05802038449545e678e5be7f"
+   },
+   "10.1186/s13018-022-02946-4": {
+    "doi": "10.1186/s13018-022-02946-4",
+    "pmcid": "PMC8811995",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-02-02",
+     "doi": "10.1186/s13018-022-02946-4"
+    },
+    "xml_path": "prisma-pmc/PMC8811995.xml",
+    "sha256": "4e1091afb1a2471cb2ede633f6ff88e0cc8f9d8b33026fdbc3c81f4bd3f703cb"
+   },
+   "10.1186/s13018-024-04798-6": {
+    "doi": "10.1186/s13018-024-04798-6",
+    "pmcid": "PMC11110294",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-05-21",
+     "doi": "10.1186/s13018-024-04798-6"
+    },
+    "xml_path": "prisma-pmc/PMC11110294.xml",
+    "sha256": "0a25659be792ce53a57c64db1a095fc4323a76a46addb96d8e0bf994a7b775fa"
+   },
+   "10.1186/s13018-024-04962-y": {
+    "doi": "10.1186/s13018-024-04962-y",
+    "pmcid": "PMC11316363",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-08-10",
+     "doi": "10.1186/s13018-024-04962-y"
+    },
+    "xml_path": "prisma-pmc/PMC11316363.xml",
+    "sha256": "9f09285125ffb2416e2ded653d9b2e01d7d3e7f6d5007eabab572c0283c31827"
+   },
+   "10.1186/s13049-021-00956-5": {
+    "doi": "10.1186/s13049-021-00956-5",
+    "pmcid": "PMC8474891",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-09-26",
+     "doi": "10.1186/s13049-021-00956-5"
+    },
+    "xml_path": "prisma-pmc/PMC8474891.xml",
+    "sha256": "d740561256a6602fd4a9bd9fcdb65fc238132f9e7e3ea95912a7f5f8bb5cd455"
+   },
+   "10.1186/s13049-022-01015-3": {
+    "doi": "10.1186/s13049-022-01015-3",
+    "pmcid": "PMC9013977",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-04-18",
+     "doi": "10.1186/s13049-022-01015-3"
+    },
+    "xml_path": "prisma-pmc/PMC9013977.xml",
+    "sha256": "37ab0f2d7859063b661536b4f6b230683122902f8b6ff8bd7d439c1e014aa489"
+   },
+   "10.1186/s13049-023-01093-x": {
+    "doi": "10.1186/s13049-023-01093-x",
+    "pmcid": "PMC10280979",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-06-19",
+     "doi": "10.1186/s13049-023-01093-x"
+    },
+    "xml_path": "prisma-pmc/PMC10280979.xml",
+    "sha256": "802ef9112a62439fa8ceb0d7d8d3d7385a75d06f4f298428b3caf4a3213a7baa"
+   },
+   "10.21037/apm-20-1484": {
+    "doi": "10.21037/apm-20-1484",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.21037/apm-21-2231": {
+    "doi": "10.21037/apm-21-2231",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.21037/apm-21-2404": {
+    "doi": "10.21037/apm-21-2404",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.21037/apm-21-2507": {
+    "doi": "10.21037/apm-21-2507",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.21037/apm-21-3048": {
+    "doi": "10.21037/apm-21-3048",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.21037/tp-21-457": {
+    "doi": "10.21037/tp-21-457",
+    "pmcid": "PMC8649587",
+    "epmc": {
+     "license": "cc by-nc-nd",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-11-01",
+     "doi": "10.21037/tp-21-457"
+    },
+    "xml_path": "prisma-pmc/PMC8649587.xml",
+    "sha256": "07fcb085fe4422775118c243627d7cae568b33f214975f4d912d04d13210381c"
+   },
+   "10.2217/nmt-2021-0056": {
+    "doi": "10.2217/nmt-2021-0056",
+    "pmcid": null,
+    "epmc": null
+   },
+   "10.30773/pi.2019.0229": {
+    "doi": "10.30773/pi.2019.0229",
+    "pmcid": "PMC7265021",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2020",
+     "firstPublicationDate": "2020-05-08",
+     "doi": "10.30773/pi.2019.0229"
+    },
+    "xml_path": "prisma-pmc/PMC7265021.xml",
+    "sha256": "3410de4a5c88d178c4b8a8227d1e4f6b479e852a1c49a6cfae14d99a092b4a7b"
+   },
+   "10.3389/fendo.2024.1347399": {
+    "doi": "10.3389/fendo.2024.1347399",
+    "pmcid": "PMC11002232",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-03-26",
+     "doi": "10.3389/fendo.2024.1347399"
+    },
+    "xml_path": "prisma-pmc/PMC11002232.xml",
+    "sha256": "d6490fc189c7d34c2c10d4ef774a410c6cbf5354639a3099a57131fb554ca3eb"
+   },
+   "10.3389/fmed.2022.920062": {
+    "doi": "10.3389/fmed.2022.920062",
+    "pmcid": "PMC9616118",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-10-14",
+     "doi": "10.3389/fmed.2022.920062"
+    },
+    "xml_path": "prisma-pmc/PMC9616118.xml",
+    "sha256": "ab3f888e7c8de7b12ad89f4804c9f4756692828902eb2812a6d60d8e7e9c5ae0"
+   },
+   "10.3389/fneur.2022.918956": {
+    "doi": "10.3389/fneur.2022.918956",
+    "pmcid": "PMC9345505",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-07-19",
+     "doi": "10.3389/fneur.2022.918956"
+    },
+    "xml_path": "prisma-pmc/PMC9345505.xml",
+    "sha256": "db6b26f26f25b3a9cdd71f85c9612ef8b77b1d666a895e72dcea203e714babeb"
+   },
+   "10.3389/fneur.2022.942597": {
+    "doi": "10.3389/fneur.2022.942597",
+    "pmcid": "PMC9428153",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-08-17",
+     "doi": "10.3389/fneur.2022.942597"
+    },
+    "xml_path": "prisma-pmc/PMC9428153.xml",
+    "sha256": "b9b277d13843dd54e70e90bf1d80b85eeeed539e99050cebcc6088d346ccd988"
+   },
+   "10.3389/fnhum.2022.969036": {
+    "doi": "10.3389/fnhum.2022.969036",
+    "pmcid": "PMC9426300",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-08-16",
+     "doi": "10.3389/fnhum.2022.969036"
+    },
+    "xml_path": "prisma-pmc/PMC9426300.xml",
+    "sha256": "3669335e2186f3249f92ff4ab37f7b363370f3580a6f3b47cf92156bff7c878f"
+   },
+   "10.3389/fnins.2022.949575": {
+    "doi": "10.3389/fnins.2022.949575",
+    "pmcid": "PMC9381818",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-08-03",
+     "doi": "10.3389/fnins.2022.949575"
+    },
+    "xml_path": "prisma-pmc/PMC9381818.xml",
+    "sha256": "86a6b6f97884c98402f4497aeb38906327fe3c489acb9899d6485f27dd68fae5"
+   },
+   "10.3389/fphar.2023.1122842": {
+    "doi": "10.3389/fphar.2023.1122842",
+    "pmcid": "PMC10285394",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-06-08",
+     "doi": "10.3389/fphar.2023.1122842"
+    },
+    "xml_path": "prisma-pmc/PMC10285394.xml",
+    "sha256": "d3ce85e249a1d69236568ab80355b9d6d561c831ebc1a8c370d30c4151c40b87"
+   },
+   "10.3390/arm91040026": {
+    "doi": "10.3390/arm91040026",
+    "pmcid": "PMC10451922",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-08-10",
+     "doi": "10.3390/arm91040026"
+    },
+    "xml_path": "prisma-pmc/PMC10451922.xml",
+    "sha256": "4113728afd12a586985d48abae4f1b91e479e1d3b53989cd1e3b8a41e8fa7d75"
+   },
+   "10.3390/brainsci12070836": {
+    "doi": "10.3390/brainsci12070836",
+    "pmcid": "PMC9312973",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-06-27",
+     "doi": "10.3390/brainsci12070836"
+    },
+    "xml_path": "prisma-pmc/PMC9312973.xml",
+    "sha256": "722c4e95ad06434ce820fe1328913231a01275009452cf9161b8deab5c94a6f7"
+   },
+   "10.3390/cancers14174133": {
+    "doi": "10.3390/cancers14174133",
+    "pmcid": "PMC9454975",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-08-26",
+     "doi": "10.3390/cancers14174133"
+    },
+    "xml_path": "prisma-pmc/PMC9454975.xml",
+    "sha256": "e2b5798566e7f715dbc7ebd6651e6529a0e68ce8d1dd493902c62b0b427ae0b9"
+   },
+   "10.3390/children8100868": {
+    "doi": "10.3390/children8100868",
+    "pmcid": "PMC8534581",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-09-29",
+     "doi": "10.3390/children8100868"
+    },
+    "xml_path": "prisma-pmc/PMC8534581.xml",
+    "sha256": "d73dafa3a8c7493dbf964d53cdec91d7aa4f39eb458f7dd44713c192761d25b6"
+   },
+   "10.3390/diagnostics12071598": {
+    "doi": "10.3390/diagnostics12071598",
+    "pmcid": "PMC9316964",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-06-30",
+     "doi": "10.3390/diagnostics12071598"
+    },
+    "xml_path": "prisma-pmc/PMC9316964.xml",
+    "sha256": "7a1f9f06cc4ad2bbf29a88149b509611de4bb7a15ccf3884661a2a85409a0035"
+   },
+   "10.3390/diagnostics12122910": {
+    "doi": "10.3390/diagnostics12122910",
+    "pmcid": "PMC9776732",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-11-23",
+     "doi": "10.3390/diagnostics12122910"
+    },
+    "xml_path": "prisma-pmc/PMC9776732.xml",
+    "sha256": "50d28873e46f4be021bce2dc5752f0101e4c0698a26a77eba84eaf8312633630"
+   },
+   "10.3390/healthcare12060655": {
+    "doi": "10.3390/healthcare12060655",
+    "pmcid": "PMC10969943",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-03-14",
+     "doi": "10.3390/healthcare12060655"
+    },
+    "xml_path": "prisma-pmc/PMC10969943.xml",
+    "sha256": "72469a146402bc77b33320b8dad24cc64de7c18ce101892e01679eac1aeb9747"
+   },
+   "10.3390/ijerph18126273": {
+    "doi": "10.3390/ijerph18126273",
+    "pmcid": "PMC8296019",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-06-10",
+     "doi": "10.3390/ijerph18126273"
+    },
+    "xml_path": "prisma-pmc/PMC8296019.xml",
+    "sha256": "a5f47b8da150a150bba97e9dd9a582670b4d866db7ff4bd1da3c682433cd3c82"
+   },
+   "10.3390/ijerph182111663": {
+    "doi": "10.3390/ijerph182111663",
+    "pmcid": "PMC8583600",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-11-06",
+     "doi": "10.3390/ijerph182111663"
+    },
+    "xml_path": "prisma-pmc/PMC8583600.xml",
+    "sha256": "ebfd4cc02c1711edf27060fd60e3bd6f562c07e6f1e944bae13ce031b09238e4"
+   },
+   "10.3390/ijerph19020972": {
+    "doi": "10.3390/ijerph19020972",
+    "pmcid": "PMC8776086",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-01-15",
+     "doi": "10.3390/ijerph19020972"
+    },
+    "xml_path": "prisma-pmc/PMC8776086.xml",
+    "sha256": "785e38a4ae12743f04d9a7caa582a8ebdefd2888effab7b1969f123c70506903"
+   },
+   "10.3390/ijerph19074199": {
+    "doi": "10.3390/ijerph19074199",
+    "pmcid": "PMC8998732",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-04-01",
+     "doi": "10.3390/ijerph19074199"
+    },
+    "xml_path": "prisma-pmc/PMC8998732.xml",
+    "sha256": "08e67e9c7fd9e45179f0576e2635daaf3f2479695d59f9ba38ad75588b6cce0b"
+   },
+   "10.3390/ijerph19095390": {
+    "doi": "10.3390/ijerph19095390",
+    "pmcid": "PMC9099943",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-04-28",
+     "doi": "10.3390/ijerph19095390"
+    },
+    "xml_path": "prisma-pmc/PMC9099943.xml",
+    "sha256": "c885320da4a4f2f65dc0c16f384f9494158de32c3d7c234e8c80cf1a27e034b3"
+   },
+   "10.3390/ijerph19159101": {
+    "doi": "10.3390/ijerph19159101",
+    "pmcid": "PMC9368558",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-07-26",
+     "doi": "10.3390/ijerph19159101"
+    },
+    "xml_path": "prisma-pmc/PMC9368558.xml",
+    "sha256": "2ffd8453bf8f530447e549512ffdac4fe6fcb87ff91f2bf5368f4fefde3d5241"
+   },
+   "10.3390/ijerph192315691": {
+    "doi": "10.3390/ijerph192315691",
+    "pmcid": "PMC9735845",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-11-25",
+     "doi": "10.3390/ijerph192315691"
+    },
+    "xml_path": "prisma-pmc/PMC9735845.xml",
+    "sha256": "ff1f9978f2534b583011236b8dc5b3f554de0cf0c987cd496262fb7c5d71c582"
+   },
+   "10.3390/ijerph20010482": {
+    "doi": "10.3390/ijerph20010482",
+    "pmcid": "PMC9819760",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-12-28",
+     "doi": "10.3390/ijerph20010482"
+    },
+    "xml_path": "prisma-pmc/PMC9819760.xml",
+    "sha256": "61eca58fde2b09b39a7106148b40091c8409b6179277297da4ba0f12121255e3"
+   },
+   "10.3390/jcm10204669": {
+    "doi": "10.3390/jcm10204669",
+    "pmcid": "PMC8538417",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-10-12",
+     "doi": "10.3390/jcm10204669"
+    },
+    "xml_path": "prisma-pmc/PMC8538417.xml",
+    "sha256": "5128446a83179892af3cf391633e5ad50a92d6eb64916a69ef2c6910058eed13"
+   },
+   "10.3390/jcm11071806": {
+    "doi": "10.3390/jcm11071806",
+    "pmcid": "PMC8999801",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-03-24",
+     "doi": "10.3390/jcm11071806"
+    },
+    "xml_path": "prisma-pmc/PMC8999801.xml",
+    "sha256": "4d96f2605f2b4286f6de639e1cc07d69f91f8e4fc38869feb25f5de764d4a1db"
+   },
+   "10.3390/jcm11092297": {
+    "doi": "10.3390/jcm11092297",
+    "pmcid": "PMC9102865",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-04-20",
+     "doi": "10.3390/jcm11092297"
+    },
+    "xml_path": "prisma-pmc/PMC9102865.xml",
+    "sha256": "509d8629685c026a906bbd8214309fbfbad5fbb82ea13d9c7f3d2f64e4ab0d52"
+   },
+   "10.3390/jcm12010064": {
+    "doi": "10.3390/jcm12010064",
+    "pmcid": "PMC9820837",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-12-21",
+     "doi": "10.3390/jcm12010064"
+    },
+    "xml_path": "prisma-pmc/PMC9820837.xml",
+    "sha256": "ed0101020b3cbb4bfcfc17af81c76093169d295f155aaef3421aa7e529dd0091"
+   },
+   "10.3390/jcm13051378": {
+    "doi": "10.3390/jcm13051378",
+    "pmcid": "PMC10932173",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2024",
+     "firstPublicationDate": "2024-02-28",
+     "doi": "10.3390/jcm13051378"
+    },
+    "xml_path": "prisma-pmc/PMC10932173.xml",
+    "sha256": "7772336e5f841074fc6fe97417ab284d05aae3effd718063c1db46f4f0a10a3b"
+   },
+   "10.3390/jfmk8030132": {
+    "doi": "10.3390/jfmk8030132",
+    "pmcid": "PMC10532597",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-09-08",
+     "doi": "10.3390/jfmk8030132"
+    },
+    "xml_path": "prisma-pmc/PMC10532597.xml",
+    "sha256": "454d4e304e748b0a8e0391bc73e4e1efedb1174e5961473146d789432ad6b218"
+   },
+   "10.3390/jpm12020276": {
+    "doi": "10.3390/jpm12020276",
+    "pmcid": "PMC8874573",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-02-14",
+     "doi": "10.3390/jpm12020276"
+    },
+    "xml_path": "prisma-pmc/PMC8874573.xml",
+    "sha256": "4bb1466f3646c8fe814c05640c99d08117a3dcd5a337c056446b248b96d058e2"
+   },
+   "10.3390/ma15093138": {
+    "doi": "10.3390/ma15093138",
+    "pmcid": "PMC9099984",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-04-26",
+     "doi": "10.3390/ma15093138"
+    },
+    "xml_path": "prisma-pmc/PMC9099984.xml",
+    "sha256": "ae335ab3b0892ccaff982812be6a446295aace430ac866812de709e33db63608"
+   },
+   "10.3390/nu13103663": {
+    "doi": "10.3390/nu13103663",
+    "pmcid": "PMC8538965",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-10-19",
+     "doi": "10.3390/nu13103663"
+    },
+    "xml_path": "prisma-pmc/PMC8538965.xml",
+    "sha256": "66268db318ab37a50f72fad32fdc372e8987254d9458edf9d8fc22f1ccae706e"
+   },
+   "10.3390/nu14122403": {
+    "doi": "10.3390/nu14122403",
+    "pmcid": "PMC9228711",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-06-09",
+     "doi": "10.3390/nu14122403"
+    },
+    "xml_path": "prisma-pmc/PMC9228711.xml",
+    "sha256": "cb62c70d4d15912e98723c469e1f177f58b611895dd86a98b7c7c86c9bcf15be"
+   },
+   "10.3390/nu15092116": {
+    "doi": "10.3390/nu15092116",
+    "pmcid": "PMC10180745",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-04-28",
+     "doi": "10.3390/nu15092116"
+    },
+    "xml_path": "prisma-pmc/PMC10180745.xml",
+    "sha256": "f691982bf17983b501d830cf49b79ac61f632e2ae558a41d5b2871c0e29229c4"
+   },
+   "10.3390/ph14121235": {
+    "doi": "10.3390/ph14121235",
+    "pmcid": "PMC8708668",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-11-28",
+     "doi": "10.3390/ph14121235"
+    },
+    "xml_path": "prisma-pmc/PMC8708668.xml",
+    "sha256": "58da2d09aab4ecb6c59e7cdbb5268e90358ea355d25be407bbb79ed5768f224c"
+   },
+   "10.3390/s22249910": {
+    "doi": "10.3390/s22249910",
+    "pmcid": "PMC9785795",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-12-16",
+     "doi": "10.3390/s22249910"
+    },
+    "xml_path": "prisma-pmc/PMC9785795.xml",
+    "sha256": "c7e26a83fbbef3da0db5ee6bff2086224605c33755cb7a4ee9c4fe0a89a951f2"
+   },
+   "10.3390/toxins13060428": {
+    "doi": "10.3390/toxins13060428",
+    "pmcid": "PMC8234518",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-06-18",
+     "doi": "10.3390/toxins13060428"
+    },
+    "xml_path": "prisma-pmc/PMC8234518.xml",
+    "sha256": "97e10ef9b4ab33d7f85a5a3f2bbff69841f784b3d9a7c9b394c59ceaafb190d5"
+   },
+   "10.3390/toxins13090640": {
+    "doi": "10.3390/toxins13090640",
+    "pmcid": "PMC8473399",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-09-10",
+     "doi": "10.3390/toxins13090640"
+    },
+    "xml_path": "prisma-pmc/PMC8473399.xml",
+    "sha256": "64b00e7dd65a4e84f1ff72d30f086300323f95f8aa38d032d020e957f0c4261d"
+   },
+   "10.4081/ejtm.2023.11460": {
+    "doi": "10.4081/ejtm.2023.11460",
+    "pmcid": "PMC10388597",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-06-23",
+     "doi": "10.4081/ejtm.2023.11460"
+    },
+    "xml_path": "prisma-pmc/PMC10388597.xml",
+    "sha256": "c918e32a053eb53f264ffc0e441aedcb34d752231daeaf6893a77dd976342f75"
+   },
+   "10.4093/dmj.2022.0007": {
+    "doi": "10.4093/dmj.2022.0007",
+    "pmcid": "PMC9925155",
+    "epmc": {
+     "license": "cc by-nc",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2022-04-29",
+     "doi": "10.4093/dmj.2022.0007"
+    },
+    "xml_path": "prisma-pmc/PMC9925155.xml",
+    "sha256": "86c804de74b340893df8478b51a93b26347cfe0349cea7dbdc50182ce7f2a54e"
+   },
+   "10.4102/sajp.v78i1.1627": {
+    "doi": "10.4102/sajp.v78i1.1627",
+    "pmcid": "PMC9350530",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2022",
+     "firstPublicationDate": "2022-07-22",
+     "doi": "10.4102/sajp.v78i1.1627"
+    },
+    "xml_path": "prisma-pmc/PMC9350530.xml",
+    "sha256": "61a818029eb014211954cc6c7e2b18654f4edaed9d0cca9081228378bc4ebdd2"
+   },
+   "10.4103/2452-2473.301917": {
+    "doi": "10.4103/2452-2473.301917",
+    "pmcid": "PMC7864130",
+    "epmc": {
+     "license": "cc by-nc-sa",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2020-12-01",
+     "doi": "10.4103/2452-2473.301917"
+    },
+    "xml_path": "prisma-pmc/PMC7864130.xml",
+    "sha256": "d70c39d4a7377e7b79306ba039f71fb9aafa5ca7de6b909e3396121ed9fcece8"
+   },
+   "10.4103/2452-2473.309139": {
+    "doi": "10.4103/2452-2473.309139",
+    "pmcid": "PMC8091999",
+    "epmc": {
+     "license": "cc by-nc-sa",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-02-12",
+     "doi": "10.4103/2452-2473.309139"
+    },
+    "xml_path": "prisma-pmc/PMC8091999.xml",
+    "sha256": "96862e3492707d9f56bf8d0ff22b894dfb751c95677ef5f63c13dab2a15b2bde"
+   },
+   "10.4103/tjem.tjem_229_22": {
+    "doi": "10.4103/tjem.tjem_229_22",
+    "pmcid": "PMC10166294",
+    "epmc": {
+     "license": "cc by-nc-sa",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-01-27",
+     "doi": "10.4103/tjem.tjem_229_22"
+    },
+    "xml_path": "prisma-pmc/PMC10166294.xml",
+    "sha256": "91f538e9462b44dbd46df3da324875ce1da522da601c27bd1cf49164aa373688"
+   },
+   "10.4103/tjem.tjem_355_22": {
+    "doi": "10.4103/tjem.tjem_355_22",
+    "pmcid": "PMC10389098",
+    "epmc": {
+     "license": "cc by-nc-sa",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-06-26",
+     "doi": "10.4103/tjem.tjem_355_22"
+    },
+    "xml_path": "prisma-pmc/PMC10389098.xml",
+    "sha256": "7080e482fe5c68f0648d2a4721930ce03aa71c717e2c4697a524d9dcaab45bb8"
+   },
+   "10.4178/epih.e2021090": {
+    "doi": "10.4178/epih.e2021090",
+    "pmcid": "PMC8920738",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-10-22",
+     "doi": "10.4178/epih.e2021090"
+    },
+    "xml_path": "prisma-pmc/PMC8920738.xml",
+    "sha256": "121df6d29a61243e46a9826b15f3c66462c24a3f62ad19e02c45be8b51ea7621"
+   },
+   "10.5811/westjem.2020.10.47825": {
+    "doi": "10.5811/westjem.2020.10.47825",
+    "pmcid": "PMC7972398",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-02-16",
+     "doi": "10.5811/westjem.2020.10.47825"
+    },
+    "xml_path": "prisma-pmc/PMC7972398.xml",
+    "sha256": "38c8fd5f88cf75d26054881a93348ad90ea02ea1acb243752f98f6033af61dfd"
+   },
+   "10.5811/westjem.2021.3.50932": {
+    "doi": "10.5811/westjem.2021.3.50932",
+    "pmcid": "PMC8328162",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2021",
+     "firstPublicationDate": "2021-07-19",
+     "doi": "10.5811/westjem.2021.3.50932"
+    },
+    "xml_path": "prisma-pmc/PMC8328162.xml",
+    "sha256": "6bf95392f14e3cdcd452b451e1eca39140a7232dd898008cdd2427b7c6217581"
+   },
+   "10.5811/westjem.2023.2.58368": {
+    "doi": "10.5811/westjem.2023.2.58368",
+    "pmcid": "PMC10284511",
+    "epmc": {
+     "license": "cc by",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y",
+     "pubYear": "2023",
+     "firstPublicationDate": "2023-05-09",
+     "doi": "10.5811/westjem.2023.2.58368"
+    },
+    "xml_path": "prisma-pmc/PMC10284511.xml",
+    "sha256": "791c463617c1e33f8386bf89d071567998c778e8750f8404a5548014ec574faa"
+   }
+  }
+ },
+ "scctm_article_licences": {
+  "source": "Europe PMC REST search (resultType=core)",
+  "retrieved_at": "2026-12-07T00:20:43Z",
+  "records": {
+   "PMC3039582": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-02-02",
+    "doi": "10.1186/1745-6215-12-30"
+   },
+   "PMC3045306": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-02-10",
+    "doi": "10.1186/1471-2369-12-8"
+   },
+   "PMC3045905": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-02-14",
+    "doi": "10.1186/1745-6215-12-43"
+   },
+   "PMC3061925": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-03-06",
+    "doi": "10.1186/1745-6215-12-66"
+   },
+   "PMC3117715": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-05-13",
+    "doi": "10.1186/1745-6215-12-123"
+   },
+   "PMC3120681": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-05-11",
+    "doi": "10.1186/1745-6215-12-116"
+   },
+   "PMC3146889": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-06-22",
+    "doi": "10.1186/1471-2393-11-46"
+   },
+   "PMC3148988": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-06-17",
+    "doi": "10.1186/1745-6215-12-154"
+   },
+   "PMC3155829": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-06-30",
+    "doi": "10.1186/1745-6215-12-166"
+   },
+   "PMC3165063": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-07-27",
+    "doi": "10.1016/j.fertnstert.2011.06.062"
+   },
+   "PMC3179718": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-08-17",
+    "doi": "10.1186/1745-6215-12-195"
+   },
+   "PMC3189404": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-09-22",
+    "doi": "10.1186/1475-2840-10-82"
+   },
+   "PMC3192674": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-09-26",
+    "doi": "10.1186/1745-6215-12-211"
+   },
+   "PMC3193523": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-08-08",
+    "doi": "10.1093/gerona/glr123"
+   },
+   "PMC3260439": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-12-06",
+    "doi": "10.1186/1471-2458-11-903"
+   },
+   "PMC3263442": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2011",
+    "firstPublicationDate": "2011-11-18",
+    "doi": "10.2174/18744346011050100111"
+   },
+   "PMC3297520": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-02-08",
+    "doi": "10.1186/1472-6882-12-10"
+   },
+   "PMC3345610": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-04-17",
+    "doi": "10.1155/2012/943198"
+   },
+   "PMC3355035": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-05-17",
+    "doi": "10.1186/1471-2458-12-335"
+   },
+   "PMC3406972": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-06-07",
+    "doi": "10.1186/1471-2393-12-42"
+   },
+   "PMC3407514": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-05-06",
+    "doi": "10.1186/1471-2407-12-170"
+   },
+   "PMC3418177": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-06-18",
+    "doi": "10.1186/1471-2407-12-256"
+   },
+   "PMC3476981": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-04-19",
+    "doi": "10.1186/1471-2474-13-58"
+   },
+   "PMC3481366": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-06-21",
+    "doi": "10.1186/1745-6215-13-87"
+   },
+   "PMC3503643": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-06-29",
+    "doi": "10.1186/1745-6215-13-96"
+   },
+   "PMC3524425": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-12-07",
+    "doi": "10.3346/jkms.2012.27.12.1472"
+   },
+   "PMC3543344": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-12-19",
+    "doi": "10.1186/1745-6215-13-242"
+   },
+   "PMC3567958": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2012",
+    "firstPublicationDate": "2012-10-03",
+    "doi": "10.1186/1745-6215-13-183"
+   },
+   "PMC3625218": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-04-12",
+    "doi": "10.1371/journal.pone.0059449"
+   },
+   "PMC3636795": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-04-18",
+    "doi": "10.1681/asn.2012070719"
+   },
+   "PMC3651718": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-04-03",
+    "doi": "10.1186/1745-6215-14-92"
+   },
+   "PMC3652773": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-03-21",
+    "doi": "10.1186/1745-6215-14-82"
+   },
+   "PMC3661346": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-05-15",
+    "doi": "10.1186/1471-2458-13-474"
+   },
+   "PMC3698942": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-07-02",
+    "doi": "10.1136/bmj.f4132"
+   },
+   "PMC3699393": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-06-28",
+    "doi": "10.1186/1745-6215-14-191"
+   },
+   "PMC3720554": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-07-19",
+    "doi": "10.1186/1471-2458-13-671"
+   },
+   "PMC3727984": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-07-26",
+    "doi": "10.1186/1471-2407-13-360"
+   },
+   "PMC3751729": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-08-13",
+    "doi": "10.1186/1471-244x-13-212"
+   },
+   "PMC3770709": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-09-11",
+    "doi": "10.1371/journal.pone.0074638"
+   },
+   "PMC3781106": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-09-23",
+    "doi": "10.1371/journal.pone.0074537"
+   },
+   "PMC3781531": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-06-04",
+    "doi": "10.2337/dc13-0092"
+   },
+   "PMC3794862": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-10-01",
+    "doi": "10.1371/journal.pmed.1001524"
+   },
+   "PMC3816245": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-10-29",
+    "doi": "10.1136/bmjopen-2013-004049"
+   },
+   "PMC3816864": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-07-11",
+    "doi": "10.2337/dc12-1853"
+   },
+   "PMC3894173": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-01-16",
+    "doi": "10.1371/journal.pntd.0002613"
+   },
+   "PMC3898142": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2011-12-22",
+    "doi": "10.1007/s00592-011-0357-y"
+   },
+   "PMC3973868": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-03-05",
+    "doi": "10.1186/1471-2458-14-228"
+   },
+   "PMC4010222": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-04-01",
+    "doi": "10.1016/j.ajog.2013.01.038"
+   },
+   "PMC4025413": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-05-06",
+    "doi": "10.1136/bmjopen-2014-005268"
+   },
+   "PMC4031497": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-05-10",
+    "doi": "10.1186/1745-6215-15-166"
+   },
+   "PMC4037747": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-05-14",
+    "doi": "10.1186/1745-6215-15-170"
+   },
+   "PMC4055800": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-06-09",
+    "doi": "10.1186/1472-6882-14-187"
+   },
+   "PMC4074338": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-06-18",
+    "doi": "10.1186/1745-6215-15-231"
+   },
+   "PMC4115267": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-07-08",
+    "doi": "10.2196/jmir.3235"
+   },
+   "PMC4127193": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-07-30",
+    "doi": "10.1186/1471-2458-14-772"
+   },
+   "PMC4210495": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-10-17",
+    "doi": "10.1186/1756-0500-7-731"
+   },
+   "PMC4219009": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-10-27",
+    "doi": "10.1186/1745-6215-15-417"
+   },
+   "PMC4235173": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2013",
+    "firstPublicationDate": "2013-12-05",
+    "doi": "10.1186/1745-6215-14-417"
+   },
+   "PMC4243194": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-07-31",
+    "doi": "10.1186/s12916-014-0122-5"
+   },
+   "PMC4248299": {
+    "license": null,
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-11-01",
+    "doi": "10.1302/2046-3758.311.2000336"
+   },
+   "PMC4260077": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-11-20",
+    "doi": "10.2196/jmir.3375"
+   },
+   "PMC4266388": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-06-01",
+    "doi": "10.1001/jama.2014.5616"
+   },
+   "PMC4328054": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-01-31",
+    "doi": "10.1186/s12889-015-1450-x"
+   },
+   "PMC4363354": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2014",
+    "firstPublicationDate": "2014-07-14",
+    "doi": "10.1186/2050-7283-2-19"
+   },
+   "PMC4371624": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-03-18",
+    "doi": "10.1186/s12889-015-1604-x"
+   },
+   "PMC4407900": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-03-05",
+    "doi": "10.1016/j.jad.2015.02.026"
+   },
+   "PMC4446829": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-05-24",
+    "doi": "10.1186/s13063-015-0749-3"
+   },
+   "PMC4464611": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-06-04",
+    "doi": "10.1186/s13012-015-0268-3"
+   },
+   "PMC4511259": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-07-22",
+    "doi": "10.1186/s12882-015-0094-5"
+   },
+   "PMC4570710": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-09-14",
+    "doi": "10.1186/s12906-015-0850-x"
+   },
+   "PMC4617887": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-10-19",
+    "doi": "10.1186/s12891-015-0763-3"
+   },
+   "PMC4660775": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-11-25",
+    "doi": "10.1186/s13063-015-1065-7"
+   },
+   "PMC4672547": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-12-08",
+    "doi": "10.1186/s13063-015-1094-2"
+   },
+   "PMC4676178": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-12-10",
+    "doi": "10.1186/s13063-015-1099-x"
+   },
+   "PMC4679993": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-12-01",
+    "doi": "10.1136/bmjopen-2015-008283"
+   },
+   "PMC4683762": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-12-18",
+    "doi": "10.1186/s13063-015-1079-1"
+   },
+   "PMC4696142": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-12-29",
+    "doi": "10.1186/s12885-015-2004-4"
+   },
+   "PMC4710982": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-01-13",
+    "doi": "10.1186/s12879-015-1334-9"
+   },
+   "PMC4738785": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-02-03",
+    "doi": "10.1186/s12889-016-2774-x"
+   },
+   "PMC4807574": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-03-25",
+    "doi": "10.1186/s13049-016-0229-0"
+   },
+   "PMC4827169": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-04-11",
+    "doi": "10.1186/s12889-016-2971-7"
+   },
+   "PMC4919206": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-04-07",
+    "doi": "10.1037/ccp0000103"
+   },
+   "PMC4919867": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-06-24",
+    "doi": "10.1186/s13063-016-1427-9"
+   },
+   "PMC4947351": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-07-15",
+    "doi": "10.1186/s12887-016-0632-8"
+   },
+   "PMC4961392": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-07-26",
+    "doi": "10.1371/journal.pmed.1002079"
+   },
+   "PMC4966873": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-07-29",
+    "doi": "10.1186/s13063-016-1507-x"
+   },
+   "PMC5023160": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-09-14",
+    "doi": "10.1371/journal.pntd.0004880"
+   },
+   "PMC5134092": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-12-01",
+    "doi": "10.1186/s13063-016-1704-7"
+   },
+   "PMC5152707": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-12-05",
+    "doi": "10.1136/bmj.i6165"
+   },
+   "PMC5153683": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-12-12",
+    "doi": "10.1186/s13063-016-1726-1"
+   },
+   "PMC5293604": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2016-10-27",
+    "doi": "10.1002/cncr.30399"
+   },
+   "PMC5337660": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-02-24",
+    "doi": "10.1136/bmjopen-2016-013604"
+   },
+   "PMC5379660": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-04-04",
+    "doi": "10.1186/s12889-017-4206-y"
+   },
+   "PMC5412730": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-04-01",
+    "doi": "10.1097/fch.0000000000000147"
+   },
+   "PMC5422966": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-05-08",
+    "doi": "10.1186/s13063-017-1949-9"
+   },
+   "PMC5466913": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-01-16",
+    "doi": "10.1136/acupmed-2016-011208"
+   },
+   "PMC5506677": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-07-12",
+    "doi": "10.1186/s12916-017-0880-y"
+   },
+   "PMC5562172": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-06-19",
+    "doi": "10.1200/jco.2016.71.9856"
+   },
+   "PMC5584035": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-09-04",
+    "doi": "10.1186/s13063-017-2157-3"
+   },
+   "PMC5634880": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-10-10",
+    "doi": "10.1186/s13063-017-2193-z"
+   },
+   "PMC5654192": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-10-23",
+    "doi": "10.1186/s13063-017-2243-6"
+   },
+   "PMC5719477": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-10-02",
+    "doi": "10.1017/gmh.2017.10"
+   },
+   "PMC5732507": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-12-16",
+    "doi": "10.1186/s12981-017-0187-2"
+   },
+   "PMC5741924": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-12-22",
+    "doi": "10.1186/s12966-017-0632-6"
+   },
+   "PMC5765655": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-01-11",
+    "doi": "10.1186/s13063-017-2430-5"
+   },
+   "PMC5826976": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-02-12",
+    "doi": "10.2196/resprot.9096"
+   },
+   "PMC5832903": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-02-15",
+    "doi": "10.2196/resprot.9168"
+   },
+   "PMC5833494": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-01-01",
+    "doi": "10.1001/jamaneurol.2017.3825"
+   },
+   "PMC5838559": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-01-24",
+    "doi": "10.1002/clc.22856"
+   },
+   "PMC5857085": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-03-16",
+    "doi": "10.1186/s12937-018-0346-x"
+   },
+   "PMC5859815": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-01-30",
+    "doi": "10.1136/bmjgh-2017-000610"
+   },
+   "PMC5873374": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-01-26",
+    "doi": "10.1002/pon.4613"
+   },
+   "PMC5898565": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2017",
+    "firstPublicationDate": "2017-08-17",
+    "doi": "10.1016/j.conctc.2017.08.008"
+   },
+   "PMC5935890": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2016",
+    "firstPublicationDate": "2016-08-02",
+    "doi": "10.1016/j.conctc.2016.07.003"
+   },
+   "PMC5961554": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-05-14",
+    "doi": "10.1136/bmjopen-2017-019897"
+   },
+   "PMC5968465": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-05-24",
+    "doi": "10.1186/s13063-018-2679-3"
+   },
+   "PMC5994046": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-06-08",
+    "doi": "10.1186/s12913-018-3241-4"
+   },
+   "PMC6040068": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-07-11",
+    "doi": "10.1186/s12916-018-1096-5"
+   },
+   "PMC6069849": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-07-31",
+    "doi": "10.1186/s12887-018-1228-2"
+   },
+   "PMC6112404": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-08-23",
+    "doi": "10.1136/bmjopen-2018-022019"
+   },
+   "PMC6180640": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-10-11",
+    "doi": "10.1186/s13063-018-2928-5"
+   },
+   "PMC6296522": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-12-17",
+    "doi": "10.1371/journal.pone.0208787"
+   },
+   "PMC6311046": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-12-29",
+    "doi": "10.1186/s13063-018-3098-1"
+   },
+   "PMC6323792": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-01-07",
+    "doi": "10.1186/s13054-018-2280-x"
+   },
+   "PMC6327461": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-01-09",
+    "doi": "10.1186/s13063-018-3121-6"
+   },
+   "PMC6347742": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-01-26",
+    "doi": "10.1186/s13048-019-0483-7"
+   },
+   "PMC6355152": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2018-10-26",
+    "doi": "10.1016/j.ajog.2018.10.032"
+   },
+   "PMC6365841": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-02-07",
+    "doi": "10.1136/bmj.l185"
+   },
+   "PMC6371462": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-02-11",
+    "doi": "10.1186/s12888-019-2048-0"
+   },
+   "PMC6421712": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-03-18",
+    "doi": "10.1186/s12879-019-3882-x"
+   },
+   "PMC6452278": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-03-25",
+    "doi": "10.2196/12498"
+   },
+   "PMC6503132": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-04-26",
+    "doi": "10.1016/j.conctc.2019.100359"
+   },
+   "PMC6503937": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-05-01",
+    "doi": "10.1093/ageing/afz016"
+   },
+   "PMC6529670": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2018-12-05",
+    "doi": "10.1177/0269216318816005"
+   },
+   "PMC6537555": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-02-01",
+    "doi": "10.1016/j.eclinm.2019.02.005"
+   },
+   "PMC6546207": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-06-03",
+    "doi": "10.1371/journal.pmed.1002812"
+   },
+   "PMC6593322": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-07-01",
+    "doi": "10.1093/ageing/afz038"
+   },
+   "PMC6597746": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-06-24",
+    "doi": "10.1136/bmjopen-2018-028584"
+   },
+   "PMC6613852": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-04-01",
+    "doi": "10.2106/jbjs.oa.18.00059"
+   },
+   "PMC6647387": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-05-25",
+    "doi": "10.1007/s00702-019-02021-z"
+   },
+   "PMC6657860": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-07-25",
+    "doi": "10.1371/journal.pone.0220111"
+   },
+   "PMC6714428": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-08-28",
+    "doi": "10.1186/s12889-019-7531-5"
+   },
+   "PMC6814122": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-10-24",
+    "doi": "10.1186/s12913-019-4624-x"
+   },
+   "PMC6853170": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-10-14",
+    "doi": "10.1016/s0140-6736(19)32233-0"
+   },
+   "PMC6869182": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-11-21",
+    "doi": "10.1186/s13063-019-3735-3"
+   },
+   "PMC6887087": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-11-27",
+    "doi": "10.1136/bmjopen-2019-029098"
+   },
+   "PMC6893558": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-11-20",
+    "doi": "10.2196/14180"
+   },
+   "PMC6935101": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-12-27",
+    "doi": "10.1186/s12888-019-2416-9"
+   },
+   "PMC6977217": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-01-06",
+    "doi": "10.1177/1756286419898065"
+   },
+   "PMC6982403": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2019",
+    "firstPublicationDate": "2019-07-03",
+    "doi": "10.1111/ijpo.12559"
+   },
+   "PMC7038903": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-01-01",
+    "doi": "10.1111/mcn.12896"
+   },
+   "PMC7076411": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-03-02",
+    "doi": "10.2196/16665"
+   },
+   "PMC7083321": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-03-20",
+    "doi": "10.1371/journal.pone.0230371"
+   },
+   "PMC7164585": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-04-17",
+    "doi": "10.1371/journal.pmed.1003056"
+   },
+   "PMC7242434": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-05-21",
+    "doi": "10.1038/s41467-020-16308-3"
+   },
+   "PMC7244232": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-07-01",
+    "doi": "10.1056/nejmoa1911998"
+   },
+   "PMC7282578": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-04-01",
+    "doi": "10.1097/corr.0000000000001140"
+   },
+   "PMC7439552": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-08-20",
+    "doi": "10.1186/s12978-020-00974-z"
+   },
+   "PMC7451542": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-08-27",
+    "doi": "10.1371/journal.pmed.1003226"
+   },
+   "PMC7457274": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-08-27",
+    "doi": "10.1186/s12888-020-02827-2"
+   },
+   "PMC7511540": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-09-10",
+    "doi": "10.3389/fpsyg.2020.02048"
+   },
+   "PMC7540547": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-08-31",
+    "doi": "10.1002/ana.25864"
+   },
+   "PMC7574300": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-10-20",
+    "doi": "10.1186/s13063-020-04783-4"
+   },
+   "PMC7592285": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-10-27",
+    "doi": "10.1136/bmjopen-2020-039515"
+   },
+   "PMC7654934": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-10-01",
+    "doi": "10.1093/eurheartj/ehaa652"
+   },
+   "PMC7745514": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2020",
+    "firstPublicationDate": "2020-12-15",
+    "doi": "10.1136/bmjopen-2020-041637"
+   },
+   "PMC7787382": {
+    "license": "cc0",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-01-06",
+    "doi": "10.1371/journal.pmed.1003475"
+   },
+   "PMC7846038": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2018",
+    "firstPublicationDate": "2018-11-14",
+    "doi": "10.18332/ejm/99546"
+   },
+   "PMC7877039": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-02-10",
+    "doi": "10.1186/s12936-021-03611-7"
+   },
+   "PMC7931026": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-03-01",
+    "doi": "10.3390/mps4010019"
+   },
+   "PMC7939944": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-02-22",
+    "doi": "10.2196/23080"
+   },
+   "PMC7962797": {
+    "license": null,
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2015",
+    "firstPublicationDate": "2015-04-10",
+    "doi": "10.1176/appi.ajp.2015.14101293"
+   },
+   "PMC8053307": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-04-14",
+    "doi": "10.1136/bmjopen-2020-047495"
+   },
+   "PMC8104015": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-03-22",
+    "doi": "10.1161/circulationaha.120.053318"
+   },
+   "PMC8144928": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-05-03",
+    "doi": "10.1001/jamanetworkopen.2021.10255"
+   },
+   "PMC8228047": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-05-29",
+    "doi": "10.3390/nu13061854"
+   },
+   "PMC8277064": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-06-30",
+    "doi": "10.1371/journal.pntd.0009561"
+   },
+   "PMC8296136": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-06-09",
+    "doi": "10.3390/ijerph18126237"
+   },
+   "PMC8475664": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-07-19",
+    "doi": "10.1161/jaha.120.020418"
+   },
+   "PMC8538243": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-10-14",
+    "doi": "10.3390/nu13103597"
+   },
+   "PMC8539308": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-10-11",
+    "doi": "10.3390/pharmaceutics13101655"
+   },
+   "PMC8660785": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-12-09",
+    "doi": "10.1038/s41746-021-00539-9"
+   },
+   "PMC8678693": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-12-01",
+    "doi": "10.1001/jamanetworkopen.2021.39533"
+   },
+   "PMC8710519": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2021-12-13",
+    "doi": "10.3389/fcvm.2021.780605"
+   },
+   "PMC8747778": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-01-11",
+    "doi": "10.1016/j.cmi.2021.12.026"
+   },
+   "PMC8801800": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2021",
+    "firstPublicationDate": "2022-01-17",
+    "doi": "10.3389/fphar.2021.761575"
+   },
+   "PMC8820776": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-03-01",
+    "doi": "10.1097/sla.0000000000004901"
+   },
+   "PMC8852666": {
+    "license": "cc by-nc",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-02-15",
+    "doi": "10.1136/bmjopen-2021-049741"
+   },
+   "PMC8899208": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-02-21",
+    "doi": "10.3389/fpsyt.2022.842353"
+   },
+   "PMC8938762": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-04-01",
+    "doi": "10.1016/s2214-109x(22)00027-4"
+   },
+   "PMC9007089": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-05-01",
+    "doi": "10.1097/aud.0000000000001096"
+   },
+   "PMC9012360": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-04-15",
+    "doi": "10.1371/journal.pmed.1003973"
+   },
+   "PMC9047644": {
+    "license": "cc by-nc-nd",
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-04-25",
+    "doi": "10.1161/circulationaha.121.057008"
+   },
+   "PMC9066809": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-05-03",
+    "doi": "10.1186/s13034-022-00470-1"
+   },
+   "PMC9131673": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-05-24",
+    "doi": "10.1186/s12888-022-04005-y"
+   },
+   "PMC9171654": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-08-01",
+    "doi": "10.1001/jamapsychiatry.2022.1627"
+   },
+   "PMC9224093": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-06-15",
+    "doi": "10.3390/ijerph19127325"
+   },
+   "PMC9225274": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-06-15",
+    "doi": "10.3390/jcm11123446"
+   },
+   "PMC9380327": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-08-16",
+    "doi": "10.1186/s12916-022-02451-9"
+   },
+   "PMC9822771": {
+    "license": "cc by",
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "pubYear": "2022",
+    "firstPublicationDate": "2022-12-23",
+    "doi": "10.3389/fphar.2022.1017734"
+   }
+  }
+ }
+}

@@ -1,0 +1,1098 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.3 20210610//EN" "http://jats.nlm.nih.gov/publishing/1.3/JATS-journalpublishing1-3.dtd">
+<article article-type="other" dtd-version="1.3" xml:lang="en" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink">
+<processing-meta>
+<custom-meta-group content-type="composition">
+<custom-meta specific-use="newgen" xlink:href="https://www.newgen.co/">
+<meta-name>Composition Vendor</meta-name>
+<meta-value>Newgen KnowledgeWorks (P) Ltd.</meta-value>
+</custom-meta>
+</custom-meta-group>
+</processing-meta>
+<front>
+<journal-meta>
+<journal-id journal-id-type="nlm-ta">PLoS Med</journal-id>
+<journal-id journal-id-type="publisher-id">plos</journal-id>
+<journal-id journal-id-type="pmc">plosmed</journal-id>
+<journal-title-group>
+<journal-title>PLOS Medicine</journal-title>
+</journal-title-group>
+<issn pub-type="ppub">1549-1277</issn>
+<issn pub-type="epub">1549-1676</issn>
+<publisher>
+<publisher-name>Public Library of Science</publisher-name>
+<publisher-loc>San Francisco, CA USA</publisher-loc>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.1371/journal.pmed.1004587</article-id>
+<article-id pub-id-type="publisher-id">PMEDICINE-D-25-00763</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Guidelines and Guidance</subject>
+</subj-group>
+<subj-group subj-group-type="Discipline-v3">
+<subject>Physical sciences</subject><subj-group><subject>Mathematics</subject><subj-group><subject>Statistics</subject><subj-group><subject>Statistical data</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Medicine and health sciences</subject><subj-group><subject>Medical humanities</subject><subj-group><subject>Medical journals</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Engineering and technology</subject><subj-group><subject>Electronics engineering</subject><subj-group><subject>Electronics</subject><subj-group><subject>Comparators</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Research and analysis methods</subject><subj-group><subject>Research assessment</subject><subj-group><subject>Peer review</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Science policy</subject><subj-group><subject>Research integrity</subject><subj-group><subject>Conflicts of interest</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Research and analysis methods</subject><subj-group><subject>Research design</subject><subj-group><subject>Survey research</subject><subj-group><subject>Surveys</subject></subj-group></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Research and analysis methods</subject><subj-group><subject>Research assessment</subject><subj-group><subject>Research reporting guidelines</subject></subj-group></subj-group></subj-group><subj-group subj-group-type="Discipline-v3">
+<subject>Science policy</subject><subj-group><subject>Open science</subject></subj-group></subj-group></article-categories>
+<title-group>
+<article-title>CONSORT 2025 statement: Updated guideline for reporting randomised trials</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author" corresp="yes" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-6881-6984</contrib-id>
+<name name-style="western">
+<surname>Hopewell</surname>
+<given-names>Sally</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/project-administration/">Project administration</role>
+<role content-type="http://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff001"><sup>1</sup></xref>
+<xref ref-type="corresp" rid="cor001">*</xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-4498-3382</contrib-id>
+<name name-style="western">
+<surname>Chan</surname>
+<given-names>An-Wen</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff002"><sup>2</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-2772-2316</contrib-id>
+<name name-style="western">
+<surname>Collins</surname>
+<given-names>Gary S.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff003"><sup>3</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-2451-5012</contrib-id>
+<name name-style="western">
+<surname>Hróbjartsson</surname>
+<given-names>Asbjørn</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff004"><sup>4</sup></xref>
+<xref ref-type="aff" rid="aff005"><sup>5</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-2434-4206</contrib-id>
+<name name-style="western">
+<surname>Moher</surname>
+<given-names>David</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff006"><sup>6</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-2596-7616</contrib-id>
+<name name-style="western">
+<surname>Schulz</surname>
+<given-names>Kenneth F.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff007"><sup>7</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-1187-1808</contrib-id>
+<name name-style="western">
+<surname>Tunn</surname>
+<given-names>Ruth</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/project-administration/">Project administration</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff001"><sup>1</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0001-9689-494X</contrib-id>
+<name name-style="western">
+<surname>Aggarwal</surname>
+<given-names>Rakesh</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff008"><sup>8</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0009-0005-1316-5861</contrib-id>
+<name name-style="western">
+<surname>Berkwits</surname>
+<given-names>Michael</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff009"><sup>9</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-9810-745X</contrib-id>
+<name name-style="western">
+<surname>Berlin</surname>
+<given-names>Jesse A.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff010"><sup>10</sup></xref>
+<xref ref-type="aff" rid="aff011"><sup>11</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-0349-087X</contrib-id>
+<name name-style="western">
+<surname>Bhandari</surname>
+<given-names>Nita</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff012"><sup>12</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-5152-0108</contrib-id>
+<name name-style="western">
+<surname>Butcher</surname>
+<given-names>Nancy J.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff013"><sup>13</sup></xref>
+<xref ref-type="aff" rid="aff014"><sup>14</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0001-5386-4097</contrib-id>
+<name name-style="western">
+<surname>Campbell</surname>
+<given-names>Marion K.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff015"><sup>15</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-6025-776X</contrib-id>
+<name name-style="western">
+<surname>Chidebe</surname>
+<given-names>Runcie C. W.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff016"><sup>16</sup></xref>
+<xref ref-type="aff" rid="aff017"><sup>17</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-3044-4545</contrib-id>
+<name name-style="western">
+<surname>Elbourne</surname>
+<given-names>Diana</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff018"><sup>18</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-6170-4402</contrib-id>
+<name name-style="western">
+<surname>Farmer</surname>
+<given-names>Andrew</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff019"><sup>19</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-3389-2485</contrib-id>
+<name name-style="western">
+<surname>Fergusson</surname>
+<given-names>Dean A.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff020"><sup>20</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0009-0000-3270-0632</contrib-id>
+<name name-style="western">
+<surname>Golub</surname>
+<given-names>Robert M.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff021"><sup>21</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Goodman</surname>
+<given-names>Steven N.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff022"><sup>22</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0001-5210-8548</contrib-id>
+<name name-style="western">
+<surname>Hoffmann</surname>
+<given-names>Tammy C.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff023"><sup>23</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-3118-6859</contrib-id>
+<name name-style="western">
+<surname>Ioannidis</surname>
+<given-names>John P. A.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff024"><sup>24</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Kahan</surname>
+<given-names>Brennan C.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff025"><sup>25</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-5490-7682</contrib-id>
+<name name-style="western">
+<surname>Knowles</surname>
+<given-names>Rachel L.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff026"><sup>26</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-4349-7195</contrib-id>
+<name name-style="western">
+<surname>Lamb</surname>
+<given-names>Sarah E.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff027"><sup>27</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Lewis</surname>
+<given-names>Steff</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff028"><sup>28</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Loder</surname>
+<given-names>Elizabeth</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff029"><sup>29</sup></xref>
+<xref ref-type="aff" rid="aff030"><sup>30</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-4402-5299</contrib-id>
+<name name-style="western">
+<surname>Offringa</surname>
+<given-names>Martin</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff013"><sup>13</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Ravaud</surname>
+<given-names>Philippe</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff031"><sup>31</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-1151-0826</contrib-id>
+<name name-style="western">
+<surname>Richards</surname>
+<given-names>Dawn P.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff032"><sup>32</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-3732-4765</contrib-id>
+<name name-style="western">
+<surname>Rockhold</surname>
+<given-names>Frank W.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff033"><sup>33</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<name name-style="western">
+<surname>Schriger</surname>
+<given-names>David L.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff034"><sup>34</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-4081-1698</contrib-id>
+<name name-style="western">
+<surname>Siegried</surname>
+<given-names>Nandi L.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff035"><sup>35</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-7723-9074</contrib-id>
+<name name-style="western">
+<surname>Staniszewska</surname>
+<given-names>Sophie</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff036"><sup>36</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-3043-6011</contrib-id>
+<name name-style="western">
+<surname>Taylor</surname>
+<given-names>Rod S.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff037"><sup>37</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-0355-9734</contrib-id>
+<name name-style="western">
+<surname>Thabane</surname>
+<given-names>Lehana</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff038"><sup>38</sup></xref>
+<xref ref-type="aff" rid="aff039"><sup>39</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-1667-4275</contrib-id>
+<name name-style="western">
+<surname>Torgerson</surname>
+<given-names>David</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff040"><sup>40</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-6210-7933</contrib-id>
+<name name-style="western">
+<surname>Vohra</surname>
+<given-names>Sunita</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff041"><sup>41</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-6718-7661</contrib-id>
+<name name-style="western">
+<surname>White</surname>
+<given-names>Ian R.</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff025"><sup>25</sup></xref>
+</contrib>
+<contrib contrib-type="author" xlink:type="simple">
+<contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-5263-6241</contrib-id>
+<name name-style="western">
+<surname>Boutron</surname>
+<given-names>Isabelle</given-names>
+</name>
+<role content-type="http://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role content-type="http://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role content-type="http://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role content-type="http://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role>
+<role content-type="http://credit.niso.org/contributor-roles/writing-review-editing/">Writing – review &amp; editing</role>
+<xref ref-type="aff" rid="aff042"><sup>42</sup></xref>
+<xref ref-type="aff" rid="aff043"><sup>43</sup></xref>
+</contrib>
+</contrib-group>
+<aff id="aff001"><label>1</label> <addr-line>Oxford Clinical Trials Research Unit, Centre for Statistics in Medicine, University of Oxford, Oxford, United Kingdom</addr-line></aff>
+<aff id="aff002"><label>2</label> <addr-line>Department of Medicine, Women’s College Research Institute, University of Toronto, Toronto, Ontario, Canada</addr-line></aff>
+<aff id="aff003"><label>3</label> <addr-line>United Kingdom EQUATOR Centre, Centre for Statistics in Medicine, University of Oxford, Oxford, United Kingdom</addr-line></aff>
+<aff id="aff004"><label>4</label> <addr-line>Department of Clinical Research, Centre for Evidence-Based Medicine Odense and Cochrane Denmark, University of Southern Denmark, Odense, Denmark</addr-line></aff>
+<aff id="aff005"><label>5</label> <addr-line>Open Patient data Explorative Network, Odense University Hospital, Odense, Denmark</addr-line></aff>
+<aff id="aff006"><label>6</label> <addr-line>Centre for Journalology, Clinical Epidemiology Programme, Ottawa Hospital Research Institute, Ottawa, Ontario, Canada</addr-line></aff>
+<aff id="aff007"><label>7</label> <addr-line>Department of Obstetrics and Gynecology, School of Medicine, University of North Carolina at Chapel Hill, Chapel Hill, North Carolina, United States of America</addr-line></aff>
+<aff id="aff008"><label>8</label> <addr-line>Jawaharlal Institute of Postgraduate Medical Education and Research, Puducherry, India</addr-line></aff>
+<aff id="aff009"><label>9</label> <addr-line>Office of Science Dissemination, Centers for Disease Control and Prevention, Atlanta, Georgia, United States of America</addr-line></aff>
+<aff id="aff010"><label>10</label> <addr-line>Department of Biostatistics and Epidemiology, School of Public Health, Center for Pharmacoepidemiology and Treatment Science, Rutgers University, New Brunswick, New Jersey, United States of America</addr-line></aff>
+<aff id="aff011"><label>11</label> <addr-line>JAMA Network Open, Chicago, Illinois, United States of America</addr-line></aff>
+<aff id="aff012"><label>12</label> <addr-line>Centre for Health Research and Development, Society for Applied Studies, New Delhi, India</addr-line></aff>
+<aff id="aff013"><label>13</label> <addr-line>Child Health Evaluation Services, The Hospital for Sick Children Research Institute, Toronto, Ontario, Canada</addr-line></aff>
+<aff id="aff014"><label>14</label> <addr-line>Department of Psychiatry, University of Toronto, Toronto, Ontario, Canada</addr-line></aff>
+<aff id="aff015"><label>15</label> <addr-line>Aberdeen Centre for Evaluation, University of Aberdeen, Aberdeen, United Kingdom</addr-line></aff>
+<aff id="aff016"><label>16</label> <addr-line>Project PINK BLUE - Health &amp; Psychological Trust Centre, Utako, Abuja, Nigeria</addr-line></aff>
+<aff id="aff017"><label>17</label> <addr-line>Department of Sociology and Gerontology, Miami University, Oxford, Ohio, United States of America</addr-line></aff>
+<aff id="aff018"><label>18</label> <addr-line>Department of Medical Statistics, London School of Hygiene and Tropical Medicine, London, United Kingdom</addr-line></aff>
+<aff id="aff019"><label>19</label> <addr-line>Nuffield Department of Primary Care Health Sciences, University of Oxford, Oxford, United Kingdom</addr-line></aff>
+<aff id="aff020"><label>20</label> <addr-line>Ottawa Hospital Research Institute, Ottawa, Ontario, Canada</addr-line></aff>
+<aff id="aff021"><label>21</label> <addr-line>Department of Medicine, Northwestern University Feinberg School of Medicine, Chicago, Illinois, United States of America</addr-line></aff>
+<aff id="aff022"><label>22</label> <addr-line>Department of Epidemiology and Population Health, Stanford University, Palo Alto, California, United States of America</addr-line></aff>
+<aff id="aff023"><label>23</label> <addr-line>Institute for Evidence-Based Healthcare, Faculty of Health Sciences and Medicine, Bond University, University Drive, Robina, Queensland, Australia</addr-line></aff>
+<aff id="aff024"><label>24</label> <addr-line>Departments of Medicine, of Epidemiology and Population Health, of Biomedical Data Science, and of Statistics, and Meta-Research Innovation Center at Stanford (METRICS), Stanford University, Stanford, California, United States of America</addr-line></aff>
+<aff id="aff025"><label>25</label> <addr-line>MRC Clinical Trials Unit at University College London, London, United Kingdom</addr-line></aff>
+<aff id="aff026"><label>26</label> <addr-line>University College London, UCL Great Ormond Street Institute of Child Health, London, United Kingdom</addr-line></aff>
+<aff id="aff027"><label>27</label> <addr-line>NIHR Exeter Biomedical Research Centre, Faculty of Health and Life Sciences, University of Exeter, Exeter, United Kingdom</addr-line></aff>
+<aff id="aff028"><label>28</label> <addr-line>Edinburgh Clinical Trials Unit, Usher Institute-University of Edinburgh, Edinburgh BioQuarter, Edinburgh, United Kingdom</addr-line></aff>
+<aff id="aff029"><label>29</label> <addr-line>The BMJ, BMA House, London, United Kingdom</addr-line></aff>
+<aff id="aff030"><label>30</label> <addr-line>Harvard Medical School, Boston, Massachusetts, United States of America</addr-line></aff>
+<aff id="aff031"><label>31</label> <addr-line>Université Paris Cité, Inserm, INRAE, Centre de Recherche Epidémiologie et Statistiques, Université Paris Cité, Paris, France</addr-line></aff>
+<aff id="aff032"><label>32</label> <addr-line>Clinical Trials Ontario, MaRS Centre, Toronto, Ontario, Canada</addr-line></aff>
+<aff id="aff033"><label>33</label> <addr-line>Duke Clinical Research Institute, Duke University Medical Center, Durham, North Carolina, United States of America</addr-line></aff>
+<aff id="aff034"><label>34</label> <addr-line>Department of Emergency Medicine, University of California, Los Angeles, California, United States of America</addr-line></aff>
+<aff id="aff035"><label>35</label> <addr-line>South African Medical Research Council, Cape Town, South Africa</addr-line></aff>
+<aff id="aff036"><label>36</label> <addr-line>Warwick Applied Health, Warwick Medical School, University of Warwick, Coventry, United Kingdom</addr-line></aff>
+<aff id="aff037"><label>37</label> <addr-line>MRC/CSO Social and Public Health Sciences Unit &amp; Robertson Centre for Biostatistics, Institute of Health and Wellbeing, University of Glasgow, Glasgow, United Kingdom</addr-line></aff>
+<aff id="aff038"><label>38</label> <addr-line>Department of Health Research Methods Evidence and Impact, McMaster University, Hamilton, Ontario, Canada</addr-line></aff>
+<aff id="aff039"><label>39</label> <addr-line>St Joseph’s Healthcare Hamilton, Hamilton, Ontario, Canada</addr-line></aff>
+<aff id="aff040"><label>40</label> <addr-line>York Trials Unit, Department of Health Sciences, University of York, York, United Kingdom</addr-line></aff>
+<aff id="aff041"><label>41</label> <addr-line>Faculty of Medicine and Dentistry, University of Alberta, Edmonton, Alberta, Canada</addr-line></aff>
+<aff id="aff042"><label>42</label> <addr-line>Université Paris Cité and Université Sorbonne Paris Nord, Inserm, INRAE, Centre for Research in Epidemiology and Statistics (CRESS), Paris, France</addr-line></aff>
+<aff id="aff043"><label>43</label> <addr-line>Centre d’Epidémiologie Clinique, Hôpital Hôtel Dieu, AP-HP, Paris, France</addr-line></aff>
+<contrib-group>
+<contrib contrib-type="editor" xlink:type="simple">
+<name name-style="western">
+<surname>Bärnighausen</surname>
+<given-names>Till</given-names>
+</name>
+<role>Academic Editor</role>
+<xref ref-type="aff" rid="edit1"/></contrib>
+</contrib-group>
+<aff id="edit1"><addr-line>Heidelberg University, GERMANY</addr-line></aff>
+<author-notes>
+<fn fn-type="conflict" id="coi001">
+<p>I have read the journal’s policy and the authors of this manuscript have the following competing interests: support from MRC-NIHR for the submitted work. SH, IB, A-WC, AH, KFS, and DM are members of the SPIRIT-CONSORT executive group. SH, IB, A-WC, AH, KFS, GSC, DM, MKC, NJB, MO, RST, and SV are involved in the development, update, implementation, and dissemination of several reporting guidelines. GSC is the director of the UK EQUATOR Centre, a statistical editor for The BMJ and NIHR Senior Investigator, DM is the director of the Canadian EQUATOR Centre, and member of The BMJ’s regional advisory board for North America, IB is deputy director and PR is director of the French EQUATOR Centre, TCH is director of the Australasian EQUATOR Centre, JPAI is director of the US EQUATOR Centre. RA is president of the World Association of Medical Editors. MKC is chair of the MRC-NIHR: Better Methods Better Research funding panel. RCWC is executive director of Project PINK-BLUE, which receives funding from Roche-Product. AF is director of the UK National Institute for Health and Care Research Health Technology Assessment Programme. DPR is a full time employee of Five02 Laboratories, which under contract to Clinical Trials Ontario provides services related to patient and public engagement; and is the volunteer vice president of the Canadian Arthritis Patient Alliance, which receives funding through independent grants from pharmaceutical companies. IRW was supported by the MRC Programmes MCUU00004/07 and MCUU00004/09. DLS is JAMA associate editor and receives editing stipends from JAMA and Annals of Emergency Medicine.</p>
+<p>Provenance and peer review: Not commissioned; externally peer reviewed.</p>
+</fn>
+<corresp id="cor001">* E-mail: <email xlink:type="simple">sally.hopewell@csm.ox.ac.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub"><day>14</day><month>4</month><year>2025</year></pub-date>
+<pub-date pub-type="collection"><month>4</month><year>2025</year></pub-date>
+<volume>22</volume>
+<issue>4</issue>
+<elocation-id>e1004587</elocation-id>
+<permissions>
+<copyright-year>2025</copyright-year>
+<copyright-holder>Hopewell et al</copyright-holder>
+<license xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">
+<license-p>This is an open access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/" xlink:type="simple">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license>
+</permissions>
+<self-uri content-type="pdf" xlink:href="info:doi/10.1371/journal.pmed.1004587">
+</self-uri>
+<related-article ext-link-type="uri" id="related001" related-article-type="companion" xlink:href="info:doi/10.1371/journal.pmed.1004588" xlink:type="simple">
+<article-title>Improving transparency in clinical trial reporting</article-title>
+</related-article>
+<related-article ext-link-type="uri" id="related002" related-article-type="companion" xlink:href="info:doi/10.1371/journal.pmed.1004589" xlink:type="simple">
+<article-title>SPIRIT 2025 statement: updated guideline for protocols of randomised trials</article-title>
+</related-article>
+<abstract>
+<sec id="sec013">
+<title>Background</title>
+<p>Well designed and properly executed randomised trials are considered the most reliable evidence on the benefits of healthcare interventions. However, there is overwhelming evidence that the quality of reporting is not optimal. The CONSORT (Consolidated Standards of Reporting Trials) statement was designed to improve the quality of reporting and provides a minimum set of items to be included in a report of a randomised trial. CONSORT was first published in 1996, then updated in 2001 and 2010. Here, we present the updated CONSORT 2025 statement, which aims to account for recent methodological advancements and feedback from end users.</p>
+</sec>
+<sec id="sec014">
+<title>Methods</title>
+<p>We conducted a scoping review of the literature and developed a project-specific database of empirical and theoretical evidence related to CONSORT, to generate a list of potential changes to the checklist. The list was enriched with recommendations provided by the lead authors of existing CONSORT extensions (Harms, Outcomes, Non-pharmacological Treatment), other related reporting guidelines (TIDieR) and recommendations from other sources (e.g., personal communications). The list of potential changes to the checklist was assessed in a large, international, online, three-round Delphi survey involving 317 participants and discussed at a two-day online expert consensus meeting of 30 invited international experts.</p>
+</sec>
+<sec id="sec015">
+<title>Results</title>
+<p>We have made substantive changes to the CONSORT checklist. We added seven new checklist items, revised three items, deleted one item, and integrated several items from key CONSORT extensions. We also restructured the CONSORT checklist, with a new section on open science. The CONSORT 2025 statement consists of a 30-item checklist of essential items that should be included when reporting the results of a randomised trial and a diagram for documenting the flow of participants through the trial. To facilitate implementation of CONSORT 2025, we have also developed an expanded version of the CONSORT 2025 checklist, with bullet points eliciting critical elements of each item.</p>
+</sec>
+<sec id="sec016">
+<title>Conclusions</title>
+<p>Authors, editors, reviewers, and other potential users should use CONSORT 2025 when writing and evaluating manuscripts of randomised trials to ensure that trial reports are clear and transparent.</p>
+</sec>
+</abstract>
+<abstract abstract-type="summary">
+<title>Author summary</title>
+<p><list list-type="bullet"><list-item><p>To interpret a randomised trial accurately, readers need complete and transparent information on its methods and findings.</p>
+</list-item>
+<list-item>
+<p>The CONSORT 2025 statement provides updated guidance for reporting the results of randomised trials, that reflects methodological advancements and feedback from end users.</p>
+</list-item>
+<list-item>
+<p>The CONSORT 2025 statement consists of a 30-item checklist of essential items, a diagram for documenting the flow of participants through the trial, and an expanded checklist that details the critical elements of each checklist item.</p>
+</list-item>
+<list-item>
+<p>Authors, editors, reviewers, and other potential users should use CONSORT 2025 when writing and evaluating manuscripts of randomised trials to ensure that trial reports are clear and transparent.</p>
+</list-item>
+</list>
+</p>
+</abstract>
+<funding-group>
+<award-group id="award001">
+<funding-source>
+<institution-wrap>
+<institution-id institution-id-type="funder-id">http://dx.doi.org/10.13039/501100000265</institution-id>
+<institution>Medical Research Council</institution>
+</institution-wrap>
+</funding-source><award-id>MR/W020483/1</award-id>
+<principal-award-recipient><contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0002-6881-6984</contrib-id><name name-style="western">
+<surname>Hopewell</surname><given-names>Sally</given-names></name></principal-award-recipient></award-group>
+<funding-statement>The 2025 update of SPIRIT and CONSORT was funded by the MRC-NIHR: Better Methods, Better Research (MR/W020483/1). The funder reviewed the design of the study but had no role in the collection, analysis, or interpretation of the data; in the writing of the report; or in the decision to submit the article for publication. The views expressed are those of the author(s) and not necessarily those of the NIHR, the MRC, or the Department of Health and Social Care.</funding-statement>
+</funding-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<page-count count="15"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="sec001">
+<title>Introduction</title>
+<disp-quote><p><italic>“Readers should not have to infer what was probably done; they should be told explicitly.” Douglas G Altman</italic> [<xref ref-type="bibr" rid="pmed.1004587.ref001">1</xref>]</p></disp-quote>
+<p>Randomised trials, when appropriately designed, conducted, analysed, and reported, are generally considered the highest quality evidence in evaluating healthcare interventions. Critical appraisal of the quality of randomised trials is possible only if their design, conduct, analysis, and results are thoroughly and accurately reported. To interpret a trial accurately, readers need complete and transparent information on its methods and findings. However, extensive evidence displays that the completeness of reporting of randomised trials is inadequate [<xref ref-type="bibr" rid="pmed.1004587.ref002">2</xref>,<xref ref-type="bibr" rid="pmed.1004587.ref003">3</xref>] and that incomplete reporting may be associated with biased estimates of intervention effects [<xref ref-type="bibr" rid="pmed.1004587.ref004">4</xref>]. Similarly, having a clear and transparent trial protocol is important because it prespecifies the methods used in the trial, such as the primary outcome, thereby reducing the likelihood of undeclared post hoc changes [<xref ref-type="bibr" rid="pmed.1004587.ref005">5</xref>].</p>
+<p>Efforts to improve the reporting of randomised trials gathered impetus in the early 1990s and resulted in the Standardised Reporting of Trials (SORT) and Asilomar initiatives in 1994. Those initiatives then led to publication of the CONSORT (Consolidated Standards of Reporting Trials) statement in 1996 [<xref ref-type="bibr" rid="pmed.1004587.ref006">6</xref>], revised in 2001 [<xref ref-type="bibr" rid="pmed.1004587.ref007">7</xref>] with an accompanying explanation and elaboration document [<xref ref-type="bibr" rid="pmed.1004587.ref008">8</xref>]. CONSORT was then updated in 2010 [<xref ref-type="bibr" rid="pmed.1004587.ref009">9</xref>], along with an updated explanation and elaboration article [<xref ref-type="bibr" rid="pmed.1004587.ref010">10</xref>]. Similar problems related to the lack of complete and transparent reporting of trial protocols led to the development of the SPIRIT (Standard Protocol Items: Recommendations for Interventional Trials) statement, published in 2013 [<xref ref-type="bibr" rid="pmed.1004587.ref011">11</xref>], and its accompanying explanation and elaboration document [<xref ref-type="bibr" rid="pmed.1004587.ref012">12</xref>] explaining the principles underlying the statement.</p>
+<p>CONSORT is endorsed by numerous journals worldwide and by prominent editorial organisations, including the World Association of Medical Editors (WAME), International Committee of Medical Journal Editors (ICMJE) and Council of Science Editors (CSE). The introduction of CONSORT within journals has been shown to be associated with improved quality of reports of randomised trials. Some evidence shows that journal endorsement of CONSORT is associated with better reporting and that reporting is improving over time [<xref ref-type="bibr" rid="pmed.1004587.ref002">2</xref>,<xref ref-type="bibr" rid="pmed.1004587.ref013">13</xref>–<xref ref-type="bibr" rid="pmed.1004587.ref015">15</xref>]. A Cochrane review of 50 evaluations of 16,604 trials assessed the association between journals’ endorsement of CONSORT and the reporting of trials they published; 25 of 27 CONSORT checklist items were more completely reported when a trial was published in a CONSORT endorsing as opposed to non-endorsing journal [<xref ref-type="bibr" rid="pmed.1004587.ref002">2</xref>,<xref ref-type="bibr" rid="pmed.1004587.ref014">14</xref>]. However, a causal effect cannot be proven. At a minimum, CONSORT has sensitised many end users (e.g., authors, journal editors, and peer reviewers) to how important careful and thorough reporting can be for randomised trials.</p>
+<p>SPIRIT and CONSORT are evidence-based guidelines that comprise a checklist of essential items that should be included in protocols and primary reports of completed randomised trials, respectively, and a diagram that documents the flow of participants through a trial. These statements provide guidance to authors on the minimum information that should be included in the reporting of trials to ensure that trial protocols and trial reports are clear and transparent. They are published alongside explanation and elaboration documents, which provide the meaning and rationale for each checklist item, examples of good reporting, and relevant empirical evidence where possible.</p>
+<p>In January 2020, the SPIRIT and CONSORT executive groups met in Oxford, UK. As the SPIRIT and CONSORT statements are conceptually linked, with overlapping content and similar dissemination and implementation strategies, the two groups decided it was more effective to work together and formed one group. The CONSORT 2025 statement is being simultaneously published in <italic>The BMJ</italic>, <italic>JAMA</italic>, <italic>The Lancet</italic>, <italic>Nature Medicine</italic>, and <italic>PLOS Medicine</italic>.</p>
+</sec>
+<sec id="sec002">
+<title>Decision to update the SPIRIT and CONSORT statements</title>
+<p>SPIRIT and CONSORT are living guidelines and it is vital that the statements are periodically updated to reflect new evidence, methodological advancements, and feedback from users; otherwise, their value and usefulness will diminish over time[<xref ref-type="bibr" rid="pmed.1004587.ref016">16</xref>]. Updating the SPIRIT 2013 and CONSORT 2010 statements together was also an opportunity to further align both checklists and to provide users with consistent guidance in the reporting of trial design, conduct, analysis, and results from trial protocol to final publication. Harmonising the reporting process should improve usability and adherence, and lead to more-complete reporting [<xref ref-type="bibr" rid="pmed.1004587.ref017">17</xref>]. Here, we introduce the updated CONSORT 2025 statement; the updated SPIRIT 2025 statement is published separately [<xref ref-type="bibr" rid="pmed.1004587.ref018">18</xref>].</p>
+</sec>
+<sec id="sec003">
+<title>Development of CONSORT 2025</title>
+<p>The methods used to update the CONSORT statement followed the EQUATOR Network guidance for developers of health research guidelines [<xref ref-type="bibr" rid="pmed.1004587.ref019">19</xref>] and have been described in detail elsewhere [<xref ref-type="bibr" rid="pmed.1004587.ref020">20</xref>,<xref ref-type="bibr" rid="pmed.1004587.ref021">21</xref>]. In brief, we first conducted a scoping review of the literature to identify published comments suggesting modifications and additions or reflecting on strengths and challenges of CONSORT 2010, the findings of which have been published separately [<xref ref-type="bibr" rid="pmed.1004587.ref022">22</xref>]. We also developed a project specific database (SCEBdb) for empirical and theoretical evidence related to CONSORT and risk of bias in randomised trials [<xref ref-type="bibr" rid="pmed.1004587.ref023">23</xref>]. The evidence identified in the scoping review was combined with evidence from, and recommendations provided by the lead authors of, certain key existing CONSORT extensions whose checklist items apply to all trials (Harms [<xref ref-type="bibr" rid="pmed.1004587.ref024">24</xref>], Outcomes [<xref ref-type="bibr" rid="pmed.1004587.ref025">25</xref>]), or a considerable number of trials [<xref ref-type="bibr" rid="pmed.1004587.ref026">26</xref>] (Non-pharmacological Treatment [<xref ref-type="bibr" rid="pmed.1004587.ref027">27</xref>]), other related reporting guidelines (the template for intervention description and replication (TIDieR) [<xref ref-type="bibr" rid="pmed.1004587.ref028">28</xref>]), and recommendations from other sources (e.g., personal communications).</p>
+<p>Using the existing CONSORT 2010 checklist as the starting point, a list of potential modifications or additions to the checklists was then created using the gathered evidence from the scoping review and recommendations. This list of potential changes was presented to end users for feedback in a large international online Delphi survey, involving 317 participants who responded to round 1, 303 to round 2 and 290 to round 3. Delphi participants were identified through existing SPIRIT and CONSORT collaborations, and professional research networks and societies. Participants were also recruited via an expression of interest form on the SPIRIT-CONSORT update project website. A broad range of end user roles were represented, the most frequent being statisticians/methodologists/epidemiologists (n = 198), systematic reviewers/guideline developers (n = 73), trial investigators (n = 73), clinicians (n = 58), journal editors (n = 47), and patient representatives (n = 17) (numbers not mutually exclusive). During the three-round Delphi survey, participants were asked to rate on a 5-point Likert scale the extent to which they agreed with the inclusion of each item in the updated CONSORT checklist. Free text boxes were provided for comments on each item and to suggest additional new checklist items.</p>
+<p>The Delphi survey results were then presented and discussed at a two-day online expert consensus meeting via Zoom, on 1 and 2 March 2023, attended by 30 invited international participants representing the different stakeholder groups included in the Delphi survey. During the meeting, each new and modified CONSORT checklist item was discussed and agreement sought. An anonymous poll via Zoom was used to help establish the level of support for items where the discussion indicated differing opinions; these polls were advisory and no formal consensus threshold was specified.</p>
+<p>After the expert consensus meeting, the executive group held a two-day, in-person writing meeting in Oxford on 25 and 26 April 2023, where the format and wording of each new or modified CONSORT checklist item was reviewed and agreed on. The draft checklist was then circulated to consensus meeting participants to confirm whether they represented the group consensus or needed clarification. CONSORT items were further revised by the executive group in response to this feedback. The finalised items address the minimum content for inclusion in a trial report, although that should not deter prospective authors from including additional information that they deem important or that facilitates replication. Members of the executive group and the 30 invited consensus meeting participants are authors of the manuscript and their names are listed at the end of the manuscript.</p>
+</sec>
+<sec id="sec004">
+<title>Main changes to CONSORT 2025</title>
+<p>We have made a number of substantive changes to the CONSORT 2025 checklist (see <xref ref-type="boxed-text" rid="pmed.1004587.box001">Box 1</xref>). We have added seven new checklist items, revised three items, deleted one item, and integrated several items from key CONSORT extensions (Harms [<xref ref-type="bibr" rid="pmed.1004587.ref024">24</xref>], Outcomes [<xref ref-type="bibr" rid="pmed.1004587.ref025">25</xref>], Non-pharmacological Treatment [<xref ref-type="bibr" rid="pmed.1004587.ref027">27</xref>]) and other related reporting guidelines (TIDieR [<xref ref-type="bibr" rid="pmed.1004587.ref028">28</xref>]). We also restructured the CONSORT checklist, with a new section on open science, which includes items that are conceptually linked, such as trial registration (item 2), where the trial protocol and statistical analysis plan can be accessed (item 3), sharing of de-identified participant level data (item 4), and funding and conflicts of interest (item 5). We have also harmonised the wording between CONSORT and SPIRIT checklist items and clarified and simplified the wording of some items. For a detailed comparison of the changes made in the CONSORT 2025 checklist from CONSORT 2010, see <xref ref-type="supplementary-material" rid="pmed.1004587.s001">S1 Appendix</xref>. We have also updated the CONSORT explanation and elaboration document [<xref ref-type="bibr" rid="pmed.1004587.ref029">29</xref>], which has been extensively revised and describes the rationale and scientific background for each CONSORT 2025 checklist item and provides published examples of good reporting.</p>
+<boxed-text id="pmed.1004587.box001">
+<label>Box 1.</label>
+<caption>
+<title>Summary of main changes in CONSORT 2025</title>
+</caption>
+<sec id="sec005">
+<title>Addition of new checklist items</title>
+<list list-type="bullet">
+<list-item>
+<p> Item 4: added item on data sharing, including where and how individual de-identified participant data, statistical code, and any other materials can be accessed.</p>
+</list-item>
+<list-item>
+<p>Item 5b: added item on financial and other conflicts of interest of manuscript authors.</p>
+</list-item>
+<list-item>
+<p>Item 8: added item on how patients and/or the public were involved in the design, conduct, and/or reporting of the trial.</p>
+</list-item>
+<list-item>
+<p>Item 12b: added item on eligibility criteria for sites and for individuals delivering the interventions, where applicable</p>
+</list-item>
+<list-item>
+<p>Item 15: added item on how harms and other unintended effects were assessed.</p>
+</list-item>
+<list-item>
+<p>Item 21: added items to define who is included in each analysis (e.g., all randomised participants) and in which group (item 21b), and how missing data were handled in the analysis (item 21c).</p>
+</list-item>
+<list-item>
+<p>Item 24: added item on intervention delivery, including how the intervention and comparator were actually administered (item 24a) and details of concomitant care received during the trial (item 24b).</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec006">
+<title>Completely revised checklist items</title>
+<list list-type="bullet">
+<list-item>
+<p> Item 3: revised item to include where the statistical analysis plan can be accessed in addition to the trial protocol.</p>
+</list-item>
+<list-item>
+<p>Item 10: revised item to include reporting of important changes to the trial after it commenced, including any outcomes or analyses that were not prespecified.</p>
+</list-item>
+<list-item>
+<p>Item 26: revised item to specify for each primary and secondary outcome—the number of participants included in the analysis and the number of participants with available data at each time point for each treatment group.</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec007">
+<title>Deletion of checklist item</title>
+<list list-type="bullet">
+<list-item>
+<p>Deleted item on generalisability of trial findings, which is now incorporated under trial limitations (item 30).</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec008">
+<title>Integration of checklist items from key CONSORT extensions</title>
+<list list-type="bullet">
+<list-item>
+<p> Addition of items related to reporting of how harms [<xref ref-type="bibr" rid="pmed.1004587.ref024">24</xref>] were assessed and analysed (items 7, 15, 21a, 23a, 27), how outcomes [<xref ref-type="bibr" rid="pmed.1004587.ref025">25</xref>] were measured and analysed (items 14, 26), and how the intervention [<xref ref-type="bibr" rid="pmed.1004587.ref027">27</xref>,<xref ref-type="bibr" rid="pmed.1004587.ref028">28</xref>] and comparator were actually administered and by whom (item 24).</p>
+</list-item>
+</list>
+</sec>
+<sec id="sec009">
+<title>Structure and organisation of checklist items</title>
+<list list-type="bullet">
+<list-item>
+<p>Restructuring of checklist, with a new section on open science, which includes items that are conceptually linked such as trial registration (item 2), where the trial protocol and statistical analysis plan can be accessed (item 3), sharing of de-identified participant level data (item 4), and funding and conflicts of interest (item 5).</p>
+</list-item>
+<list-item>
+<p>Aligned wording of some CONSORT checklist items with that of SPIRIT checklist items and vice versa.</p>
+</list-item>
+<list-item>
+<p>Clarified and simplified wording of some items.</p>
+</list-item>
+</list>
+</sec>
+</boxed-text>
+<p>To help facilitate implementation of CONSORT 2025, we have also developed an expanded version of the CONSORT 2025 checklist, with bullet points eliciting critical elements of each item. This is similar to the model proposed by the COBWEB (CONSORT-based web tool) [<xref ref-type="bibr" rid="pmed.1004587.ref030">30</xref>] and COBPeer (CONSORT based peer review tool) [<xref ref-type="bibr" rid="pmed.1004587.ref031">31</xref>] studies and used in the 2020 PRISMA guidance for reporting systematic reviews [<xref ref-type="bibr" rid="pmed.1004587.ref032">32</xref>]. The expanded checklist comprises an abridged version of elements presented in the CONSORT 2025 explanation and elaboration document [<xref ref-type="bibr" rid="pmed.1004587.ref029">29</xref>], with examples and references removed (see <xref ref-type="supplementary-material" rid="pmed.1004587.s002">S2 Appendix</xref>).</p>
+</sec>
+<sec id="sec010">
+<title>Scope of CONSORT 2025</title>
+<p>The CONSORT 2025 statement comprises a 30-item checklist and provides a minimum set of items to be included in a report of a randomised trial (<xref ref-type="table" rid="pmed.1004587.t001">Table 1</xref>) and a diagram for documenting the flow of participants through a trial (<xref ref-type="fig" rid="pmed.1004587.g001">Fig 1</xref>). We strongly recommend the CONSORT 2025 statement be used alongside the CONSORT 2025 explanation and elaboration document [<xref ref-type="bibr" rid="pmed.1004587.ref029">29</xref>]. The CONSORT 2025 statement supersedes the CONSORT 2010 statement, which should no longer be used. Journal editors and publishers should update their instructions to authors to refer to CONSORT 2025. CONSORT 2025 provides guidance for reporting all randomised trials but focuses on the most common type, the two-group parallel design.</p>
+<table-wrap id="pmed.1004587.t001" position="float"><object-id pub-id-type="doi">10.1371/journal.pmed.1004587.t001</object-id><label>Table 1</label><caption><title>CONSORT 2025 checklist of information to include when reporting a randomised trial.</title></caption>
+<alternatives><graphic id="pmed.1004587.t001g" mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pmed.1004587.t001" xlink:type="simple"/><table><colgroup>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+<col align="left" valign="middle"/>
+</colgroup>
+<thead>
+<tr>
+<th align="left">Section/topic</th>
+<th align="left">No</th>
+<th align="left">CONSORT 2025 checklist item description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" colspan="3"><bold>Title and abstract</bold></td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Title and structured abstract</td>
+<td align="left">1a</td>
+<td align="left">Identification as a randomised trial</td>
+</tr>
+<tr>
+<td align="left">1b</td>
+<td align="left">Structured summary of the trial design, methods, results, and conclusions</td>
+</tr>
+<tr>
+<td align="left" colspan="3"><bold>Open science</bold></td>
+</tr>
+<tr>
+<td align="left">Trial registration</td>
+<td align="left">2</td>
+<td align="left">Name of trial registry, identifying number (with URL) and date of registration</td>
+</tr>
+<tr>
+<td align="left">Protocol and statistical analysis plan</td>
+<td align="left">3</td>
+<td align="left">Where the trial protocol and statistical analysis plan can be accessed</td>
+</tr>
+<tr>
+<td align="left">Data sharing</td>
+<td align="left">4</td>
+<td align="left">Where and how the individual de-identified participant data (including data dictionary), statistical code and any other materials can be accessed</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Funding and conflicts of interest</td>
+<td align="left">5a</td>
+<td align="left">Sources of funding and other support (e.g., supply of drugs), and role of funders in the design, conduct, analysis and reporting of the trial</td>
+</tr>
+<tr>
+<td align="left">5b</td>
+<td align="left">Financial and other conflicts of interest of the manuscript authors</td>
+</tr>
+<tr>
+<td align="left" colspan="3"><bold>Introduction</bold></td>
+</tr>
+<tr>
+<td align="left">Background and rationale</td>
+<td align="left">6</td>
+<td align="left">Scientific background and rationale</td>
+</tr>
+<tr>
+<td align="left">Objectives</td>
+<td align="left">7</td>
+<td align="left">Specific objectives related to benefits and harms</td>
+</tr>
+<tr>
+<td align="left" colspan="3"><bold>Methods</bold></td>
+</tr>
+<tr>
+<td align="left">Patient and public involvement</td>
+<td align="left">8</td>
+<td align="left">Details of patient or public involvement in the design, conduct and reporting of the trial</td>
+</tr>
+<tr>
+<td align="left">Trial design</td>
+<td align="left">9</td>
+<td align="left">Description of trial design including type of trial (e.g., parallel group, crossover), allocation ratio, and framework (e.g., superiority, equivalence, non-inferiority, exploratory)</td>
+</tr>
+<tr>
+<td align="left">Changes to trial protocol</td>
+<td align="left">10</td>
+<td align="left">Important changes to the trial after it commenced including any outcomes or analyses that were not prespecified, with reason</td>
+</tr>
+<tr>
+<td align="left">Trial setting</td>
+<td align="left">11</td>
+<td align="left">Settings (e.g., community, hospital) and locations (e.g., countries, sites) where the trial was conducted</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Eligibility criteria</td>
+<td align="left">12a</td>
+<td align="left">Eligibility criteria for participants</td>
+</tr>
+<tr>
+<td align="left">12b</td>
+<td align="left">If applicable, eligibility criteria for sites and for individuals delivering the interventions (e.g., surgeons, physiotherapists)</td>
+</tr>
+<tr>
+<td align="left">Intervention and comparator</td>
+<td align="left">13</td>
+<td align="left">Intervention and comparator with sufficient details to allow replication. If relevant, where additional materials describing the intervention and comparator (e.g., intervention manual) can be accessed</td>
+</tr>
+<tr>
+<td align="left">Outcomes</td>
+<td align="left">14</td>
+<td align="left">Prespecified primary and secondary outcomes, including the specific measurement variable (e.g., systolic blood pressure), analysis metric (e.g., change from baseline, final value, time to event), method of aggregation (e.g., median, proportion), and time point for each outcome</td>
+</tr>
+<tr>
+<td align="left">Harms</td>
+<td align="left">15</td>
+<td align="left">How harms were defined and assessed (e.g., systematically, non-systematically)</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Sample size</td>
+<td align="left">16a</td>
+<td align="left">How sample size was determined, including all assumptions supporting the sample size calculation</td>
+</tr>
+<tr>
+<td align="left">16b</td>
+<td align="left">Explanation of any interim analyses and stopping guidelines</td>
+</tr>
+<tr>
+<td align="left">Randomisation:</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left" rowspan="2">Sequence generation</td>
+<td align="left">17a</td>
+<td align="left">Who generated the random allocation sequence and the method used</td>
+</tr>
+<tr>
+<td align="left">17b</td>
+<td align="left">Type of randomisation and details of any restriction (e.g., stratification, blocking and block size)</td>
+</tr>
+<tr>
+<td align="left">Allocation concealment mechanism</td>
+<td align="left">18</td>
+<td align="left">Mechanism used to implement the random allocation sequence (e.g., central computer/telephone; sequentially numbered, opaque, sealed containers), describing any steps to conceal the sequence until interventions were assigned</td>
+</tr>
+<tr>
+<td align="left">Implementation</td>
+<td align="left">19</td>
+<td align="left">Whether the personnel who enrolled and those who assigned participants to the interventions had access to the random allocation sequence</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Blinding</td>
+<td align="left">20a</td>
+<td align="left">Who was blinded after assignment to interventions (e.g., participants, care providers, outcome assessors, data analysts)</td>
+</tr>
+<tr>
+<td align="left">20b</td>
+<td align="left">If blinded, how blinding was achieved and description of the similarity of interventions</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">Statistical methods</td>
+<td align="left">21a</td>
+<td align="left">Statistical methods used to compare groups for primary and secondary outcomes, including harms</td>
+</tr>
+<tr>
+<td align="left">21b</td>
+<td align="left">Definition of who is included in each analysis (e.g., all randomised participants), and in which group</td>
+</tr>
+<tr>
+<td align="left">21c</td>
+<td align="left">How missing data were handled in the analysis</td>
+</tr>
+<tr>
+<td align="left">21d</td>
+<td align="left">Methods for any additional analyses (e.g., subgroup and sensitivity analyses), distinguishing prespecified from post hoc</td>
+</tr>
+<tr>
+<td align="left" colspan="3"><bold>Results</bold></td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Participant flow, including flow diagram</td>
+<td align="left">22a</td>
+<td align="left">For each group, the numbers of participants who were randomly assigned, received intended intervention, and were analysed for the primary outcome</td>
+</tr>
+<tr>
+<td align="left">22b</td>
+<td align="left">For each group, losses and exclusions after randomisation, together with reasons</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Recruitment</td>
+<td align="left">23a</td>
+<td align="left">Dates defining the periods of recruitment and follow-up for outcomes of benefits and harms</td>
+</tr>
+<tr>
+<td align="left">23b</td>
+<td align="left">If relevant, why the trial ended or was stopped</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Intervention and comparator delivery</td>
+<td align="left">24a</td>
+<td align="left">Intervention and comparator as they were actually administered (e.g., where appropriate, who delivered the intervention/comparator, how participants adhered, whether they were delivered as intended (fidelity))</td>
+</tr>
+<tr>
+<td align="left">24b</td>
+<td align="left">Concomitant care received during the trial for each group</td>
+</tr>
+<tr>
+<td align="left">Baseline data</td>
+<td align="left">25</td>
+<td align="left">A table showing baseline demographic and clinical characteristics for each group</td>
+</tr>
+<tr>
+<td align="left">Numbers analysed, outcomes and estimation</td>
+<td align="left">26</td>
+<td align="left"><p>For each primary and secondary outcome, by group:</p><list list-type="bullet"><list-item><p>the number of participants included in the analysis</p></list-item><list-item><p>the number of participants with available data at the outcome time point</p></list-item><list-item><p>result for each group, and the estimated effect size and its precision (such as 95% confidence interval)</p></list-item><list-item><p>for binary outcomes, presentation of both absolute and relative effect size</p></list-item></list></td>
+</tr>
+<tr>
+<td align="left">Harms</td>
+<td align="left">27</td>
+<td align="left">All harms or unintended events in each group</td>
+</tr>
+<tr>
+<td align="left">Ancillary analyses</td>
+<td align="left">28</td>
+<td align="left">Any other analyses performed, including subgroup and sensitivity analyses, distinguishing pre-specified from post hoc</td>
+</tr>
+<tr>
+<td align="left" colspan="3"><bold>Discussion</bold></td>
+</tr>
+<tr>
+<td align="left">Interpretation</td>
+<td align="left">29</td>
+<td align="left">Interpretation consistent with results, balancing benefits and harms, and considering other relevant evidence</td>
+</tr>
+<tr>
+<td align="left">Limitations</td>
+<td align="left">30</td>
+<td align="left">Trial limitations, addressing sources of potential bias, imprecision, generalisability, and, if relevant, multiplicity of analyses</td>
+</tr>
+</tbody>
+</table>
+</alternatives></table-wrap>
+<fig id="pmed.1004587.g001" position="float"><object-id pub-id-type="doi">10.1371/journal.pmed.1004587.g001</object-id><label>Fig 1</label><caption><title>CONSORT 2025 flow diagram.</title><p>Flow diagram of the progress through the phases of a randomised trial of two groups (i.e., enrolment, intervention allocation, follow-up, and data analysis). CONSORT = Consolidated Standards of Reporting Trials.</p></caption>
+<graphic mimetype="image" position="float" xlink:href="info:doi/10.1371/journal.pmed.1004587.g001" xlink:type="simple"/></fig>
+<p>Extensions to CONSORT have been developed to tackle the methodological issues associated with reporting different types of trial designs, data, and interventions. Examples of extensions for trial designs include recommendations for adaptive designs [<xref ref-type="bibr" rid="pmed.1004587.ref033">33</xref>], cluster trials [<xref ref-type="bibr" rid="pmed.1004587.ref034">34</xref>], crossover trials [<xref ref-type="bibr" rid="pmed.1004587.ref035">35</xref>], early phase trials [<xref ref-type="bibr" rid="pmed.1004587.ref036">36</xref>], factorial trials [<xref ref-type="bibr" rid="pmed.1004587.ref037">37</xref>], non-inferiority and equivalence trials [<xref ref-type="bibr" rid="pmed.1004587.ref038">38</xref>], pragmatic trials [<xref ref-type="bibr" rid="pmed.1004587.ref039">39</xref>], multi-arm trials [<xref ref-type="bibr" rid="pmed.1004587.ref040">40</xref>], n-of-1 trials [<xref ref-type="bibr" rid="pmed.1004587.ref041">41</xref>], pilot and feasibility trials [<xref ref-type="bibr" rid="pmed.1004587.ref042">42</xref>], and within-person trials [<xref ref-type="bibr" rid="pmed.1004587.ref043">43</xref>]. Other extensions include non-pharmacological treatments [<xref ref-type="bibr" rid="pmed.1004587.ref027">27</xref>], outcomes [<xref ref-type="bibr" rid="pmed.1004587.ref025">25</xref>], patient reported outcomes [<xref ref-type="bibr" rid="pmed.1004587.ref044">44</xref>], surrogate outcomes [<xref ref-type="bibr" rid="pmed.1004587.ref045">45</xref>], social and psychological interventions [<xref ref-type="bibr" rid="pmed.1004587.ref046">46</xref>], harms [<xref ref-type="bibr" rid="pmed.1004587.ref024">24</xref>], abstracts [<xref ref-type="bibr" rid="pmed.1004587.ref047">47</xref>], and health equity [<xref ref-type="bibr" rid="pmed.1004587.ref048">48</xref>]. We will engage with the leaders of these extensions to implement a process for aligning them with the updated CONSORT 2025 statement. In the meantime, we recommend that readers use the existing version of the relevant CONSORT extension(s).</p>
+</sec>
+<sec id="sec011">
+<title>Implication and limitations</title>
+<p>The objective of the CONSORT 2025 statement is to provide a minimum set of recommendations to authors about the content they should include in order to report their trials in a clear, complete, and transparent manner [<xref ref-type="bibr" rid="pmed.1004587.ref009">9</xref>,<xref ref-type="bibr" rid="pmed.1004587.ref010">10</xref>]. Readers, peer reviewers, clinicians, guideline writers, patients and the public, and editors can also use CONSORT 2025 to help them appraise the reporting of randomised trials. We also strongly recommend the submission of a completed CONSORT 2025 checklist as part of the manuscript submission process, detailing where in the manuscript checklist items are reported, and uploaded as part of the supplementary materials [<xref ref-type="bibr" rid="pmed.1004587.ref049">49</xref>]. An explicit description of what was done and what was found, without ambiguity or omission, best serves the interests of all readers [<xref ref-type="bibr" rid="pmed.1004587.ref009">9</xref>].</p>
+<p>It is important to note that CONSORT 2025 and SPIRIT 2025 do not include recommendations for designing, conducting, or analysing trials, but nevertheless the recommendations contained here can help researchers in the design, conduct, and analysis of their trial by highlighting key issues to consider. Updating the SPIRIT and CONSORT statements together was also an opportunity to align reporting in both checklists and to provide users with consistent guidance in the reporting of trial design, conduct, and analysis, from the trial protocol to final publication [<xref ref-type="bibr" rid="pmed.1004587.ref017">17</xref>]. Thus, clear and transparent reports of trial protocols should in turn facilitate properly designed and well conducted trials. In addition, transparent reporting of trial results can reveal deficiencies in research if they exist and allow better estimates of their prevalence and severity. Importantly, however, CONSORT 2025 is not meant to be used as a quality assessment instrument. Rather, the content of CONSORT 2025 focuses on reporting items related to the internal and external validity of randomised trials.</p>
+<p>With CONSORT 2025, we do not suggest a rigid structure for the reporting of randomised trials. Instead, the format of articles should abide by the journal’s individual style and its “Instructions to Authors.” Authors should address checklist items somewhere in the article, with sufficient detail and clarity [<xref ref-type="bibr" rid="pmed.1004587.ref009">9</xref>]. We also promote the use of additional online supplementary material to allow for more detailed reporting of the trial methods and results than may be permissible within the typical length of some print journal articles. Full data and code sharing offers another, higher level of transparency and we recommend providing detailed information on whether this is happening or planned to happen (e.g., after some time) in a randomised trial.</p>
+<p>CONSORT urges clarity and transparency of reporting which reflects the actual trial design, conduct, and analysis. High quality reporting is an important step when considering issues related to reproducibility [<xref ref-type="bibr" rid="pmed.1004587.ref050">50</xref>]. We encourage trial authors to detail what was done and to acknowledge if something was not done or was modified, ensuring alignment of information with that reported in the trial protocol, statistical analysis plan, and trial registry. A joint SPIRIT-CONSORT website (<ext-link ext-link-type="uri" xlink:href="https://www.consort-spirit.org/" xlink:type="simple">https://www.consort-spirit.org/</ext-link>) has been established to provide more information about the CONSORT and SPIRIT statements, including additional resources and training materials aimed at researchers, research trainees, journal editors, and peer reviewers. The website also includes resources aimed at patients and the public that explain the importance of clear and transparent reporting of randomised trials and their importance in the delivery of evidence based healthcare.</p>
+<p>CONSORT 2025 represents a living guideline that will continue to be periodically updated to reflect new evidence and emerging perspectives. Such an approach is important to ensure the guidance remains relevant to end users, including authors, patients and the public, journal editors, and peer reviewers.</p>
+</sec>
+<sec id="sec012" sec-type="supplementary-material">
+<title>Supporting information</title>
+<supplementary-material id="pmed.1004587.s001" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pmed.1004587.s001" xlink:type="simple">
+<label>S1 Appendix</label>
+<caption>
+<title>Comparison of CONSORT 2025 and CONSORT 2010 checklists.</title>
+<p>(DOCX)</p>
+</caption>
+</supplementary-material>
+<supplementary-material id="pmed.1004587.s002" mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document" position="float" xlink:href="info:doi/10.1371/journal.pmed.1004587.s002" xlink:type="simple">
+<label>S2 Appendix</label>
+<caption>
+<title>CONSORT 2025 expanded checklist of detailed information to include when reporting a randomised trial.</title>
+<p>(DOCX)</p>
+</caption>
+</supplementary-material>
+</sec>
+</body>
+<back>
+<ack>
+<p>SPIRIT-CONSORT executive group: Sally Hopewell, University of Oxford, UK; An-Wen Chan<sup>,</sup> University of Toronto, Canada; Asbjørn Hróbjartsson, University of Southern Denmark, Odense, Denmark; David Moher, University of Ottawa, Canada; Kenneth Schulz, University of North Carolina at Chapel Hill, USA; Isabelle Boutron, Université Paris Cité, France. Gary Collins and Ruth Tunn, both of University of Oxford, UK, were also involved in leading the SPIRIT and CONSORT 2025 update.</p>
+<p>SPIRIT-CONSORT 2025 consensus meeting participants: Rakesh Aggarwal, Jawaharlal Institute of Postgraduate Medical Education and Research, India; Michael Berkwits, Office of the Centers for Disease Control and Prevention, USA (formally <italic>JAMA</italic> and the JAMA Network at time of consensus meeting); Jesse A Berlin, Rutgers University/JAMA Network Open USA; Nita Bhandari, Society for Applied Studies, India; Nancy J Butcher, The Hospital for Sick Children, Canada; Marion K Campbell, University of Aberdeen, UK; Runcie CW Chidebe, Project PINK BLUE, Nigeria/Miami University, Ohio, USA; Diana Elbourne, London School of Hygiene and Tropical Medicine, UK; Andrew J Farmer, University of Oxford, UK; Dean A Fergusson, Ottawa Hospital Research Institute, Canada; Robert M Golub, Northwestern University, USA; Steven N Goodman, Stanford University, USA; Tammy C Hoffmann, Bond University, Australia; John PA Ioannidis, Stanford University, USA; Brennan C Kahan, University College London, UK; Rachel L Knowles, University College London, UK; Sarah E Lamb, University of Exeter, UK; Steff Lewis, University of Edinburgh, UK; Elizabeth Loder, <italic>The BMJ</italic>, UK; Martin Offringa, Hospital for Sick Children Research Institute, Canada; Dawn P Richards, Clinical Trials Ontario, Canada; Frank W Rockhold, Duke University, USA; David L Schriger, University of California, USA; Nandi L Siegfried, South African Medical Research Council, South Africa; Sophie Staniszewska, University of Warwick, UK; Rod S Taylor, University of Glasgow, UK; Lehana Thabane, McMaster University/St Joseph’s Healthcare, Canada; David Torgerson, University of York, UK; Sunita Vohra, University of Alberta, Canada; and Ian R White, University College London, UK.</p>
+<p>We dedicate CONSORT 2025 to the late Doug Altman who was instrumental in the development of the SPIRIT and CONSORT statements and whose files and correspondence contributed to this update following his death. We gratefully acknowledge the contributions of all those who participated in the SPIRIT-CONSORT 2025 update Delphi survey. We also acknowledge Camilla Hansen Nejstgaard for conducting the scoping review of the literature to identify suggested changes to CONSORT 2010 and for comparing CONSORT 2025 with RoB2, Lasse Østengaard for developing the SCEB (SPIRIT-CONSORT Evidence Bibliographic) database of empirical evidence to support the development of CONSORT, Jen de Bayer and Patricia Logullo for their involvement during the consensus meeting, and Lina El Ghosn for initial drafting of the expanded CONSORT checklist.</p>
+<p>Ethical approval: Ethical approval was granted by the Central University Research Ethics Committee, University of Oxford (R76421/RE001). All Delphi participants provided informed consent to participate.</p>
+<p>Patient and public involvement: The CONSORT 2025 checklist items and the explanations here were developed using input from an international Delphi survey and consensus meeting. The Delphi survey was advertised via established patient and public involvement (PPI) networks, and 17 respondents self-identified as a “patient or public representative” and completed the Delphi survey. In addition, three of the participants in the expert consensus meeting were patient or public representatives who were leaders in advancing PPI.</p>
+<p>Dissemination to participants and related patient and public communities: CONSORT 2025 will be disseminated via a new website, consort-spirit.org, which will include materials designed for patients and the public.</p>
+</ack>
+<ref-list>
+<title>References</title>
+<ref id="pmed.1004587.ref001"><label>1</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>. <article-title>Better reporting of randomised controlled trials: the CONSORT statement</article-title>. <source>BMJ</source>. <year>1996</year>;<volume>313</volume>(<issue>7057</issue>):<fpage>570</fpage>–<lpage>1</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.313.7057.570" xlink:type="simple">10.1136/bmj.313.7057.570</ext-link></comment> <object-id pub-id-type="pmid">8806240</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref002"><label>2</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Turner</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Shamseer</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Schulz</surname> <given-names>KF</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>. <article-title>Does use of the CONSORT Statement impact the completeness of reporting of randomised controlled trials published in medical journals? A Cochrane review</article-title>. <source>Syst Rev</source>. <year>2012</year>;<volume>1</volume>:<fpage>60</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1186/2046-4053-1-60" xlink:type="simple">10.1186/2046-4053-1-60</ext-link></comment> <object-id pub-id-type="pmid">23194585</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref003"><label>3</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Glasziou</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Bossuyt</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Clarke</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Julious</surname> <given-names>S</given-names></name>, <etal>et al</etal>. <article-title>Reducing waste from incomplete or unusable reports of biomedical research</article-title>. <source>Lancet</source>. <year>2014</year>;<volume>383</volume>(<issue>9913</issue>):<fpage>267</fpage>–<lpage>76</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/S0140-6736(13)62228-X" xlink:type="simple">10.1016/S0140-6736(13)62228-X</ext-link></comment> <object-id pub-id-type="pmid">24411647</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref004"><label>4</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Savović</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Jones</surname> <given-names>HE</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Harris</surname> <given-names>RJ</given-names></name>, <name name-style="western"><surname>Jüni</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Pildal</surname> <given-names>J</given-names></name>, <etal>et al</etal>. <article-title>Influence of reported study design characteristics on intervention effect estimates from randomized, controlled trials</article-title>. <source>Ann Intern Med</source>. <year>2012</year>;<volume>157</volume>(<issue>6</issue>):<fpage>429</fpage>–<lpage>38</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.7326/0003-4819-157-6-201209180-00537" xlink:type="simple">10.7326/0003-4819-157-6-201209180-00537</ext-link></comment> <object-id pub-id-type="pmid">22945832</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref005"><label>5</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Goldacre</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Drysdale</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Powell-Smith</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Dale</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Milosevic</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Slade</surname> <given-names>E</given-names></name>, <etal>et al</etal>. The COMPare trials project. <year>2016</year> [accessed <comment>26 May 2021</comment>]. Available from: <ext-link ext-link-type="uri" xlink:href="https://www.compare-trials.org/" xlink:type="simple">https://www.compare-trials.org/</ext-link>.</mixed-citation></ref>
+<ref id="pmed.1004587.ref006"><label>6</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Begg</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Cho</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Eastwood</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Horton</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Olkin</surname> <given-names>I</given-names></name>, <etal>et al</etal>. <article-title>Improving the quality of reporting of randomized controlled trials. The CONSORT statement</article-title>. <source>JAMA</source>. <year>1996</year>;<volume>276</volume>(<issue>8</issue>):<fpage>637</fpage>–<lpage>9</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1001/jama.276.8.637" xlink:type="simple">10.1001/jama.276.8.637</ext-link></comment> <object-id pub-id-type="pmid">8773637</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref007"><label>7</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Schulz</surname> <given-names>KF</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>D</given-names></name>; <collab>CONSORT Group (Consolidated Standards of Reporting Trials)</collab>. <article-title>The CONSORT statement: revised recommendations for improving the quality of reports of parallel-group randomized trials</article-title>. <source>JAMA</source>. <year>2001</year>;<volume>285</volume>(<issue>15</issue>):<fpage>1987</fpage>–<lpage>91</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1001/jama.285.15.1987" xlink:type="simple">10.1001/jama.285.15.1987</ext-link></comment> <object-id pub-id-type="pmid">11308435</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref008"><label>8</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Schulz</surname> <given-names>KF</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Egger</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Davidoff</surname> <given-names>F</given-names></name>, <name name-style="western"><surname>Elbourne</surname> <given-names>D</given-names></name>, <etal>et al</etal>; <collab>CONSORT Group (Consolidated Standard of Reporting Trials).</collab> <article-title>The revised CONSORT statement for reporting randomized trials: explanation and elaboration</article-title>. <source>Ann Intern Med</source>. <year>2001</year>;<volume>134</volume>(<issue>8</issue>):<fpage>663</fpage>–<lpage>94</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.7326/0003-4819-134-8-200104170-00012" xlink:type="simple">10.7326/0003-4819-134-8-200104170-00012</ext-link></comment> <object-id pub-id-type="pmid">11304107</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref009"><label>9</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Schulz</surname> <given-names>KF</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>; <collab>CONSORT Group</collab>. <article-title>CONSORT 2010 statement: updated guidelines for reporting parallel group randomized trials</article-title>. <source>Ann Intern Med</source>. <year>2010</year>;<volume>152</volume>(<issue>11</issue>):<fpage>726</fpage>–<lpage>32</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.7326/0003-4819-152-11-201006010-00232" xlink:type="simple">10.7326/0003-4819-152-11-201006010-00232</ext-link></comment> <object-id pub-id-type="pmid">20335313</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref010"><label>10</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Schulz</surname> <given-names>KF</given-names></name>, <name name-style="western"><surname>Montori</surname> <given-names>V</given-names></name>, <name name-style="western"><surname>Gøtzsche</surname> <given-names>PC</given-names></name>, <name name-style="western"><surname>Devereaux</surname> <given-names>PJ</given-names></name>, <etal>et al</etal>. <article-title>CONSORT 2010 explanation and elaboration: updated guidelines for reporting parallel group randomised trials</article-title>. <source>BMJ</source>. <year>2010</year>;<volume>340</volume>:<fpage>c869</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.c869" xlink:type="simple">10.1136/bmj.c869</ext-link></comment> <object-id pub-id-type="pmid">20332511</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref011"><label>11</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Tetzlaff</surname> <given-names>JM</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Laupacis</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Gøtzsche</surname> <given-names>PC</given-names></name>, <name name-style="western"><surname>Krleža-Jerić</surname> <given-names>K</given-names></name>, <etal>et al</etal>. <article-title>SPIRIT 2013 statement: defining standard protocol items for clinical trials</article-title>. <source>Ann Intern Med</source>. <year>2013</year>;<volume>158</volume>(<issue>3</issue>):<fpage>200</fpage>–<lpage>7</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.7326/0003-4819-158-3-201302050-00583" xlink:type="simple">10.7326/0003-4819-158-3-201302050-00583</ext-link></comment> <object-id pub-id-type="pmid">23295957</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref012"><label>12</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Tetzlaff</surname> <given-names>JM</given-names></name>, <name name-style="western"><surname>Gøtzsche</surname> <given-names>PC</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Mann</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Berlin</surname> <given-names>JA</given-names></name>, <etal>et al</etal>. <article-title>SPIRIT 2013 explanation and elaboration: guidance for protocols of clinical trials</article-title>. <source>BMJ</source>. <year>2013</year>;<volume>346</volume>:<fpage>e7586</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.e7586" xlink:type="simple">10.1136/bmj.e7586</ext-link></comment> <object-id pub-id-type="pmid">23303884</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref013"><label>13</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Plint</surname> <given-names>AC</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Morrison</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Schulz</surname> <given-names>K</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Hill</surname> <given-names>C</given-names></name>, <etal>et al</etal>. <article-title>Does the CONSORT checklist improve the quality of reports of randomised controlled trials? A systematic review</article-title>. <source>Med J Aust</source>. <year>2006</year>;<volume>185</volume>(<issue>5</issue>):<fpage>263</fpage>–<lpage>7</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.5694/j.1326-5377.2006.tb00557.x" xlink:type="simple">10.5694/j.1326-5377.2006.tb00557.x</ext-link></comment> <object-id pub-id-type="pmid">16948622</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref014"><label>14</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Dechartres</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Trinquart</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Atal</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Dickersin</surname> <given-names>K</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <etal>et al</etal>. <article-title>Evolution of poor reporting and inadequate methods over time in 20 920 randomised controlled trials included in Cochrane reviews: research on research study</article-title>. <source>BMJ</source>. <year>2017</year>;<volume>357</volume>:<fpage>j2490</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.j2490" xlink:type="simple">10.1136/bmj.j2490</ext-link></comment> <object-id pub-id-type="pmid">28596181</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref015"><label>15</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Jones</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Lepage</surname> <given-names>L</given-names></name>; <collab>CONSORT Group (Consolidated Standards for Reporting of Trials)</collab>. <article-title>Use of the CONSORT statement and quality of reports of randomized trials: a comparative before-and-after evaluation</article-title>. <source>JAMA</source>. <year>2001</year>;<volume>285</volume>(<issue>15</issue>):<fpage>1992</fpage>–<lpage>5</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1001/jama.285.15.1992" xlink:type="simple">10.1001/jama.285.15.1992</ext-link></comment> <object-id pub-id-type="pmid">11308436</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref016"><label>16</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Simera</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>. <article-title>ACP Journal Club. Editorial: Writing a research article that is “fit for purpose”: EQUATOR Network and reporting guidelines</article-title>. <source>Ann Intern Med</source>. <year>2009</year>;<volume>151</volume>(<issue>4</issue>):<fpage>JC2-2, JC2-3</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.7326/0003-4819-151-4-200908180-02002" xlink:type="simple">10.7326/0003-4819-151-4-200908180-02002</ext-link></comment> <object-id pub-id-type="pmid">19687477</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref017"><label>17</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Collins</surname> <given-names>GS</given-names></name>, <name name-style="western"><surname>de Beyer</surname> <given-names>JA</given-names></name>, <name name-style="western"><surname>Hróbjartsson</surname> <given-names>A</given-names></name>, <etal>et al</etal>. <article-title>An update to SPIRIT and CONSORT reporting guidelines to enhance transparency in randomized trials</article-title>. <source>Nat Med</source>. <year>2022</year>;<volume>28</volume>(<issue>9</issue>):<fpage>1740</fpage>–<lpage>3</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1038/s41591-022-01989-8" xlink:type="simple">10.1038/s41591-022-01989-8</ext-link></comment> <object-id pub-id-type="pmid">36109642</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref018"><label>18</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Blinding</surname> <given-names>K</given-names></name>, <name name-style="western"><surname>Boulanger</surname> <given-names>L</given-names></name>, <etal>et al</etal>. <article-title>SPIRIT 2025 statement: updated guideline for protocols of randomised trials</article-title>. <source>BMJ</source>. <year>2025</year>;<volume>389</volume>:<fpage>e081477</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj-2024-081477" xlink:type="simple">10.1136/bmj-2024-081477</ext-link></comment></mixed-citation></ref>
+<ref id="pmed.1004587.ref019"><label>19</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Schulz</surname> <given-names>KF</given-names></name>, <name name-style="western"><surname>Simera</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>. <article-title>Guidance for developers of health research reporting guidelines</article-title>. <source>PLoS Med</source>. <year>2010</year>;<volume>7</volume>(<issue>2</issue>):<fpage>e1000217</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1371/journal.pmed.1000217" xlink:type="simple">10.1371/journal.pmed.1000217</ext-link></comment> <object-id pub-id-type="pmid">20169112</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref020"><label>20</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <etal>et al</etal>. Protocol for updating the SPIRIT 2013 (Standard Protocol Items: Recommendations for Interventional Trials) and CONSORT 2010 (CONsolidated Standards Of Reporting Trials) Statements [version 1.0, <year>2022</year> Aug 9]. Database: OSF. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.17605/OSF.IO/6HJYG" xlink:type="simple">10.17605/OSF.IO/6HJYG</ext-link></comment></mixed-citation></ref>
+<ref id="pmed.1004587.ref021"><label>21</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Tunn</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Collins</surname> <given-names>GS</given-names></name>, <name name-style="western"><surname>Hróbjartsson</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <etal>et al</etal>. <article-title>Methods used to develop the SPIRIT 2024 and CONSORT 2024 Statements</article-title>. <source>J Clin Epidemiol</source>. <year>2024</year>;<volume>169</volume>:<fpage>111309</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.jclinepi.2024.111309" xlink:type="simple">10.1016/j.jclinepi.2024.111309</ext-link></comment> <object-id pub-id-type="pmid">38428538</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref022"><label>22</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Nejstgaard</surname> <given-names>CH</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Chow</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Masalkhi</surname> <given-names>M</given-names></name>, <etal>et al</etal>. <article-title>A scoping review identifies multiple comments suggesting modifications to SPIRIT 2013 and CONSORT 2010</article-title>. <source>J Clin Epidemiol</source>. <year>2023</year>;<volume>155</volume>:<fpage>48</fpage>–<lpage>63</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.jclinepi.2023.01.003" xlink:type="simple">10.1016/j.jclinepi.2023.01.003</ext-link></comment> <object-id pub-id-type="pmid">36669708</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref023"><label>23</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Østengaard</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Barrientos</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Collins</surname> <given-names>G</given-names></name>, <name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <etal>et al</etal>. <article-title>Development of a topic‐specific bibliographic database supporting the updates of SPIRIT 2013 and CONSORT 2010</article-title>. <source>Cochrane Evid Synth Methods</source>. <year>2024</year>;<volume>2</volume>(<issue>5</issue>). <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1002/cesm.12057" xlink:type="simple">10.1002/cesm.12057</ext-link></comment></mixed-citation></ref>
+<ref id="pmed.1004587.ref024"><label>24</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Junqueira</surname> <given-names>DR</given-names></name>, <name name-style="western"><surname>Zorzela</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Golder</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Loke</surname> <given-names>Y</given-names></name>, <name name-style="western"><surname>Gagnier</surname> <given-names>JJ</given-names></name>, <name name-style="western"><surname>Julious</surname> <given-names>SA</given-names></name>, <etal>et al</etal>; <collab>CONSORT Harms Group.</collab> <article-title>CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomized trials</article-title>. <source>J Clin Epidemiol</source>. <year>2023</year>;<volume>158</volume>:<fpage>149</fpage>–<lpage>65</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.jclinepi.2023.04.005" xlink:type="simple">10.1016/j.jclinepi.2023.04.005</ext-link></comment> <object-id pub-id-type="pmid">37100738</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref025"><label>25</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Butcher</surname> <given-names>NJ</given-names></name>, <name name-style="western"><surname>Monsour</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Mew</surname> <given-names>EJ</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Mayo-Wilson</surname> <given-names>E</given-names></name>, <etal>et al</etal>. <article-title>Guidelines for reporting outcomes in trial reports: the CONSORT-Outcomes 2022 extension</article-title>. <source>JAMA</source>. <year>2022</year>;<volume>328</volume>(<issue>22</issue>):<fpage>2252</fpage>–<lpage>64</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1001/jama.2022.21022" xlink:type="simple">10.1001/jama.2022.21022</ext-link></comment> <object-id pub-id-type="pmid">36511921</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref026"><label>26</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Ghosn</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Ravaud</surname> <given-names>P</given-names></name>. <article-title>Consolidated Standards of Reporting Trials (CONSORT) extensions covered most types of randomized controlled trials, but the potential workload for authors was high</article-title>. <source>J Clin Epidemiol</source>. <year>2019</year>;<volume>113</volume>:<fpage>168</fpage>–<lpage>75</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1016/j.jclinepi.2019.05.030" xlink:type="simple">10.1016/j.jclinepi.2019.05.030</ext-link></comment> <object-id pub-id-type="pmid">31153976</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref027"><label>27</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Schulz</surname> <given-names>KF</given-names></name>, <name name-style="western"><surname>Ravaud</surname> <given-names>P</given-names></name>; <collab>CONSORT NPT Group</collab>. <article-title>CONSORT statement for randomized trials of nonpharmacologic treatments: a 2017 update and a CONSORT extension for nonpharmacologic trial abstracts</article-title>. <source>Ann Intern Med</source>. <year>2017</year>;<volume>167</volume>(<issue>1</issue>):<fpage>40</fpage>–<lpage>7</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.7326/M17-0046" xlink:type="simple">10.7326/M17-0046</ext-link></comment> <object-id pub-id-type="pmid">28630973</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref028"><label>28</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hoffmann</surname> <given-names>TC</given-names></name>, <name name-style="western"><surname>Glasziou</surname> <given-names>PP</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Milne</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Perera</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <etal>et al</etal>. <article-title>Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide</article-title>. <source>BMJ</source>. <year>2014</year>;<volume>348</volume>:<fpage>g1687</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.g1687" xlink:type="simple">10.1136/bmj.g1687</ext-link></comment> <object-id pub-id-type="pmid">24609605</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref029"><label>29</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Collins</surname> <given-names>G</given-names></name>. <article-title>CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials</article-title>. <source>BMJ</source>. <year>2025</year>;<volume>389</volume>:<fpage>e081124</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj-2024-081124" xlink:type="simple">10.1136/bmj-2024-081124</ext-link></comment></mixed-citation></ref>
+<ref id="pmed.1004587.ref030"><label>30</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Barnes</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Giraudeau</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Porcher</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Ravaud</surname> <given-names>P</given-names></name>. <article-title>Impact of an online writing aid tool for writing a randomized trial report: the COBWEB (Consort-based WEB tool) randomized controlled trial</article-title>. <source>BMC Med</source>. <year>2015</year>;<volume>13</volume>:<fpage>221</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1186/s12916-015-0460-y" xlink:type="simple">10.1186/s12916-015-0460-y</ext-link></comment> <object-id pub-id-type="pmid">26370288</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref031"><label>31</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Chauvin</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Ravaud</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Schriger</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Shanahan</surname> <given-names>D</given-names></name>, <etal>et al</etal>. <article-title>Accuracy in detecting inadequate research reporting by early career peer reviewers using an online CONSORT-based peer-review tool (COBPeer) versus the usual peer-review process: a cross-sectional diagnostic study</article-title>. <source>BMC Med</source>. <year>2019</year>;<volume>17</volume>(<issue>1</issue>):<fpage>205</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1186/s12916-019-1436-0" xlink:type="simple">10.1186/s12916-019-1436-0</ext-link></comment> <object-id pub-id-type="pmid">31744489</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref032"><label>32</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Page</surname> <given-names>MJ</given-names></name>, <name name-style="western"><surname>McKenzie</surname> <given-names>JE</given-names></name>, <name name-style="western"><surname>Bossuyt</surname> <given-names>PM</given-names></name>, <name name-style="western"><surname>Boutron</surname> <given-names>I</given-names></name>, <name name-style="western"><surname>Hoffmann</surname> <given-names>TC</given-names></name>, <name name-style="western"><surname>Mulrow</surname> <given-names>CD</given-names></name>, <etal>et al</etal>. <article-title>The PRISMA 2020 statement: an updated guideline for reporting systematic reviews</article-title>. <source>Syst Rev</source>. <year>2021</year>;<volume>10</volume>(<issue>1</issue>):<fpage>89</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1186/s13643-021-01626-4" xlink:type="simple">10.1186/s13643-021-01626-4</ext-link></comment> <object-id pub-id-type="pmid">33781348</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref033"><label>33</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Dimairo</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Pallmann</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Wason</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Todd</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Jaki</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Julious</surname> <given-names>SA</given-names></name>, <etal>et al</etal>; <collab>ACE Consensus Group.</collab> <article-title>The adaptive designs CONSORT extension (ACE) statement: a checklist with explanation and elaboration guideline for reporting randomised trials that use an adaptive design</article-title>. <source>Trials</source>. <year>2020</year>;<volume>21</volume>(<issue>1</issue>):<fpage>528</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1186/s13063-020-04334-x" xlink:type="simple">10.1186/s13063-020-04334-x</ext-link></comment> <object-id pub-id-type="pmid">32546273</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref034"><label>34</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Campbell</surname> <given-names>MK</given-names></name>, <name name-style="western"><surname>Piaggio</surname> <given-names>G</given-names></name>, <name name-style="western"><surname>Elbourne</surname> <given-names>DR</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>; <collab>CONSORT Group</collab>. <article-title>Consort 2010 statement: extension to cluster randomised trials</article-title>. <source>BMJ</source>. <year>2012</year>;<volume>345</volume>:<fpage>e5661</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.e5661" xlink:type="simple">10.1136/bmj.e5661</ext-link></comment> <object-id pub-id-type="pmid">22951546</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref035"><label>35</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Dwan</surname> <given-names>K</given-names></name>, <name name-style="western"><surname>Li</surname> <given-names>T</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Elbourne</surname> <given-names>D</given-names></name>. <article-title>CONSORT 2010 statement: extension to randomised crossover trials</article-title>. <source>BMJ</source>. <year>2019</year>;<volume>366</volume>:<fpage>l4378</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.l4378" xlink:type="simple">10.1136/bmj.l4378</ext-link></comment> <object-id pub-id-type="pmid">31366597</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref036"><label>36</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Yap</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Solovyeva</surname> <given-names>O</given-names></name>, <name name-style="western"><surname>de Bono</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Rekowski</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Patel</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Jaki</surname> <given-names>T</given-names></name>, <etal>et al</etal>. <article-title>Enhancing reporting quality and impact of early phase dose-finding clinical trials: CONSORT Dose-finding Extension (CONSORT-DEFINE) guidance</article-title>. <source>BMJ</source>. <year>2023</year>;<volume>383</volume>:<fpage>e076387</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj-2023-076387" xlink:type="simple">10.1136/bmj-2023-076387</ext-link></comment> <object-id pub-id-type="pmid">37863501</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref037"><label>37</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Kahan</surname> <given-names>BC</given-names></name>, <name name-style="western"><surname>Hall</surname> <given-names>SS</given-names></name>, <name name-style="western"><surname>Beller</surname> <given-names>EM</given-names></name>, <name name-style="western"><surname>Birchenall</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>A-W</given-names></name>, <name name-style="western"><surname>Elbourne</surname> <given-names>D</given-names></name>, <etal>et al</etal>. <article-title>Reporting of factorial randomized trials: extension of the CONSORT 2010 statement</article-title>. <source>JAMA</source>. <year>2023</year>;<volume>330</volume>(<issue>21</issue>):<fpage>2106</fpage>–<lpage>14</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1001/jama.2023.19793" xlink:type="simple">10.1001/jama.2023.19793</ext-link></comment> <object-id pub-id-type="pmid">38051324</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref038"><label>38</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Piaggio</surname> <given-names>G</given-names></name>, <name name-style="western"><surname>Elbourne</surname> <given-names>DR</given-names></name>, <name name-style="western"><surname>Pocock</surname> <given-names>SJ</given-names></name>, <name name-style="western"><surname>Evans</surname> <given-names>SJW</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>; <collab>CONSORT Group.</collab> <article-title>Reporting of noninferiority and equivalence randomized trials: extension of the CONSORT 2010 statement</article-title>. <source>JAMA</source>. <year>2012</year>;<volume>308</volume>(<issue>24</issue>):<fpage>2594</fpage>–<lpage>604</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1001/jama.2012.87802" xlink:type="simple">10.1001/jama.2012.87802</ext-link></comment> <object-id pub-id-type="pmid">23268518</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref039"><label>39</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Zwarenstein</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Treweek</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Gagnier</surname> <given-names>JJ</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Tunis</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Haynes</surname> <given-names>B</given-names></name>, <etal>et al</etal>; <collab>CONSORT group; Pragmatic Trials in Healthcare (Practihc) group.</collab> <article-title>Improving the reporting of pragmatic trials: an extension of the CONSORT statement</article-title>. <source>BMJ</source>. <year>2008</year>;<volume>337</volume>:<fpage>a2390</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.a2390" xlink:type="simple">10.1136/bmj.a2390</ext-link></comment> <object-id pub-id-type="pmid">19001484</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref040"><label>40</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Juszczak</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Schulz</surname> <given-names>K</given-names></name>. <article-title>Reporting of multi-arm parallel-group randomized trials: extension of the CONSORT 2010 statement</article-title>. <source>JAMA</source>. <year>2019</year>;<volume>321</volume>(<issue>16</issue>):<fpage>1610</fpage>–<lpage>20</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1001/jama.2019.3087" xlink:type="simple">10.1001/jama.2019.3087</ext-link></comment> <object-id pub-id-type="pmid">31012939</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref041"><label>41</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Vohra</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Shamseer</surname> <given-names>L</given-names></name>, <name name-style="western"><surname>Sampson</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Bukutu</surname> <given-names>C</given-names></name>, <name name-style="western"><surname>Schmid</surname> <given-names>CH</given-names></name>, <name name-style="western"><surname>Tate</surname> <given-names>R</given-names></name>, <etal>et al</etal>; <collab>CENT Group.</collab> <article-title>CONSORT extension for reporting N-of-1 trials (CENT) 2015 Statement</article-title>. <source>BMJ</source>. <year>2015</year>;<volume>350</volume>:<fpage>h1738</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.h1738" xlink:type="simple">10.1136/bmj.h1738</ext-link></comment> <object-id pub-id-type="pmid">25976398</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref042"><label>42</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Eldridge</surname> <given-names>SM</given-names></name>, <name name-style="western"><surname>Chan</surname> <given-names>CL</given-names></name>, <name name-style="western"><surname>Campbell</surname> <given-names>MJ</given-names></name>, <name name-style="western"><surname>Bond</surname> <given-names>CM</given-names></name>, <name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Thabane</surname> <given-names>L</given-names></name>, <etal>et al</etal>; <collab>PAFS consensus group.</collab> <article-title>CONSORT 2010 statement: extension to randomised pilot and feasibility trials</article-title>. <source>BMJ</source>. <year>2016</year>;<volume>355</volume>:<fpage>i5239</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.i5239" xlink:type="simple">10.1136/bmj.i5239</ext-link></comment> <object-id pub-id-type="pmid">27777223</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref043"><label>43</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Pandis</surname> <given-names>N</given-names></name>, <name name-style="western"><surname>Chung</surname> <given-names>B</given-names></name>, <name name-style="western"><surname>Scherer</surname> <given-names>RW</given-names></name>, <name name-style="western"><surname>Elbourne</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>. <article-title>CONSORT 2010 statement: extension checklist for reporting within person randomised trials</article-title>. <source>BMJ</source>. <year>2017</year>;<volume>357</volume>:<fpage>j2835</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.j2835" xlink:type="simple">10.1136/bmj.j2835</ext-link></comment> <object-id pub-id-type="pmid">28667088</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref044"><label>44</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Calvert</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Blazeby</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <name name-style="western"><surname>Revicki</surname> <given-names>DA</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Brundage</surname> <given-names>MD</given-names></name>; <collab>CONSORT PRO Group</collab>. <article-title>Reporting of patient-reported outcomes in randomized trials: the CONSORT PRO extension</article-title>. <source>JAMA</source>. <year>2013</year>;<volume>309</volume>(<issue>8</issue>):<fpage>814</fpage>–<lpage>22</lpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1001/jama.2013.879" xlink:type="simple">10.1001/jama.2013.879</ext-link></comment> <object-id pub-id-type="pmid">23443445</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref045"><label>45</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Manyara</surname> <given-names>AM</given-names></name>, <name name-style="western"><surname>Davies</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Stewart</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Weir</surname> <given-names>CJ</given-names></name>, <name name-style="western"><surname>Young</surname> <given-names>AE</given-names></name>, <name name-style="western"><surname>Blazeby</surname> <given-names>J</given-names></name>, <etal>et al</etal>. <article-title>Reporting of surrogate endpoints in randomised controlled trial reports (CONSORT-Surrogate): extension checklist with explanation and elaboration</article-title>. <source>BMJ</source>. <year>2024</year>;<volume>386</volume>:<fpage>e078524</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj-2023-078524" xlink:type="simple">10.1136/bmj-2023-078524</ext-link></comment> <object-id pub-id-type="pmid">38981645</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref046"><label>46</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Montgomery</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Grant</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Mayo-Wilson</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Macdonald</surname> <given-names>G</given-names></name>, <name name-style="western"><surname>Michie</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <etal>et al</etal>; <collab>CONSORT-SPI Group.</collab> <article-title>Reporting randomised trials of social and psychological interventions: the CONSORT-SPI 2018 Extension</article-title>. <source>Trials</source>. <year>2018</year>;<volume>19</volume>(<issue>1</issue>):<fpage>407</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1186/s13063-018-2733-1" xlink:type="simple">10.1186/s13063-018-2733-1</ext-link></comment> <object-id pub-id-type="pmid">30060754</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref047"><label>47</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hopewell</surname> <given-names>S</given-names></name>, <name name-style="western"><surname>Clarke</surname> <given-names>M</given-names></name>, <name name-style="western"><surname>Moher</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Wager</surname> <given-names>E</given-names></name>, <name name-style="western"><surname>Middleton</surname> <given-names>P</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>, <etal>et al</etal>; <collab>CONSORT Group.</collab> <article-title>CONSORT for reporting randomized controlled trials in journal and conference abstracts: explanation and elaboration</article-title>. <source>PLoS Med</source>. <year>2008</year>;<volume>5</volume>(<issue>1</issue>):<fpage>e20</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1371/journal.pmed.0050020" xlink:type="simple">10.1371/journal.pmed.0050020</ext-link></comment> <object-id pub-id-type="pmid">18215107</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref048"><label>48</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Welch</surname> <given-names>VA</given-names></name>, <name name-style="western"><surname>Norheim</surname> <given-names>OF</given-names></name>, <name name-style="western"><surname>Jull</surname> <given-names>J</given-names></name>, <name name-style="western"><surname>Cookson</surname> <given-names>R</given-names></name>, <name name-style="western"><surname>Sommerfelt</surname> <given-names>H</given-names></name>, <name name-style="western"><surname>Tugwell</surname> <given-names>P</given-names></name>; <collab>CONSORT-Equity and Boston Equity Symposium</collab>. <article-title>CONSORT-Equity 2017 extension and elaboration for better reporting of health equity in randomised trials</article-title>. <source>BMJ</source>. <year>2017</year>;<volume>359</volume>:<fpage>j5085</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.j5085" xlink:type="simple">10.1136/bmj.j5085</ext-link></comment> <object-id pub-id-type="pmid">29170161</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref049"><label>49</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Hirst</surname> <given-names>A</given-names></name>, <name name-style="western"><surname>Altman</surname> <given-names>DG</given-names></name>. <article-title>Are peer reviewers encouraged to use reporting guidelines? A survey of 116 health research journals</article-title>. <source>PLoS One</source>. <year>2012</year>;<volume>7</volume>(<issue>4</issue>):<fpage>e35621</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1371/journal.pone.0035621" xlink:type="simple">10.1371/journal.pone.0035621</ext-link></comment> <object-id pub-id-type="pmid">22558178</object-id></mixed-citation></ref>
+<ref id="pmed.1004587.ref050"><label>50</label><mixed-citation publication-type="journal" xlink:type="simple"><name name-style="western"><surname>Goodman</surname> <given-names>SN</given-names></name>, <name name-style="western"><surname>Fanelli</surname> <given-names>D</given-names></name>, <name name-style="western"><surname>Ioannidis</surname> <given-names>JPA</given-names></name>. <article-title>What does research reproducibility mean?</article-title>. <source>Sci Transl Med</source>. <year>2016</year>;<volume>8</volume>(<issue>341</issue>):<fpage>341ps12</fpage>. <comment>doi: <ext-link ext-link-type="uri" xlink:href="https://doi.org/10.1126/scitranslmed.aaf5027" xlink:type="simple">10.1126/scitranslmed.aaf5027</ext-link></comment> <object-id pub-id-type="pmid">27252173</object-id></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

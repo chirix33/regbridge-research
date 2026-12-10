@@ -1,0 +1,32 @@
+{
+ "documents": 41,
+ "rows": 1675,
+ "decisions": {
+  "REUSE_AS_IS": 115,
+  "REUSE_WITH_NEW_CONTEXT": 615,
+  "BREAK_LINEAGE_AND_REAUTHOR": 423,
+  "ADD_REQUIRED_CONTENT": 522
+ },
+ "content_present": {
+  "True": 1153,
+  "False": 522
+ },
+ "rules": {
+  "TP-3": 576,
+  "TP-2": 154,
+  "TP-4": 423,
+  "TP-1": 522
+ },
+ "advisory_rows": 164,
+ "skipped": {
+  "judgement not Yes/No: '該当なし'": 6,
+  "abstract checklist (out of scope)": 492
+ },
+ "crosswalk_sha256": "84ee63477af2f9d2abae106f2aa8e5d51fbd14731b61afbe28aabc52610d6929",
+ "gold_sha256": "e59fbfface75ca0639e7a71edff42f8e104b8c4e9f8baefdad52249ecc8fe800",
+ "license": "CC-BY-SA-4.0 (derived from PRISMA-AI)",
+ "documents_by_release": {
+  "prisma-ai-share-others": 23,
+  "zenodo-17547700": 18
+ }
+}

@@ -1,0 +1,1333 @@
+{
+ "doc_id": "prisma-tsuge2025-prisma2020-90",
+ "pair_id": "prisma-2009-2020",
+ "doc_type": "systematic_review",
+ "title": "Effectiveness and safety of acupuncture for post-stroke spasticity: A systematic review and meta-analysis",
+ "source": {
+  "dataset": "PRISMA-AI",
+  "prisma_ai_id": "Tsuge2025_PRISMA2020_90",
+  "cohort": "tsuge2025",
+  "pmcid": "PMC9428153",
+  "doi": "10.3389/fneur.2022.942597",
+  "license": "cc-by",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_sha256": "b9b277d13843dd54e70e90bf1d80b85eeeed539e99050cebcc6088d346ccd988",
+  "prisma_ai_release": "zenodo-17547700",
+  "prisma_ai_release_note": "PRISMA-AI Zenodo release (108 reviews: 40 Suda + 68 Tsuge PRISMA2020)",
+  "label_file": "youkiti/PRISMA-AI-Share@ba62ca8e:results/license_filter/enriched/tsuge2025_merged_with_cc.json",
+  "label_source_license": "CC-BY-SA-4.0",
+  "label_license": "CC-BY-SA-4.0",
+  "label_origin": "two-rater consensus PRISMA 2020 codings from Tsuge et al. 2025",
+  "epmc_license": "cc by",
+  "redistributable_text": true,
+  "prisma_era": "2020",
+  "prisma_era_basis": "cites or mentions PRISMA 2020"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "text": "Effectiveness and safety of acupuncture for post-stroke spasticity: A systematic review and meta-analysis"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "text": "Objective"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "text": "This systematic review and meta-analysis aimed to comprehensively evaluate the effectiveness and safety of acupuncture for post-stroke spasticity."
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "text": "Nine electronic databases were searched from their inception to 6 June 2022, to identify randomized-controlled trials (RCTs) that investigated the effectiveness and safety of acupuncture for post-stroke spasticity."
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "text": "Two reviewers independently screened the studies, extracted the data, assessed the risk of bias."
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "text": "The reporting quality of interventions in controlled trials of acupuncture was evaluated using Revised Standards for Reporting Interventions in Clinical Trials of Acupuncture (STRICTA)."
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "text": "The RevMan 5.4 and R 4.2.0 software were used for statistical analysis."
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "text": "Results"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "text": "A total of 88 eligible studies were included, involving 6,431 individuals."
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "text": "The pooled data demonstrated that acupuncture combined with conventional rehabilitation (CR) was superior to CR in reducing the Modified Ashworth Scale (MAS) score (standardized mean difference [SMD] = −0.73; 95% CI = −0.83 to −0.63; I2 = 65%; low certainty of evidence)."
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "text": "The favorable results were also observed in comparisons of acupuncture vs. CR (SMD = −0.22, 95% CI = −0.36 to −0.07; I2 = 49%; moderate certainty of evidence)."
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "text": "Subgroup analysis showed that acupuncture treatment with a frequency of once or twice a day was more effective than CR."
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "text": "In addition, the antispasmodic effect of acupuncture treatment increased with more sessions."
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "text": "Four studies explicitly reported slight acupuncture-related adverse events."
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "text": "Acupuncture could be recommended as adjuvant therapy for spasticity after stroke."
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "text": "However, due to the high risk of bias and heterogeneity of the included studies, the effectiveness of acupuncture for post-stroke spasticity remains to be confirmed."
+  },
+  {
+   "sid": "s0018",
+   "section": "Introduction",
+   "text": "Introduction"
+  },
+  {
+   "sid": "s0019",
+   "section": "Introduction",
+   "text": "Spasticity is one of the most common complications after stroke with a prevalence of 30–80% (1)."
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "text": "As a motor dysfunction after the central nervous system lesions, spasticity is characterized by a velocity-dependent increase in tonic stretch reflex with exaggerated tendon jerks (2)."
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "text": "Spasticity often results in several clinical symptoms, including joint contractures, deformities, swelling, and pain, which severely limits the motor functions of patients with stroke (3)."
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "text": "Moreover, the presence of spasticity may interfere with self-care ability of patients, reduce their quality of life and lead to depressive symptoms (4)."
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "text": "More importantly, spasticity brings a heavy financial burden to families and society."
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "text": "According to statistics, approximately 50% family members have to reduce work hours or even stop working to take care of patients with spasticity after stroke (5)."
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "text": "The direct cost for patients with spasticity is US$84,195 during the 1st year after stroke, which were four times higher than those without spasticity (6)."
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "text": "Currently, there are quite a few therapeutic strategies (e.g., physiotherapy, oral spasmolytics, injections of botulinum toxin) to treat post-stroke spasticity, while the therapeutic effect of spasticity is unsatisfactory."
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "text": "In terms of physiotherapy, the limited effect and long-term treatment course may lead to poor compliance (7)."
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "text": "The effect of oral spasmolytics is not long-lasting, and prolonged use of these drugs might cause multiple side effects, such as hepatotoxicity and muscle weakness (8)."
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "text": "Repetitive injections of botulinum toxin may result in the formation of neutralizing antibodies and attenuate the treatment efficacy (9)."
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "text": "Therefore, there is a need for an effective and safe therapy for post-stroke spasticity."
+  },
+  {
+   "sid": "s0031",
+   "section": "Introduction",
+   "text": "Acupuncture, as a pragmatic and safe traditional Chinese medicine (TCM) treatment (10), has been used for the rehabilitation of patients with post-stroke spasticity (11)."
+  },
+  {
+   "sid": "s0032",
+   "section": "Introduction",
+   "text": "Several SRs have explored the effectiveness of acupuncture for spasticity in stroke survivors."
+  },
+  {
+   "sid": "s0033",
+   "section": "Introduction",
+   "text": "Notwithstanding, they showed inconsistent results (12–19)."
+  },
+  {
+   "sid": "s0034",
+   "section": "Introduction",
+   "text": "With the emergence of new randomized-controlled trials (RCTs) in recent years, we plan to conduct this SR and meta-analysis to update the evidence of the effectiveness and safety of acupuncture for post-stroke spasticity."
+  },
+  {
+   "sid": "s0035",
+   "section": "Methods",
+   "text": "Methods"
+  },
+  {
+   "sid": "s0036",
+   "section": "Methods",
+   "text": "The protocol of this SR has been registered on PROSPERO https://www.crd.york.ac.uk/PROSPERO/display_record.php?RecordID=129779 (registration ID: CRD42019129779) and published in advance (20)."
+  },
+  {
+   "sid": "s0037",
+   "section": "Methods",
+   "text": "We conducted this study strictly in compliance with A Measurement Tool to Assess Systematic Reviews (AMSTAR 2.0) (21) and reported following the Preferred Reporting Items for Systematic reviews and Meta-Analysis 2020 (PRISMA) statement (22)."
+  },
+  {
+   "sid": "s0038",
+   "section": "Methods",
+   "text": "The completed PRISMA checklist is shown in Supplementary File 1."
+  },
+  {
+   "sid": "s0039",
+   "section": "Methods",
+   "text": "Literature search"
+  },
+  {
+   "sid": "s0040",
+   "section": "Methods",
+   "text": "We performed a literature search in the following databases from their inception to 6 June 2022: PubMed, Embase, the Cochrane Library, Web of Science, Epistemonikos Database, Chinese Biomedical Database, Chinese National Knowledge Infrastructure, Chinese Science and Technology Periodical Database, and Wangfang Database."
+  },
+  {
+   "sid": "s0041",
+   "section": "Methods",
+   "text": "Comprehensive search strategies applied to the above databases were developed by a professional library staff (DLZ), which used logical operators to link subject terms and free words together."
+  },
+  {
+   "sid": "s0042",
+   "section": "Methods",
+   "text": "The detailed search strategies of all databases are shown in Supplementary File 2."
+  },
+  {
+   "sid": "s0043",
+   "section": "Methods",
+   "text": "We also searched the Chinese Clinical Trial Registry and ClinicalTrials.gov to identify possible eligible trials."
+  },
+  {
+   "sid": "s0044",
+   "section": "Methods",
+   "text": "Potential articles were hand-searched from gray literature, reference lists of included studies, and relevant SRs."
+  },
+  {
+   "sid": "s0045",
+   "section": "Methods",
+   "text": "In addition, we also consulted the experts in this field."
+  },
+  {
+   "sid": "s0046",
+   "section": "Methods",
+   "text": "Inclusion criteria"
+  },
+  {
+   "sid": "s0047",
+   "section": "Methods",
+   "text": "Types of studies"
+  },
+  {
+   "sid": "s0048",
+   "section": "Methods",
+   "text": "We included RCTs published in English or Chinese that evaluated the effectiveness and safety of acupuncture for post-stroke spasticity."
+  },
+  {
+   "sid": "s0049",
+   "section": "Methods",
+   "text": "The included studies should specify the randomization method in detail."
+  },
+  {
+   "sid": "s0050",
+   "section": "Methods",
+   "text": "Types of participants"
+  },
+  {
+   "sid": "s0051",
+   "section": "Methods",
+   "text": "Patients with post-stroke spasticity were included."
+  },
+  {
+   "sid": "s0052",
+   "section": "Methods",
+   "text": "The stroke was diagnosed according to the acknowledged diagnostic criteria and confirmed by magnetic resonance imaging or computed tomography."
+  },
+  {
+   "sid": "s0053",
+   "section": "Methods",
+   "text": "The spasticity was defined as Brunnstrom stage II–V, the Modified Ashworth Scale (MAS) graded I–IV, or Composite Spasticity Scale (CSS)/Clinical Spasticity Index (CSI) >0 (23)."
+  },
+  {
+   "sid": "s0054",
+   "section": "Methods",
+   "text": "There were no restrictions on age, gender, race, duration of stroke, type of stroke, and position of spasticity."
+  },
+  {
+   "sid": "s0055",
+   "section": "Methods",
+   "text": "Types of interventions"
+  },
+  {
+   "sid": "s0056",
+   "section": "Methods",
+   "text": "The experimental group received acupuncture as a monotherapy or adjunctive therapy."
+  },
+  {
+   "sid": "s0057",
+   "section": "Methods",
+   "text": "We included manual acupuncture, electroacupuncture, body needling, abdominal acupuncture, scalp acupuncture, and eye acupuncture in accordance with definition of acupuncture 1."
+  },
+  {
+   "sid": "s0058",
+   "section": "Methods",
+   "text": "Types of comparisons"
+  },
+  {
+   "sid": "s0059",
+   "section": "Methods",
+   "text": "Patients in the control group were treated with conventional rehabilitation (CR), sham acupuncture, or Western medicine (WM)."
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "text": "CR mainly included general supportive care, kinesiotherapy, occupational therapy, and physical factor therapy."
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "text": "Sham acupuncture was designed using the method of “shallow needling to non-acupoints” (24)."
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "text": "Types of outcome measures"
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "text": "The primary outcome was the MAS score of affected limbs."
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "text": "The secondary outcomes included effective rate (ER) that refer to the reduction of MAS by more than one grade, Fugl–Myer Assessment (FMA), Barthel Index (BI), CSS, CSI, integral electromyography (iEMG), root mean square (RMS), a ratio of maximum H-reflex to maximum M response (Hmax/Mmax ratio), co-contraction rate (CCR), and acupuncture related adverse events."
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "text": "Exclusion criteria"
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "text": "Studies were excluded if (1) they were quasi-RCT, crossover RCT, and cluster RCT; (2) patients had no clear diagnostic criteria or suffered from spasticity due to other reasons, such as traumatic brain injury, tumor, or poisoning; (3) studies explored the effect of different types of acupuncture; (4) other types of acupuncture (e.g., warm-needle moxibustion, acupoint injection, floating acupuncture, cutaneous needle, dry needling, and plum-blossom needle) were used as treatment for spasticity; (5) acupuncture combined with other TCM therapy (e.g., Chinese herb, massage, moxibustion, scraping, cupping, and bloodletting) to alleviate spasticity; and (6) data were unavailable by extensive searching."
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "text": "Study selection"
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "text": "The retrieved records were imported into Endnote (X9)."
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "text": "After removing duplicates, two researchers (WJT and JS) independently reviewed the titles and abstracts to eliminate irrelevant records, and then read the rest records in full text to identify eligible studies."
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "text": "Disagreements were settled through team discussion or consultation with the third reviewer (JL)."
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "text": "Data extraction"
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "text": "Two reviewers (CX and YXL) independently extracted data from the included studies using a predesigned extraction form."
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "text": "The following information was extracted: (1) the general characteristics of included studies, (2) demographic data of patients at study level, (3) characteristics of interventions and comparators, and (4) outcome measures."
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "text": "After extraction, two reviewers crosschecked to ensure accuracy."
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "text": "For multiarm RCTs, we extracted the eligible comparisons or extracted the comparison with inferior effect size."
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "text": "When the study reported indicators of spasticity more than one position, the recommended formula was used to merge the mean and standard deviation of multiple positions (25, 26)."
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "text": "During this process, any ambiguities were resolved by the third author (RJJ)."
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "text": "Evaluation of reporting quality of interventions in controlled trials of acupuncture"
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "text": "We used Revised Standards for Reporting Interventions in Clinical Trials of Acupuncture (STRICTA) to appraise the reporting quality of interventions in controlled trials of acupuncture (27)."
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods",
+   "text": "The STRICTA consists of six items, including acupuncture rationale, details of needling, treatment regimen, co-interventions, practitioner background, and control or comparator interventions."
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods",
+   "text": "Each study was assessed by two independent reviewers (CZJ and YYZ) using STRICTA."
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods",
+   "text": "Discrepancies were resolved by the third reviewer (YF)."
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods",
+   "text": "Assessment of risk of bias"
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods",
+   "text": "The risk of bias was evaluated using the revised Cochrane risk-of-bias tool for randomized trials (ROB 2.0) (28)."
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods",
+   "text": "This tool contains five domains, namely, randomization process, deviations from intended interventions, missing outcome data, measurement of the outcome, and selection of the reported result."
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods",
+   "text": "Each domain was judged as “low risk of bias,” “some concerns,” or “high risk of bias.” Two trained reviewers (CZJ and YYZ) pre-assessed the five included studies with ROB 2.0."
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods",
+   "text": "Then, the intraclass correlation coefficient (ICC) statistic was calculated to evaluate the inter-rater agreement."
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods",
+   "text": "If consistency reached at least 80%, formal evaluations were performed."
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods",
+   "text": "Any disagreements were arbitrated by discussion or consensus with a third reviewer (YF)."
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods",
+   "text": "Statistical analysis"
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods",
+   "text": "The ICC was calculated using Statistical Package for Social Sciences 25.0 to test consistency between reviewers."
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods",
+   "text": "According to the ICC, the consistency was defined as poor 0.0–0.2, fair 0.21–0.4, moderate 0.41–0.6, good 0.61–0.8, and very good 0.81–1.00 (29)."
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods",
+   "text": "The Review Manager software (RevMan, version 5.4) and R software (version 4.2.0) were used for data synthesis."
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods",
+   "text": "Mean difference (MD) or standardized mean difference (SMD) with 95% confidence intervals (CIs) was measured for continuous variables, and relative risk (RR) with 95% CI was calculated for dichotomous data."
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods",
+   "text": "We defined p < 0.05 as a statistically significant difference."
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods",
+   "text": "If MAS was presented as rank variable, we transformed it into continuous data."
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods",
+   "text": "Chi-square test and I2 statistic were conducted to assess the heterogeneity among studies."
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods",
+   "text": "When I2 ≤ 50%, p > 0.1, we used fixed-effect model to pool data; otherwise, the random-effect model was used."
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods",
+   "text": "Subgroup analysis"
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods",
+   "text": "We conducted subgroup analysis based on the following factors: (1) position of spasticity (upper limbs, lower limbs); (2) frequency of treatment (once a day, twice a day, once every other day); (3) total sessions of treatment (10–30, 30–60, >60 sessions); (4) needle stimulation (manual acupuncture, electroacupuncture); and (5) follow-up time (1 month after treatment, 3 months after treatment)."
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods",
+   "text": "Sensitivity analysis"
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods",
+   "text": "Sensitivity analysis was carried out to verify the robustness of the result by removing study one by one."
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods",
+   "text": "Furthermore, we pooled data from the studies with unclear blinding of outcome assessors and explicit blinding of outcome assessors separately."
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods",
+   "text": "We also explored the impact of risk of bias on the pooled estimate."
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods",
+   "text": "Publication bias"
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods",
+   "text": "If the number of included trials over 10, funnel plots and Egger's test were applied to detect publication bias."
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods",
+   "text": "Grading of recommendations assessment, development, and evaluation"
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods",
+   "text": "We assessed the certainty of evidence by using the Grades of Recommendation, Assessment, Development, and Evaluation (GRADE) approach (30) and summarized the evidence profile using the GRADE profiler (version 3.6) software."
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods",
+   "text": "Each outcome was evaluated from five considerations: limitations, inconsistency, indirectness, imprecision, and publication bias."
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods",
+   "text": "Then, the certainty of evidence was rated in four grades, namely, high quality, moderate quality, low quality, or very low quality."
+  },
+  {
+   "sid": "s0111",
+   "section": "Results",
+   "text": "Results"
+  },
+  {
+   "sid": "s0112",
+   "section": "Results",
+   "text": "Search results"
+  },
+  {
+   "sid": "s0113",
+   "section": "Results",
+   "text": "A total of 25,096 records were identified, of which 7,523 duplicates were removed."
+  },
+  {
+   "sid": "s0114",
+   "section": "Results",
+   "text": "By screening titles and abstracts, 17,076 irrelevant articles were eliminated."
+  },
+  {
+   "sid": "s0115",
+   "section": "Results",
+   "text": "Among the remaining 497 articles, 88 studies (31–118) fulfilled the eligible criteria and were eventually included."
+  },
+  {
+   "sid": "s0116",
+   "section": "Results",
+   "text": "The reasons for excluding the studies are listed in Supplementary File 3 (Supplementary Table S1)."
+  },
+  {
+   "sid": "s0117",
+   "section": "Results",
+   "text": "A detailed screening process is presented in Figure 1."
+  },
+  {
+   "sid": "s0118",
+   "section": "Results",
+   "text": "PRISMA flowchart."
+  },
+  {
+   "sid": "s0119",
+   "section": "Results",
+   "text": "Studies characteristics"
+  },
+  {
+   "sid": "s0120",
+   "section": "Results",
+   "text": "The characteristics of the included studies are presented in Supplementary File 3 (Supplementary Table S2)."
+  },
+  {
+   "sid": "s0121",
+   "section": "Results",
+   "text": "A total of 88 studies involving 6,431 patients were identified (3,347 in the intervention group and 3,084 in the control group)."
+  },
+  {
+   "sid": "s0122",
+   "section": "Results",
+   "text": "The average age of the patients ranged from 50 to 78."
+  },
+  {
+   "sid": "s0123",
+   "section": "Results",
+   "text": "A total of 38 studies (31, 47, 48, 52, 55, 56, 59, 60, 62, 63, 66, 67, 69, 71–76, 79, 80, 82, 83, 88–90, 92–94, 99–101, 104, 107, 110, 112–114) included patients who suffered from stroke for the first time."
+  },
+  {
+   "sid": "s0124",
+   "section": "Results",
+   "text": "The duration of stroke ranged from 2 weeks to 1 year."
+  },
+  {
+   "sid": "s0125",
+   "section": "Results",
+   "text": "In addition, 19 studies (35, 40, 41, 44, 45, 47, 51, 52, 61, 65, 67, 68, 70, 77, 85, 100, 108, 109, 116) recruited patients with cerebral ischemia and 1 study (84) focused on cerebral hemorrhage; the rest studies included patients with ischemic stroke and hemorrhagic stroke."
+  },
+  {
+   "sid": "s0126",
+   "section": "Results",
+   "text": "A total of 41 studies (33, 36, 38, 39, 41–43, 45, 49, 53–57, 59, 61, 65–67, 70–73, 78, 80, 82, 87, 88, 90, 96, 97, 100–102, 104–106, 108, 110, 116) observed spasticity of upper limbs, 25 studies (31, 32, 44, 47, 51, 62–64, 68, 77, 79, 81, 83, 84, 86, 89, 91, 93, 94, 98, 99, 107, 111–113) focused on lower limbs, and 22 studies (34, 35, 37, 40, 46, 48, 50, 52, 58, 60, 69, 74–76, 85, 95, 103, 109, 114, 115, 117, 118) reported both upper and lower limbs."
+  },
+  {
+   "sid": "s0127",
+   "section": "Results",
+   "text": "The included studies involved the comparisons of acupuncture plus CR vs. CR, acupuncture vs. CR, acupuncture vs. WM and verum acupuncture vs. sham acupuncture."
+  },
+  {
+   "sid": "s0128",
+   "section": "Results",
+   "text": "Acupuncture protocols in included trials"
+  },
+  {
+   "sid": "s0129",
+   "section": "Results",
+   "text": "A total of 61 studies (33, 35, 38, 39, 41–43, 45–48, 50, 52, 55–60, 63, 64, 66–73, 75, 78, 79, 81–90, 92, 94–96, 99, 100, 102, 103, 105–110, 112, 114–117) used manual acupuncture, and 27 studies (31, 32, 34, 36, 37, 40, 44, 49, 51, 53, 54, 61, 62, 65, 74, 76, 77, 80, 91, 93, 97, 98, 101, 104, 111, 113, 118) used electroacupuncture."
+  },
+  {
+   "sid": "s0130",
+   "section": "Results",
+   "text": "All included studies described the choice of acupoints."
+  },
+  {
+   "sid": "s0131",
+   "section": "Results",
+   "text": "As shown in Figure 2, the most frequent acupoints on upper limbs were Hegu (LI 4), Jianyu (LI 15), Quchi (LI 11), Waiguan (SJ 5), and Shousanli (LI 10)."
+  },
+  {
+   "sid": "s0132",
+   "section": "Results",
+   "text": "And Zusanli (ST 36), Yanglinquan (GB 34), Sanyinjiao (SP 6), Taichong (LR 3), and Xuehai (SP 10) in the lower limbs (see Figure 3)."
+  },
+  {
+   "sid": "s0133",
+   "section": "Results",
+   "text": "The retention time for the body acupuncture varied from 15 to 40 min. As for scalp acupuncture, the parietal median line (MS 5), parietal anterior temporal oblique line (MS 6), and parietal posterior temporal oblique line (MS 7) were commonly used."
+  },
+  {
+   "sid": "s0134",
+   "section": "Results",
+   "text": "The retention time for scalp acupuncture ranged from 15 min to 6 h. Treatment frequency was once a day (31–37, 39–41, 44, 45, 47–60, 63–67, 69–81, 83–110, 112–114, 116–118) twice a day (42, 43, 61, 62, 82, 111), and once every other day (38, 68, 115)."
+  },
+  {
+   "sid": "s0135",
+   "section": "Results",
+   "text": "Treatment period ranged from 2 weeks (52, 109) to 6 months (68, 70)."
+  },
+  {
+   "sid": "s0136",
+   "section": "Results",
+   "text": "The treatment positions were mostly located on affected limbs."
+  },
+  {
+   "sid": "s0137",
+   "section": "Results",
+   "text": "Only one study (54) selected acupoints on the unaffected limb (opposing acupuncture)."
+  },
+  {
+   "sid": "s0138",
+   "section": "Results",
+   "text": "A total of 13 studies (31, 44, 50, 55, 73, 75, 81, 85, 87, 95, 109, 111, 115) used individualized acupoint protocol according to syndrome differentiation."
+  },
+  {
+   "sid": "s0139",
+   "section": "Results",
+   "text": "The remaining studies applied fixed acupoint protocol."
+  },
+  {
+   "sid": "s0140",
+   "section": "Results",
+   "text": "A total of 54 studies (31, 32, 34, 35, 37, 38, 40–45, 48, 49, 52, 54, 58, 59, 61– 63, 66, 67, 71, 75, 78–80, 83–86, 88, 90, 92–98, 101–103, 105–109, 111, 113–116) emphasized De qi, which was a unique needling sensation and was essential for clinical efficacy (119)."
+  },
+  {
+   "sid": "s0141",
+   "section": "Results",
+   "text": "Acupoints selection on upper limbs."
+  },
+  {
+   "sid": "s0142",
+   "section": "Results",
+   "text": "Acupoints selection on lower limbs."
+  },
+  {
+   "sid": "s0143",
+   "section": "Results",
+   "text": "STRICTA checklist for the included studies"
+  },
+  {
+   "sid": "s0144",
+   "section": "Results",
+   "text": "The STRICTA checklist is shown in Supplementary File 3 (Supplementary Table S3)."
+  },
+  {
+   "sid": "s0145",
+   "section": "Results",
+   "text": "Almost all studies reported the style of acupuncture, needle stimulation, acupoint selection, needle retention time, frequency, and total sessions of treatment."
+  },
+  {
+   "sid": "s0146",
+   "section": "Results",
+   "text": "More than half of the studies described unilateral or bilateral of acupoints, depth of insertion, De qi, and thickness of acupuncture."
+  },
+  {
+   "sid": "s0147",
+   "section": "Results",
+   "text": "A total of 23 studies (41, 49, 53–55, 59, 60, 66–71, 75, 79, 83, 86, 87, 89, 92, 94, 95, 100) specified the rationale of acupoint protocol and 12 studies (36, 41, 53, 55, 60, 62, 69, 71, 74, 76, 79, 87) mentioned the number of needle insertions."
+  },
+  {
+   "sid": "s0148",
+   "section": "Results",
+   "text": "Except for eight studies (45, 50, 55, 58, 106, 108, 114, 116), the remaining studies described the control in detail, but none of the studies elucidated the rationale of control group."
+  },
+  {
+   "sid": "s0149",
+   "section": "Results",
+   "text": "A total of 80 studies (31–44, 46–49, 51–54, 56, 57, 59–105, 107, 109–113, 115, 117, 118) reported details of co-interventions."
+  },
+  {
+   "sid": "s0150",
+   "section": "Results",
+   "text": "All included studies did not specify the setting and context of treatment."
+  },
+  {
+   "sid": "s0151",
+   "section": "Results",
+   "text": "Among the included studies, merely eight studies (49, 54, 68, 70, 84, 102, 113, 118) provided information about the certification of acupuncturists."
+  },
+  {
+   "sid": "s0152",
+   "section": "Results",
+   "text": "Risk of bias assessment"
+  },
+  {
+   "sid": "s0153",
+   "section": "Results",
+   "text": "The ICC value between the two reviewers for ROB 2.0 assessment was 0.917, which indicates very good agreement."
+  },
+  {
+   "sid": "s0154",
+   "section": "Results",
+   "text": "The summary of risk of bias is presented in Figure 4, and the graph of risk of bias is provided in Supplementary File 3 (Supplementary Figure S1)."
+  },
+  {
+   "sid": "s0155",
+   "section": "Results",
+   "text": "Due to no blinding of outcome assessors, deviations from intended interventions, and missing outcome data, the overall risk of bias of 66 studies (31, 34, 35, 37, 39–46, 48–53, 55, 57–59, 61–65, 67–70, 73–79, 81, 83, 85, 86, 89, 91–94, 96, 97, 99, 101–103, 105–112, 114–118) was evaluated as “high risk of bias,” and because of selective reporting results (no protocol), 22 studies (32, 33, 36, 38, 47, 54, 56, 60, 66, 71, 72, 80, 82, 84, 87, 88, 90, 95, 98, 100, 104, 113) were categorized as “some concerns.”"
+  },
+  {
+   "sid": "s0156",
+   "section": "Results",
+   "text": "Risk of bias summary."
+  },
+  {
+   "sid": "s0157",
+   "section": "Results",
+   "text": "Primary outcome"
+  },
+  {
+   "sid": "s0158",
+   "section": "Results",
+   "text": "Acupuncture plus CR vs. CR"
+  },
+  {
+   "sid": "s0159",
+   "section": "Results",
+   "text": "A total of 70 trials (35–37, 40, 42–51, 53–60, 62, 63, 65, 67–71, 73–77, 79–89, 91, 93–100, 102–106, 108–112, 114–118) with 4,921 participants used the MAS score to evaluate the therapeutic effect of acupuncture for post-stroke spasticity."
+  },
+  {
+   "sid": "s0160",
+   "section": "Results",
+   "text": "The results of meta-analysis revealed that acupuncture plus CR was superior to the CR in decreasing MAS score (SMD = −0.73; 95% CI = −0.83 to −0.63; p < 0.00001; I2 = 65%) (Figure 5)."
+  },
+  {
+   "sid": "s0161",
+   "section": "Results",
+   "text": "The funnel plot and Egger's test (p = 0.005) indicated that potential publication bias might exist (Figure 6)."
+  },
+  {
+   "sid": "s0162",
+   "section": "Results",
+   "text": "The forest plot of MAS score in comparison of acupuncture plus CR vs. CR."
+  },
+  {
+   "sid": "s0163",
+   "section": "Results",
+   "text": "The funnel plot of MAS score in comparison of acupuncture plus CR vs. CR."
+  },
+  {
+   "sid": "s0164",
+   "section": "Results",
+   "text": "Acupuncture vs. CR"
+  },
+  {
+   "sid": "s0165",
+   "section": "Results",
+   "text": "A total of 10 trials (33, 35, 41, 48, 56, 57, 73, 78, 96, 112) with 728 participants compared the effects of acupuncture with CR."
+  },
+  {
+   "sid": "s0166",
+   "section": "Results",
+   "text": "The pooled data showed that acupuncture had a better effect than CR in ameliorating spasticity in patients with stroke (SMD = −0.22, 95% CI = −0.36 to −0.07; p = 0.004; I2 = 49%) (Figure 7)."
+  },
+  {
+   "sid": "s0167",
+   "section": "Results",
+   "text": "Funnel plot and Egger's test (p = 0.486) showed no obvious publication bias (Figure 8)."
+  },
+  {
+   "sid": "s0168",
+   "section": "Results",
+   "text": "The forest plot of MAS score in comparison of acupuncture vs. CR."
+  },
+  {
+   "sid": "s0169",
+   "section": "Results",
+   "text": "The funnel plot of MAS score in comparison of acupuncture vs. CR."
+  },
+  {
+   "sid": "s0170",
+   "section": "Results",
+   "text": "Descriptive Analysis"
+  },
+  {
+   "sid": "s0171",
+   "section": "Results",
+   "text": "Two trials (88, 90) reported that acupuncture was more effective than sham acupuncture in relieving spasticity."
+  },
+  {
+   "sid": "s0172",
+   "section": "Results",
+   "text": "There was (92, 101) no significant difference between acupuncture and WM in reducing MAS score."
+  },
+  {
+   "sid": "s0173",
+   "section": "Results",
+   "text": "Subgroup analysis"
+  },
+  {
+   "sid": "s0174",
+   "section": "Results",
+   "text": "The results of subgroup analysis (acupuncture plus CR vs. CR) are summarized in Table 1."
+  },
+  {
+   "sid": "s0175",
+   "section": "Results",
+   "text": "With regard to sessions of acupuncture treatment, we found that acupuncture treatments of 10–30 sessions (SMD = −0.65, 95% CI −0.76 to −0.55), 30–60 sessions (SMD = −0.79, 95% CI −1.06 to −0.52), and >60 sessions (SMD = −0.97, 95% CI −1.25 to −0.69) were superior to CR in improving post-stroke spasticity."
+  },
+  {
+   "sid": "s0176",
+   "section": "Results",
+   "text": "As for acupuncture frequency, acupuncture combined with CR with once a day (SMD = −0.75, 95% CI −0.86 to −0.64) or twice a day (SMD = −0.55, 95% CI −0.85 to −0.25) reduced more MAS score than CR."
+  },
+  {
+   "sid": "s0177",
+   "section": "Results",
+   "text": "However, once every other day showed no significant difference in reducing MAS score compared with the CR (SMD = −0.56, 95% CI −1.31 to 0.18)."
+  },
+  {
+   "sid": "s0178",
+   "section": "Results",
+   "text": "Manual acupuncture (SMD = −0.74, 95% CI −0.84 to −0.64) and electroacupuncture (SMD = −0.71, 95% CI −0.96 to −0.46) combined with CR decreased greater MAS score than CR."
+  },
+  {
+   "sid": "s0179",
+   "section": "Results",
+   "text": "For different positions of spasticity, acupuncture plus CR was better than CR in improving spasticity of both upper limbs (SMD = −0.74, 95% CI −0.87 to −0.61]) and lower limbs (SMD = −0.76, 95% CI −0.94 to −0.58)."
+  },
+  {
+   "sid": "s0180",
+   "section": "Results",
+   "text": "One study (54) reported that acupuncture treatment had long-term effect (3 months) in ameliorating spasticity."
+  },
+  {
+   "sid": "s0181",
+   "section": "Results",
+   "text": "Subgroup analyses of MAS score."
+  },
+  {
+   "sid": "s0182",
+   "section": "Results",
+   "text": "Sensitivity analysis"
+  },
+  {
+   "sid": "s0183",
+   "section": "Results",
+   "text": "As for primary outcome in the comparison of acupuncture plus CR vs. CR, we used three methods to verify the robustness of the result."
+  },
+  {
+   "sid": "s0184",
+   "section": "Results",
+   "text": "By excluding studies one by one, we found that the pooled effect size of MAS score was stable (Figure 9)."
+  },
+  {
+   "sid": "s0185",
+   "section": "Results",
+   "text": "By synthesizing the data from studies with unclear and explicit blinding of outcome evaluators respectively, the results demonstrated that acupuncture plus CR was superior to CR in relieving post-stroke spasticity (Figure 10)."
+  },
+  {
+   "sid": "s0186",
+   "section": "Results",
+   "text": "Moreover, the result was stable via merging studies with “some concerns” and “high risk of bias” separately (Figure 11)."
+  },
+  {
+   "sid": "s0187",
+   "section": "Results",
+   "text": "Sensitivity analysis by excluding studies one by one for MAS score (acupuncture plus CR vs. CR)."
+  },
+  {
+   "sid": "s0188",
+   "section": "Results",
+   "text": "Sensitivity analysis based on blinding of outcome assessor (acupuncture plus CR vs. CR)."
+  },
+  {
+   "sid": "s0189",
+   "section": "Results",
+   "text": "Sensitivity analysis by separately merging “high risk of bias” and “some concerns” studies (acupuncture plus CR vs. CR)."
+  },
+  {
+   "sid": "s0190",
+   "section": "Results",
+   "text": "Regarding the MAS score in the comparison of acupuncture vs. CR, as shown in Figure 12, the result altered when excluding Wu NA 2014 (48)."
+  },
+  {
+   "sid": "s0191",
+   "section": "Results",
+   "text": "As shown in Figure 13, we pooled data from studies with blinding of outcome assessors and the result changed."
+  },
+  {
+   "sid": "s0192",
+   "section": "Results",
+   "text": "Sensitivity analysis by excluding studies one by one for MAS score (acupuncture vs. CR)."
+  },
+  {
+   "sid": "s0193",
+   "section": "Results",
+   "text": "Sensitivity analysis based on blinding of outcome assessor (acupuncture vs. CR)."
+  },
+  {
+   "sid": "s0194",
+   "section": "Results",
+   "text": "Secondary outcomes"
+  },
+  {
+   "sid": "s0195",
+   "section": "Results",
+   "text": "The pooled data of secondary outcomes are shown in Table 2."
+  },
+  {
+   "sid": "s0196",
+   "section": "Results",
+   "text": "Meta-analysis showed that patients receiving acupuncture plus CR achieved better improvements on FMA and BI than those receiving CR alone."
+  },
+  {
+   "sid": "s0197",
+   "section": "Results",
+   "text": "In addition, relevant indicators of surface electromyogram such as CCR and Hmax/Mmax indicated that acupuncture plus CR was effective in relieving the post-stroke spasticity in patients."
+  },
+  {
+   "sid": "s0198",
+   "section": "Results",
+   "text": "We also found that acupuncture was better than CR in improving BI and the upper limbs of FMA and ER."
+  },
+  {
+   "sid": "s0199",
+   "section": "Results",
+   "text": "Meta-analysis of secondary outcomes."
+  },
+  {
+   "sid": "s0200",
+   "section": "Results",
+   "text": "Adverse events"
+  },
+  {
+   "sid": "s0201",
+   "section": "Results",
+   "text": "A total of 12 studies (33, 48, 60, 69, 75, 87, 88, 92, 94, 95, 106, 117) reported no treatment-related adverse events occurred, whereas, four studies (52, 54, 78, 118) explicitly reported adverse events, such as punctate hemorrhage (118), subcutaneous hematoma (52), subcutaneous ecchymosis (54), and needle syncope (52, 78)."
+  },
+  {
+   "sid": "s0202",
+   "section": "Results",
+   "text": "Certainty of evidence"
+  },
+  {
+   "sid": "s0203",
+   "section": "Results",
+   "text": "The ER of upper limbs and MAS score in comparison of acupuncture vs. CR was rated as “moderate” certainty of evidence, while the rest outcomes were considered as “low” or “very low”."
+  },
+  {
+   "sid": "s0204",
+   "section": "Results",
+   "text": "The certainty of evidence was downgraded primarily because of the high risk of bias of the included studies and inconsistency of results."
+  },
+  {
+   "sid": "s0205",
+   "section": "Results",
+   "text": "A summary of findings table from the GRADE profiler is provided in Supplementary File 3 (Supplementary Figures S2, S3)."
+  },
+  {
+   "sid": "s0206",
+   "section": "Discussion",
+   "text": "Discussion"
+  },
+  {
+   "sid": "s0207",
+   "section": "Discussion",
+   "text": "This SR and meta-analysis showed that acupuncture as an adjuvant therapy could effectively reduce MAS score, CCR, and Hmax/Mmax, and improve FMA and BI."
+  },
+  {
+   "sid": "s0208",
+   "section": "Discussion",
+   "text": "Subgroup analysis demonstrated that once or twice a day acupuncture treatment and a greater total sessions of acupuncture treatment might be associated with better antispasmodic effects."
+  },
+  {
+   "sid": "s0209",
+   "section": "Discussion",
+   "text": "Notably, 66 studies were evaluated as “high risk of bias,” 22 studies were categorized as “some concerns,” and publication bias might exist."
+  },
+  {
+   "sid": "s0210",
+   "section": "Discussion",
+   "text": "Therefore, the above results should be treated with caution."
+  },
+  {
+   "sid": "s0211",
+   "section": "Discussion",
+   "text": "Our result showed that acupuncture exerted a better effect than CR in relieving post-stroke spasticity, which was consistent with the previous findings (13, 15, 16)."
+  },
+  {
+   "sid": "s0212",
+   "section": "Discussion",
+   "text": "As is known, the minimum clinically important difference (MCID) refers to the smallest change in the outcome measurements, which is considered to be clinically meaningful for patients (120)."
+  },
+  {
+   "sid": "s0213",
+   "section": "Discussion",
+   "text": "Chen et al. (120) reported the MCID of MAS with moderate clinical significance and high clinical significance were 0.48 and 0.76, respectively."
+  },
+  {
+   "sid": "s0214",
+   "section": "Discussion",
+   "text": "The effect size of MAS (acupuncture plus CR vs. CR) in our study was 0.73, which indicated that acupuncture combined with CR had a moderate clinical effect to attenuate post-stroke spasticity."
+  },
+  {
+   "sid": "s0215",
+   "section": "Discussion",
+   "text": "The results of subgroup analysis demonstrated that acupuncture treatment one or two times a day was better than CR in alleviating spasticity after stroke, whereas acupuncture treatment once every other day showed no significant difference."
+  },
+  {
+   "sid": "s0216",
+   "section": "Discussion",
+   "text": "The possible explanation was that, as the prolongation of treatment interval, the effector substance gradually attenuated and the therapeutic effect was unsustainable (121)."
+  },
+  {
+   "sid": "s0217",
+   "section": "Discussion",
+   "text": "Besides, our result suggested that more sessions of acupuncture treatment might yield greater effect to relieve spasticity."
+  },
+  {
+   "sid": "s0218",
+   "section": "Discussion",
+   "text": "This result might be attributed to the cumulative effect of acupuncture."
+  },
+  {
+   "sid": "s0219",
+   "section": "Discussion",
+   "text": "Notwithstanding, considering apparent heterogeneity and high risk of bias, rigorous clinical trials are required to explore the optimal protocol of acupuncture treatment for spasticity in the future."
+  },
+  {
+   "sid": "s0220",
+   "section": "Discussion",
+   "text": "As the spasticity worsens, movement function and daily activities of patients would be unavoidably affected."
+  },
+  {
+   "sid": "s0221",
+   "section": "Discussion",
+   "text": "Our results showed that acupuncture plus CR enhanced motor function and activities of daily living in patients with spasticity following stroke."
+  },
+  {
+   "sid": "s0222",
+   "section": "Discussion",
+   "text": "The MCID of FMA of upper limbs and lower limbs were 4.48 and 3.31, separately, the MCID of BI was 1.85 (122, 123)."
+  },
+  {
+   "sid": "s0223",
+   "section": "Discussion",
+   "text": "The effect size of FMA of upper limbs and lower limbs (acupuncture plus CR vs. CR) were 5.56 and 3.68, respectively, and the effect size of BI was 8.61 in our study, which demonstrated that the effects of acupuncture plus CR in improving FMA and BI were clinically meaningful."
+  },
+  {
+   "sid": "s0224",
+   "section": "Discussion",
+   "text": "Several problems existed in the RCTs of acupuncture for post-stroke spasticity, for example, no blinding of patients and outcome assessors, without objective outcome measures, lack of follow-up, and absence of detailed acupuncture protocol."
+  },
+  {
+   "sid": "s0225",
+   "section": "Discussion",
+   "text": "Such problems hinder us from comprehensively and objectively evaluating the authentic efficacy of acupuncture for post-stroke spasticity."
+  },
+  {
+   "sid": "s0226",
+   "section": "Discussion",
+   "text": "Hence, sham acupuncture should be set as comparison."
+  },
+  {
+   "sid": "s0227",
+   "section": "Discussion",
+   "text": "Additionally, it is crucial to assess spasticity with objective indicators to obtain objective data."
+  },
+  {
+   "sid": "s0228",
+   "section": "Discussion",
+   "text": "Future studies should also focus on the long-term effect of acupuncture for spasticity after stroke."
+  },
+  {
+   "sid": "s0229",
+   "section": "Discussion",
+   "text": "To improve the reporting quality, researchers should report studies in accordance with the Consolidated Standards of Reporting Trials (124) and STRICTA (27)."
+  },
+  {
+   "sid": "s0230",
+   "section": "Discussion",
+   "text": "This is the latest SR and meta-analysis that comprehensively evaluated the effectiveness and safety of acupuncture for post-stroke spasticity."
+  },
+  {
+   "sid": "s0231",
+   "section": "Discussion",
+   "text": "The protocol of this SR and meta-analysis was registered in advance."
+  },
+  {
+   "sid": "s0232",
+   "section": "Discussion",
+   "text": "This SR and meta-analysis was conducted strictly in accordance with AMSTAR 2.0 and reported complying with PRISMA 2020."
+  },
+  {
+   "sid": "s0233",
+   "section": "Discussion",
+   "text": "However, some limitations should also be acknowledged."
+  },
+  {
+   "sid": "s0234",
+   "section": "Discussion",
+   "text": "First, we used MAS score as the primary outcome measure, which is a subjective assessment scale, unclear blinding of outcome assessors and explicit blinding of outcome assessors separately, measurement bias was inevitable."
+  },
+  {
+   "sid": "s0235",
+   "section": "Discussion",
+   "text": "Second, the published language of included RCTs in this SR and meta-analysis was limited to Chinese or English, hence, language bias might exist."
+  },
+  {
+   "sid": "s0236",
+   "section": "Discussion",
+   "text": "Third, the overall risk of bias of the included studies was evaluated as “high risk of bias” and “some concerns.”"
+  },
+  {
+   "sid": "s0237",
+   "section": "Conclusion",
+   "text": "Conclusion"
+  },
+  {
+   "sid": "s0238",
+   "section": "Conclusion",
+   "text": "Acupuncture could be recommended as adjuvant therapy for spasticity after stroke."
+  },
+  {
+   "sid": "s0239",
+   "section": "Conclusion",
+   "text": "However, due to the high risk of bias and heterogeneity of the included studies, the effectiveness of acupuncture for post-stroke spasticity remains to be confirmed."
+  },
+  {
+   "sid": "s0240",
+   "section": "Data availability statement",
+   "text": "Data availability statement"
+  },
+  {
+   "sid": "s0241",
+   "section": "Data availability statement",
+   "text": "The original contributions presented in the study are included in the article/Supplementary material, further inquiries can be directed to the corresponding author/s."
+  },
+  {
+   "sid": "s0242",
+   "section": "Author contributions",
+   "text": "Author contributions"
+  },
+  {
+   "sid": "s0243",
+   "section": "Author contributions",
+   "text": "RJ, JL, and YF designed the study."
+  },
+  {
+   "sid": "s0244",
+   "section": "Author contributions",
+   "text": "DZ designed the search strategy."
+  },
+  {
+   "sid": "s0245",
+   "section": "Author contributions",
+   "text": "WT and JS selected the studies."
+  },
+  {
+   "sid": "s0246",
+   "section": "Author contributions",
+   "text": "CXu and YL extracted the data."
+  },
+  {
+   "sid": "s0247",
+   "section": "Author contributions",
+   "text": "CJ and YZ assessed the risk of bias and reporting quality."
+  },
+  {
+   "sid": "s0248",
+   "section": "Author contributions",
+   "text": "XL, HZ, and CXi analyzed the data."
+  },
+  {
+   "sid": "s0249",
+   "section": "Author contributions",
+   "text": "CXu, CJ, and YZ wrote and drafted the manuscript."
+  },
+  {
+   "sid": "s0250",
+   "section": "Author contributions",
+   "text": "All authors approved the manuscript."
+  },
+  {
+   "sid": "s0251",
+   "section": "Funding",
+   "text": "Funding"
+  },
+  {
+   "sid": "s0252",
+   "section": "Funding",
+   "text": "This study was funded by the National Natural Science Foundation of China (grant no. 81674047), the Sichuan Province Science and Technology Program (grant no. 2019YFS0019), and the Sichuan Province Science and Technology Support Program (grant no. 2014SZ0154)."
+  },
+  {
+   "sid": "s0253",
+   "section": "Conflict of interest",
+   "text": "Conflict of interest"
+  },
+  {
+   "sid": "s0254",
+   "section": "Conflict of interest",
+   "text": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest."
+  },
+  {
+   "sid": "s0255",
+   "section": "Publisher's note",
+   "text": "Publisher's note"
+  },
+  {
+   "sid": "s0256",
+   "section": "Publisher's note",
+   "text": "All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers."
+  },
+  {
+   "sid": "s0257",
+   "section": "Publisher's note",
+   "text": "Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher."
+  },
+  {
+   "sid": "s0258",
+   "section": "Back matter",
+   "text": "1Available online at: https://www.news-medical.net/health/What-is-Acupuncture.aspx."
+  },
+  {
+   "sid": "s0259",
+   "section": "Supplementary material",
+   "text": "The Supplementary Material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fneur.2022.942597/full#supplementary-material"
+  },
+  {
+   "sid": "s0260",
+   "section": "Supplementary material",
+   "text": "Click here for additional data file."
+  }
+ ]
+}

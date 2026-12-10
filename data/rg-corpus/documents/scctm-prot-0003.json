@@ -1,0 +1,3089 @@
+{
+ "doc_id": "scctm-prot-0003",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC3355035",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": "cc by",
+  "redistributable_text": true,
+  "scctm_pair_id": 3,
+  "scctm_split": "test",
+  "paired_doc_id": "scctm-res-0003",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/003_PMC3355035.txt",
+  "text_sha256": "77593145caee0a11b2ae47b11e397c0683c2718df41156952484231f7a8bd172"
+ },
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "text": "Protocol of a randomized controlled trial of the Tobacco Tactics website for operating engineers",
+   "is_header": false,
+   "start": 0,
+   "end": 96
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "text": "Abstract",
+   "is_header": true,
+   "start": 98,
+   "end": 109
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 111,
+   "end": 125
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Recent research indicates that 35 percent of blue-collar workers in the US currently smoke while only 20 percent of white-collar workers smoke.",
+   "is_header": false,
+   "start": 127,
+   "end": 270
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Over the last year, we have been working with heavy equipment operators, specifically the Local 324 Training Center of the International Union of Operating Engineers, to study the epidemiology of smoking, which is 29% compared to 21% among the general population.",
+   "is_header": false,
+   "start": 271,
+   "end": 534
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "For the current study funded by the National Cancer Institute (1R21CA152247-01A1), we have developed the Tobacco Tactics website which will be compared to the state supported 1-800-QUIT-NOW telephone line.",
+   "is_header": false,
+   "start": 535,
+   "end": 740
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Outcome evaluation will compare those randomized to the Tobacco Tactics web-based intervention to those randomized to the 1-800-QUIT-NOW control condition on: a) 30-day and 6-month quit rates; b) cotinine levels; c) cigarettes smoked/day; d) number of quit attempts; and e) nicotine addiction.",
+   "is_header": false,
+   "start": 741,
+   "end": 1034
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Background"
+   ],
+   "text": "Process evaluation will compare the two groups on the: a) contacts with intervention; b) medications used; c) helpfulness of the nurse/coach; and d) willingness to recommend the intervention to others.",
+   "is_header": false,
+   "start": 1035,
+   "end": 1236
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Methods/Design",
+   "is_header": true,
+   "start": 1238,
+   "end": 1256
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "This will be a randomized controlled trial (N = 184).",
+   "is_header": false,
+   "start": 1258,
+   "end": 1311
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Both interventions will be offered during regularly scheduled safety training at Local 324 Training Center of the International Union of Operating Engineers and both will include optional provision of over-the-counter nicotine replacement therapy and the same number of telephone contacts.",
+   "is_header": false,
+   "start": 1312,
+   "end": 1601
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "However, the Tobacco Tactics website has graphics tailored to Operating Engineers, tailored cessation feedback from the website, and follow up nurse counseling offered by multimedia options including phone and/or email, and/or e-community.",
+   "is_header": false,
+   "start": 1602,
+   "end": 1841
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Primary Analysis of Aim 1 will be conducted by using logistic regression to compare smoking habits (e.g., quit rates) of those in the intervention arm to those in the control arm.",
+   "is_header": false,
+   "start": 1842,
+   "end": 2021
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods/Design"
+   ],
+   "text": "Primary analyses for Aim 2 will compare process measures (e.g., medications used) between the two groups by linear, logistic, and Poisson regression.",
+   "is_header": false,
+   "start": 2022,
+   "end": 2171
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 2173,
+   "end": 2187
+  },
+  {
+   "sid": "s0015",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Dissemination of an efficacious work-site, web-based smoking cessation intervention has the potential to substantially impact cancer rates among this population.",
+   "is_header": false,
+   "start": 2189,
+   "end": 2350
+  },
+  {
+   "sid": "s0016",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Discussion"
+   ],
+   "text": "Based on the outcome of this smaller study, wider scale testing in conjunction with the International Environment Technology Testing Center which services Operating Engineers across North America (including US, Mexico, and Canada) will be conducted.",
+   "is_header": false,
+   "start": 2351,
+   "end": 2600
+  },
+  {
+   "sid": "s0017",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Trial registration",
+   "is_header": true,
+   "start": 2602,
+   "end": 2624
+  },
+  {
+   "sid": "s0018",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "NCT01124110",
+   "is_header": false,
+   "start": 2627,
+   "end": 2638
+  },
+  {
+   "sid": "s0019",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Trial registration"
+   ],
+   "text": "Keywords: Tobacco, Cessation, Smoking, Workplace intervention",
+   "is_header": false,
+   "start": 2640,
+   "end": 2701
+  },
+  {
+   "sid": "s0020",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Background",
+   "is_header": true,
+   "start": 2703,
+   "end": 2716
+  },
+  {
+   "sid": "s0021",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Blue-collar workers are at significant risk for cancer in that 35 percent are current smokers compared to 20 percent of white-collar workers [1].",
+   "is_header": false,
+   "start": 2718,
+   "end": 2863
+  },
+  {
+   "sid": "s0022",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Blue- collar workers are less likely to use proven tobacco cessation treatments compared to those of higher socioeconomic status (SES) [2].",
+   "is_header": false,
+   "start": 2864,
+   "end": 3003
+  },
+  {
+   "sid": "s0023",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "In addition, blue- collar workers do not benefit from worksite smoking bans and restrictions.",
+   "is_header": false,
+   "start": 3004,
+   "end": 3097
+  },
+  {
+   "sid": "s0024",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "While there is an understanding of factors that contribute to elevated tobacco use in blue-collar workers, little research has focused on cessation.",
+   "is_header": false,
+   "start": 3098,
+   "end": 3246
+  },
+  {
+   "sid": "s0025",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The data available suggests that developing novel approaches of disseminating efficacious interventions may be effective in reducing tobacco-related disparities and cancer among blue-collar workers [3].",
+   "is_header": false,
+   "start": 3247,
+   "end": 3449
+  },
+  {
+   "sid": "s0026",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Our preliminary data show that smoking rates are high among the Local 324 Training Center of the International Union of Operating Engineers at 29% compared to 21% among the general population [4].",
+   "is_header": false,
+   "start": 3451,
+   "end": 3647
+  },
+  {
+   "sid": "s0027",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The good news is that over half of the tobacco users reported that they are interested in quitting.",
+   "is_header": false,
+   "start": 3648,
+   "end": 3747
+  },
+  {
+   "sid": "s0028",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "With funds from the Department of Veterans Affairs (VA) and Blue Cross/Blue Shield of Michigan Foundation, we have built and pre-tested a Tobacco Tactics website and the results are promising.",
+   "is_header": false,
+   "start": 3748,
+   "end": 3940
+  },
+  {
+   "sid": "s0029",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Hence, this funded National Cancer Institute R21 for Exploratory Grants for Behavioral Research in Cancer Control (1R21CA152247-01A1) is a randomized control trial (RCT) to test the Tobacco Tactics website intervention compared to the 1-800-QUIT-NOW quit line.",
+   "is_header": false,
+   "start": 3941,
+   "end": 4201
+  },
+  {
+   "sid": "s0030",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "The specific aims are to: Aim 1: Compare the efficacy of the Tobacco Tactics website intervention to the state sponsored 1-800-QUIT-NOW telephone line in improving cessation including: a) 30-day and 6-month quit rates; b) cotinine levels; c) cigarettes smoked/day; d) number of quit attempts; and e) nicotine addiction.",
+   "is_header": false,
+   "start": 4202,
+   "end": 4521
+  },
+  {
+   "sid": "s0031",
+   "section": "Background",
+   "section_path": [
+    "Background"
+   ],
+   "text": "Aim 2: Compare Operating Engineers randomized to the Tobacco Tactics website to those randomized to the 1-800-QUIT-NOW telephone quit line in terms of: a) contacts with the intervention; b) medications used; and c) helpfulness of the nurse/coach; and d) willingness to recommend the intervention to others (5 point scale ranging from strongly disagree to strongly agree).",
+   "is_header": false,
+   "start": 4522,
+   "end": 4893
+  },
+  {
+   "sid": "s0032",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Risk of smoking among operating engineers"
+   ],
+   "text": "Risk of smoking among operating engineers",
+   "is_header": true,
+   "start": 4895,
+   "end": 4940
+  },
+  {
+   "sid": "s0033",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Risk of smoking among operating engineers"
+   ],
+   "text": "Among workers in dusty occupations, smoking is particularly detrimental to health because of the synergistic effect with occupational exposures which place workers at additional risk for respiratory disease [5].",
+   "is_header": false,
+   "start": 4942,
+   "end": 5153
+  },
+  {
+   "sid": "s0034",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Risk of smoking among operating engineers"
+   ],
+   "text": "Operating Engineers, those who operate heavy earth moving equipment, are particularly at risk for cancers of the lung [6], head and neck [7], and trachea and bronchus [8].",
+   "is_header": false,
+   "start": 5154,
+   "end": 5325
+  },
+  {
+   "sid": "s0035",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Risk of smoking among operating engineers"
+   ],
+   "text": "Since most Operating Engineers are men, unlike women, they may not seek regular health care.",
+   "is_header": false,
+   "start": 5326,
+   "end": 5418
+  },
+  {
+   "sid": "s0036",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Risk of smoking among operating engineers"
+   ],
+   "text": "Yet even when seen by a health care provider, only 53% of construction workers were advised to quit smoking [9].",
+   "is_header": false,
+   "start": 5419,
+   "end": 5531
+  },
+  {
+   "sid": "s0037",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Risk of smoking among operating engineers"
+   ],
+   "text": "Given the high rates of smoking, the interaction between smoking and respirable dust exposure which enhances cancer rates, and lack of access to cessation interventions, an efficacious worksite smoking cessation intervention has the potential to substantially impact the health of Operating Engineers by reducing cancer rates.",
+   "is_header": false,
+   "start": 5532,
+   "end": 5858
+  },
+  {
+   "sid": "s0038",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Cessation interventions",
+   "is_header": true,
+   "start": 5860,
+   "end": 5887
+  },
+  {
+   "sid": "s0039",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Countless RCTs have shown that cessation interventions that include both behavioral counseling and medications (nicotine replacement therapy and/or bupropion, or varenicline) are efficacious and produce quit rates ranging from 15–35% [10,11].",
+   "is_header": false,
+   "start": 5889,
+   "end": 6131
+  },
+  {
+   "sid": "s0040",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Studies have shown that the 1-800-QUIT-NOW telephone counseling programs offered in 48 states are efficacious although few smokers are reached [12].",
+   "is_header": false,
+   "start": 6132,
+   "end": 6280
+  },
+  {
+   "sid": "s0041",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "A Cochrane Review of work site interventions concluded that group programs and nicotine replacement therapy increase quit rates, however, participation rates are low [13] .Only one worksite web-based intervention was found whereby 1,776 IBM employees were provided with the commercial QuitNet site showing a 43% quit rate among responders (13% intention-to-treat quit rate) [14], but this study did not include blue-collar workers, those most at risk for smoking.",
+   "is_header": false,
+   "start": 6281,
+   "end": 6744
+  },
+  {
+   "sid": "s0042",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Reports suggest that over 70% of all adults in the US are connected to the internet [15], 9.6 million blue-collar workers use the internet, and blue- collar workers are interested in computer technology [16].",
+   "is_header": false,
+   "start": 6746,
+   "end": 6954
+  },
+  {
+   "sid": "s0043",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "While many smoking cessation websites are already available, many users encounter frustrations on sites which are poorly designed [17-19].",
+   "is_header": false,
+   "start": 6955,
+   "end": 7093
+  },
+  {
+   "sid": "s0044",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "A Google search for “quit smoking” did not reveal some of the most efficacious cessation websites.",
+   "is_header": false,
+   "start": 7094,
+   "end": 7192
+  },
+  {
+   "sid": "s0045",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Despite multiple design and informational problems, web-based cessation interventions have been shown to reduce tobacco use [20-23], be more efficacious than self- help booklets [24], be more efficacious if they provide tailored messages [25,26], and can enhance quit rates in conjunction with nicotine replacement therapy [24,25,27,28].",
+   "is_header": false,
+   "start": 7193,
+   "end": 7530
+  },
+  {
+   "sid": "s0046",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Thus far, no studies have compared web-based cessation interventions to the 1-800-QUIT-NOW telephone line.",
+   "is_header": false,
+   "start": 7531,
+   "end": 7637
+  },
+  {
+   "sid": "s0047",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Web-based interventions can also be enhanced with provider email or telephone contact [29].",
+   "is_header": false,
+   "start": 7639,
+   "end": 7730
+  },
+  {
+   "sid": "s0048",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "A Cochrane Review meta-analysis showed that cessation advice by nurses increased the likelihood of quitting compared to advice without nurse counseling [30].",
+   "is_header": false,
+   "start": 7731,
+   "end": 7888
+  },
+  {
+   "sid": "s0049",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Studies have also shown that telephone counseling for cessation is efficacious [31,32].",
+   "is_header": false,
+   "start": 7889,
+   "end": 7976
+  },
+  {
+   "sid": "s0050",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Cessation interventions"
+   ],
+   "text": "Thus far, nurse-moderated web-based interventions have not been tested.",
+   "is_header": false,
+   "start": 7977,
+   "end": 8048
+  },
+  {
+   "sid": "s0051",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Development of the Tobacco Tactics website for operating engineers"
+   ],
+   "text": "Development of the Tobacco Tactics website for operating engineers",
+   "is_header": true,
+   "start": 8050,
+   "end": 8120
+  },
+  {
+   "sid": "s0052",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Development of the Tobacco Tactics website for operating engineers"
+   ],
+   "text": "The efficacy of the face-to-face Tobacco Tactics intervention was tested among head and neck cancer patients in a published RCT and the face-to-face component has been disseminated to all inpatient smokers at two Veterans Affairs (VA) Hospitals compared to a control hospital [33].",
+   "is_header": false,
+   "start": 8122,
+   "end": 8403
+  },
+  {
+   "sid": "s0053",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Development of the Tobacco Tactics website for operating engineers"
+   ],
+   "text": "Social marketing techniques were used to develop the image-based VA Tobacco Tactics program logo and campaign character [34].",
+   "is_header": false,
+   "start": 8404,
+   "end": 8529
+  },
+  {
+   "sid": "s0054",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Development of the Tobacco Tactics website for operating engineers"
+   ],
+   "text": "Based on the face-to-face intervention, the Tobacco Tactics website was developed and pre-tested in the VA.",
+   "is_header": false,
+   "start": 8530,
+   "end": 8637
+  },
+  {
+   "sid": "s0055",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Development of the Tobacco Tactics website for operating engineers"
+   ],
+   "text": "Having found that smoking rates are high among Operating Engineers, we received a grant from the Blue Cross/Blue Shield of Michigan Foundation to redesign the Tobacco Tactics website for Operating Engineers.",
+   "is_header": false,
+   "start": 8638,
+   "end": 8845
+  },
+  {
+   "sid": "s0056",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Theoretical framework"
+   ],
+   "text": "Theoretical framework",
+   "is_header": true,
+   "start": 8847,
+   "end": 8872
+  },
+  {
+   "sid": "s0057",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Theoretical framework"
+   ],
+   "text": "As in our prior studies, the theory guiding the Tobacco Tactics website intervention is the Health Belief Model [35].",
+   "is_header": false,
+   "start": 8874,
+   "end": 8991
+  },
+  {
+   "sid": "s0058",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Theoretical framework"
+   ],
+   "text": "This model proposes that behavior is influenced by Perceived Benefits (e.g., effectiveness of quitting smoking to reduce health risk and financial benefits), Perceived Barriers (withdrawal symptoms and other obstacles to quitting), Self-Efficacy (feeling of confidence that one can quit), Cues to Action (stimulus and reminders), by Perceived Susceptibility (chance of having negative health outcomes if continuing to smoke), and Severity of the Health Threat.",
+   "is_header": false,
+   "start": 8992,
+   "end": 9452
+  },
+  {
+   "sid": "s0059",
+   "section": "Background",
+   "section_path": [
+    "Background",
+    "Theoretical framework"
+   ],
+   "text": "Our current research has demonstrated that these characteristics are associated with 6-month quit rates and quit attempts.",
+   "is_header": false,
+   "start": 9453,
+   "end": 9575
+  },
+  {
+   "sid": "s0060",
+   "section": "Methods",
+   "section_path": [
+    "Methods"
+   ],
+   "text": "Methods",
+   "is_header": true,
+   "start": 9577,
+   "end": 9587
+  },
+  {
+   "sid": "s0061",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Design",
+   "is_header": true,
+   "start": 9589,
+   "end": 9599
+  },
+  {
+   "sid": "s0062",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "The design for this two year study will be a RCT.",
+   "is_header": false,
+   "start": 9601,
+   "end": 9650
+  },
+  {
+   "sid": "s0063",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "The experimental group will receive the Tobacco Tactics website intervention.",
+   "is_header": false,
+   "start": 9651,
+   "end": 9728
+  },
+  {
+   "sid": "s0064",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "The control group will receive the 1-800-QUIT-NOW telephone quit line.",
+   "is_header": false,
+   "start": 9729,
+   "end": 9799
+  },
+  {
+   "sid": "s0065",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Data on tobacco use will be collected at baseline, 30-day, and 6-month follow-up.",
+   "is_header": false,
+   "start": 9800,
+   "end": 9881
+  },
+  {
+   "sid": "s0066",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "See Figure 1 for a Consolidated Standards of Reporting Trials (CONSORT) diagram [36].",
+   "is_header": false,
+   "start": 9882,
+   "end": 9967
+  },
+  {
+   "sid": "s0067",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Institutional Review Board approval has been received from the University of Michigan.",
+   "is_header": false,
+   "start": 9968,
+   "end": 10054
+  },
+  {
+   "sid": "s0068",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Design"
+   ],
+   "text": "Figure 1 Experimental Design Overview.",
+   "is_header": false,
+   "start": 10056,
+   "end": 10094
+  },
+  {
+   "sid": "s0069",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis"
+   ],
+   "text": "Setting/sample/power analysis",
+   "is_header": true,
+   "start": 10096,
+   "end": 10129
+  },
+  {
+   "sid": "s0070",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Setting"
+   ],
+   "text": "Setting",
+   "is_header": true,
+   "start": 10131,
+   "end": 10143
+  },
+  {
+   "sid": "s0071",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Setting"
+   ],
+   "text": "One of the greatest strengths of this proposal is the “buy in” that we have from leadership at the Local 324 Training Center of the International Union of Operating Engineers.",
+   "is_header": false,
+   "start": 10145,
+   "end": 10320
+  },
+  {
+   "sid": "s0072",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Setting"
+   ],
+   "text": "While leadership has always been interested in the health of their workers, as evidenced by their prior participation in hearing protection studies, this “buy in” is even greater now that the trend in Michigan is to shift health care costs to unions [37,38].",
+   "is_header": false,
+   "start": 10321,
+   "end": 10579
+  },
+  {
+   "sid": "s0073",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Setting"
+   ],
+   "text": "Michigan Operating Engineers are required to attend annual safety training generally conducted at a centralized education center in Howell, MI.",
+   "is_header": false,
+   "start": 10580,
+   "end": 10723
+  },
+  {
+   "sid": "s0074",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Setting"
+   ],
+   "text": "Some of the safety training is conducted face-to-face and some is conducted on the computer.",
+   "is_header": false,
+   "start": 10724,
+   "end": 10816
+  },
+  {
+   "sid": "s0075",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Setting"
+   ],
+   "text": "Hence, we have worked with the Local 324 Training Center of the International Union of Operating Engineers to integrate the web-based Tobacco Tactics intervention into their annual safety training.",
+   "is_header": false,
+   "start": 10817,
+   "end": 11014
+  },
+  {
+   "sid": "s0076",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Sample"
+   ],
+   "text": "Sample",
+   "is_header": true,
+   "start": 11016,
+   "end": 11027
+  },
+  {
+   "sid": "s0077",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Sample"
+   ],
+   "text": "Inclusion criteria in this study are Operating Engineers who: 1) are attending a safety training course provided by Local 324 Education Center; 2) are greater than 18 years of age; 3) currently smoke; and 4) are interested in participating in a cessation program.",
+   "is_header": false,
+   "start": 11029,
+   "end": 11292
+  },
+  {
+   "sid": "s0078",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Sample"
+   ],
+   "text": "A prior sample from this population has been described in another study [39].",
+   "is_header": false,
+   "start": 11293,
+   "end": 11370
+  },
+  {
+   "sid": "s0079",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Sample"
+   ],
+   "text": "In brief, the mean age was 43 (range18–70 years), most were male (92%), white (92%), married (68%), had a high school education or less (61%), and (29%) were current tobacco users.",
+   "is_header": false,
+   "start": 11371,
+   "end": 11551
+  },
+  {
+   "sid": "s0080",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Power analysis"
+   ],
+   "text": "Power analysis",
+   "is_header": true,
+   "start": 11553,
+   "end": 11572
+  },
+  {
+   "sid": "s0081",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Power analysis"
+   ],
+   "text": "For Aim 1, power analysis conducted with Power Analysis and Sample Size software (PASS) indicated that the sample size of 92 per group would provide 80% power to detect a 16% difference [33] in quit rates with alpha of .05 two tailed.",
+   "is_header": false,
+   "start": 11574,
+   "end": 11808
+  },
+  {
+   "sid": "s0082",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Power analysis"
+   ],
+   "text": "For Aim 2 which will test of differences in means between the two groups, there will be 92% power to detect what Cohen [40] described as a medium sized difference when tested with alpha of .05, two tailed.",
+   "is_header": false,
+   "start": 11809,
+   "end": 12014
+  },
+  {
+   "sid": "s0083",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Power analysis"
+   ],
+   "text": "Since Local 324 services about 16,000 Operating Engineers and about 29% smoke, we expect that we can easily recruit the 184 smokers needed for this study.",
+   "is_header": false,
+   "start": 12015,
+   "end": 12169
+  },
+  {
+   "sid": "s0084",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Setting/sample/power analysis",
+    "Power analysis"
+   ],
+   "text": "To date 135 Operating Engineers have been randomized and recruitment and follow-up is ongoing.",
+   "is_header": false,
+   "start": 12170,
+   "end": 12264
+  },
+  {
+   "sid": "s0085",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures"
+   ],
+   "text": "Procedures",
+   "is_header": true,
+   "start": 12266,
+   "end": 12280
+  },
+  {
+   "sid": "s0086",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Recruitment and pre-intervention survey"
+   ],
+   "text": "Recruitment and pre-intervention survey",
+   "is_header": true,
+   "start": 12282,
+   "end": 12326
+  },
+  {
+   "sid": "s0087",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Recruitment and pre-intervention survey"
+   ],
+   "text": "During a regularly scheduled safety training session, the study nurse will describe the study to participants who are told that it is voluntary.",
+   "is_header": false,
+   "start": 12328,
+   "end": 12472
+  },
+  {
+   "sid": "s0088",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Recruitment and pre-intervention survey"
+   ],
+   "text": "Those interested will be directed to a separate room and provided with an information pack which includes: 1) an introductory information letter; 2) consent form; 3) instructions for completing the baseline survey; and 4) instructions for accessing the intervention to which the session has been randomized.",
+   "is_header": false,
+   "start": 12473,
+   "end": 12780
+  },
+  {
+   "sid": "s0089",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Recruitment and pre-intervention survey"
+   ],
+   "text": "If they have any questions a member of the research team will be available.",
+   "is_header": false,
+   "start": 12781,
+   "end": 12856
+  },
+  {
+   "sid": "s0090",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Recruitment and pre-intervention survey"
+   ],
+   "text": "If they choose to participate, they will sign one copy of the consent form and return it to the study team.",
+   "is_header": false,
+   "start": 12858,
+   "end": 12965
+  },
+  {
+   "sid": "s0091",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Recruitment and pre-intervention survey"
+   ],
+   "text": "Participants in both arms will be directed to an online baseline survey on Qualtrics, with questions about their tobacco use and other covariates described below.",
+   "is_header": false,
+   "start": 12966,
+   "end": 13128
+  },
+  {
+   "sid": "s0092",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Recruitment and pre-intervention survey"
+   ],
+   "text": "One of the questions will ask for the identification number on the participants’ handout to link the subject with their survey without storing personal identifiers.",
+   "is_header": false,
+   "start": 13129,
+   "end": 13293
+  },
+  {
+   "sid": "s0093",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Randomization and access to the intervention"
+   ],
+   "text": "Randomization and access to the intervention",
+   "is_header": true,
+   "start": 13295,
+   "end": 13344
+  },
+  {
+   "sid": "s0094",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Randomization and access to the intervention"
+   ],
+   "text": "Since there is a high probability for cross-contamination within training sessions, randomization will occur by training group (all individuals attending a specific training will be randomized to the same arm).",
+   "is_header": false,
+   "start": 13346,
+   "end": 13556
+  },
+  {
+   "sid": "s0095",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Randomization and access to the intervention"
+   ],
+   "text": "The instruction sheet will give them information for logging on to the Tobacco Tactics website or calling the 1-800-QUIT-NOW telephone quit line.",
+   "is_header": false,
+   "start": 13557,
+   "end": 13702
+  },
+  {
+   "sid": "s0096",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Randomization and access to the intervention"
+   ],
+   "text": "All subjects will be given time to make this first contact with the intervention during the training session where they will have access to a computer or telephone.",
+   "is_header": false,
+   "start": 13703,
+   "end": 13867
+  },
+  {
+   "sid": "s0097",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Randomization and access to the intervention"
+   ],
+   "text": "After participating in the web-based Tobacco Tactics intervention, participants may continue to access the website from home, but this is not necessary as repeated access has not always been shown to increase efficacy of web-based interventions [25].",
+   "is_header": false,
+   "start": 13868,
+   "end": 14118
+  },
+  {
+   "sid": "s0098",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Randomization and access to the intervention"
+   ],
+   "text": "Both the intervention and control group will receive follow-up telephone calls.",
+   "is_header": false,
+   "start": 14119,
+   "end": 14198
+  },
+  {
+   "sid": "s0099",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Randomization and access to the intervention"
+   ],
+   "text": "Both interventions are described in detail below.",
+   "is_header": false,
+   "start": 14199,
+   "end": 14248
+  },
+  {
+   "sid": "s0100",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Follow-up"
+   ],
+   "text": "Follow-up",
+   "is_header": true,
+   "start": 14250,
+   "end": 14264
+  },
+  {
+   "sid": "s0101",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Follow-up"
+   ],
+   "text": "Since return rates are lower for online surveys, to assess quit rates, we will use a two-step approach for collecting 30-day and 6-month follow up-surveys [41].",
+   "is_header": false,
+   "start": 14266,
+   "end": 14426
+  },
+  {
+   "sid": "s0102",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Follow-up"
+   ],
+   "text": "Subjects will initially be asked to complete the online survey.",
+   "is_header": false,
+   "start": 14427,
+   "end": 14490
+  },
+  {
+   "sid": "s0103",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Follow-up"
+   ],
+   "text": "Those subjects who do not complete the online survey will then be mailed a paper survey to increase response rate.",
+   "is_header": false,
+   "start": 14491,
+   "end": 14605
+  },
+  {
+   "sid": "s0104",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Follow-up"
+   ],
+   "text": "All subjects will also be mailed a NicAlert urinary cotinine test strip to confirm tobacco use status at the 6-month follow-up time point only (as the 30-day time point may give a false positive for smoking due to the use of nicotine replacement therapy).",
+   "is_header": false,
+   "start": 14606,
+   "end": 14861
+  },
+  {
+   "sid": "s0105",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Procedures",
+    "Follow-up"
+   ],
+   "text": "Participants in both study arms can receive a total of $50 remuneration (in the form of gift cards) for completion of surveys and cotinine tests.",
+   "is_header": false,
+   "start": 14862,
+   "end": 15007
+  },
+  {
+   "sid": "s0106",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention"
+   ],
+   "text": "Description of Tobacco Tactics web-based intervention",
+   "is_header": true,
+   "start": 15009,
+   "end": 15066
+  },
+  {
+   "sid": "s0107",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "General description",
+   "is_header": true,
+   "start": 15068,
+   "end": 15092
+  },
+  {
+   "sid": "s0108",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "The Tobacco Tactics website was developed based on a manual tested in a prior clinical trial and is in keeping with guideline recommendations for treatment of tobacco [42].",
+   "is_header": false,
+   "start": 15094,
+   "end": 15266
+  },
+  {
+   "sid": "s0109",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "The content is written at an 8th grade reading level.",
+   "is_header": false,
+   "start": 15267,
+   "end": 15320
+  },
+  {
+   "sid": "s0110",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "To ensure confidentiality participants are instructed to use their study identification (ID) as their user name.",
+   "is_header": false,
+   "start": 15321,
+   "end": 15433
+  },
+  {
+   "sid": "s0111",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "Participants create their own password at the time of first log-on.",
+   "is_header": false,
+   "start": 15434,
+   "end": 15501
+  },
+  {
+   "sid": "s0112",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "The home page is illustrated with colorful graphics and video of a testimonial from an Operating Engineer who quit smoking.",
+   "is_header": false,
+   "start": 15502,
+   "end": 15625
+  },
+  {
+   "sid": "s0113",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "The left side of the home page has “buttons” that link to modules that have been used in our Tobacco Tactics intervention.",
+   "is_header": false,
+   "start": 15626,
+   "end": 15748
+  },
+  {
+   "sid": "s0114",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "The top of the homepage has informational tabs.",
+   "is_header": false,
+   "start": 15749,
+   "end": 15796
+  },
+  {
+   "sid": "s0115",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "See Figure 2.",
+   "is_header": false,
+   "start": 15797,
+   "end": 15810
+  },
+  {
+   "sid": "s0116",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "General description"
+   ],
+   "text": "Figure 2 Sample Screen Shot of Tobacco Tactics Website.",
+   "is_header": false,
+   "start": 15813,
+   "end": 15868
+  },
+  {
+   "sid": "s0117",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Preparing to quit"
+   ],
+   "text": "Preparing to quit",
+   "is_header": true,
+   "start": 15870,
+   "end": 15892
+  },
+  {
+   "sid": "s0118",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Preparing to quit"
+   ],
+   "text": "The left side of the homepage provides information on the perceived benefits and barriers to quitting.",
+   "is_header": false,
+   "start": 15894,
+   "end": 15996
+  },
+  {
+   "sid": "s0119",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Preparing to quit"
+   ],
+   "text": "The General Information button provides content on the Patterns of Smoking among Operating Engineers, Health Consequences of Tobacco Use, Immediate Physical Effects from Cessation, Chemicals in Cigarettes including a scrolling list of the chemicals, and Second Hand Smoke.",
+   "is_header": false,
+   "start": 15997,
+   "end": 16269
+  },
+  {
+   "sid": "s0120",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Preparing to quit"
+   ],
+   "text": "The Are You Ready for Change button provides interactive self-assessments on reasons for quitting, nicotine dependence, and identification of smoker type which then provide the Operating Engineers with tailored messages.",
+   "is_header": false,
+   "start": 16270,
+   "end": 16490
+  },
+  {
+   "sid": "s0121",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Medications"
+   ],
+   "text": "Medications",
+   "is_header": true,
+   "start": 16492,
+   "end": 16508
+  },
+  {
+   "sid": "s0122",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Medications"
+   ],
+   "text": "Another button on the left side of the homepage links to a review of the medications available to assist with cessation and provides a suggested medication algorithm (enhancing self-efficacy).",
+   "is_header": false,
+   "start": 16510,
+   "end": 16702
+  },
+  {
+   "sid": "s0123",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Medications"
+   ],
+   "text": "Operating Engineers will be offered their choice of a full supply of over-the-counter nicotine patch, gum, or lozenge.",
+   "is_header": false,
+   "start": 16703,
+   "end": 16821
+  },
+  {
+   "sid": "s0124",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Medications"
+   ],
+   "text": "This is similar to what is done in other internet intervention studies [27], and is also done by the 1-800-QUIT-NOW quit line (control group).",
+   "is_header": false,
+   "start": 16822,
+   "end": 16964
+  },
+  {
+   "sid": "s0125",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Medications"
+   ],
+   "text": "Those who have failed nicotine replacement therapy in the past will be encouraged to discuss prescription medications such as bupropion or varenicline with the study nurse who can assist with coordination of medications with their health care provider.",
+   "is_header": false,
+   "start": 16965,
+   "end": 17217
+  },
+  {
+   "sid": "s0126",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Medications"
+   ],
+   "text": "See Figure 3 for additional screen shots.",
+   "is_header": false,
+   "start": 17218,
+   "end": 17259
+  },
+  {
+   "sid": "s0127",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Medications"
+   ],
+   "text": "Figure 3 Sample Tobacco Tactics Web Pages.",
+   "is_header": false,
+   "start": 17261,
+   "end": 17303
+  },
+  {
+   "sid": "s0128",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "Active quitting",
+   "is_header": true,
+   "start": 17305,
+   "end": 17325
+  },
+  {
+   "sid": "s0129",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "Additional buttons on the left side of the homepage include information to enhance self-efficacy.",
+   "is_header": false,
+   "start": 17327,
+   "end": 17424
+  },
+  {
+   "sid": "s0130",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "The Goal Setting button has the Operating Engineer prepare for quitting by discarding all cigarettes, cleaning the car, informing family and friends, and setting a quit date.",
+   "is_header": false,
+   "start": 17425,
+   "end": 17599
+  },
+  {
+   "sid": "s0131",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "The Handling Thoughts About Tobacco button assists with assessing high risk situations and common triggers for relapse.",
+   "is_header": false,
+   "start": 17600,
+   "end": 17719
+  },
+  {
+   "sid": "s0132",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "The Coping With Cravings button gives tips based on their smoker type.",
+   "is_header": false,
+   "start": 17720,
+   "end": 17790
+  },
+  {
+   "sid": "s0133",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "The Coping With Relapses button discusses the role of alcohol, depression and relapse.",
+   "is_header": false,
+   "start": 17791,
+   "end": 17877
+  },
+  {
+   "sid": "s0134",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "The Common Problems in Quitting button discusses withdrawal symptoms and weight gain.",
+   "is_header": false,
+   "start": 17878,
+   "end": 17963
+  },
+  {
+   "sid": "s0135",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "The Life As A Non-Tobacco user button is designed to highlight how positive life can be as a nonsmoker.",
+   "is_header": false,
+   "start": 17964,
+   "end": 18067
+  },
+  {
+   "sid": "s0136",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Active quitting"
+   ],
+   "text": "Additional buttons provide relaxation exercises and resources.",
+   "is_header": false,
+   "start": 18068,
+   "end": 18130
+  },
+  {
+   "sid": "s0137",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informational tabs"
+   ],
+   "text": "Informational tabs",
+   "is_header": true,
+   "start": 18132,
+   "end": 18155
+  },
+  {
+   "sid": "s0138",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informational tabs"
+   ],
+   "text": "“Tabs” across the top of the homepage include My Page which saves the participants’ data from interactive exercises.",
+   "is_header": false,
+   "start": 18157,
+   "end": 18273
+  },
+  {
+   "sid": "s0139",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informational tabs"
+   ],
+   "text": "The tab About Us includes information about the study team.",
+   "is_header": false,
+   "start": 18274,
+   "end": 18333
+  },
+  {
+   "sid": "s0140",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informational tabs"
+   ],
+   "text": "There is a tab to Contact Us.",
+   "is_header": false,
+   "start": 18334,
+   "end": 18363
+  },
+  {
+   "sid": "s0141",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informational tabs"
+   ],
+   "text": "The Messages tab allows the study nurse to post messages for individual participants.",
+   "is_header": false,
+   "start": 18364,
+   "end": 18449
+  },
+  {
+   "sid": "s0142",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informational tabs"
+   ],
+   "text": "The Latest News tab is a newsfeed from a smoking cessation blog.",
+   "is_header": false,
+   "start": 18450,
+   "end": 18514
+  },
+  {
+   "sid": "s0143",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informational tabs"
+   ],
+   "text": "There is also a tab for an e-community.",
+   "is_header": false,
+   "start": 18515,
+   "end": 18554
+  },
+  {
+   "sid": "s0144",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Interactivity and tailoring"
+   ],
+   "text": "Interactivity and tailoring",
+   "is_header": true,
+   "start": 18556,
+   "end": 18588
+  },
+  {
+   "sid": "s0145",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Interactivity and tailoring"
+   ],
+   "text": "To enhance self-efficacy and perceived benefits and to reduce barriers, the treatments link will provide interactive cognitive behavioral therapy exercises tailored to the individual including a self-assessment of their tobacco habit, calculating a score about their level of addiction, identifying their smoker type, calculating money savings, preparing for quitting, (e.g., cleaning the car of cigarette butts, etc.), change plan work sheet, and coping with relapses.",
+   "is_header": false,
+   "start": 18590,
+   "end": 19059
+  },
+  {
+   "sid": "s0146",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Interactivity and tailoring"
+   ],
+   "text": "Additional interactive components will provide mechanisms for tobacco users to assess their smoking habit, set a quit date, and monitor weekly progress.",
+   "is_header": false,
+   "start": 19060,
+   "end": 19212
+  },
+  {
+   "sid": "s0147",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Nurse counseling"
+   ],
+   "text": "Nurse counseling",
+   "is_header": true,
+   "start": 19214,
+   "end": 19235
+  },
+  {
+   "sid": "s0148",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Nurse counseling"
+   ],
+   "text": "Since studies have shown that telephone and nurse counseling is efficacious [30-32] and tailored telephone and regular postal mail cessation interventions have been found to be efficacious among construction workers [43], the Tobacco Tactics web-based intervention will be enhanced with follow-up nurse telephone and/or email counseling contacts at 2, 7, 14, 21, and 30 days after the training.",
+   "is_header": false,
+   "start": 19237,
+   "end": 19631
+  },
+  {
+   "sid": "s0149",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Nurse counseling"
+   ],
+   "text": "The follow-up contacts will reinforce the initial website visit, promote skill building, and monitor pharmacologic treatment.",
+   "is_header": false,
+   "start": 19632,
+   "end": 19757
+  },
+  {
+   "sid": "s0150",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Nurse counseling"
+   ],
+   "text": "The nurse will not provide personal medical advice, but only expand on the information on the Tobacco Tactics website.",
+   "is_header": false,
+   "start": 19758,
+   "end": 19876
+  },
+  {
+   "sid": "s0151",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "E-community/forum"
+   ],
+   "text": "E-community/forum",
+   "is_header": true,
+   "start": 19878,
+   "end": 19900
+  },
+  {
+   "sid": "s0152",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "E-community/forum"
+   ],
+   "text": "Since peer support has been shown to enhance behavioral interventions [44], there will also be a nurse-monitored e-community to enhance self-efficacy.",
+   "is_header": false,
+   "start": 19902,
+   "end": 20052
+  },
+  {
+   "sid": "s0153",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "E-community/forum"
+   ],
+   "text": "The nurse will serve as group moderator for the e-community and answer questions and post questions to stimulate group discussion.",
+   "is_header": false,
+   "start": 20053,
+   "end": 20183
+  },
+  {
+   "sid": "s0154",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "E-community/forum"
+   ],
+   "text": "Each participant will be asked to select a pseudonym in order to establish an on-line identity while maintaining privacy.",
+   "is_header": false,
+   "start": 20184,
+   "end": 20305
+  },
+  {
+   "sid": "s0155",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "E-community/forum"
+   ],
+   "text": "Following work by Lorig et al. [45], the e-community will be used to provide social support, both peer and professional.",
+   "is_header": false,
+   "start": 20306,
+   "end": 20426
+  },
+  {
+   "sid": "s0156",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "E-community/forum"
+   ],
+   "text": "The e-community will allow intervention participants to post messages, ask questions and share success stories.",
+   "is_header": false,
+   "start": 20427,
+   "end": 20538
+  },
+  {
+   "sid": "s0157",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "E-community/forum"
+   ],
+   "text": "While a disadvantage of the electronic forum is that the participant has to log in to both read and post messages, an advantage is that it will prevent e-mail overload and all postings can be monitored to prevent inappropriate messages or communication.",
+   "is_header": false,
+   "start": 20539,
+   "end": 20792
+  },
+  {
+   "sid": "s0158",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "E-community/forum"
+   ],
+   "text": "The nurse will be trained to indentify messages deemed inappropriate, these messages will be deleted, the person that posted the message will be counseled and, if such behavior continues, they will have their access privileges revoked.",
+   "is_header": false,
+   "start": 20793,
+   "end": 21028
+  },
+  {
+   "sid": "s0159",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informatics for the project"
+   ],
+   "text": "Informatics for the project",
+   "is_header": true,
+   "start": 21030,
+   "end": 21062
+  },
+  {
+   "sid": "s0160",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informatics for the project"
+   ],
+   "text": "The Tobacco Tactics website for Operating Engineers was developed by Allen Wayne, LTD, who will also provide backup informatics during the course of the study.",
+   "is_header": false,
+   "start": 21064,
+   "end": 21223
+  },
+  {
+   "sid": "s0161",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Description of Tobacco Tactics web-based intervention",
+    "Informatics for the project"
+   ],
+   "text": "The website will be housed on a secure server at the University of Michigan.",
+   "is_header": false,
+   "start": 21224,
+   "end": 21300
+  },
+  {
+   "sid": "s0162",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention"
+   ],
+   "text": "Control intervention",
+   "is_header": true,
+   "start": 21302,
+   "end": 21326
+  },
+  {
+   "sid": "s0163",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Principles of control group design"
+   ],
+   "text": "Principles of control group design",
+   "is_header": true,
+   "start": 21328,
+   "end": 21367
+  },
+  {
+   "sid": "s0164",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Principles of control group design"
+   ],
+   "text": "A recent article provides valuable insights into the design of control group conditions in clinical trials for behavioral interventions [46].",
+   "is_header": false,
+   "start": 21369,
+   "end": 21510
+  },
+  {
+   "sid": "s0165",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Principles of control group design"
+   ],
+   "text": "A fundamental principle is that the experimental and control conditions should be as equivalent on as many elements as possible including time spent, parallel recruitment periods and follow-up times, and attention given to participants.",
+   "is_header": false,
+   "start": 21511,
+   "end": 21747
+  },
+  {
+   "sid": "s0166",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Principles of control group design"
+   ],
+   "text": "Both the intervention and control conditions should be of interest and value to the participants; control groups should not burden participants with worthless tasks as this may result in drop out of control group participants.",
+   "is_header": false,
+   "start": 21748,
+   "end": 21974
+  },
+  {
+   "sid": "s0167",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Principles of control group design"
+   ],
+   "text": "Ethical considerations about withholding standard treatments should also be considered.",
+   "is_header": false,
+   "start": 21975,
+   "end": 22062
+  },
+  {
+   "sid": "s0168",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Principles of control group design"
+   ],
+   "text": "When these conditions are met, the internal validity of the intervention is achieved.",
+   "is_header": false,
+   "start": 22063,
+   "end": 22148
+  },
+  {
+   "sid": "s0169",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Rationale for comparison arm"
+   ],
+   "text": "Rationale for comparison arm",
+   "is_header": true,
+   "start": 22150,
+   "end": 22183
+  },
+  {
+   "sid": "s0170",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Rationale for comparison arm"
+   ],
+   "text": "Given the principles of control group design, several options were considered as comparison arms for this study.",
+   "is_header": false,
+   "start": 22185,
+   "end": 22297
+  },
+  {
+   "sid": "s0171",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Rationale for comparison arm"
+   ],
+   "text": "One option was a “placebo” website (e.g., physical activity website); however, the literature shows that cessation websites work and we feel ethically obligated to provide some sort of cessation treatment.",
+   "is_header": false,
+   "start": 22298,
+   "end": 22503
+  },
+  {
+   "sid": "s0172",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Rationale for comparison arm"
+   ],
+   "text": "Another option was referral to another cessation website such as smokefree.gov, this being one of the better sites currently available; however, smokefree.gov is largely informational and has no interactive exercises or tailored messages and studies have shown that websites of this nature, while informational, are highly unlikely to engage participants and effect behavior change.",
+   "is_header": false,
+   "start": 22504,
+   "end": 22886
+  },
+  {
+   "sid": "s0173",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Rationale for comparison arm"
+   ],
+   "text": "A third option was to refer to an existing cessation treatment website; however, these sites often cost money and may not be well designed or marketed to appeal to Operating Engineers.",
+   "is_header": false,
+   "start": 22887,
+   "end": 23071
+  },
+  {
+   "sid": "s0174",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Rationale for comparison arm"
+   ],
+   "text": "After careful deliberation, we chose to compare the website to the 1-800-QUIT-NOW telephone quit line currently available in Michigan.",
+   "is_header": false,
+   "start": 23072,
+   "end": 23206
+  },
+  {
+   "sid": "s0175",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Rationale for comparison arm"
+   ],
+   "text": "The comparison arm was designed to answer the question that we felt would be of most value: Can the Tobacco Tactics website for Operating Engineers produce results better than an efficacious cessation treatment that is currently available in the community?",
+   "is_header": false,
+   "start": 23207,
+   "end": 23463
+  },
+  {
+   "sid": "s0176",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Description of 1-800-QUIT-NOW telephone quit line"
+   ],
+   "text": "Description of 1-800-QUIT-NOW telephone quit line",
+   "is_header": true,
+   "start": 23465,
+   "end": 23519
+  },
+  {
+   "sid": "s0177",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Description of 1-800-QUIT-NOW telephone quit line"
+   ],
+   "text": "The 1-800-QUIT-NOW quit line is a national program, run by each individual state, so the program can vary from state to state, however, we are only recruiting in Michigan so all participants will receive the same intervention.",
+   "is_header": false,
+   "start": 23521,
+   "end": 23747
+  },
+  {
+   "sid": "s0178",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Description of 1-800-QUIT-NOW telephone quit line"
+   ],
+   "text": "The first time someone calls the quit line, they will receive a personal coach who will assist them in setting a quit date and making an individualized quit plan.",
+   "is_header": false,
+   "start": 23748,
+   "end": 23910
+  },
+  {
+   "sid": "s0179",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Description of 1-800-QUIT-NOW telephone quit line"
+   ],
+   "text": "The personal coach also will provide on-going support with up to five telephone coaching sessions around the caller’s quit date.",
+   "is_header": false,
+   "start": 23911,
+   "end": 24039
+  },
+  {
+   "sid": "s0180",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Description of 1-800-QUIT-NOW telephone quit line"
+   ],
+   "text": "The first session usually lasts between 20–30 minutes and includes the intake evaluation and setting up appointments for the remaining counseling sessions.",
+   "is_header": false,
+   "start": 24040,
+   "end": 24195
+  },
+  {
+   "sid": "s0181",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Description of 1-800-QUIT-NOW telephone quit line"
+   ],
+   "text": "The length of the typical follow-up session is usually 20–40 minutes.",
+   "is_header": false,
+   "start": 24196,
+   "end": 24265
+  },
+  {
+   "sid": "s0182",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Description of 1-800-QUIT-NOW telephone quit line"
+   ],
+   "text": "Similar to our Tobacco Tactics intervention, the Michigan quit line provides free nicotine replacement therapy (patches or gum) for residents who are either uninsured or for those who have insurance that will not cover nicotine replacement therapy.",
+   "is_header": false,
+   "start": 24266,
+   "end": 24514
+  },
+  {
+   "sid": "s0183",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Equivalency across comparison groups"
+   ],
+   "text": "Equivalency across comparison groups",
+   "is_header": true,
+   "start": 24516,
+   "end": 24557
+  },
+  {
+   "sid": "s0184",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Equivalency across comparison groups"
+   ],
+   "text": "In keeping with the aforementioned principles of designing control groups, the Tobacco Tactics website and the 1-800-QUIT-NOW control conditions have been designed to be as equivalent as possible, in terms of time spent, parallel recruitment and follow-up, attention given to participants, and access to nicotine replacement therapy.",
+   "is_header": false,
+   "start": 24559,
+   "end": 24892
+  },
+  {
+   "sid": "s0185",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Control intervention",
+    "Equivalency across comparison groups"
+   ],
+   "text": "Both groups are provided with a cessation intervention, nicotine replacement therapy, and equal numbers of follow-up contacts.",
+   "is_header": false,
+   "start": 24893,
+   "end": 25019
+  },
+  {
+   "sid": "s0186",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures"
+   ],
+   "text": "Measures",
+   "is_header": true,
+   "start": 25021,
+   "end": 25033
+  },
+  {
+   "sid": "s0187",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Outcome evaluation (Aim 1)"
+   ],
+   "text": "Outcome evaluation (Aim 1)",
+   "is_header": true,
+   "start": 25035,
+   "end": 25066
+  },
+  {
+   "sid": "s0188",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Outcome evaluation (Aim 1)"
+   ],
+   "text": "To measure 30-day and 6-month cessation, we will ask participants in both groups if they have smoked cigarettes, even a puff, within the last 7 days [47].",
+   "is_header": false,
+   "start": 25068,
+   "end": 25222
+  },
+  {
+   "sid": "s0189",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Outcome evaluation (Aim 1)"
+   ],
+   "text": "Tobacco use status at 6 months will be confirmed by biochemical verification in the form of urinary cotinine test strips sent by mail.",
+   "is_header": false,
+   "start": 25223,
+   "end": 25357
+  },
+  {
+   "sid": "s0190",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Outcome evaluation (Aim 1)"
+   ],
+   "text": "Harm reduction will also be assessed including cigarettes smoked/day, number of quit attempts, and nicotine addiction.",
+   "is_header": false,
+   "start": 25358,
+   "end": 25476
+  },
+  {
+   "sid": "s0191",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Outcome evaluation (Aim 1)"
+   ],
+   "text": "Nicotine dependence will be assessed using the Fagerstrom Test for Nicotine Dependence (FTND) [48].",
+   "is_header": false,
+   "start": 25477,
+   "end": 25576
+  },
+  {
+   "sid": "s0192",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Outcome evaluation (Aim 1)"
+   ],
+   "text": "The Health Belief Model will be tested by questions (rated on a 5-point scale) used in our prior studies including: 1) Perceived Benefits: How important do you think quitting smoking is to your health? 2) Perceived Barriers: How difficult do you think it would be to quit smoking? and 3) Self-Efficacy: How confident are you that you will be able to stay off cigarettes?",
+   "is_header": false,
+   "start": 25577,
+   "end": 25947
+  },
+  {
+   "sid": "s0193",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Outcome evaluation (Aim 1)"
+   ],
+   "text": "Based on current literature and pilot work done in this population, alcohol use [49], depression [50], stress [51], social support [52], comorbidities [53], and demographics [54,55] all may influence quit rates and therefore will be measured by valid and reliable instruments and controlled for as necessary in the analysis.",
+   "is_header": false,
+   "start": 25948,
+   "end": 26272
+  },
+  {
+   "sid": "s0194",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Outcome evaluation (Aim 1)"
+   ],
+   "text": "Demographics have been shown to influence quit rates [54,55], so questions will be asked about age, gender, race, marital status, educational level, and veteran status.",
+   "is_header": false,
+   "start": 26273,
+   "end": 26441
+  },
+  {
+   "sid": "s0195",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Process evaluation (Aim 2)"
+   ],
+   "text": "Process evaluation (Aim 2)",
+   "is_header": true,
+   "start": 26443,
+   "end": 26474
+  },
+  {
+   "sid": "s0196",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Measures",
+    "Process evaluation (Aim 2)"
+   ],
+   "text": "For the tobacco users that are randomized to use the website, process evaluation will determine the: a) number of times they signed onto the website; b) medications used; c) number of nurse email/telephone calls per patient; d) helpfulness of the nurse/coach; and e) willingness to recommend the intervention to others (5 point scale ranging from strongly disagree to strongly agree) and satisfaction with the website. Similar survey questions will be asked of those randomized to the 1-800-QUIT-NOW telephone quit line intervention including: a) contacts with intervention; b) medications used; and c) willingness to recommend the intervention to others.",
+   "is_header": false,
+   "start": 26476,
+   "end": 27131
+  },
+  {
+   "sid": "s0197",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Data analysis",
+   "is_header": true,
+   "start": 27133,
+   "end": 27150
+  },
+  {
+   "sid": "s0198",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "The equivalence of the two groups will be tested using χ2 tests of association for categorical variables and t-tests for quantitative variables.",
+   "is_header": false,
+   "start": 27152,
+   "end": 27296
+  },
+  {
+   "sid": "s0199",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Variables on which the groups differ will be included as covariates in the analyses.",
+   "is_header": false,
+   "start": 27297,
+   "end": 27381
+  },
+  {
+   "sid": "s0200",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Clustering by group will be accounted for in analysis by using Generalized Linear Mixed Model variations of logistic regression, linear regression, and Poisson regression [56].",
+   "is_header": false,
+   "start": 27382,
+   "end": 27558
+  },
+  {
+   "sid": "s0201",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Analyses of all aims will be conducted by two-tailed tests with alpha of .05.",
+   "is_header": false,
+   "start": 27559,
+   "end": 27636
+  },
+  {
+   "sid": "s0202",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "An intent-to-treat approach will be used so that subjects are considered to be in the condition to which they were randomized despite how much they actually used that type of care.",
+   "is_header": false,
+   "start": 27637,
+   "end": 27817
+  },
+  {
+   "sid": "s0203",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "The primary focus for Aim 1 is on comparing the two interventions (Tobacco Tactics website and 1-800-QUIT-NOW control condition) in their effects on smoking cessation using 6-month self-report together with results of the 6-month cotinine test.",
+   "is_header": false,
+   "start": 27819,
+   "end": 28063
+  },
+  {
+   "sid": "s0204",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Using an intent to treat analysis, participants who cannot be reached or who fail to return the cotinine strip will be considered to be still smoking.",
+   "is_header": false,
+   "start": 28064,
+   "end": 28214
+  },
+  {
+   "sid": "s0205",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Analysis of this measure will be conducted by using logistic regression of quit rate adjusted for clustering to compare the quit rates of those in the intervention arm to those in the control arm.",
+   "is_header": false,
+   "start": 28215,
+   "end": 28411
+  },
+  {
+   "sid": "s0206",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Percentage quitting by group will be presented as a descriptive statistic to characterize the difference in quit rates between the two groups.",
+   "is_header": false,
+   "start": 28412,
+   "end": 28554
+  },
+  {
+   "sid": "s0207",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "This analysis will be supplemented by logistic regressions with smoking status as the dependent measure, treatment group as the independent variable, adjusted for clustering, but also adding in any baseline measures that were found in preliminary analyses to differ between groups, power permitting.",
+   "is_header": false,
+   "start": 28555,
+   "end": 28854
+  },
+  {
+   "sid": "s0208",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "If baseline measures differ between groups, we will effectively equate the groups.",
+   "is_header": false,
+   "start": 28855,
+   "end": 28937
+  },
+  {
+   "sid": "s0209",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "The same kinds of clustered logistic regression analyses will also be conducted on a less definitive version of the outcome measure: the self-report whether or not it is confirmed by a cotinine test.",
+   "is_header": false,
+   "start": 28938,
+   "end": 29137
+  },
+  {
+   "sid": "s0210",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "This analysis has the advantage of a slightly larger number of quitters identified because some people who actually quit smoking may not want to send in a urine sample (even on a cotinine test strip) because they fear it might reveal other problems.",
+   "is_header": false,
+   "start": 29138,
+   "end": 29387
+  },
+  {
+   "sid": "s0211",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Since tobacco use reduction is a feasible first step towards improved health, another approach is to look at smoking reduction less than quitting.",
+   "is_header": false,
+   "start": 29389,
+   "end": 29535
+  },
+  {
+   "sid": "s0212",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "These analyses will be conducted for those who continue to smoke and look at the number of cigarettes/day smoked, quit attempts, and nicotine addiction (FTND).",
+   "is_header": false,
+   "start": 29536,
+   "end": 29695
+  },
+  {
+   "sid": "s0213",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "The first two of these are quantitative measures available at baseline and at follow-up so will be analyzed by multiple linear regression with baseline measures included as covariates again adjusting for clustering in group assignments.",
+   "is_header": false,
+   "start": 29696,
+   "end": 29932
+  },
+  {
+   "sid": "s0214",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Other covariates will be controlled as needed.",
+   "is_header": false,
+   "start": 29933,
+   "end": 29979
+  },
+  {
+   "sid": "s0215",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Quit attempts is a count variable which will be analyzed by a Poisson regression (designed for analysis of counts) with treatment condition as the independent variable, controlling for covariates as needed.",
+   "is_header": false,
+   "start": 29980,
+   "end": 30186
+  },
+  {
+   "sid": "s0216",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "For all the measures analyzed to meet Aim 1 significant differences in quit rates and the quantitative measures between the Tobacco Tactics group and the 1-800-QUIT-NOW group will indicate whether the Tobacco Tactics intervention is more effective in influencing quitting.",
+   "is_header": false,
+   "start": 30187,
+   "end": 30459
+  },
+  {
+   "sid": "s0217",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Some of the process measures (e.g., number of times each module is accessed) for Aim 2 are distinct for the two interventions so will simply be analyzed descriptively.",
+   "is_header": false,
+   "start": 30461,
+   "end": 30628
+  },
+  {
+   "sid": "s0218",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "On the other hand most of the process measures (e.g., contacts, medications used, and ratings of helpfulness with the intervention) are comparable across groups so will be analyzed both descriptively, and compared statistically between the two groups.",
+   "is_header": false,
+   "start": 30629,
+   "end": 30880
+  },
+  {
+   "sid": "s0219",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "The distributions of these measures cover the range from counts (potentially Poisson distributed) to ratings (potentially normally distributed).",
+   "is_header": false,
+   "start": 30881,
+   "end": 31025
+  },
+  {
+   "sid": "s0220",
+   "section": "Methods",
+   "section_path": [
+    "Methods",
+    "Data analysis"
+   ],
+   "text": "Distributions will be examined before selecting the appropriate analytic method for comparison of groups.",
+   "is_header": false,
+   "start": 31026,
+   "end": 31131
+  },
+  {
+   "sid": "s0221",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Discussion",
+   "is_header": true,
+   "start": 31133,
+   "end": 31146
+  },
+  {
+   "sid": "s0222",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The study design is novel in that, building on other studies that have compared websites to self-help materials or interactive versus non-interactive sites, this RCT rigorously compares the Tobacco Tactics website to the efficacious, “real world” 1-800-QUIT-NOW telephone quit line offered by the State of Michigan.",
+   "is_header": false,
+   "start": 31148,
+   "end": 31463
+  },
+  {
+   "sid": "s0223",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The sample is novel in that to our knowledge, work-site web-based interventions have not been tested among blue-collar workers who have high tobacco use rates.",
+   "is_header": false,
+   "start": 31464,
+   "end": 31623
+  },
+  {
+   "sid": "s0224",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The implementation strategy is novel in that it reduces barriers by incorporating the intervention into regularly scheduled computer-based safety trainings that Operating Engineers are already attending for their job, which will likely enhance participation rates.",
+   "is_header": false,
+   "start": 31624,
+   "end": 31888
+  },
+  {
+   "sid": "s0225",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Coupling the website with nurse telephone and/or e-community counseling is novel in that the nurse can further enhance self-efficacy, clarify material, and trouble shoot difficulties with navigating the website, content, or medications.",
+   "is_header": false,
+   "start": 31889,
+   "end": 32125
+  },
+  {
+   "sid": "s0226",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The great advantage of the Tobacco Tactics website intervention is that it allows us to introduce Operating Engineers to cessation treatment during their regularly scheduled safety training.",
+   "is_header": false,
+   "start": 32127,
+   "end": 32317
+  },
+  {
+   "sid": "s0227",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "The intervention is particularly timely as the Michigan economy is depressed and unemployment rates are high, which results in increased stress, increased tobacco use, and increased risk for smoking related cancers among this population.",
+   "is_header": false,
+   "start": 32318,
+   "end": 32555
+  },
+  {
+   "sid": "s0228",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Moreover, the new federal Affordable Care Act (ACA) contains numerous provisions to encourage prevention including worksite initiatives as most adults spend almost one-third of their time in the workplace.",
+   "is_header": false,
+   "start": 32556,
+   "end": 32761
+  },
+  {
+   "sid": "s0229",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Wide scale dissemination of an efficacious web-based smoking intervention has the potential to not only substantially impact cancer rates among this population, but also do so in a cost-effective manner.",
+   "is_header": false,
+   "start": 32763,
+   "end": 32966
+  },
+  {
+   "sid": "s0230",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Leadership from Local 324 Training Center of the International Union of Operating Engineers is very excited about this project and has already discussed this project with leadership at the International Training Center which services North America (including the US, Mexico, and Canada).",
+   "is_header": false,
+   "start": 32967,
+   "end": 33254
+  },
+  {
+   "sid": "s0231",
+   "section": "Discussion",
+   "section_path": [
+    "Discussion"
+   ],
+   "text": "Based on the outcome of this smaller study, we will conduct wider scale testing and dissemination in conjunction with the International Training Center.",
+   "is_header": false,
+   "start": 33255,
+   "end": 33407
+  },
+  {
+   "sid": "s0232",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "Abbreviations",
+   "is_header": true,
+   "start": 33409,
+   "end": 33425
+  },
+  {
+   "sid": "s0233",
+   "section": "Abbreviations",
+   "section_path": [
+    "Abbreviations"
+   ],
+   "text": "VA = Department of Veterans Affairs; RTC = Randomized Control Trial; CONSORT = Consolidated Standards of Reporting Trials; PASS = Power Analysis and Sample Size software; FTND = Fagerstrom Test for Nicotine Dependence; ACA = Affordable Care Act.",
+   "is_header": false,
+   "start": 33427,
+   "end": 33672
+  },
+  {
+   "sid": "s0234",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "Competing interests",
+   "is_header": true,
+   "start": 33674,
+   "end": 33696
+  },
+  {
+   "sid": "s0235",
+   "section": "Competing interests",
+   "section_path": [
+    "Competing interests"
+   ],
+   "text": "The authors declare that they have no competing interests.",
+   "is_header": false,
+   "start": 33698,
+   "end": 33756
+  },
+  {
+   "sid": "s0236",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "Authors’ contributions",
+   "is_header": true,
+   "start": 33758,
+   "end": 33783
+  },
+  {
+   "sid": "s0237",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "SD conceived of the study, and participated in its design and coordination and helped with drafting the manuscript.",
+   "is_header": false,
+   "start": 33785,
+   "end": 33900
+  },
+  {
+   "sid": "s0238",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "DR participated in the design of the study and performed the statistical analysis.",
+   "is_header": false,
+   "start": 33901,
+   "end": 33983
+  },
+  {
+   "sid": "s0239",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "AW and LE helped with drafting the manuscript and coordination of the study.",
+   "is_header": false,
+   "start": 33984,
+   "end": 34060
+  },
+  {
+   "sid": "s0240",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "DN helped with drafting the manuscript.",
+   "is_header": false,
+   "start": 34061,
+   "end": 34100
+  },
+  {
+   "sid": "s0241",
+   "section": "Authors’ contributions",
+   "section_path": [
+    "Authors’ contributions"
+   ],
+   "text": "All authors read and approved the final manuscript.",
+   "is_header": false,
+   "start": 34101,
+   "end": 34152
+  },
+  {
+   "sid": "s0242",
+   "section": "Pre-publication history",
+   "section_path": [
+    "Pre-publication history"
+   ],
+   "text": "Pre-publication history",
+   "is_header": true,
+   "start": 34154,
+   "end": 34180
+  },
+  {
+   "sid": "s0243",
+   "section": "Pre-publication history",
+   "section_path": [
+    "Pre-publication history"
+   ],
+   "text": "The pre-publication history for this paper can be accessed here:",
+   "is_header": false,
+   "start": 34182,
+   "end": 34246
+  },
+  {
+   "sid": "s0244",
+   "section": "Pre-publication history",
+   "section_path": [
+    "Pre-publication history"
+   ],
+   "text": "http://www.biomedcentral.com/1471-2458/12/335/prepub",
+   "is_header": false,
+   "start": 34248,
+   "end": 34300
+  },
+  {
+   "sid": "s0245",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "Acknowledgements",
+   "is_header": true,
+   "start": 34302,
+   "end": 34321
+  },
+  {
+   "sid": "s0246",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "This work was supported by the National Cancer Institute (1R21CA152247-01A1 to SD), Blue Cross Blue Shield of Michigan Foundation (N011646 1465.RFP to SD), the Department of Veterans Affairs (SDP-06-003 to SD) and the National Institutes of Nursing Research (T32NR007073 to DN).",
+   "is_header": false,
+   "start": 34323,
+   "end": 34601
+  },
+  {
+   "sid": "s0247",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "None of the above funding bodies were involved in the design, collection, analysis, interpretation of data, writing of the manuscript and in the decision to submit the manuscript for publication.",
+   "is_header": false,
+   "start": 34602,
+   "end": 34797
+  },
+  {
+   "sid": "s0248",
+   "section": "Acknowledgements",
+   "section_path": [
+    "Acknowledgements"
+   ],
+   "text": "The authors would also like to thank the Operating Engineers that participated in this study as well as the Operating Engineers leadership staff including Bill Nelson, Willie Dubas and Lee Graham.",
+   "is_header": false,
+   "start": 34799,
+   "end": 34995
+  }
+ ],
+ "title": "Protocol of a randomized controlled trial of the Tobacco Tactics website for operating engineers"
+}

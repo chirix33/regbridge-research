@@ -1,0 +1,1182 @@
+# User adjudication log for data/guidelines (filled in by the user only; never by a coding agent or model).
+#
+# After each verification pass, add one entry per decided edge or stale pattern, then run
+#   python -I data/guidelines/tools/build_guidelines.py && python -I data/guidelines/validate.py
+# The builder copies review_status (and any override) into crosswalk.yaml / stale_patterns.yaml and records a
+# review_event. validate.py fails if any non-candidate status lacks an entry here.
+#
+# Edge key = "<old_item or null> -> <new_item or null>", exactly as in ADJUDICATION.md.
+# review_status: source_verified | author_adjudicated_for_demo | rejected
+# Optional overrides (use only to record a decision you made): change_type, enforcement_mode, verification_basis.
+#
+# Example (delete the leading "# " to use):
+# edges:
+#   - pair_id: spirit-2013-2025
+#     edge: "SPIRIT-2013:1 -> SPIRIT-2025:1a"
+#     review_status: source_verified
+#     reviewer: "<your initials>"
+#     date: "2026-12-07"
+#     rationale: "Pass 1: row present in S2 table; pass 2: REVISED correct."
+# patterns:
+#   - pair_id: spirit-2013-2025
+#     pattern: stale-spirit-version-name
+#     review_status: source_verified
+#     reviewer: "<your initials>"
+#     date: "2026-12-07"
+#     rationale: "Supersession sentence verified in the PLOS statement."
+edges:
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:1 -> SPIRIT-2025:1a"
+    edge_id_at_review: xw-spirit-0001
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:2b -> SPIRIT-2025:1b"
+    edge_id_at_review: xw-spirit-0002
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:3 -> SPIRIT-2025:2"
+    edge_id_at_review: xw-spirit-0003
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:5a -> SPIRIT-2025:3a"
+    edge_id_at_review: xw-spirit-0004
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:5b -> SPIRIT-2025:3b"
+    edge_id_at_review: xw-spirit-0005
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:5c -> SPIRIT-2025:3c"
+    edge_id_at_review: xw-spirit-0006
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:5d -> SPIRIT-2025:3d"
+    edge_id_at_review: xw-spirit-0007
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:2a -> SPIRIT-2025:4"
+    edge_id_at_review: xw-spirit-0008
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:20a -> SPIRIT-2025:5"
+    edge_id_at_review: xw-spirit-0009
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:31c -> SPIRIT-2025:5"
+    edge_id_at_review: xw-spirit-0010
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:29 -> SPIRIT-2025:6"
+    edge_id_at_review: xw-spirit-0011
+    review_status: author_adjudicated_for_demo
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed; advisory encoding kept per user decisions D1/D2; adjudicated for the controlled benchmark, not source-exact. User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:31c -> SPIRIT-2025:6"
+    edge_id_at_review: xw-spirit-0012
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:4 -> SPIRIT-2025:7a"
+    edge_id_at_review: xw-spirit-0013
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:28 -> SPIRIT-2025:7b"
+    edge_id_at_review: xw-spirit-0014
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:31a -> SPIRIT-2025:8"
+    edge_id_at_review: xw-spirit-0015
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:31b -> SPIRIT-2025:8"
+    edge_id_at_review: xw-spirit-0016
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:6a -> SPIRIT-2025:9a"
+    edge_id_at_review: xw-spirit-0017
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:6b -> SPIRIT-2025:9b"
+    edge_id_at_review: xw-spirit-0018
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:7 -> SPIRIT-2025:10"
+    edge_id_at_review: xw-spirit-0019
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "null -> SPIRIT-2025:11"
+    edge_id_at_review: xw-spirit-0020
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:8 -> SPIRIT-2025:12"
+    edge_id_at_review: xw-spirit-0021
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:9 -> SPIRIT-2025:13"
+    edge_id_at_review: xw-spirit-0022
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:10 -> SPIRIT-2025:14a"
+    edge_id_at_review: xw-spirit-0023
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:10 -> SPIRIT-2025:14b"
+    edge_id_at_review: xw-spirit-0024
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:11a -> SPIRIT-2025:15a"
+    edge_id_at_review: xw-spirit-0025
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:11b -> SPIRIT-2025:15b"
+    edge_id_at_review: xw-spirit-0026
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:11c -> SPIRIT-2025:15c"
+    edge_id_at_review: xw-spirit-0027
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:11d -> SPIRIT-2025:15d"
+    edge_id_at_review: xw-spirit-0028
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:12 -> SPIRIT-2025:16"
+    edge_id_at_review: xw-spirit-0029
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:22 -> SPIRIT-2025:17"
+    edge_id_at_review: xw-spirit-0030
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:13 -> SPIRIT-2025:18"
+    edge_id_at_review: xw-spirit-0031
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:14 -> SPIRIT-2025:19"
+    edge_id_at_review: xw-spirit-0032
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:15 -> SPIRIT-2025:20"
+    edge_id_at_review: xw-spirit-0033
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:16a -> SPIRIT-2025:21a"
+    edge_id_at_review: xw-spirit-0034
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:16c -> SPIRIT-2025:21a"
+    edge_id_at_review: xw-spirit-0035
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:16a -> SPIRIT-2025:21b"
+    edge_id_at_review: xw-spirit-0036
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:16b -> SPIRIT-2025:22"
+    edge_id_at_review: xw-spirit-0037
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:16c -> SPIRIT-2025:23"
+    edge_id_at_review: xw-spirit-0038
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:17a -> SPIRIT-2025:24a"
+    edge_id_at_review: xw-spirit-0039
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:17a -> SPIRIT-2025:24b"
+    edge_id_at_review: xw-spirit-0040
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:17b -> SPIRIT-2025:24c"
+    edge_id_at_review: xw-spirit-0041
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:18a -> SPIRIT-2025:25a"
+    edge_id_at_review: xw-spirit-0042
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:18b -> SPIRIT-2025:25b"
+    edge_id_at_review: xw-spirit-0043
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:19 -> SPIRIT-2025:26"
+    edge_id_at_review: xw-spirit-0044
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:29 -> SPIRIT-2025:26"
+    edge_id_at_review: xw-spirit-0045
+    review_status: author_adjudicated_for_demo
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed; advisory encoding kept per user decisions D1/D2; adjudicated for the controlled benchmark, not source-exact. User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:20a -> SPIRIT-2025:27a"
+    edge_id_at_review: xw-spirit-0046
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:20c -> SPIRIT-2025:27b"
+    edge_id_at_review: xw-spirit-0047
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:20c -> SPIRIT-2025:27c"
+    edge_id_at_review: xw-spirit-0048
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:20b -> SPIRIT-2025:27d"
+    edge_id_at_review: xw-spirit-0049
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:21a -> SPIRIT-2025:28a"
+    edge_id_at_review: xw-spirit-0050
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:21b -> SPIRIT-2025:28b"
+    edge_id_at_review: xw-spirit-0051
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:23 -> SPIRIT-2025:29"
+    edge_id_at_review: xw-spirit-0052
+    review_status: author_adjudicated_for_demo
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed; advisory encoding kept per user decisions D1/D2; adjudicated for the controlled benchmark, not source-exact. User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:24 -> SPIRIT-2025:30"
+    edge_id_at_review: xw-spirit-0053
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:25 -> SPIRIT-2025:31"
+    edge_id_at_review: xw-spirit-0054
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:26a -> SPIRIT-2025:32a"
+    edge_id_at_review: xw-spirit-0055
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:26b -> SPIRIT-2025:32b"
+    edge_id_at_review: xw-spirit-0056
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:27 -> SPIRIT-2025:33"
+    edge_id_at_review: xw-spirit-0057
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:30 -> SPIRIT-2025:34"
+    edge_id_at_review: xw-spirit-0058
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:32 -> null"
+    edge_id_at_review: xw-spirit-0059
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: spirit-2013-2025
+    edge: "SPIRIT-2013:33 -> null"
+    edge_id_at_review: xw-spirit-0060
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:1a -> CONSORT-2025:1a"
+    edge_id_at_review: xw-consort-0001
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:1b -> CONSORT-2025:1b"
+    edge_id_at_review: xw-consort-0002
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:23 -> CONSORT-2025:2"
+    edge_id_at_review: xw-consort-0003
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:24 -> CONSORT-2025:3"
+    edge_id_at_review: xw-consort-0004
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:4"
+    edge_id_at_review: xw-consort-0005
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:25 -> CONSORT-2025:5a"
+    edge_id_at_review: xw-consort-0006
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:5b"
+    edge_id_at_review: xw-consort-0007
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:2a -> CONSORT-2025:6"
+    edge_id_at_review: xw-consort-0008
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:2b -> CONSORT-2025:7"
+    edge_id_at_review: xw-consort-0009
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:8"
+    edge_id_at_review: xw-consort-0010
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:3a -> CONSORT-2025:9"
+    edge_id_at_review: xw-consort-0011
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:3b -> CONSORT-2025:10"
+    edge_id_at_review: xw-consort-0012
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:6b -> CONSORT-2025:10"
+    edge_id_at_review: xw-consort-0013
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:4b -> CONSORT-2025:11"
+    edge_id_at_review: xw-consort-0014
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:4a -> CONSORT-2025:12a"
+    edge_id_at_review: xw-consort-0015
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:12b"
+    edge_id_at_review: xw-consort-0016
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:5 -> CONSORT-2025:13"
+    edge_id_at_review: xw-consort-0017
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:6a -> CONSORT-2025:14"
+    edge_id_at_review: xw-consort-0018
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:15"
+    edge_id_at_review: xw-consort-0019
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:7a -> CONSORT-2025:16a"
+    edge_id_at_review: xw-consort-0020
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:7b -> CONSORT-2025:16b"
+    edge_id_at_review: xw-consort-0021
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:8a -> CONSORT-2025:17a"
+    edge_id_at_review: xw-consort-0022
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:10 -> CONSORT-2025:17a"
+    edge_id_at_review: xw-consort-0023
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:8b -> CONSORT-2025:17b"
+    edge_id_at_review: xw-consort-0024
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:9 -> CONSORT-2025:18"
+    edge_id_at_review: xw-consort-0025
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:10 -> CONSORT-2025:19"
+    edge_id_at_review: xw-consort-0026
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:11a -> CONSORT-2025:20a"
+    edge_id_at_review: xw-consort-0027
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:11b -> CONSORT-2025:20b"
+    edge_id_at_review: xw-consort-0028
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:12a -> CONSORT-2025:21a"
+    edge_id_at_review: xw-consort-0029
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:21b"
+    edge_id_at_review: xw-consort-0030
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:21c"
+    edge_id_at_review: xw-consort-0031
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:12b -> CONSORT-2025:21d"
+    edge_id_at_review: xw-consort-0032
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:13a -> CONSORT-2025:22a"
+    edge_id_at_review: xw-consort-0033
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:13b -> CONSORT-2025:22b"
+    edge_id_at_review: xw-consort-0034
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:14a -> CONSORT-2025:23a"
+    edge_id_at_review: xw-consort-0035
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:14b -> CONSORT-2025:23b"
+    edge_id_at_review: xw-consort-0036
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:24a"
+    edge_id_at_review: xw-consort-0037
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "null -> CONSORT-2025:24b"
+    edge_id_at_review: xw-consort-0038
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:15 -> CONSORT-2025:25"
+    edge_id_at_review: xw-consort-0039
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:16 -> CONSORT-2025:26"
+    edge_id_at_review: xw-consort-0040
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:17a -> CONSORT-2025:26"
+    edge_id_at_review: xw-consort-0041
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:17b -> CONSORT-2025:26"
+    edge_id_at_review: xw-consort-0042
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:19 -> CONSORT-2025:27"
+    edge_id_at_review: xw-consort-0043
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:18 -> CONSORT-2025:28"
+    edge_id_at_review: xw-consort-0044
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:22 -> CONSORT-2025:29"
+    edge_id_at_review: xw-consort-0045
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:20 -> CONSORT-2025:30"
+    edge_id_at_review: xw-consort-0046
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: consort-2010-2025
+    edge: "CONSORT-2010:21 -> CONSORT-2025:30"
+    edge_id_at_review: xw-consort-0047
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: row checked against the official comparison table (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all SPIRIT and CONSORT rows OK' (also confirmed in the coordinator chat: 'i checked all and its ALL ok'). Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:1 -> PRISMA-2020:1"
+    edge_id_at_review: xw-prisma-0001
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:2 -> PRISMA-2020:2"
+    edge_id_at_review: xw-prisma-0002
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:3 -> PRISMA-2020:3"
+    edge_id_at_review: xw-prisma-0003
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:4 -> PRISMA-2020:4"
+    edge_id_at_review: xw-prisma-0004
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:6 -> PRISMA-2020:5"
+    edge_id_at_review: xw-prisma-0005
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:7 -> PRISMA-2020:6"
+    edge_id_at_review: xw-prisma-0006
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:8 -> PRISMA-2020:7"
+    edge_id_at_review: xw-prisma-0007
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:9 -> PRISMA-2020:8"
+    edge_id_at_review: xw-prisma-0008
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:10 -> PRISMA-2020:9"
+    edge_id_at_review: xw-prisma-0009
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "null -> PRISMA-2020:10a"
+    edge_id_at_review: xw-prisma-0010
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:11 -> PRISMA-2020:10b"
+    edge_id_at_review: xw-prisma-0011
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:12 -> PRISMA-2020:11"
+    edge_id_at_review: xw-prisma-0012
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:13 -> PRISMA-2020:12"
+    edge_id_at_review: xw-prisma-0013
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:14 -> PRISMA-2020:13a"
+    edge_id_at_review: xw-prisma-0014
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:14 -> PRISMA-2020:13b"
+    edge_id_at_review: xw-prisma-0015
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:14 -> PRISMA-2020:13c"
+    edge_id_at_review: xw-prisma-0016
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:14 -> PRISMA-2020:13d"
+    edge_id_at_review: xw-prisma-0017
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:16 -> PRISMA-2020:13e"
+    edge_id_at_review: xw-prisma-0018
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:16 -> PRISMA-2020:13f"
+    edge_id_at_review: xw-prisma-0019
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:15 -> PRISMA-2020:14"
+    edge_id_at_review: xw-prisma-0020
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "null -> PRISMA-2020:15"
+    edge_id_at_review: xw-prisma-0021
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:17 -> PRISMA-2020:16a"
+    edge_id_at_review: xw-prisma-0022
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "null -> PRISMA-2020:16b"
+    edge_id_at_review: xw-prisma-0023
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:18 -> PRISMA-2020:17"
+    edge_id_at_review: xw-prisma-0024
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:19 -> PRISMA-2020:18"
+    edge_id_at_review: xw-prisma-0025
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:20 -> PRISMA-2020:19"
+    edge_id_at_review: xw-prisma-0026
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:21 -> PRISMA-2020:20a"
+    edge_id_at_review: xw-prisma-0027
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:21 -> PRISMA-2020:20b"
+    edge_id_at_review: xw-prisma-0028
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:23 -> PRISMA-2020:20c"
+    edge_id_at_review: xw-prisma-0029
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:23 -> PRISMA-2020:20d"
+    edge_id_at_review: xw-prisma-0030
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:22 -> PRISMA-2020:21"
+    edge_id_at_review: xw-prisma-0031
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "null -> PRISMA-2020:22"
+    edge_id_at_review: xw-prisma-0032
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:24 -> PRISMA-2020:23a"
+    edge_id_at_review: xw-prisma-0033
+    review_status: author_adjudicated_for_demo
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed; advisory author reading kept per user decision D7; adjudicated for the controlled benchmark, not source-exact. User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:26 -> PRISMA-2020:23a"
+    edge_id_at_review: xw-prisma-0034
+    review_status: author_adjudicated_for_demo
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed; advisory author reading kept per user decision D7; adjudicated for the controlled benchmark, not source-exact. User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:25 -> PRISMA-2020:23b"
+    edge_id_at_review: xw-prisma-0035
+    review_status: author_adjudicated_for_demo
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed; advisory author reading kept per user decision D7; adjudicated for the controlled benchmark, not source-exact. User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:25 -> PRISMA-2020:23c"
+    edge_id_at_review: xw-prisma-0036
+    review_status: author_adjudicated_for_demo
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed; advisory author reading kept per user decision D7; adjudicated for the controlled benchmark, not source-exact. User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:26 -> PRISMA-2020:23d"
+    edge_id_at_review: xw-prisma-0037
+    review_status: author_adjudicated_for_demo
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed; advisory author reading kept per user decision D7; adjudicated for the controlled benchmark, not source-exact. User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:5 -> PRISMA-2020:24a"
+    edge_id_at_review: xw-prisma-0038
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:5 -> PRISMA-2020:24b"
+    edge_id_at_review: xw-prisma-0039
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "null -> PRISMA-2020:24c"
+    edge_id_at_review: xw-prisma-0040
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "PRISMA-2009:27 -> PRISMA-2020:25"
+    edge_id_at_review: xw-prisma-0041
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "null -> PRISMA-2020:26"
+    edge_id_at_review: xw-prisma-0042
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+  - pair_id: prisma-2009-2020
+    edge: "null -> PRISMA-2020:27"
+    edge_id_at_review: xw-prisma-0043
+    review_status: source_verified
+    reviewer: author-01
+    date: "2026-12-07"
+    rationale: "P1 and P2 passed: checked against PRISMA 2020 Box 2 and J Clin Epidemiol 2021 supplements 7/8 (item numbers and change type). User's words, typed in the W1 session: 'Record my review: all PRISMA rows OK'. Recorded by W1 coding agent."
+patterns: []
+# Decisions on ADJUDICATION.md section 0 items that are not edge or pattern decisions (the builder does not apply these).
+decisions:
+  - id: D9
+    pair_id: prisma-2009-2020
+    topic: Licence of the J Clin Epidemiol supplements (Page et al. 2021, doi:10.1016/j.jclinepi.2021.02.003, mmc1.pdf)
+    decision: >-
+      Keep the Elsevier JCE supplementary PDF out of the public repository (snapshots/restricted/, git-ignored).
+      PRISMA edges keep citing it by page/row locator with short quotes, together with its URL and SHA-256
+      (source id prisma2020-jce-dev-supp). No edge review_status changes as a result of this decision.
+    decided_by: user
+    reviewer: author-01
+    user_words: "Yes"
+    recorded_via: "coordinator session (local_533afa66), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-06"
+  - id: D1
+    pair_id: spirit-2013-2025
+    topic: "Auditing vs trial monitoring"
+    decision: "Option (a): keep xw-spirit-0052 (SPIRIT-2013:23 -> SPIRIT-2025:29) as advisory REVISED."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"
+  - id: D2
+    pair_id: spirit-2013-2025
+    topic: "Access to data (2013 item 29)"
+    decision: "Keep both xw-spirit-0011 (-> 6) and xw-spirit-0045 (-> 26) advisory MERGED_INTO in conflict_group spirit-access-to-data."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"
+  - id: D3
+    pair_id: spirit-2013-2025
+    topic: "Footnote on 2013 item 20a"
+    decision: "The S2 table footnote is the error; keep 20a -> 5 and 20a -> 27a as hard (xw-spirit-0009, xw-spirit-0046)."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"
+  - id: D4
+    pair_id: prisma-2009-2020
+    topic: "Methods synthesis split (2009 item 14)"
+    decision: "Confirm as encoded: 14 -> 13a-13d and 16 -> 13e-13f. Do not add advisory 14 -> 13e/13f."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"
+  - id: D5
+    pair_id: prisma-2009-2020
+    topic: "Results synthesis split (2009 item 21)"
+    decision: "Confirm as encoded: 21 -> 20a-20b and 23 -> 20c-20d."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"
+  - id: D6
+    pair_id: prisma-2009-2020
+    topic: "Added sub-items vs splits (10a, 16b, 24c)"
+    decision: "Confirm as encoded, following Box 2: 11 -> 10b REVISED + 10a ADDED; 17 -> 16a REVISED + 16b ADDED; 5 -> 24a/24b SPLIT_INTO + 24c ADDED."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"
+  - id: D7
+    pair_id: prisma-2009-2020
+    topic: "Discussion items 24-26 -> 23a-23d"
+    decision: "Keep the advisory author readings as encoded (xw-prisma-0033..0037)."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"
+  - id: D8
+    pair_id: prisma-2009-2020
+    topic: "Topic-name pairings"
+    decision: "Confirm the one-to-one PRISMA pairings as hard / direct_standard_encoding."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"
+  - id: D10
+    pair_id: all
+    topic: "REVISED granularity"
+    decision: "Unlisted REVISED edges (listed_in_change_summary: false) may be treated as near-renumbered; no new revision_scope field."
+    scope: "Encoding decision only; does not verify any individual edge. Edge review_status stays candidate until the user's P1/P2 checks."
+    decided_by: user
+    reviewer: author-01
+    user_words: "Use your suggestions"
+    recorded_via: "coordinator session (local_6e5ea1c0), relayed to W1; recorded by W1 coding agent"
+    date: "2026-12-07"

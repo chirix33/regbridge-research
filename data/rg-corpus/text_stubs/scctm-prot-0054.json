@@ -1,0 +1,3003 @@
+{
+ "doc_id": "scctm-prot-0054",
+ "pair_id": "spirit-2013-2025",
+ "doc_type": "protocol",
+ "source": {
+  "dataset": "SPIRIT-CONSORT-TM",
+  "pmcid": "PMC4248299",
+  "license": "CC-BY-4.0",
+  "dataset_license": "CC-BY-4.0",
+  "article_license": null,
+  "redistributable_text": false,
+  "scctm_pair_id": 54,
+  "scctm_split": "test",
+  "paired_doc_id": "scctm-res-0054",
+  "text_file": "SPIRIT-CONSORT-TM/data/documents/Protocol/054_PMC4248299.txt",
+  "text_sha256": "e3402e48478ed37b8d302c7c866ac7f37230eb77dbfc811ebc7c80432e43f250"
+ },
+ "text_removed": "article licence does not allow redistribution; rebuild with release_texts.py rebuild",
+ "sentences": [
+  {
+   "sid": "s0000",
+   "section": "Title",
+   "section_path": [
+    "Title"
+   ],
+   "is_header": false,
+   "start": 0,
+   "end": 58,
+   "text": null,
+   "text_sha256": "273f97e5e4621cac1a0413f470c453768c5a8bf4916962883d5b59a2485feff1"
+  },
+  {
+   "sid": "s0001",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract"
+   ],
+   "is_header": true,
+   "start": 60,
+   "end": 71,
+   "text": null,
+   "text_sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330"
+  },
+  {
+   "sid": "s0002",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Aims"
+   ],
+   "is_header": true,
+   "start": 73,
+   "end": 81,
+   "text": null,
+   "text_sha256": "09bbd4dfd8156872cca4f460af604e2bd893c182a2a811979d22bcb90256345f"
+  },
+  {
+   "sid": "s0003",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Aims"
+   ],
+   "is_header": false,
+   "start": 83,
+   "end": 253,
+   "text": null,
+   "text_sha256": "ce5e5f8434d0497b2d92d3495caeed9374efa3666ab6f5e72da62d4260e99c02"
+  },
+  {
+   "sid": "s0004",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Aims"
+   ],
+   "is_header": false,
+   "start": 254,
+   "end": 401,
+   "text": null,
+   "text_sha256": "3404c5af1f112c701ca0b25522af73bf763fa216c7d5c3d240a763660da5e147"
+  },
+  {
+   "sid": "s0005",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Aims"
+   ],
+   "is_header": false,
+   "start": 402,
+   "end": 619,
+   "text": null,
+   "text_sha256": "8b50bf87fe18b0ed26569d30eacc53ad899432d29808fc0599c54f362386bf8c"
+  },
+  {
+   "sid": "s0006",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": true,
+   "start": 621,
+   "end": 632,
+   "text": null,
+   "text_sha256": "8696622f344183c4f73993a175acb8daa6418a5cc29099e5d2d762cba2d6f7f2"
+  },
+  {
+   "sid": "s0007",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": false,
+   "start": 634,
+   "end": 826,
+   "text": null,
+   "text_sha256": "9299d5c4fc699539e23618189b79ed8162556a114baee509ed8ebf06ae583256"
+  },
+  {
+   "sid": "s0008",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": false,
+   "start": 827,
+   "end": 910,
+   "text": null,
+   "text_sha256": "999eabf0d6419a61ec399fe0b6517bc587d02076ac4f0da2bf791d77581832ec"
+  },
+  {
+   "sid": "s0009",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": false,
+   "start": 911,
+   "end": 1164,
+   "text": null,
+   "text_sha256": "cb961ee99814d75c5007c518a7ae0a24b586b5423743ab79a1d725874fecabd8"
+  },
+  {
+   "sid": "s0010",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": false,
+   "start": 1165,
+   "end": 1291,
+   "text": null,
+   "text_sha256": "1087517d090558828ad7f0d0adf48b9611b45208b69388de6acb823b0a91e409"
+  },
+  {
+   "sid": "s0011",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": false,
+   "start": 1292,
+   "end": 1528,
+   "text": null,
+   "text_sha256": "e1d4020044f9e7bb036dc0392997e56fe3a2bb07d7cf7cfb700424955da3d665"
+  },
+  {
+   "sid": "s0012",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": false,
+   "start": 1529,
+   "end": 1562,
+   "text": null,
+   "text_sha256": "a63f96b0929c66764efff03250162a6600b09a8df4e0b5023e80249cb81b756a"
+  },
+  {
+   "sid": "s0013",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": false,
+   "start": 1564,
+   "end": 1611,
+   "text": null,
+   "text_sha256": "ed8c0c1d081ca1c17ede26670514e8bac1d2e395aa9517006aa4745180e345f5"
+  },
+  {
+   "sid": "s0014",
+   "section": "Abstract",
+   "section_path": [
+    "Abstract",
+    "Methods"
+   ],
+   "is_header": false,
+   "start": 1613,
+   "end": 1727,
+   "text": null,
+   "text_sha256": "4628e6219a7544814d0f10c14c90eb47f79d2f5d4b368b6f4d10714be0c810ec"
+  },
+  {
+   "sid": "s0015",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": true,
+   "start": 1729,
+   "end": 1744,
+   "text": null,
+   "text_sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e"
+  },
+  {
+   "sid": "s0016",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 1746,
+   "end": 1906,
+   "text": null,
+   "text_sha256": "19efce6d30e4a133b019fb80e867204978e51582255f9f112d317d05de67f851"
+  },
+  {
+   "sid": "s0017",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 1907,
+   "end": 2125,
+   "text": null,
+   "text_sha256": "9058678bb8d43d5cd9af2070a169f797818bf1d690a64e1ab7f0a5314fee5c7d"
+  },
+  {
+   "sid": "s0018",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 2126,
+   "end": 2290,
+   "text": null,
+   "text_sha256": "20409e1a113544d898b2954263fccb602efd0a3956138cc9e33bee82168ed9cf"
+  },
+  {
+   "sid": "s0019",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 2291,
+   "end": 2425,
+   "text": null,
+   "text_sha256": "3f5aeab7b02cb61d13d5fe73e3bfa322a7f77d55c458b91e18cdad9963e7c872"
+  },
+  {
+   "sid": "s0020",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 2427,
+   "end": 2617,
+   "text": null,
+   "text_sha256": "fe8b7ebef30c8925182d802a33093520e67eaa5062d34f27f1add2daa46577d0"
+  },
+  {
+   "sid": "s0021",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 2618,
+   "end": 2754,
+   "text": null,
+   "text_sha256": "70c7d2b5d120dba239cdefcf31f29091b151bb305dfe1628137c38fbcb065325"
+  },
+  {
+   "sid": "s0022",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 2755,
+   "end": 2971,
+   "text": null,
+   "text_sha256": "169e5eedbacece199d77d18feadbca7e0b585d76b9234c6c3f0bd493efc09970"
+  },
+  {
+   "sid": "s0023",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 2972,
+   "end": 3110,
+   "text": null,
+   "text_sha256": "a1f5073146f619ef44621c53f2c418120262e824cd4afafe7a8ff3dd6bf2f4e3"
+  },
+  {
+   "sid": "s0024",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 3111,
+   "end": 3341,
+   "text": null,
+   "text_sha256": "c0685c97d657d78958bca799deff2d726876043f82ce3e7cfd0e8316eca04add"
+  },
+  {
+   "sid": "s0025",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 3342,
+   "end": 3513,
+   "text": null,
+   "text_sha256": "283c6184d495ee6c69d26ba9e820b00b2df90105b8f7223862ed44a0c0fcac3d"
+  },
+  {
+   "sid": "s0026",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 3515,
+   "end": 3676,
+   "text": null,
+   "text_sha256": "2ae8db4c0749c5642bf4ae25f1121c380f067bd6e46214bcc0dc291920046bd5"
+  },
+  {
+   "sid": "s0027",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 3677,
+   "end": 3839,
+   "text": null,
+   "text_sha256": "b6d14b2074015668f93f6736d60a528059e2b5dde9b367800d03acf1092ad774"
+  },
+  {
+   "sid": "s0028",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 3840,
+   "end": 3994,
+   "text": null,
+   "text_sha256": "08e98c4f4a144ec47ed3008a6bec3d9b5f31190785fd41dcb7af3cd26d5e2fd1"
+  },
+  {
+   "sid": "s0029",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 3995,
+   "end": 4189,
+   "text": null,
+   "text_sha256": "1f124e314a812b15e0f6f890fa535f6854785d951ed8843705d7972f69215da2"
+  },
+  {
+   "sid": "s0030",
+   "section": "Introduction",
+   "section_path": [
+    "Introduction"
+   ],
+   "is_header": false,
+   "start": 4190,
+   "end": 4321,
+   "text": null,
+   "text_sha256": "3cc67c1a71e5d9166d48be3cc68dcce15caa3ba6da58343290d33be20f57ab45"
+  },
+  {
+   "sid": "s0031",
+   "section": "Objectives",
+   "section_path": [
+    "Objectives"
+   ],
+   "is_header": true,
+   "start": 4323,
+   "end": 4336,
+   "text": null,
+   "text_sha256": "eba92953899468e3f79c084370cc455f39c256e77b5277ff480e3384ff9ecc27"
+  },
+  {
+   "sid": "s0032",
+   "section": "Objectives",
+   "section_path": [
+    "Objectives",
+    "Primary objectives"
+   ],
+   "is_header": true,
+   "start": 4338,
+   "end": 4360,
+   "text": null,
+   "text_sha256": "7f4fdcd8bc0f60ef0fc640ae5ae6c466f2162f8d83db499f1e1b3fbb2b1146c1"
+  },
+  {
+   "sid": "s0033",
+   "section": "Objectives",
+   "section_path": [
+    "Objectives",
+    "Primary objectives"
+   ],
+   "is_header": false,
+   "start": 4362,
+   "end": 4585,
+   "text": null,
+   "text_sha256": "f944e957b3d8f7dd69b0c5d4d21211974e3bd666b18355f9712a7c93d7c01c29"
+  },
+  {
+   "sid": "s0034",
+   "section": "Objectives",
+   "section_path": [
+    "Objectives",
+    "Primary objectives"
+   ],
+   "is_header": false,
+   "start": 4586,
+   "end": 4849,
+   "text": null,
+   "text_sha256": "a094ebd9425f86b28b768b3f89c236a7602654320b4b5efe8fade112144937f3"
+  },
+  {
+   "sid": "s0035",
+   "section": "Objectives",
+   "section_path": [
+    "Objectives",
+    "Secondary objectives"
+   ],
+   "is_header": true,
+   "start": 4851,
+   "end": 4875,
+   "text": null,
+   "text_sha256": "3854d6d1eebe3c6c2726c8ae76d8194faaf59917fbde480f886ab0552118eb2d"
+  },
+  {
+   "sid": "s0036",
+   "section": "Objectives",
+   "section_path": [
+    "Objectives",
+    "Secondary objectives"
+   ],
+   "is_header": false,
+   "start": 4877,
+   "end": 4976,
+   "text": null,
+   "text_sha256": "dbd9a252832ade57f644498df0c7a195f70e067a7e7abcc7d2b42dfc87759063"
+  },
+  {
+   "sid": "s0037",
+   "section": "Objectives",
+   "section_path": [
+    "Objectives",
+    "Secondary objectives"
+   ],
+   "is_header": false,
+   "start": 4978,
+   "end": 5095,
+   "text": null,
+   "text_sha256": "88e4df8716d64ad6c06e555c63b160e0b6292d3fb4b7549c2d3cf1409ef599c2"
+  },
+  {
+   "sid": "s0038",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods"
+   ],
+   "is_header": true,
+   "start": 5097,
+   "end": 5121,
+   "text": null,
+   "text_sha256": "88751b661c37e7b05a1d804b5c33747e01e9e8cb8001fc1570b4a7e5fa0f8528"
+  },
+  {
+   "sid": "s0039",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Study design"
+   ],
+   "is_header": true,
+   "start": 5123,
+   "end": 5139,
+   "text": null,
+   "text_sha256": "afaf3d2415f3ed1681dd46326788fc44e1a5f6eeaa6e6319ab1631ea16ea417b"
+  },
+  {
+   "sid": "s0040",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Study design"
+   ],
+   "is_header": false,
+   "start": 5141,
+   "end": 5368,
+   "text": null,
+   "text_sha256": "dd99dbf4da13c77f8f4840feef75d424214f3bdd44252f88b64b3f767b3a15d0"
+  },
+  {
+   "sid": "s0041",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": true,
+   "start": 5370,
+   "end": 5385,
+   "text": null,
+   "text_sha256": "c6df3eee7885aacae4e701b9abacfca98215301b06b945879115dbb848554f93"
+  },
+  {
+   "sid": "s0042",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 5387,
+   "end": 5552,
+   "text": null,
+   "text_sha256": "91fb2bbbc8e74386dbfd1989ae73ba504654e1fbacc832c446b703b9266d6d4b"
+  },
+  {
+   "sid": "s0043",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 5553,
+   "end": 5773,
+   "text": null,
+   "text_sha256": "0f23f81eabf7b692764a697a7bfe00f723acff069e5ecd9a21093acdf63e2afb"
+  },
+  {
+   "sid": "s0044",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 5774,
+   "end": 5943,
+   "text": null,
+   "text_sha256": "fff7741abc7088c44b244516c10261571da1152fa72f7cca8ea12d023e541faf"
+  },
+  {
+   "sid": "s0045",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 5944,
+   "end": 6126,
+   "text": null,
+   "text_sha256": "44a165776b3c795327eeba9db8554000252891ad47e3a34d4cbe1b0807cf0e77"
+  },
+  {
+   "sid": "s0046",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 6128,
+   "end": 6265,
+   "text": null,
+   "text_sha256": "aa7f97125a512e52945f5928c8f86f877b1bfb5c22e17adcaa3ed7e0f5e07a4d"
+  },
+  {
+   "sid": "s0047",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 6266,
+   "end": 6382,
+   "text": null,
+   "text_sha256": "689774ad5d0324d1e74cc20a885158cea8c684c03352fae9ed8cc4fe36c9c7a0"
+  },
+  {
+   "sid": "s0048",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 6383,
+   "end": 6577,
+   "text": null,
+   "text_sha256": "6f2f694840b937f995bbb1c8c9e457ca5ab46c41aa8b763a449abf48b9947e2b"
+  },
+  {
+   "sid": "s0049",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 6578,
+   "end": 6756,
+   "text": null,
+   "text_sha256": "fd8e01eece127787f37fa0313dac976777c1cde4bfecc35592e78d74c696e631"
+  },
+  {
+   "sid": "s0050",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 6758,
+   "end": 6871,
+   "text": null,
+   "text_sha256": "20dd0b226da738a31e95b25571ba3f239536785c2b4f956e65db688deb9b4ef9"
+  },
+  {
+   "sid": "s0051",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Comparators"
+   ],
+   "is_header": false,
+   "start": 6872,
+   "end": 6974,
+   "text": null,
+   "text_sha256": "f2b4e28692466d029506ec70d9ab24ddb7d4b7d14ff77ed9bbd1313af0aad44b"
+  },
+  {
+   "sid": "s0052",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Participants"
+   ],
+   "is_header": true,
+   "start": 6976,
+   "end": 6992,
+   "text": null,
+   "text_sha256": "0e27279b3302db0448a2acf5d923ffb09b75270c2e957bfb93f54815d2146aa4"
+  },
+  {
+   "sid": "s0053",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Participants"
+   ],
+   "is_header": false,
+   "start": 6994,
+   "end": 7106,
+   "text": null,
+   "text_sha256": "43cc23f8309557960a16e3e095552206539ba15f9cc1853b50ac9e7f99292edb"
+  },
+  {
+   "sid": "s0054",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Participants"
+   ],
+   "is_header": false,
+   "start": 7107,
+   "end": 7668,
+   "text": null,
+   "text_sha256": "3b8f3dd117883efbe495ae1e53c7920c64a5ada0d7ef2d918bdb92d0a7bc1b83"
+  },
+  {
+   "sid": "s0055",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Participants"
+   ],
+   "is_header": false,
+   "start": 7669,
+   "end": 7801,
+   "text": null,
+   "text_sha256": "9cd8155ef0bc613d2ad4519299fb040c37054c8e28bb3dea3d9b25b54f37855c"
+  },
+  {
+   "sid": "s0056",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Participants"
+   ],
+   "is_header": false,
+   "start": 7802,
+   "end": 7901,
+   "text": null,
+   "text_sha256": "1742cf02b8ed8d6e866ed9a7e4c942ffd9ccddea1e5feb547fbf463f6a22542d"
+  },
+  {
+   "sid": "s0057",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Participants"
+   ],
+   "is_header": false,
+   "start": 7903,
+   "end": 7914,
+   "text": null,
+   "text_sha256": "d51c79674b89913238dcaaf34eb648e65381f7633890bf11299dc54662908cc1"
+  },
+  {
+   "sid": "s0058",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Recruitment"
+   ],
+   "is_header": true,
+   "start": 7917,
+   "end": 7932,
+   "text": null,
+   "text_sha256": "9396ed8f2948bfa6e6a7b666a407746891f7b4d5be46b978ee025b96420dd901"
+  },
+  {
+   "sid": "s0059",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Recruitment"
+   ],
+   "is_header": false,
+   "start": 7934,
+   "end": 8077,
+   "text": null,
+   "text_sha256": "8d60c5f39671146105187828143165960d93f4ffce7acce056ac64b3318c1070"
+  },
+  {
+   "sid": "s0060",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Recruitment"
+   ],
+   "is_header": false,
+   "start": 8078,
+   "end": 8288,
+   "text": null,
+   "text_sha256": "1497ac6339b98ce39e03f9d4003db51a22a327803a166708205367a96a999f67"
+  },
+  {
+   "sid": "s0061",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Recruitment"
+   ],
+   "is_header": false,
+   "start": 8289,
+   "end": 8448,
+   "text": null,
+   "text_sha256": "68ed8af33be5aaf33c650206e58765b122209dd4deb362df3eb0a7f9fa420529"
+  },
+  {
+   "sid": "s0062",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Recruitment"
+   ],
+   "is_header": false,
+   "start": 8449,
+   "end": 8539,
+   "text": null,
+   "text_sha256": "26d9a1932efad662b42cd26203272423791e87765b2d45a4e281e353da2f1a70"
+  },
+  {
+   "sid": "s0063",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Recruitment"
+   ],
+   "is_header": false,
+   "start": 8540,
+   "end": 8605,
+   "text": null,
+   "text_sha256": "827aabe9684cf000b722d5a49607f359afb829323a7ce0a995bbf19e61d0a69f"
+  },
+  {
+   "sid": "s0064",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Assignment of treatment"
+   ],
+   "is_header": true,
+   "start": 8607,
+   "end": 8634,
+   "text": null,
+   "text_sha256": "0b35a217dbeef1ef56aa383f2e75e2320917abbf6990cd6d0469cbcb97326400"
+  },
+  {
+   "sid": "s0065",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Assignment of treatment"
+   ],
+   "is_header": false,
+   "start": 8636,
+   "end": 8796,
+   "text": null,
+   "text_sha256": "f8d862ce8e78546aa7496a4b282a9f0cd1c7da48abe11961c0d37bf2967eadbb"
+  },
+  {
+   "sid": "s0066",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Assignment of treatment"
+   ],
+   "is_header": false,
+   "start": 8797,
+   "end": 9090,
+   "text": null,
+   "text_sha256": "fcdc64ff8b5c6f611416fe43d0d96c984e48a6cb9348e9c7750bc344e0e37ffe"
+  },
+  {
+   "sid": "s0067",
+   "section": "Materials and Methods",
+   "section_path": [
+    "Materials and Methods",
+    "Assignment of treatment"
+   ],
+   "is_header": false,
+   "start": 9091,
+   "end": 9168,
+   "text": null,
+   "text_sha256": "a5c4f4aa7e6ac17c69365e6cf9028ac9671890dec13a6ddd060be914d03eb6c8"
+  },
+  {
+   "sid": "s0068",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions"
+   ],
+   "is_header": true,
+   "start": 9170,
+   "end": 9186,
+   "text": null,
+   "text_sha256": "7733dad24a0d6ee6a2ecec56b7334a3824cf740a9a8f3b14b739ac864b449e78"
+  },
+  {
+   "sid": "s0069",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": true,
+   "start": 9188,
+   "end": 9259,
+   "text": null,
+   "text_sha256": "354c9aa35f6802f006814169d0c7a0f4d45d120fa09def687844cdd95a277770"
+  },
+  {
+   "sid": "s0070",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": false,
+   "start": 9261,
+   "end": 9377,
+   "text": null,
+   "text_sha256": "97f940569ae8f13324e2e5e2fe01027bd1656c8ddd6c769237bff663e559ebe9"
+  },
+  {
+   "sid": "s0071",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": false,
+   "start": 9378,
+   "end": 9551,
+   "text": null,
+   "text_sha256": "8d8af9e8edddb1fdda0d7c629b0a350519e22a7b5c6b702784abf121ace12ee1"
+  },
+  {
+   "sid": "s0072",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": false,
+   "start": 9552,
+   "end": 9749,
+   "text": null,
+   "text_sha256": "7f253324f2a4dafa82dd2c610e599e626e9aacb0bf243ae3a12acdc9e2eb895b"
+  },
+  {
+   "sid": "s0073",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": false,
+   "start": 9750,
+   "end": 9889,
+   "text": null,
+   "text_sha256": "37029efffb57963a7b4b77a810d5535a6ee8ecd8ca70e6ee3b0dc277021b704d"
+  },
+  {
+   "sid": "s0074",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": false,
+   "start": 9890,
+   "end": 10069,
+   "text": null,
+   "text_sha256": "790e978e1193fcbe169d5b88560b194b5b400dcda8c688f899f92a4f2feec02d"
+  },
+  {
+   "sid": "s0075",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": false,
+   "start": 10070,
+   "end": 10145,
+   "text": null,
+   "text_sha256": "d3be3213c9eb2047552a409e6b847718b793d679a1e3d6bdcf1d5f7f4024dee0"
+  },
+  {
+   "sid": "s0076",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": false,
+   "start": 10146,
+   "end": 10315,
+   "text": null,
+   "text_sha256": "16fbb5bc6aea4e857b1ee2b9d30042032aba4138a89cbf78b91896c17215edba"
+  },
+  {
+   "sid": "s0077",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Non-operative intervention: physiotherapy and activity modification"
+   ],
+   "is_header": false,
+   "start": 10316,
+   "end": 10451,
+   "text": null,
+   "text_sha256": "ab8343146ae7fe845e474bd76856f28ff1b7518b756f04c4029c9805c74b6ea8"
+  },
+  {
+   "sid": "s0078",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": true,
+   "start": 10453,
+   "end": 10483,
+   "text": null,
+   "text_sha256": "19548db4d8594244c834f259e71c19dd00f2c80ff6a99bd497ececbb90c162f2"
+  },
+  {
+   "sid": "s0079",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 10485,
+   "end": 10638,
+   "text": null,
+   "text_sha256": "a68d4aa13180961eef6b87b90494427d08006c3fe5dcfef46c4c7150f4bf71b8"
+  },
+  {
+   "sid": "s0080",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 10639,
+   "end": 10731,
+   "text": null,
+   "text_sha256": "12810eb80bdeb0785fff05f6aed7279e5dc0470602e2977cc780ef6aac10392c"
+  },
+  {
+   "sid": "s0081",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 10732,
+   "end": 10858,
+   "text": null,
+   "text_sha256": "b172cf4405e241adde1c034204d1593b0d9ead697f50ae916e04e139fe510fa9"
+  },
+  {
+   "sid": "s0082",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 10859,
+   "end": 11006,
+   "text": null,
+   "text_sha256": "5c81445037d01cef72ec4ad99ca2b5f9077e29dc9d3fb081c16a526ca03c6154"
+  },
+  {
+   "sid": "s0083",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11007,
+   "end": 11138,
+   "text": null,
+   "text_sha256": "39fdfa0e03db90f9b0290e5e971d70b302fd4127494df48ae9e05d7ac8d404a4"
+  },
+  {
+   "sid": "s0084",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11139,
+   "end": 11251,
+   "text": null,
+   "text_sha256": "0fe8dfa1fecef1581eadf04175f64e38125267397f71c70a6377a437bd518e6d"
+  },
+  {
+   "sid": "s0085",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11252,
+   "end": 11351,
+   "text": null,
+   "text_sha256": "293ef7057669f94ace3cda97b6f2cee32d67c5c0a7e06af225da0e5f5ae12bc9"
+  },
+  {
+   "sid": "s0086",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11352,
+   "end": 11585,
+   "text": null,
+   "text_sha256": "c0076bb6c5ee5488ea7070a18bd296a58a71d4b230084c48cff53a9f34e821a9"
+  },
+  {
+   "sid": "s0087",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11586,
+   "end": 11738,
+   "text": null,
+   "text_sha256": "1230ef25104236f36afa4c8712df38efb19c5f8895632e0611538335f500feb2"
+  },
+  {
+   "sid": "s0088",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11739,
+   "end": 11820,
+   "text": null,
+   "text_sha256": "110a75144b64085b30bac2e4cf4620623116f3f8312ad97bb090ed1d625696d7"
+  },
+  {
+   "sid": "s0089",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11821,
+   "end": 11944,
+   "text": null,
+   "text_sha256": "075deea7c656835c6e4f88e62eab55a19fc2e56eebe5e94c6a5613644e833dc1"
+  },
+  {
+   "sid": "s0090",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11945,
+   "end": 11989,
+   "text": null,
+   "text_sha256": "da106016a5e80f37a7e0fd5c1ca46dfb7843767473e94696e3077c78180807e3"
+  },
+  {
+   "sid": "s0091",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 11990,
+   "end": 12159,
+   "text": null,
+   "text_sha256": "bc8a4c723768859f7c2dc686db90c28b8b73cb1bad3b099e9b1c7b75adfaf0f0"
+  },
+  {
+   "sid": "s0092",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 12160,
+   "end": 12239,
+   "text": null,
+   "text_sha256": "c5735fd5f9389c7bd0e09e16044e983487d21e680b52d7c4a99d98836df7b92f"
+  },
+  {
+   "sid": "s0093",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 12240,
+   "end": 12336,
+   "text": null,
+   "text_sha256": "818850c05f9320645e01b59482b846b44f4110e799b1f1ebb154114c3dca504d"
+  },
+  {
+   "sid": "s0094",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 12337,
+   "end": 12456,
+   "text": null,
+   "text_sha256": "14987a9a394b28a8eb987c5e26174cd49758528a0a19e380eaffe9d4f2b5d1a1"
+  },
+  {
+   "sid": "s0095",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Operative: hip arthroscopy"
+   ],
+   "is_header": false,
+   "start": 12457,
+   "end": 12586,
+   "text": null,
+   "text_sha256": "e6c16aad135fb698a9f1a46cfcdf8a8289a7d9f62f414a0616342b5f5cb91f97"
+  },
+  {
+   "sid": "s0096",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Treatment modification"
+   ],
+   "is_header": true,
+   "start": 12588,
+   "end": 12614,
+   "text": null,
+   "text_sha256": "e33cde1b6bb03f19efc8ebf8a468073ad9c5686864569a363616ab9ce0e1a9fb"
+  },
+  {
+   "sid": "s0097",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Treatment modification"
+   ],
+   "is_header": false,
+   "start": 12616,
+   "end": 12739,
+   "text": null,
+   "text_sha256": "6d36f404272a73245d50cf47594d5ef18c8402987228ea1b100ca6e04e204206"
+  },
+  {
+   "sid": "s0098",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Treatment modification"
+   ],
+   "is_header": false,
+   "start": 12740,
+   "end": 13000,
+   "text": null,
+   "text_sha256": "cee81c6ae662320f7bf4225d50771a9a5bc041e01de93b207546da257bd76705"
+  },
+  {
+   "sid": "s0099",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Concomitant care"
+   ],
+   "is_header": true,
+   "start": 13002,
+   "end": 13022,
+   "text": null,
+   "text_sha256": "baa34989946a76056df7fb58863e90c1e18033961178b82767c5ddc270a60c41"
+  },
+  {
+   "sid": "s0100",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Concomitant care"
+   ],
+   "is_header": false,
+   "start": 13024,
+   "end": 13189,
+   "text": null,
+   "text_sha256": "70c59f4bb352887d4995b9ae68aedbd7f24e51e0a88e15823d4e9685b3a46dcc"
+  },
+  {
+   "sid": "s0101",
+   "section": "Interventions",
+   "section_path": [
+    "Interventions",
+    "Concomitant care"
+   ],
+   "is_header": false,
+   "start": 13190,
+   "end": 13237,
+   "text": null,
+   "text_sha256": "c6cb654380fc844901dd577216a38ec48a813912dab945e6d256da7a5baf5b79"
+  },
+  {
+   "sid": "s0102",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes"
+   ],
+   "is_header": true,
+   "start": 13239,
+   "end": 13256,
+   "text": null,
+   "text_sha256": "133b17997c9d65fc2825ed121b49999c171e607a7b81a421dd6166a3b3a791b4"
+  },
+  {
+   "sid": "s0103",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: improvement of symptoms"
+   ],
+   "is_header": true,
+   "start": 13258,
+   "end": 13311,
+   "text": null,
+   "text_sha256": "be5d391d051dc114b96ed25416c5f0c604b99f8843ce7cb61d0d38fca87fdab4"
+  },
+  {
+   "sid": "s0104",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 13313,
+   "end": 13572,
+   "text": null,
+   "text_sha256": "ed8449419d2f2087257453c706401b8119f0902093394085d27249765b998321"
+  },
+  {
+   "sid": "s0105",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 13573,
+   "end": 13671,
+   "text": null,
+   "text_sha256": "ced193cb433b7c68ee4e629efb99e666d87473f7dbabdf526983e320c8c481d2"
+  },
+  {
+   "sid": "s0106",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 13672,
+   "end": 13808,
+   "text": null,
+   "text_sha256": "65652e7b8056559ef47d6c740d3898db7133c735ec274a7f93ca189842df1de0"
+  },
+  {
+   "sid": "s0107",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 13809,
+   "end": 14217,
+   "text": null,
+   "text_sha256": "cebb6840e50d3fc149226475aa798adfcb3c549e02d429aad17cac6d93ea3ee5"
+  },
+  {
+   "sid": "s0108",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 14218,
+   "end": 14416,
+   "text": null,
+   "text_sha256": "30c4186a9fc92894882662c9d11db0490990aeaa408475e2271db06a457cd1d5"
+  },
+  {
+   "sid": "s0109",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 14417,
+   "end": 14476,
+   "text": null,
+   "text_sha256": "6a7eb33d0b621b8cd91a576793fa679ed7568e055812b5b5c8ff1ed5bc32e6e7"
+  },
+  {
+   "sid": "s0110",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: prevention of osteoarthritis"
+   ],
+   "is_header": true,
+   "start": 14478,
+   "end": 14536,
+   "text": null,
+   "text_sha256": "2a634c774f1853beca8c59b15b5b96dabaaa0052b85075c66f5c13b376a033cc"
+  },
+  {
+   "sid": "s0111",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: prevention of osteoarthritis"
+   ],
+   "is_header": false,
+   "start": 14538,
+   "end": 14629,
+   "text": null,
+   "text_sha256": "475e4c6b58ddd0efbecef523f00850fbdacf6c8bda8e87baf5c978006d316458"
+  },
+  {
+   "sid": "s0112",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: prevention of osteoarthritis"
+   ],
+   "is_header": false,
+   "start": 14630,
+   "end": 14810,
+   "text": null,
+   "text_sha256": "6ba2df152e02cdd520cf63d9d7176e0cc4f899f9a3aabae411242b5af5e11d3e"
+  },
+  {
+   "sid": "s0113",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Primary outcome measures: prevention of osteoarthritis"
+   ],
+   "is_header": false,
+   "start": 14811,
+   "end": 14951,
+   "text": null,
+   "text_sha256": "5c661af06ec93081bf362b47d7ce88df2b95071c59ad5f70fb7063e0ae3ed1db"
+  },
+  {
+   "sid": "s0114",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: improvement of symptoms"
+   ],
+   "is_header": true,
+   "start": 14953,
+   "end": 15008,
+   "text": null,
+   "text_sha256": "bdf21bb86025c2b047f054d243c82b8b758ddea819b5b6ddb9e5c48a1d07041b"
+  },
+  {
+   "sid": "s0115",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 15010,
+   "end": 15360,
+   "text": null,
+   "text_sha256": "f1de4bca789f6972e9aa9c1cee7526d6b480dba3f979b298c795fd4e1dc144be"
+  },
+  {
+   "sid": "s0116",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 15361,
+   "end": 15432,
+   "text": null,
+   "text_sha256": "dffd664be7424b310490fdc54d56e0e42096d98905afa201a427ef938ff7c466"
+  },
+  {
+   "sid": "s0117",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 15433,
+   "end": 15529,
+   "text": null,
+   "text_sha256": "d61d4772e0415daf7f3adc1365c3893a33287795559fcb237c14a692ea23144d"
+  },
+  {
+   "sid": "s0118",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 15530,
+   "end": 15728,
+   "text": null,
+   "text_sha256": "a3ff7d512bde94c9992dda644871020ad84bfebb2d33bcfbb30ccb7f39f97dce"
+  },
+  {
+   "sid": "s0119",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: improvement of symptoms"
+   ],
+   "is_header": false,
+   "start": 15729,
+   "end": 15821,
+   "text": null,
+   "text_sha256": "d65ddc202edfbff9bbd26fd36935976795514899ed569a809eefd3161eedd189"
+  },
+  {
+   "sid": "s0120",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: prevention of osteoarthritis"
+   ],
+   "is_header": true,
+   "start": 15823,
+   "end": 15883,
+   "text": null,
+   "text_sha256": "2756079c0a78ca43eeb2851b5f339492ceeb3757a0faa627f526282eea64f4dd"
+  },
+  {
+   "sid": "s0121",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: prevention of osteoarthritis"
+   ],
+   "is_header": false,
+   "start": 15885,
+   "end": 16155,
+   "text": null,
+   "text_sha256": "e05baf9ba5596950acc5aeffefd4ef51bba5c0d10b1e63d2fc113400c68a1fe7"
+  },
+  {
+   "sid": "s0122",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: prevention of osteoarthritis"
+   ],
+   "is_header": false,
+   "start": 16156,
+   "end": 16286,
+   "text": null,
+   "text_sha256": "2178a89a9faa2720c453c29a67a1e712b7cb84c5f37d72ebc4d1455761bac573"
+  },
+  {
+   "sid": "s0123",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: health economics"
+   ],
+   "is_header": true,
+   "start": 16288,
+   "end": 16336,
+   "text": null,
+   "text_sha256": "2443ecd289a2868701b12cdd9b5688d5b55f23382a50c9ae044e2bf3efcc1fe3"
+  },
+  {
+   "sid": "s0124",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: health economics"
+   ],
+   "is_header": false,
+   "start": 16338,
+   "end": 16539,
+   "text": null,
+   "text_sha256": "5ce55996b7240dd4e7f37b176cc069cc454170d1aac5c541b366c05bff4c06de"
+  },
+  {
+   "sid": "s0125",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: health economics"
+   ],
+   "is_header": false,
+   "start": 16540,
+   "end": 16623,
+   "text": null,
+   "text_sha256": "d57191fc306d1267f2148f7fc65650194ad672f0973a15cfd757209d7dec480d"
+  },
+  {
+   "sid": "s0126",
+   "section": "Study outcomes",
+   "section_path": [
+    "Study outcomes",
+    "Secondary outcome measures: health economics"
+   ],
+   "is_header": false,
+   "start": 16624,
+   "end": 16761,
+   "text": null,
+   "text_sha256": "91a7844108d3bbf14c36824d56dea50a7da730831f163fe62bfbf807aac34350"
+  },
+  {
+   "sid": "s0127",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures"
+   ],
+   "is_header": true,
+   "start": 16763,
+   "end": 16794,
+   "text": null,
+   "text_sha256": "f29483c3d93a8598e856eb1f738da5df4d1f99e7bbdf82f3df2446072f331757"
+  },
+  {
+   "sid": "s0128",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Evaluation of disease biomarkers"
+   ],
+   "is_header": true,
+   "start": 16796,
+   "end": 16832,
+   "text": null,
+   "text_sha256": "cbc90176b296d24c90d4ee5f862f157cee6defbe9ed1d782f0ce9d07ecc58b58"
+  },
+  {
+   "sid": "s0129",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Evaluation of disease biomarkers"
+   ],
+   "is_header": false,
+   "start": 16834,
+   "end": 16925,
+   "text": null,
+   "text_sha256": "555e08c512f58df8a47fe8e9bb2bfeec34cc682671cc9e16d617d312ca7eb663"
+  },
+  {
+   "sid": "s0130",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Evaluation of disease biomarkers"
+   ],
+   "is_header": false,
+   "start": 16926,
+   "end": 17104,
+   "text": null,
+   "text_sha256": "8c9e6c2f6b41a7550aaa90e937ba4a85d6d96d1192b5b071274b5039956618aa"
+  },
+  {
+   "sid": "s0131",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Evaluation of disease biomarkers"
+   ],
+   "is_header": false,
+   "start": 17105,
+   "end": 17146,
+   "text": null,
+   "text_sha256": "86fdc3fa065cf97d46654d94b67a9e4ea7449becf19d7c52d7587c0b27cab888"
+  },
+  {
+   "sid": "s0132",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Evaluation of disease biomarkers"
+   ],
+   "is_header": false,
+   "start": 17147,
+   "end": 17275,
+   "text": null,
+   "text_sha256": "b368777dc706b3e2ca02c339ce0097ca3a10a23088ddc29fe8c9bbc0a26af5a3"
+  },
+  {
+   "sid": "s0133",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Evaluation of disease biomarkers"
+   ],
+   "is_header": false,
+   "start": 17276,
+   "end": 17392,
+   "text": null,
+   "text_sha256": "bc25e1974bbe9b179a45f99e62609ec2084d0b2d8a5956984a57b712b34577e7"
+  },
+  {
+   "sid": "s0134",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Evaluation of disease biomarkers"
+   ],
+   "is_header": false,
+   "start": 17393,
+   "end": 17524,
+   "text": null,
+   "text_sha256": "4ca3326e610016827fff20ee215ed0c3503c981b5d8864b3d337d7d994a3a5f4"
+  },
+  {
+   "sid": "s0135",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Evaluation of disease biomarkers"
+   ],
+   "is_header": false,
+   "start": 17525,
+   "end": 17647,
+   "text": null,
+   "text_sha256": "26fd2eb3853c9f55847c32d4bcf35aa6ca1f5f0b5c133833f0572d4db4b6a979"
+  },
+  {
+   "sid": "s0136",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": true,
+   "start": 17649,
+   "end": 17672,
+   "text": null,
+   "text_sha256": "83ffb425d1b7be48f7343793162391ac86a4ea0435fa2fe08a60167a106374ef"
+  },
+  {
+   "sid": "s0137",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 17674,
+   "end": 17747,
+   "text": null,
+   "text_sha256": "d026a2a8eb59df11f452f0b50aec70c5f69c8807474375043a99b1b3f2a0be08"
+  },
+  {
+   "sid": "s0138",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 17748,
+   "end": 17821,
+   "text": null,
+   "text_sha256": "529087f3fe6c53ebcd3779f7cbdc1a7e29305689b9f616d6744402523468cac7"
+  },
+  {
+   "sid": "s0139",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 17822,
+   "end": 17963,
+   "text": null,
+   "text_sha256": "510f42cf5dc1633e0c3d2713b0c1a007defea7f368b682fe62a370cfeb049e0d"
+  },
+  {
+   "sid": "s0140",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 17964,
+   "end": 18119,
+   "text": null,
+   "text_sha256": "e9734b4413aef7a41d48198c3f43c612ce9dc85c933b8a9462ee286004b33b8e"
+  },
+  {
+   "sid": "s0141",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 18120,
+   "end": 18281,
+   "text": null,
+   "text_sha256": "2c355aa7f7fa50fa070ad6e26a582ebcc2fe4d7e6d8da4fded9e1561b53389cc"
+  },
+  {
+   "sid": "s0142",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 18282,
+   "end": 18370,
+   "text": null,
+   "text_sha256": "1008b8b7d1a3e6105ef84f1d090d72ba09d114a25cd9d146d3eacef0a5842d19"
+  },
+  {
+   "sid": "s0143",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 18371,
+   "end": 18628,
+   "text": null,
+   "text_sha256": "ed8b824ffd3a49f105fb163716fe310457118f6bd4b90f7e0996a71f13bf40bf"
+  },
+  {
+   "sid": "s0144",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 18629,
+   "end": 18696,
+   "text": null,
+   "text_sha256": "c7269225f3224ae6595432c72deeac385e4c343dc9e6d1cdfd963b2fa0e0909e"
+  },
+  {
+   "sid": "s0145",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 18697,
+   "end": 18851,
+   "text": null,
+   "text_sha256": "8e805eaa8bbcb4462c305ce674354bbe87222c01cef582ce2b5b2ae9ca1e6efe"
+  },
+  {
+   "sid": "s0146",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 18852,
+   "end": 18979,
+   "text": null,
+   "text_sha256": "9e758f9675153c9ae763282ff72b119cc50077f63fda20bde56768895c93a3d9"
+  },
+  {
+   "sid": "s0147",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Assessment schedule"
+   ],
+   "is_header": false,
+   "start": 18982,
+   "end": 19041,
+   "text": null,
+   "text_sha256": "ad7ba85621749b508c1306c3c11da15b749f0f6cd083a4cd7fdacdac43fed2fd"
+  },
+  {
+   "sid": "s0148",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Masking"
+   ],
+   "is_header": true,
+   "start": 19043,
+   "end": 19054,
+   "text": null,
+   "text_sha256": "479568ed294d1da49398ccaa0f7e8283926770594c858de8c64f86661f72fa9e"
+  },
+  {
+   "sid": "s0149",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Masking"
+   ],
+   "is_header": false,
+   "start": 19056,
+   "end": 19263,
+   "text": null,
+   "text_sha256": "b2bfaece142a5329deac341a9e48579f6fb06b156310c64384a71b11a7dac53f"
+  },
+  {
+   "sid": "s0150",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Masking"
+   ],
+   "is_header": false,
+   "start": 19264,
+   "end": 19363,
+   "text": null,
+   "text_sha256": "c3b82e67e632200e8afd138f86cd6fb6fa1d202d5f18974e4102db54dc3c3dbe"
+  },
+  {
+   "sid": "s0151",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Masking"
+   ],
+   "is_header": false,
+   "start": 19364,
+   "end": 19440,
+   "text": null,
+   "text_sha256": "fd7d6032c30600a24c3189e4286229128856d83611e8aada63f23202dd11c578"
+  },
+  {
+   "sid": "s0152",
+   "section": "Exploratory outcome measures",
+   "section_path": [
+    "Exploratory outcome measures",
+    "Masking"
+   ],
+   "is_header": false,
+   "start": 19441,
+   "end": 19551,
+   "text": null,
+   "text_sha256": "4844751c8e20927aa2472e8f7ad541808ae17e9772b3631d93f7a1b6573e33e1"
+  },
+  {
+   "sid": "s0153",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis"
+   ],
+   "is_header": true,
+   "start": 19553,
+   "end": 19576,
+   "text": null,
+   "text_sha256": "3a449e732096c1ed7e37ac158525bd4d96f7e2288138b33be178edf8d90e41e7"
+  },
+  {
+   "sid": "s0154",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": true,
+   "start": 19578,
+   "end": 19600,
+   "text": null,
+   "text_sha256": "e48960dc82a9c73296ecd94ec4ff0a7458df2458736a99d26bffa5b7f146c848"
+  },
+  {
+   "sid": "s0155",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 19602,
+   "end": 19697,
+   "text": null,
+   "text_sha256": "82bba67837d2e0e9b992e9600baf61438e6886dfc513fe4d3faa824630686279"
+  },
+  {
+   "sid": "s0156",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 19698,
+   "end": 19848,
+   "text": null,
+   "text_sha256": "5c8145572ebb165bdd3a6a88795ccec50827d099ed3252d009e4e329315ac700"
+  },
+  {
+   "sid": "s0157",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 19849,
+   "end": 19913,
+   "text": null,
+   "text_sha256": "d66f36f14ab9feb98687104d844402044642b978075c96270002e16d30ab76c8"
+  },
+  {
+   "sid": "s0158",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 19914,
+   "end": 20089,
+   "text": null,
+   "text_sha256": "db3b7878ed90b42fa34f16994f39e5b5df745b46f8d38afea5293c62590ef382"
+  },
+  {
+   "sid": "s0159",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 20090,
+   "end": 20364,
+   "text": null,
+   "text_sha256": "60a4667bf717b36977e3eff52f0c873a81e6b2fdc74b0c3d470f0db17f335af8"
+  },
+  {
+   "sid": "s0160",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 20365,
+   "end": 20429,
+   "text": null,
+   "text_sha256": "1a2093f3c1a5f38cfe7dce4148a9b831750ae64cdaec8b7a7530e34b6e12be7c"
+  },
+  {
+   "sid": "s0161",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 20430,
+   "end": 20609,
+   "text": null,
+   "text_sha256": "ff536f81279181e0cc1ef7f812461ebde7ec2259be8e4e0274008ba61b343251"
+  },
+  {
+   "sid": "s0162",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 20610,
+   "end": 20730,
+   "text": null,
+   "text_sha256": "a23b0f6534be2573a3411599242c9b0b988c7f218a11773c382188f0fe16256e"
+  },
+  {
+   "sid": "s0163",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 20731,
+   "end": 20900,
+   "text": null,
+   "text_sha256": "5b8e0d0f1daa5e422ff2bbe8c3c7e45480e42626263c25e8048d4e62b5b67dab"
+  },
+  {
+   "sid": "s0164",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 20901,
+   "end": 20989,
+   "text": null,
+   "text_sha256": "4f87a4d791e6ab407147446512857346994b05993b20f7f8ad98daad1625334b"
+  },
+  {
+   "sid": "s0165",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Measure of outcome"
+   ],
+   "is_header": false,
+   "start": 20990,
+   "end": 21126,
+   "text": null,
+   "text_sha256": "32f79048a978779c741ebb84c7afd391905c14d1fd3c51a6760c762dedc98224"
+  },
+  {
+   "sid": "s0166",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": true,
+   "start": 21128,
+   "end": 21143,
+   "text": null,
+   "text_sha256": "12213271267f4b0bd1c6a1d26fb8ce768de187e8b6d3bc9d1d4cb1ce94df7edc"
+  },
+  {
+   "sid": "s0167",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 21145,
+   "end": 21267,
+   "text": null,
+   "text_sha256": "8c2479558f65e0b58f484b429a78c7a09d5b67bed55dcf50e2b8acc6b1b3106c"
+  },
+  {
+   "sid": "s0168",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 21268,
+   "end": 21395,
+   "text": null,
+   "text_sha256": "6b6d97815c05b70ef5df72ce3f00ebb47d5ecdd741a562ef5ad643adb8dda70c"
+  },
+  {
+   "sid": "s0169",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 21396,
+   "end": 21493,
+   "text": null,
+   "text_sha256": "e14fdcb2363cf2480dc7763630dee104234786b6281134ecac4e2d52606ce2e7"
+  },
+  {
+   "sid": "s0170",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 21494,
+   "end": 21606,
+   "text": null,
+   "text_sha256": "cce4361c6eae06c5c37d739f2493bf2e836f4494c6bb33b1fdc927ded7e3ccdf"
+  },
+  {
+   "sid": "s0171",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 21607,
+   "end": 21854,
+   "text": null,
+   "text_sha256": "2f735fe4355a6b2fe9632e49e1f22e43cf797396f9313330fb992b2c273559ff"
+  },
+  {
+   "sid": "s0172",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 21856,
+   "end": 21976,
+   "text": null,
+   "text_sha256": "199043b1b3b742fe5bf814166c0a8cc95a939fe071a7f461be6ab8861f17ae45"
+  },
+  {
+   "sid": "s0173",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 21977,
+   "end": 22237,
+   "text": null,
+   "text_sha256": "87b79cb529ff7d232d103f7cf9c13652bce4993e235131881fa53b930610c3de"
+  },
+  {
+   "sid": "s0174",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 22238,
+   "end": 22311,
+   "text": null,
+   "text_sha256": "36abc24877b02a5cf68f45f33768bd9f3fbbfdaf78537e327f4ae595dd471fd0"
+  },
+  {
+   "sid": "s0175",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 22312,
+   "end": 22679,
+   "text": null,
+   "text_sha256": "a08d8ddcae810d968dd4ea0f4eafe4af830ee47af6a5c338b3512227630c4b9e"
+  },
+  {
+   "sid": "s0176",
+   "section": "Statistical analysis",
+   "section_path": [
+    "Statistical analysis",
+    "Sample size"
+   ],
+   "is_header": false,
+   "start": 22680,
+   "end": 22816,
+   "text": null,
+   "text_sha256": "c21947e4d32daf76302bb05e7eb1f091dd4f8fe050b10cc49e10b4cb64426951"
+  },
+  {
+   "sid": "s0177",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation"
+   ],
+   "is_header": true,
+   "start": 22818,
+   "end": 22833,
+   "text": null,
+   "text_sha256": "350be3643ce78043f7c268bdcee1df0bd01bc04f4eb83a62beb66e76c6e776a7"
+  },
+  {
+   "sid": "s0178",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation",
+    "Monitoring"
+   ],
+   "is_header": true,
+   "start": 22835,
+   "end": 22849,
+   "text": null,
+   "text_sha256": "1dc83f605edf0ae29b9e25c0b6b233972528a78394d5f362b8cbdead1ff75eca"
+  },
+  {
+   "sid": "s0179",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation",
+    "Monitoring"
+   ],
+   "is_header": false,
+   "start": 22851,
+   "end": 23031,
+   "text": null,
+   "text_sha256": "112ff1e26545ab6e3b3afb1ab0c45327787c2a3b64b7d19a0fa3a0c2ee67aba8"
+  },
+  {
+   "sid": "s0180",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation",
+    "Monitoring"
+   ],
+   "is_header": false,
+   "start": 23032,
+   "end": 23112,
+   "text": null,
+   "text_sha256": "c999952f279cfa4e61bce935f223d18af6df2dccc109c3bfaa8edd20879413d4"
+  },
+  {
+   "sid": "s0181",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation",
+    "Monitoring"
+   ],
+   "is_header": false,
+   "start": 23113,
+   "end": 23262,
+   "text": null,
+   "text_sha256": "55b17a85ec963317c85d03881a13dae66e6151e5abc8e67725e2631f58bbcbe8"
+  },
+  {
+   "sid": "s0182",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation",
+    "Monitoring"
+   ],
+   "is_header": false,
+   "start": 23263,
+   "end": 23390,
+   "text": null,
+   "text_sha256": "245ab3d47316c24cb00fd47c908be048d2131a5290a4f42a2a37c2bd849f5a5e"
+  },
+  {
+   "sid": "s0183",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation",
+    "Trial status"
+   ],
+   "is_header": true,
+   "start": 23392,
+   "end": 23408,
+   "text": null,
+   "text_sha256": "12cbedb8b64aa2f6fea769d3f31adb990b29dc08c7b957226d057ef408a4811c"
+  },
+  {
+   "sid": "s0184",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation",
+    "Trial status"
+   ],
+   "is_header": false,
+   "start": 23410,
+   "end": 23489,
+   "text": null,
+   "text_sha256": "6ccc8738fec308b58843b57d46fd1b015912af75ed48a33be587118154736e08"
+  },
+  {
+   "sid": "s0185",
+   "section": "Organisation",
+   "section_path": [
+    "Organisation",
+    "Trial status"
+   ],
+   "is_header": false,
+   "start": 23490,
+   "end": 23594,
+   "text": null,
+   "text_sha256": "2db651c7593cfd7432d2c5c48ff5661d112bd6c2052a1ea2d66ab977a353e7ea"
+  },
+  {
+   "sid": "s0186",
+   "section": "Conclusion",
+   "section_path": [
+    "Conclusion"
+   ],
+   "is_header": true,
+   "start": 23596,
+   "end": 23609,
+   "text": null,
+   "text_sha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3"
+  },
+  {
+   "sid": "s0187",
+   "section": "Conclusion",
+   "section_path": [
+    "Conclusion"
+   ],
+   "is_header": false,
+   "start": 23611,
+   "end": 23737,
+   "text": null,
+   "text_sha256": "ea1a8f719b2bcea0642717157e7bf66957c2a8378598a15cae4684d1093c95ac"
+  },
+  {
+   "sid": "s0188",
+   "section": "Conclusion",
+   "section_path": [
+    "Conclusion"
+   ],
+   "is_header": false,
+   "start": 23738,
+   "end": 23805,
+   "text": null,
+   "text_sha256": "05bb7d92ca4b7101c6e229ff0abe470d4138f46ba4aff837a178fbf2bf96aff7"
+  },
+  {
+   "sid": "s0189",
+   "section": "Conclusion",
+   "section_path": [
+    "Conclusion"
+   ],
+   "is_header": false,
+   "start": 23806,
+   "end": 24042,
+   "text": null,
+   "text_sha256": "9452c412afe950f4172f6cb9648f4305b8dfab0171514430e98adb9dff1587c5"
+  },
+  {
+   "sid": "s0190",
+   "section": "Funding Statement",
+   "section_path": [
+    "Funding Statement"
+   ],
+   "is_header": true,
+   "start": 24044,
+   "end": 24064,
+   "text": null,
+   "text_sha256": "f12b16f0f2577e6dbd0d3c6e408dd47cc4d837ac5f450e6da8934a6cdcf7edee"
+  },
+  {
+   "sid": "s0191",
+   "section": "Funding Statement",
+   "section_path": [
+    "Funding Statement"
+   ],
+   "is_header": false,
+   "start": 24066,
+   "end": 24377,
+   "text": null,
+   "text_sha256": "299cdb1e3750e6b3a6845201dec6bd5449794e9b9aac7d53b778f5337470a30b"
+  },
+  {
+   "sid": "s0192",
+   "section": "Funding Statement",
+   "section_path": [
+    "Funding Statement"
+   ],
+   "is_header": false,
+   "start": 24378,
+   "end": 24481,
+   "text": null,
+   "text_sha256": "6ccd1619a3d583bab3b01ea1c6e476b3be2a04ceb9b4160e165db5b2b16dd03a"
+  },
+  {
+   "sid": "s0193",
+   "section": "Funding Statement",
+   "section_path": [
+    "Funding Statement"
+   ],
+   "is_header": false,
+   "start": 24482,
+   "end": 24563,
+   "text": null,
+   "text_sha256": "e9eaee86167c25bbc5c8f398fa34e6318c26f18650b36e09c95f4dc54065a45e"
+  },
+  {
+   "sid": "s0194",
+   "section": "Funding Statement",
+   "section_path": [
+    "Funding Statement"
+   ],
+   "is_header": false,
+   "start": 24564,
+   "end": 24739,
+   "text": null,
+   "text_sha256": "2c974b525860971ed9aa8b7912392e9bbfd0abca2d0aba3862e0cb58be60529f"
+  },
+  {
+   "sid": "s0195",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": true,
+   "start": 24741,
+   "end": 24753,
+   "text": null,
+   "text_sha256": "ad6fb546c8b88ca54685d9d84088589f6541b808f25027c422c1bfac467c5616"
+  },
+  {
+   "sid": "s0196",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 24755,
+   "end": 24778,
+   "text": null,
+   "text_sha256": "30ae1858ae666e25ada4a99dd539ad2ec3219695edceb6eff4409eba20487814"
+  },
+  {
+   "sid": "s0197",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 24779,
+   "end": 24781,
+   "text": null,
+   "text_sha256": "3f27483f97c94ecf0c8f11148fbbd048dffcdecbe5c62fa23076297ae804f6c6"
+  },
+  {
+   "sid": "s0198",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 24782,
+   "end": 24784,
+   "text": null,
+   "text_sha256": "43e7606a09245b2593ed9498552347047ba16e995634a5e0c3e0e98ca27b6e6f"
+  },
+  {
+   "sid": "s0199",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 24785,
+   "end": 24920,
+   "text": null,
+   "text_sha256": "ba1c9bb421a17c0c0aac3d6e1accb99d3841b1f8e0473c2e1699ac21b17b7bb6"
+  },
+  {
+   "sid": "s0200",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 24922,
+   "end": 24924,
+   "text": null,
+   "text_sha256": "d816c31e610c123f63c806863c99c199a73e629443d055e25e8272dc367e5f53"
+  },
+  {
+   "sid": "s0201",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 24925,
+   "end": 25027,
+   "text": null,
+   "text_sha256": "dad40bbb280ccd6b577abebe80501e0dfa8f53e92ea73343b5e9852435d6ef77"
+  },
+  {
+   "sid": "s0202",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25029,
+   "end": 25031,
+   "text": null,
+   "text_sha256": "7a089e1bba580bc60647d5db58aef0eaaaa723ab6a855b449610984ad6c8b637"
+  },
+  {
+   "sid": "s0203",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25032,
+   "end": 25034,
+   "text": null,
+   "text_sha256": "3f27483f97c94ecf0c8f11148fbbd048dffcdecbe5c62fa23076297ae804f6c6"
+  },
+  {
+   "sid": "s0204",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25035,
+   "end": 25138,
+   "text": null,
+   "text_sha256": "fce7163f811f82efb9c1840861a04477adec1b32f9d87438c964c279adc4a676"
+  },
+  {
+   "sid": "s0205",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25140,
+   "end": 25142,
+   "text": null,
+   "text_sha256": "6177fd2664d785bf3c9f9b89a952d6510465c507c1b37b3b4d93295eb409896b"
+  },
+  {
+   "sid": "s0206",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25143,
+   "end": 25247,
+   "text": null,
+   "text_sha256": "815d5e89f4f78dfa54d6bf37abadf89c84877f7a2d75e8a39b63f1504a4a3888"
+  },
+  {
+   "sid": "s0207",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25249,
+   "end": 25251,
+   "text": null,
+   "text_sha256": "acbbb708385721a6275edb28b2265071ab2c596d66c45e0f095ca22a55c6fb7d"
+  },
+  {
+   "sid": "s0208",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25252,
+   "end": 25254,
+   "text": null,
+   "text_sha256": "f9e487799dfc7882b1a0db047999249489d02726b2c82055cb68a6bb0311f118"
+  },
+  {
+   "sid": "s0209",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25255,
+   "end": 25349,
+   "text": null,
+   "text_sha256": "2ac7a2fd53e966de7ea5ae86f6a185b5a7df23945e87f0dfa60d97c936417de0"
+  },
+  {
+   "sid": "s0210",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25351,
+   "end": 25353,
+   "text": null,
+   "text_sha256": "d37d7136ee813fbaa2081f53c8b166e32ea32292bc0316c5ded2599fcf0946cf"
+  },
+  {
+   "sid": "s0211",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25354,
+   "end": 25356,
+   "text": null,
+   "text_sha256": "acbbb708385721a6275edb28b2265071ab2c596d66c45e0f095ca22a55c6fb7d"
+  },
+  {
+   "sid": "s0212",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25357,
+   "end": 25430,
+   "text": null,
+   "text_sha256": "9f23d72ab3fc721a574ab0b6c87e79e00b65c1533f353129cd6dd5f36ed9616e"
+  },
+  {
+   "sid": "s0213",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25432,
+   "end": 25434,
+   "text": null,
+   "text_sha256": "f9e487799dfc7882b1a0db047999249489d02726b2c82055cb68a6bb0311f118"
+  },
+  {
+   "sid": "s0214",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25435,
+   "end": 25513,
+   "text": null,
+   "text_sha256": "f125607859a5a3f3c707aa0991ea275be4bb45a8695f97e65714db8c8f2feb15"
+  },
+  {
+   "sid": "s0215",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25515,
+   "end": 25517,
+   "text": null,
+   "text_sha256": "e53657178cb6855ac4b2029197a64b0ce6af712b69433254ae18be74d224f991"
+  },
+  {
+   "sid": "s0216",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25518,
+   "end": 25590,
+   "text": null,
+   "text_sha256": "eb88b68c50966c385dfaa4af0146ff29b04d976bc0857fb5fcaffa470212af28"
+  },
+  {
+   "sid": "s0217",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25592,
+   "end": 25594,
+   "text": null,
+   "text_sha256": "2144cb98b8bd215c038d91df24064e437c5d8cb54286f9160af64a257d94a9af"
+  },
+  {
+   "sid": "s0218",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25595,
+   "end": 25597,
+   "text": null,
+   "text_sha256": "5bfe62d9f7d85f01c08cd136878aff9508276fa1d75c2ae2f21c43cf29316eec"
+  },
+  {
+   "sid": "s0219",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25598,
+   "end": 25698,
+   "text": null,
+   "text_sha256": "5171fd0fb2918d4037b67572eafef00effef4626bea2ef30eb6308e643938df7"
+  },
+  {
+   "sid": "s0220",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25700,
+   "end": 25702,
+   "text": null,
+   "text_sha256": "11d718e08c20b662058feeae17d077c8b5b40c41940c3e197d7916b5744a470b"
+  },
+  {
+   "sid": "s0221",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25703,
+   "end": 25705,
+   "text": null,
+   "text_sha256": "ac2fa25a0d5a4a7c4af0ba1f23a5d3b9faf2556f1602638191b3470be3b7c827"
+  },
+  {
+   "sid": "s0222",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25706,
+   "end": 25801,
+   "text": null,
+   "text_sha256": "beb457717a352926d19f451aea97fa378992d2af7d825bd0839c7ea054d29624"
+  },
+  {
+   "sid": "s0223",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25803,
+   "end": 25805,
+   "text": null,
+   "text_sha256": "f9e487799dfc7882b1a0db047999249489d02726b2c82055cb68a6bb0311f118"
+  },
+  {
+   "sid": "s0224",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25806,
+   "end": 25808,
+   "text": null,
+   "text_sha256": "3f27483f97c94ecf0c8f11148fbbd048dffcdecbe5c62fa23076297ae804f6c6"
+  },
+  {
+   "sid": "s0225",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25809,
+   "end": 25921,
+   "text": null,
+   "text_sha256": "1be9edfbffbe91665ad416db5ee27040327ff7974a04e32d1602356619da55e0"
+  },
+  {
+   "sid": "s0226",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25923,
+   "end": 25925,
+   "text": null,
+   "text_sha256": "e53657178cb6855ac4b2029197a64b0ce6af712b69433254ae18be74d224f991"
+  },
+  {
+   "sid": "s0227",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25926,
+   "end": 25928,
+   "text": null,
+   "text_sha256": "3f27483f97c94ecf0c8f11148fbbd048dffcdecbe5c62fa23076297ae804f6c6"
+  },
+  {
+   "sid": "s0228",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 25929,
+   "end": 26002,
+   "text": null,
+   "text_sha256": "568a8e062f6f321616215e745d05860e40119fe8c181de8d35d81b9c8878c688"
+  },
+  {
+   "sid": "s0229",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 26004,
+   "end": 26006,
+   "text": null,
+   "text_sha256": "e53657178cb6855ac4b2029197a64b0ce6af712b69433254ae18be74d224f991"
+  },
+  {
+   "sid": "s0230",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 26007,
+   "end": 26009,
+   "text": null,
+   "text_sha256": "3f27483f97c94ecf0c8f11148fbbd048dffcdecbe5c62fa23076297ae804f6c6"
+  },
+  {
+   "sid": "s0231",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 26010,
+   "end": 26080,
+   "text": null,
+   "text_sha256": "d5eb1c1b505863e15578b5ed67883c7f183a41f448f0c6dee326c1d4332fb1de"
+  },
+  {
+   "sid": "s0232",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 26082,
+   "end": 26084,
+   "text": null,
+   "text_sha256": "7a089e1bba580bc60647d5db58aef0eaaaa723ab6a855b449610984ad6c8b637"
+  },
+  {
+   "sid": "s0233",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 26085,
+   "end": 26217,
+   "text": null,
+   "text_sha256": "60c72d81caab3232422a7fc4d33f5c116bd42ebe786a69f8e354288935932579"
+  },
+  {
+   "sid": "s0234",
+   "section": "Footnotes",
+   "section_path": [
+    "Footnotes"
+   ],
+   "is_header": false,
+   "start": 26219,
+   "end": 26260,
+   "text": null,
+   "text_sha256": "8ff414895405dfdbc617cce452e25cb50a305d72ac83f1769e1dc981c2cc13d2"
+  }
+ ],
+ "title_sha256": "273f97e5e4621cac1a0413f470c453768c5a8bf4916962883d5b59a2485feff1"
+}

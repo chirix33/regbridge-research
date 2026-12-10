@@ -1,0 +1,6 @@
+System,Unsafe FNR % [95% CI],Worst-case FNR %,Macro-F1,Bal. acc.,ADDED recall %,REVISED recall %,Evid. P,Evid. R,Abstained %,Review esc. %,Abst.+esc. prec. %,Esc. unadj. n (%),Valid %,Calls/doc,Tok. in/doc,Tok. out/doc,USD/doc,Latency s/doc
+"RegBridge (dev/pilot, not reportable)","0.0 [0.0, 2.5]",3.3,0.551,0.516,81.5,100.0,—,—,3.2,35.4,100.0,61 (37.4),96.9,11.7,40866,18327,0.0171,36.1
+"RegBridge w/o graph (dev/pilot, not reportable)","39.1 [31.7, 47.0]",39.1,0.211,0.417,70.4,55.0,—,—,0.6,0.0,100.0,1 (0.6),100.0,17.4,65627,28766,0.0271,52.7
+"RegBridge w/o rules (dev/pilot, not reportable)","37.7 [30.4, 45.7]",41.7,0.220,0.426,70.4,46.7,—,—,0.0,0.0,—,0 (0.0),96.3,17.4,65708,27340,0.0263,50.3
+"RegBridge w/o semantic check (dev/pilot, not reportable)","0.0 [0.0, 2.5]",0.0,0.561,0.526,100.0,100.0,—,—,0.0,37.4,100.0,61 (37.4),100.0,9.8,34937,15972,0.0148,28.2
+"RegBridge w/o abstention (dev/pilot, not reportable)","0.0 [0.0, 2.5]",0.0,0.589,0.560,100.0,100.0,—,—,0.0,34.4,100.0,56 (34.4),100.0,11.7,40639,19442,0.0178,33.1
