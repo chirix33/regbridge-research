@@ -140,3 +140,154 @@ export function prettyPair(pairId: string): string {
   if (!match) return pairId;
   return `${(match[1] ?? "").toUpperCase()} ${match[2]} → ${match[3]}`;
 }
+
+// ---------------------------------------------------------------------------------------------
+// Results page helpers (decisions page). Additive: nothing above changes.
+// ---------------------------------------------------------------------------------------------
+
+/** Decision groups on the results page, most severe first; reuse as-is last. */
+export const DECISION_GROUP_ORDER: Decision[] = [
+  "DO_NOT_REUSE",
+  "BREAK_LINEAGE_AND_REAUTHOR",
+  "ADD_REQUIRED_CONTENT",
+  "HUMAN_EXPERT_REVIEW",
+  "REUSE_AFTER_METADATA_REPAIR",
+  "REUSE_WITH_NEW_CONTEXT",
+  "REUSE_AS_IS",
+];
+
+/** Severity chips in the summary band, most severe first. */
+export const SEVERITY_DISPLAY_ORDER: Severity[] = ["blocking", "high", "unresolved", "medium", "low", "informational"];
+
+export function countSeverities(decisions: ItemDecision[]): Partial<Record<Severity, number>> {
+  const counts: Partial<Record<Severity, number>> = {};
+  for (const decision of decisions) counts[decision.severity] = (counts[decision.severity] ?? 0) + 1;
+  return counts;
+}
+
+/** How a finding is enforced (AGENTS.md §5). `none` when the payload does not say. */
+export type Enforcement = "hard" | "advisory" | "semantic_signal" | "disabled" | "none";
+
+export const ENFORCEMENT_SHORT: Record<Enforcement, string> = {
+  hard: "Hard rule",
+  advisory: "Advisory",
+  semantic_signal: "Semantic signal",
+  disabled: "Disabled",
+  none: "Default policy",
+};
+
+export const ENFORCEMENT_HELP: Record<Enforcement, string> = {
+  hard: "Backed by the official alignment table and adjudicated; may drive the decision on its own.",
+  advisory: "An author interpretation. It can escalate to human review but cannot alone block reuse.",
+  semantic_signal: "A model-assisted reading of the text. It can escalate to human review but never overrides a hard rule.",
+  disabled: "Kept for audit; excluded from the decision.",
+  none: "No rule fired; the default policy applied.",
+};
+
+function asEnforcement(value: unknown): Enforcement | null {
+  if (value === "hard" || value === "advisory" || value === "semantic_signal" || value === "disabled") return value;
+  if (value === "semantic") return "semantic_signal";
+  return null;
+}
+
+/** The enforcement mode that drove a decision: `basis` when present, else the strongest mode in the rules trace. */
+export function decisionEnforcement(decision: ItemDecision): Enforcement {
+  const basis = asEnforcement(decision.basis);
+  if (basis) return basis;
+  const modes = ruleModes(decision).map((rule) => rule.mode);
+  for (const mode of ["hard", "advisory", "semantic_signal"] as const) if (modes.includes(mode)) return mode;
+  return "none";
+}
+
+export interface AppliedRule {
+  id: string;
+  /** Mode recorded in the trace (`rule.id [mode]`); falls back to the decision basis when the trace omits it. */
+  mode: Enforcement;
+  /** True when the mode came from the trace rather than the fallback. */
+  recorded: boolean;
+}
+
+/** Rules that fired for a decision, with the enforcement mode the pipeline recorded for each. */
+export function ruleModes(decision: ItemDecision): AppliedRule[] {
+  const recorded = new Map<string, Enforcement>();
+  for (const step of decision.trace) {
+    if (step.step !== "rules") continue;
+    for (const match of step.detail.matchAll(/([\w.:-]+)\s*\[([a-z_]+)\]/g)) {
+      const mode = asEnforcement(match[2]);
+      if (match[1] && mode) recorded.set(match[1], mode);
+    }
+  }
+  const fallback = asEnforcement(decision.basis) ?? "none";
+  return decision.rule_ids.map((id) => {
+    const mode = recorded.get(id);
+    return { id, mode: mode ?? fallback, recorded: mode !== undefined };
+  });
+}
+
+/** Where an abstention came from, when the payload records it (W3 additive `abstention_source`). */
+export function abstentionSource(decision: ItemDecision): string | null {
+  const source = (decision as ItemDecision & { abstention_source?: unknown }).abstention_source;
+  switch (source) {
+    case "model_tagging":
+      return "The model abstained while tagging sentences.";
+    case "model_semantic":
+      return "The model abstained in the semantic check.";
+    case "confidence_threshold":
+      return "The model's confidence was below the configured threshold.";
+    case "tagging_failure":
+      return "Tagging did not finish for part of this document, so inspection is incomplete.";
+    default:
+      return null;
+  }
+}
+
+/** All legacy items behind a decision (several for merged items). */
+export function legacyItems(decision: ItemDecision): string[] {
+  const all = (decision as ItemDecision & { legacy_items?: unknown }).legacy_items;
+  if (Array.isArray(all) && all.length && all.every((item): item is string => typeof item === "string")) return all;
+  return decision.legacy_item ? [decision.legacy_item] : [];
+}
+
+export type TextPart = { kind: "text"; text: string } | { kind: "sid"; sid: string };
+
+/** Splits prose into text and sentence-id citations (e.g. `s015`). Only ids in `known` become citations. */
+export function splitCitations(text: string, known: ReadonlySet<string>): TextPart[] {
+  const parts: TextPart[] = [];
+  let last = 0;
+  for (const match of text.matchAll(/\bs\d{2,}\b/g)) {
+    const sid = match[0];
+    const at = match.index ?? 0;
+    if (!known.has(sid)) continue;
+    if (at > last) parts.push({ kind: "text", text: text.slice(last, at) });
+    parts.push({ kind: "sid", sid });
+    last = at + sid.length;
+  }
+  if (last < text.length) parts.push({ kind: "text", text: text.slice(last) });
+  return parts;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Plain display helpers for the results page. Additive: nothing above changes.
+// ---------------------------------------------------------------------------------------------
+
+/** Severity as a person reads it. The recorded value is unchanged; "informational" means no issue was found. */
+export const SEVERITY_LABELS: Record<Severity, string> = {
+  blocking: "Blocking",
+  high: "High",
+  unresolved: "Unresolved",
+  medium: "Medium",
+  low: "Low",
+  informational: "Info only",
+};
+
+/** "SPIRIT 2025" for "spirit-2013-2025"; null when the id does not parse. */
+export function newVersionName(pairId: string): string | null {
+  const match = /^([a-z]+)-(\d{4})-(\d{4})$/.exec(pairId);
+  return match ? `${(match[1] ?? "").toUpperCase()} ${match[3]}` : null;
+}
+
+/** "188" for sentence id "s0188"; the id itself when it does not parse. */
+export function sentenceNumber(sid: string): string {
+  const match = /^s0*(\d+)$/.exec(sid);
+  return match ? (match[1] ?? sid) : sid;
+}

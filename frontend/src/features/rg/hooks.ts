@@ -5,8 +5,10 @@ import {
   getComparison,
   getDocument,
   getDocumentAnalysis,
+  getPair,
   listDocuments,
   listPairs,
+  listStoredDocIds,
   resolveDataSource,
   type DataSource,
 } from "./api";
@@ -26,8 +28,15 @@ function useWithSource<T>(key: unknown[], fn: (source: DataSource) => Promise<T>
 
 export const usePairs = () => useWithSource(["pairs"], listPairs);
 
+/** Items, crosswalk and sources of one guideline pair (`GET /pairs/{pair_id}`); cached for the session. */
+export const usePair = (pairId: string | null) =>
+  useWithSource(["pair", pairId], (source) => getPair(source, pairId ?? ""), Boolean(pairId));
+
 export const useDocuments = (pairId: string | null) =>
   useWithSource(["documents", pairId], (source) => listDocuments(source, pairId ?? ""), Boolean(pairId));
+
+export const useStoredDocIds = (pairId: string | null) =>
+  useWithSource(["stored", pairId], (source) => listStoredDocIds(source, pairId ?? ""), Boolean(pairId));
 
 export const useDocument = (docId: string | null) =>
   useWithSource(["document", docId], (source) => getDocument(source, docId ?? ""), Boolean(docId));

@@ -1,0 +1,268 @@
+/* Analyze view (AnalysisProgress). `rga-` classes; tokens from styles/index.css. */
+
+.rga {
+  --rga-marker: 1.5rem;
+  --rga-gap: 0.875rem;
+  width: min(100%, 44rem);
+  margin-inline: auto;
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-6) clamp(var(--space-4), 4vw, var(--space-8));
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: calc(var(--radius-panel) * 2);
+  box-shadow: 0 1px 2px rgb(69 40 41 / 5%), 0 18px 48px -12px rgb(69 40 41 / 14%);
+  animation: rga-enter var(--duration-reveal) var(--ease-emphasis) both;
+}
+
+@keyframes rga-enter {
+  from { opacity: 0; transform: translateY(10px) scale(0.985); }
+}
+
+/* Source card: the chosen file or document; it morphs in from the pick page (view transition). */
+.rga-source {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-panel);
+  background: var(--color-bg-page);
+  min-width: 0;
+}
+.rga-source-icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-control);
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-accent-text);
+}
+.rga-source-text { display: grid; min-width: 0; }
+.rga-source-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--color-text-primary); }
+.rga-source-detail { font-size: var(--text-caption); color: var(--color-text-secondary); }
+
+/* Header ------------------------------------------------------------------------------------ */
+
+.rga-head { display: flex; align-items: center; gap: var(--space-4); }
+.rga-orb {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 4rem;
+  height: 4rem;
+  color: var(--color-danger-solid);
+}
+.rga-orb-done {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 999px;
+  background: var(--color-accent-solid);
+  color: var(--color-text-on-accent);
+  animation: rga-pop var(--duration-reveal) var(--ease-spring) both;
+}
+.rga-head-text { min-width: 0; }
+.rga-title {
+  margin: 0;
+  font-size: var(--text-title);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  outline: none;
+}
+.rga-sub { margin: var(--space-1) 0 0; font-size: var(--text-caption); color: var(--color-text-secondary); }
+.rga-pair { color: var(--color-text-primary); }
+
+.rga-error { display: grid; gap: var(--space-3); justify-items: start; }
+.rga-error .rg-error { margin: 0; }
+
+/* Stage rail -------------------------------------------------------------------------------- */
+
+.rga-rail {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+/* Track and fill share one line through the marker centres. */
+.rga-rail::before,
+.rga-rail::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--rga-marker) / 2 - 1px);
+  top: calc(var(--space-3) + var(--rga-marker) / 2);
+  bottom: calc(var(--space-3) + var(--rga-marker) / 2);
+  width: 2px;
+  border-radius: 2px;
+}
+.rga-rail::before { background: var(--color-border-subtle); }
+.rga-rail::after {
+  background: var(--color-accent-solid);
+  transform-origin: top;
+  transform: scaleY(var(--rga-fill, 0));
+  transition: transform 380ms var(--ease-emphasis);
+}
+/* In flight: an indeterminate sweep, deliberately not tied to any stage or percentage. */
+.rga[data-phase="inflight"] .rga-rail::after {
+  transform: none;
+  background: linear-gradient(to bottom, transparent, var(--color-accent-border) 45%, var(--color-accent-solid) 50%, var(--color-accent-border) 55%, transparent) no-repeat;
+  background-size: 100% 45%;
+  animation: rga-sweep 2.2s var(--ease-in-out) infinite;
+}
+/* A live job that is still being sent or is waiting in the queue: nothing runs yet, so no sweep. */
+.rga[data-live="submitting"] .rga-rail::after,
+.rga[data-live="queued"] .rga-rail::after { animation: none; background: none; }
+@keyframes rga-sweep {
+  from { background-position: 0 -120%; }
+  to { background-position: 0 220%; }
+}
+
+.rga-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--rga-marker) minmax(0, 1fr);
+  gap: var(--rga-gap);
+  padding-block: var(--space-3);
+}
+
+.rga-marker {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: var(--rga-marker);
+  height: var(--rga-marker);
+  border-radius: 999px;
+  background: var(--color-bg-surface);
+  box-shadow: inset 0 0 0 1.5px var(--color-border-default);
+  color: var(--color-text-on-accent);
+  transition: background-color var(--duration-entry) var(--ease-out), box-shadow var(--duration-entry) var(--ease-out);
+}
+.rga-stage[data-state="active"] .rga-marker { box-shadow: none; }
+.rga-stage[data-state="done"] .rga-marker {
+  background: var(--color-accent-solid);
+  box-shadow: none;
+  animation: rga-pop 420ms var(--ease-spring) both;
+}
+.rga-stage[data-state="running"] .rga-marker {
+  box-shadow: inset 0 0 0 1.5px var(--color-accent-border);
+}
+.rga-stage[data-state="running"] .rga-marker::after {
+  content: "";
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 999px;
+  background: var(--color-accent-solid);
+  animation: rga-breathe 2.2s var(--ease-in-out) infinite;
+  animation-delay: calc(var(--rga-i, 0) * 180ms);
+}
+
+@keyframes rga-pop {
+  from { transform: scale(0.4); opacity: 0; }
+}
+@keyframes rga-breathe {
+  0%, 100% { opacity: 0.25; transform: scale(0.7); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+.rga-stage-body { min-width: 0; display: grid; gap: var(--space-1); align-content: start; }
+.rga-stage-title {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: var(--space-3);
+  row-gap: var(--space-1);
+  min-height: var(--rga-marker);
+  padding-block-start: 0.1rem;
+  color: var(--color-text-primary);
+  transition: color var(--duration-entry) var(--ease-out);
+}
+.rga-stage[data-state="pending"] .rga-stage-title { color: var(--color-text-secondary); }
+
+.rga-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+.rga-kind[data-kind="model"] svg { color: var(--color-accent-text); }
+
+.rga-doing,
+.rga-facts {
+  margin: 0;
+  font-size: var(--text-caption);
+  color: var(--color-text-secondary);
+  max-width: 60ch;
+}
+.rga-doing { animation: rga-rise var(--duration-entry) var(--ease-out) both; }
+
+.rga-facts { display: flex; flex-wrap: wrap; column-gap: var(--space-2); row-gap: 0.15rem; color: var(--color-text-primary); }
+.rga-fact { display: inline-flex; gap: var(--space-2); white-space: nowrap; animation: rga-rise var(--duration-reveal) var(--ease-emphasis) both; }
+.rga-fact:nth-child(2) { animation-delay: 70ms; }
+.rga-fact:nth-child(3) { animation-delay: 140ms; }
+.rga-num { font-variant-numeric: tabular-nums; }
+.rga-dot { color: var(--color-text-secondary); }
+.rga-note { flex-basis: 100%; color: var(--color-text-secondary); font-style: italic; animation: rga-rise var(--duration-reveal) var(--ease-emphasis) 200ms both; }
+
+@keyframes rga-rise {
+  from { opacity: 0; transform: translateY(4px); filter: blur(2px); }
+}
+
+/* Footer ------------------------------------------------------------------------------------ */
+
+.rga-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-5);
+  padding-block-start: var(--space-4);
+  border-top: 1px solid var(--color-border-separator);
+}
+.rga-foot-note { margin: 0; flex: 1 1 22rem; font-size: var(--text-caption); color: var(--color-text-secondary); max-width: 62ch; }
+.rga-skip { flex: none; }
+
+/* The file card on the pick page morphs into the source card above. */
+::view-transition-group(rg-source-card) {
+  animation-duration: var(--duration-scene);
+  animation-timing-function: var(--ease-emphasis);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--duration-reveal);
+}
+
+@media (max-width: 30rem) {
+  .rga { padding: var(--space-5) var(--space-4); gap: var(--space-4); }
+  .rga-head { align-items: flex-start; gap: var(--space-3); }
+  .rga-orb { width: 3rem; height: 3rem; }
+  .rga-orb canvas { width: 3rem !important; height: 3rem !important; }
+  .rga-orb-done { width: 2.75rem; height: 2.75rem; }
+  .rga-skip { width: 100%; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rga,
+  .rga-orb-done,
+  .rga-stage[data-state="done"] .rga-marker,
+  .rga-doing,
+  .rga-fact,
+  .rga-note { animation: none; }
+  .rga[data-phase="inflight"] .rga-rail::after { animation: none; background: var(--color-accent-border); opacity: 0.5; }
+  .rga-stage[data-state="running"] .rga-marker::after { animation: none; opacity: 0.6; }
+  .rga-rail::after,
+  .rga-marker,
+  .rga-stage-title { transition: none; }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) { animation: none !important; }
+}

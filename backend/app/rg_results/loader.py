@@ -19,15 +19,20 @@ from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 TABLES_DIRNAME = "heldout-tables"
+# SPIRIT & CONSORT (tier H) scored against the 24-document human judgements, as the paper reports.
+HUMAN_TABLES_DIRNAME = "heldout-tables-human"
+HUMAN_SET = "all24"
 FREEZE_FILENAME = "FREEZE.json"
 LAYOUT_CHANGE_FILENAME = "LAYOUT_CHANGE.json"
 
 # Submission models are open-weight only (AGENTS.md §2); other heldout-tables/ dirs are ignored.
+# DeepSeek-V4.1-Flash (MIT) was added as the third model on 10 Dec 2026, as in the paper.
 PROFILE_LABELS: dict[str, str] = {
     "gpt-oss-120b": "gpt-oss-120b",
     "beam": "Beam",
+    "deepseek-v4.1-flash": "DeepSeek-V4.1-Flash",
 }
-PROFILE_ORDER = ("gpt-oss-120b", "beam")
+PROFILE_ORDER = ("gpt-oss-120b", "beam", "deepseek-v4.1-flash")
 
 # Plain display names; the UI never shows the internal ids.
 DISPLAY_NAMES: dict[str, str] = {
@@ -167,9 +172,25 @@ def _profile_dir(profile: str) -> Path:
     return path
 
 
+def _tier_source(tdir: Path, profile: str, tier: str) -> tuple[Path, str] | None:
+    """Folder and file tag holding a headline tier's tables, or None when the tier is not scored.
+
+    Tier H prefers the human-judgement tables (``heldout-tables-human/<profile>/all24``), which the
+    paper reports; the plain held-out folder is the fallback.
+    """
+    candidates: list[tuple[Path, str]] = []
+    if tier == "H":
+        human = results_dir() / HUMAN_TABLES_DIRNAME / profile / HUMAN_SET
+        candidates.append((human, f"heldout_{profile}_human_{HUMAN_SET}"))
+    candidates.append((tdir, f"heldout_{profile}"))
+    for folder, tag in candidates:
+        if (folder / f"{tag}_main_tier{tier}.csv").is_file():
+            return folder, tag
+    return None
+
+
 def _tiers_scored(tdir: Path, profile: str) -> list[str]:
-    tag = f"heldout_{profile}"
-    return [t for t in HEADLINE_TIERS if (tdir / f"{tag}_main_tier{t}.csv").is_file()]
+    return [t for t in HEADLINE_TIERS if _tier_source(tdir, profile, t) is not None]
 
 
 def _optional_table(path: Path) -> dict[str, Any] | None:
@@ -195,8 +216,7 @@ def _paired(tdir: Path, tag: str, tier: str) -> dict[str, Any] | None:
     return table
 
 
-def _tier_bundle(tdir: Path, profile: str, tier: str) -> dict[str, Any]:
-    tag = f"heldout_{profile}"
+def _tier_bundle(tdir: Path, tag: str, tier: str) -> dict[str, Any]:
     confusion: dict[str, Any] = {}
     prefix = f"{tag}_confusion_tier{tier}_"
     for path in sorted(tdir.glob(f"{prefix}*.csv")):
@@ -354,7 +374,9 @@ def evaluation_index() -> dict[str, Any]:
                 "tiers_scored": scored,
                 "has_tier_m": (tdir / f"heldout_{profile}_mechanical_tierM.csv").is_file(),
                 "has_ablations": any(
-                    (tdir / f"heldout_{profile}_ablations_tier{t}.csv").is_file() for t in scored
+                    (folder / f"{tag}_ablations_tier{t}.csv").is_file()
+                    for t in scored
+                    for folder, tag in [_tier_source(tdir, profile, t) or (tdir, "")]
                 ),
             }
         )
@@ -364,14 +386,11 @@ def evaluation_index() -> dict[str, Any]:
 def evaluation_bundle(profile: str) -> dict[str, Any]:
     tdir = _profile_dir(profile)
     tag = f"heldout_{profile}"
-    scored = _tiers_scored(tdir, profile)
     tiers: dict[str, Any] = {}
     for tier in HEADLINE_TIERS:
-        tiers[tier] = (
-            _tier_bundle(tdir, profile, tier)
-            if tier in scored
-            else {"tier": tier, "status": "pending"}
-        )
+        source = _tier_source(tdir, profile, tier)
+        pending = {"tier": tier, "status": "pending"}
+        tiers[tier] = _tier_bundle(*source, tier) if source is not None else pending
     mech = tdir / f"{tag}_mechanical_tierM.csv"
     tiers["M"] = (
         {"tier": "M", "status": "scored", "mechanical": read_table(mech)}

@@ -51,10 +51,6 @@
   text-decoration: none;
   font-size: var(--text-heading);
 }
-.rg-brand-sub {
-  color: var(--color-text-secondary);
-  font-size: var(--text-caption);
-}
 
 .rg-nav { display: flex; flex-wrap: wrap; gap: var(--space-1); }
 .rg-nav a {
@@ -84,13 +80,30 @@
 .rg-main { flex: 1; padding-block: var(--space-6); outline: none; }
 
 .rg-footer {
+  /* Stacked blocks. Overrides the global footer flex row, which squeezed the heading into a sliver. */
+  display: block;
+  /* Never a scroll anchor: while a tab loads the page is short and the footer is in view; anchoring on it would
+     push the page to the bottom once the content arrives. */
+  overflow-anchor: none;
   border-top: 1px solid var(--color-border-separator);
   padding-block: var(--space-6);
   font-size: var(--text-caption);
   color: var(--color-text-secondary);
 }
+.rg-footer-notice {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  max-width: 72ch;
+  margin-block-end: var(--space-5);
+  padding-block-end: var(--space-5);
+  border-bottom: 1px solid var(--color-border-separator);
+}
+.rg-footer-notice svg { flex: none; margin-block-start: 0.15rem; color: var(--color-text-primary); }
+.rg-footer-notice p { margin: 0; line-height: 1.55; }
+.rg-footer-notice strong { color: var(--color-text-primary); font-weight: 500; }
 .rg-footer-title { font-size: var(--text-body); margin-block-end: var(--space-2); }
-.rg-footer ul { margin: 0; padding-inline-start: var(--space-5); display: grid; gap: var(--space-1); }
+.rg-footer ul { margin: 0; padding-inline-start: var(--space-5); display: grid; gap: var(--space-1); max-width: 72ch; }
 
 /* Shared bits ------------------------------------------------------------------------------- */
 
@@ -410,7 +423,82 @@
 
 .rg-about { max-width: 48rem; }
 .rg-about h1 { font-size: var(--text-title); }
-.rg-about h2 { font-size: var(--text-heading); margin-block-start: var(--space-6); }
+.rg-about-lede { max-width: 42rem; }
+.rg-about-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); margin-block: var(--space-4) var(--space-5); }
+.rg-about-repo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border-default);
+  border-radius: 999px;
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  text-decoration: none;
+  transition: background-color var(--duration-disclosure) var(--ease-out), transform var(--duration-disclosure) var(--ease-out), box-shadow var(--duration-disclosure) var(--ease-out);
+}
+.rg-about-repo:hover { background: var(--color-accent-bg-subtle); box-shadow: 0 4px 14px rgb(69 40 41 / 10%); transform: translateY(-1px); }
+.rg-about-toggle-all {
+  padding: var(--space-1) var(--space-2);
+  border: 0;
+  background: none;
+  color: var(--color-accent-solid);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+/* Accordion: the panel animates its row from 0fr to 1fr, so it slides to its real height with no measuring. */
+.rg-acc-list { display: grid; gap: var(--space-3); }
+.rg-acc {
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-panel);
+  background: var(--color-bg-surface);
+  transition: border-color var(--duration-disclosure) var(--ease-out), box-shadow 260ms var(--ease-out);
+}
+.rg-acc:hover { border-color: var(--color-border-default); }
+.rg-acc[data-open="true"] { border-color: var(--color-border-default); box-shadow: 0 8px 24px rgb(69 40 41 / 8%); }
+.rg-acc-heading { margin: 0; font-size: var(--text-heading); }
+.rg-acc-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-4);
+  border: 0;
+  border-radius: var(--radius-panel);
+  background: none;
+  color: var(--color-text-primary);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.rg-acc-trigger:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+.rg-acc-text { display: grid; gap: 0.15rem; }
+.rg-acc-title { font-weight: 500; }
+.rg-acc-hint { color: var(--color-text-secondary); font-size: var(--text-caption); font-weight: 400; }
+.rg-acc-icon { flex: none; color: var(--color-text-secondary); transition: transform 320ms var(--ease-out), color var(--duration-disclosure) var(--ease-out); }
+.rg-acc-trigger:hover .rg-acc-icon { color: var(--color-text-primary); }
+.rg-acc[data-open="true"] .rg-acc-icon { transform: rotate(180deg); color: var(--color-accent-solid); }
+.rg-acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 360ms var(--ease-out); }
+.rg-acc[data-open="true"] .rg-acc-panel { grid-template-rows: 1fr; }
+.rg-acc-inner { min-height: 0; overflow: hidden; }
+.rg-acc-body {
+  padding: 0 var(--space-4) var(--space-4);
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 200ms var(--ease-out), transform 320ms var(--ease-out);
+}
+.rg-acc[data-open="true"] .rg-acc-body { opacity: 1; transform: none; transition-delay: 60ms; }
+.rg-acc-body > :first-child { margin-block-start: 0; }
+.rg-acc-body > :last-child { margin-block-end: 0; }
+.rg-acc-body li + li { margin-block-start: var(--space-1); }
+@media (prefers-reduced-motion: reduce) {
+  .rg-acc, .rg-acc-icon, .rg-acc-panel, .rg-acc-body, .rg-about-repo { transition: none; }
+  .rg-about-repo:hover { transform: none; }
+}
 .rg-decision-list { display: grid; gap: var(--space-3); }
 .rg-decision-list dd { margin: 0; color: var(--color-text-secondary); }
 

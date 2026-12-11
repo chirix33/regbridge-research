@@ -3,17 +3,6 @@
 .rg-eval { display: grid; gap: var(--space-5); }
 .rg-eval .rg-result-head { margin: 0; }
 .rg-eval .rg-result-head h1 { max-width: 48rem; }
-.rg-eval-freeze { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1); margin: var(--space-2) 0 0; color: var(--color-text-secondary); }
-
-.rg-eval-notes {
-  padding: var(--space-3) var(--space-4);
-  border: 1px solid var(--color-border-subtle);
-  border-radius: var(--radius-panel);
-  background: var(--color-bg-surface);
-}
-.rg-eval-notes .rg-subhead { display: flex; align-items: center; gap: var(--space-2); }
-.rg-eval-notes ul { margin: 0; padding-inline-start: var(--space-5); display: grid; gap: var(--space-1); font-size: var(--text-caption); color: var(--color-text-primary); }
-.rg-eval-notes li[data-tone="warn"] { color: var(--color-warning-text); }
 
 .rg-eval-controls { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); align-items: flex-start; }
 .rg-eval-seg { border: 0; padding: 0; margin: 0; min-width: 0; }
@@ -37,9 +26,9 @@
 .rg-eval-seg-note { font-weight: 400; font-size: 0.72rem; color: var(--color-text-secondary); }
 
 .rg-eval-stats dd { font-variant-numeric: tabular-nums; }
-.rg-eval-stat-small { font-size: var(--text-body) !important; }
 
-.rg-eval-caption { caption-side: top; text-align: start; padding-block-end: var(--space-2); font-size: var(--text-caption); color: var(--color-text-secondary); }
+/* The panel context line names model, benchmark and documents, so the long frozen captions are for screen readers only. */
+.rg-eval-caption { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 .rg-eval-table td, .rg-eval-confusion td { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .rg-eval-table thead th { vertical-align: bottom; }
 .rg-eval-sort {
@@ -57,8 +46,6 @@ th[aria-sort="ascending"] .rg-eval-sort, th[aria-sort="descending"] .rg-eval-sor
 .rg-eval-bar { display: block; width: 5rem; height: 4px; margin-block-start: 3px; border-radius: 2px; background: var(--color-border-subtle); overflow: hidden; }
 .rg-eval-bar span { display: block; height: 100%; background: var(--color-accent-solid); }
 
-.rg-eval-stack { display: grid; gap: var(--space-5); }
-
 .rg-eval-figure { margin: 0; display: grid; gap: var(--space-2); }
 .rg-eval-confusion th, .rg-eval-confusion td { text-align: center; }
 .rg-eval-confusion tbody th { text-align: start; }
@@ -67,10 +54,42 @@ th[aria-sort="ascending"] .rg-eval-sort, th[aria-sort="descending"] .rg-eval-sor
 .rg-eval-confusion td[data-kind="unsafe"] { background: var(--color-danger-bg); color: var(--color-danger-text); font-weight: 600; }
 .rg-eval-confusion td[data-kind="none"] { background: var(--color-warning-bg); color: var(--color-warning-text); }
 
-.rg-eval-callout { display: flex; gap: var(--space-2); margin: 0; padding: var(--space-2) var(--space-3); border-radius: var(--radius-panel); background: var(--color-warning-bg); color: var(--color-warning-text); font-size: var(--text-caption); }
-.rg-eval-callout svg { flex: none; margin-block-start: 0.15rem; }
 .rg-eval-pending h2 { display: flex; align-items: center; gap: var(--space-2); }
-.rg-eval-provenance summary { cursor: pointer; }
-.rg-eval-provenance[open] summary { margin-block-end: var(--space-3); }
-.rg-eval-digests { margin: 0; padding-inline-start: var(--space-5); display: grid; gap: 0.15rem; }
 .rg-panel-title svg { vertical-align: -3px; }
+
+/* Simplified layout: one results panel, secondary analyses collapsed underneath. */
+.rg-eval-main { display: grid; gap: var(--space-4); }
+.rg-eval-main .rg-panel-head { margin: 0; }
+.rg-eval-context { display: block; margin-block-start: var(--space-1); font-size: var(--text-caption); font-weight: 400; color: var(--color-text-secondary); }
+.rg-eval-main .rg-eval-stats { margin: 0; }
+.rg-eval-table-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-2) var(--space-4); }
+.rg-eval-table-foot .rg-hint { margin: 0; max-width: 60ch; }
+
+.rg-eval-more-list { display: grid; gap: var(--space-2); }
+.rg-eval-more-list > .rg-subhead { margin: 0 0 var(--space-1); }
+.rg-eval-more {
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-panel);
+  background: var(--color-bg-surface);
+}
+.rg-eval-more summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  cursor: pointer;
+  list-style: none;
+  border-radius: var(--radius-panel);
+}
+.rg-eval-more summary::-webkit-details-marker { display: none; }
+.rg-eval-more > summary::before { content: none; display: none; }
+.rg-eval-more summary:hover { background: var(--color-accent-bg-subtle); }
+.rg-eval-more summary:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+.rg-eval-more-text { display: grid; gap: 0.1rem; }
+.rg-eval-more-title { margin: 0; font-size: var(--text-body); font-weight: 600; }
+.rg-eval-more-summary { font-size: var(--text-caption); color: var(--color-text-secondary); }
+.rg-eval-more-icon { flex: none; color: var(--color-text-secondary); transition: transform var(--duration-reveal, 200ms) var(--ease-emphasis, ease); }
+.rg-eval-more[open] .rg-eval-more-icon { transform: rotate(180deg); }
+.rg-eval-more-body { display: grid; gap: var(--space-3); padding: 0 var(--space-4) var(--space-4); }
+@media (prefers-reduced-motion: reduce) { .rg-eval-more-icon { transition: none; } }

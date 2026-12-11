@@ -38,11 +38,11 @@ describe("Evaluation page", () => {
     vi.unstubAllGlobals();
   });
 
-  it("shows the frozen main results with the disclaimer and every honesty note", async () => {
+  it("shows one results table with headline numbers, and keeps secondary analyses collapsed", async () => {
     stubApi();
     renderRg("/rg/evaluation");
 
-    expect(await screen.findByRole("heading", { level: 1, name: /frozen held-out benchmark/ })).toBeVisible();
+    expect(await screen.findByRole("heading", { level: 1, name: /frozen test set/ })).toBeVisible();
     expect(screen.getByRole("complementary", { name: "Research prototype disclaimer" })).toBeVisible();
     expect(screen.getByRole("link", { name: "Evaluation" })).toHaveAttribute("href", "/rg/evaluation");
 
@@ -52,14 +52,15 @@ describe("Evaluation page", () => {
     expect(screen.getByText("RegBridge macro-F1").nextElementSibling).toHaveTextContent("0.741");
     expect(screen.getByText(/Best baseline macro-F1 \(Long-Context\)/).nextElementSibling).toHaveTextContent("0.282");
 
-    const notes = screen.getByRole("region", { name: /Read these results with/ });
-    expect(notes).toHaveTextContent("Open-weight models only");
-    expect(notes).toHaveTextContent(/not expert validation/i);
-    expect(notes).toHaveTextContent(/pre-declared 36-document subset/);
-    expect(notes).toHaveTextContent(/Tier M is a consistency check/);
-    expect(notes).toHaveTextContent(/all 4 unsafe misses .* PRISMA-2020:1 \(the title\)/);
-    expect(notes).toHaveTextContent(/no decision for 102 of 2,466 items \(4\.1%\)/);
-    expect(notes).toHaveTextContent(/17 unsupported citations, 1 invalid output./);
+    // Removed for a calmer page: the notes box, the unsafe-miss list and the provenance panel.
+    expect(screen.queryByRole("region", { name: /Read these results with/ })).toBeNull();
+    expect(screen.queryByRole("heading", { name: /unsafe misses/i })).toBeNull();
+    expect(screen.queryByText(/Runs and provenance/)).toBeNull();
+
+    // Secondary analyses start collapsed.
+    const paired = screen.getByRole("heading", { name: "Is the difference real?" }).closest("details")!;
+    expect(paired).not.toHaveAttribute("open");
+    fireEvent.click(within(paired).getByText("Is the difference real?"));
 
     // Paired bootstrap shows baselines only in the main view (no ItemWise, no ablations).
     const pairedTable = screen.getByRole("table", { name: /fixture paired/ });
@@ -69,9 +70,7 @@ describe("Evaluation page", () => {
     ]);
     expect(within(pairedTable).getAllByText("<0.0002")).toHaveLength(2);
 
-    // Format compliance and the unsafe-miss list are present.
     expect(screen.getByRole("table", { name: /fixture format/ })).toHaveTextContent("102 (4.1)");
-    expect(screen.getByRole("heading", { name: /RegBridge unsafe misses/ })).toBeVisible();
 
     // Plain system names only: no internal ids in the visible text.
     expect(document.body.textContent).not.toMatch(/\bb-(lc|rag|agent|rules|itemwise)\b/);
@@ -99,27 +98,28 @@ describe("Evaluation page", () => {
     stubApi();
     renderRg("/rg/evaluation");
     const table = await mainTable();
+    expect(table).toBeVisible();
+    fireEvent.click(screen.getByText("Confusion matrix"));
     const matrix = () => screen.getByRole("table", { name: /reference label \(rows\)/ });
     expect(matrix()).toHaveAccessibleName(/^RegBridge: .* 4 unsafe/);
-    fireEvent.click(within(table).getByRole("button", { name: "Long-Context" }));
+    fireEvent.change(screen.getByRole("combobox", { name: "System" }), { target: { value: "b-lc" } });
     expect(matrix()).toHaveAccessibleName(/^Long-Context: .* 120 unsafe/);
     expect(within(matrix()).getByText("No decision")).toBeVisible();
   });
 
-  it("keeps Tier H pending, labels Tier M as a consistency check, and shows the ItemWise subset", async () => {
+  it("hides an unscored benchmark, labels the crosswalk check, and shows the ItemWise subset", async () => {
     stubApi();
     renderRg("/rg/evaluation");
     await mainTable();
 
-    fireEvent.click(screen.getByRole("radio", { name: /Tier H/ }));
-    expect(await screen.findByRole("heading", { name: /Tier H is not scored yet/ })).toBeVisible();
-    expect(screen.getByText(/noon, 9 December 2026/)).toBeVisible();
+    expect(screen.queryByRole("radio", { name: /SPIRIT & CONSORT/ })).toBeNull();
+    expect(document.body.textContent).not.toMatch(/Tier [PHM]\b/);
 
-    fireEvent.click(screen.getByRole("radio", { name: /Tier M/ }));
-    expect(await screen.findByText("Not a headline result.")).toBeVisible();
-    expect(screen.getByRole("table", { name: /fixture tierM/ })).toHaveTextContent("Crosswalk-only (reference, no text)");
+    fireEvent.click(screen.getByRole("radio", { name: /Crosswalk check/ }));
+    expect(await screen.findByText(/A consistency check, not a headline result/)).toBeVisible();
+    expect(screen.getByRole("table", { name: /fixture crosswalk check/ })).toHaveTextContent("Crosswalk-only (reference, no text)");
 
-    fireEvent.click(screen.getByRole("radio", { name: /Tier P/ }));
+    fireEvent.click(screen.getByRole("radio", { name: /PRISMA reviews/ }));
     fireEvent.click(await screen.findByRole("radio", { name: /ItemWise subset/ }));
     const subset = await screen.findByRole("table", { name: /fixture itemwise/ });
     expect(within(subset).getByText("ItemWise")).toBeVisible();
@@ -143,7 +143,7 @@ describe("Evaluation page", () => {
       expect(fetchMock).toHaveBeenCalledWith(expect.stringMatching(/\/evaluation\/beam$/), expect.anything()),
     );
     await waitFor(() => expect(screen.getByRole("radio", { name: /Ablations/ })).toBeDisabled());
-    expect(screen.getByText(/Beam, open-weight/)).toBeVisible();
+    expect(screen.getByText(/Beam · PRISMA/)).toBeVisible();
   });
 
   it("never shows numbers when the API is unavailable", async () => {

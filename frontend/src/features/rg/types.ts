@@ -127,12 +127,19 @@ export interface AnalysisResult {
   model_name?: string | null;
   governance_notes?: string[];
   warnings?: string[];
+  /** Model profile settings, no secrets; `profile` is the model id of a live run (e.g. "gpt-oss-120b"). */
+  model_settings?: Record<string, unknown>;
+  /** The parsed document, returned only for pasted and uploaded text (corpus documents come from GET /documents/{id}). */
+  document?: RGDocument | null;
 }
 
 export interface RGSentence {
   sid: string;
   section?: string | null;
   text: string;
+  /** True for a section heading (e.g. "Methods/design"); headings stay in the data but carry less weight in the UI. */
+  is_header?: boolean;
+  section_path?: string[] | null;
 }
 
 export interface RGDocumentSource {
@@ -167,6 +174,8 @@ export interface GuidelineItem {
   id: string;
   number: string;
   section?: string | null;
+  /** Short item name from the checklist (e.g. "Eligibility criteria"). */
+  topic?: string | null;
   text: string;
 }
 
@@ -180,6 +189,10 @@ export interface CrosswalkEdge {
   enforcement_mode?: string;
   review_status?: string;
   note?: string;
+  /** Edges that official sources place differently share a conflict group. */
+  conflict_group?: string | null;
+  effective_mode?: string;
+  effective_note?: string | null;
 }
 
 /** `GET /pairs` row. */

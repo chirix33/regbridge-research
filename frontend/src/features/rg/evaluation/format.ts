@@ -2,6 +2,18 @@ import { DECISION_LABELS } from "../presentation";
 import type { Decision } from "../types";
 import type { TableRow } from "./types";
 
+/**
+ * Frozen table captions name the split by its file tag ("split heldout_gpt-oss-120b"). The page calls
+ * that split the test set; the frozen files themselves are never edited.
+ */
+export function displayCaption(caption: string): string {
+  return caption
+    .replace(/\bsplit heldout_[\w.-]+/g, "test set")
+    .replace(/\btier ?P\b/gi, "PRISMA reviews")
+    .replace(/\btier ?H\b/gi, "SPIRIT and CONSORT")
+    .replace(/\btier ?M\b/gi, "crosswalk check");
+}
+
 export type SortState = { key: string; dir: "asc" | "desc" } | null;
 
 export function sortRows(rows: TableRow[], sort: SortState): TableRow[] {

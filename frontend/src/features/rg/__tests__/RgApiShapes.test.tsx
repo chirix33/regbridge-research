@@ -3,6 +3,7 @@ import { fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, expect, it, vi } from "vitest";
 
 import { normaliseComparison, setRgDataSource, systemLabel } from "../api";
+import { setAnalysisProgressInstant } from "../components/analyze/replay";
 import { MOCK_SPIRIT_DOC, MOCK_SPIRIT_RESULT } from "../mocks/data";
 import type { AnalysisResult, RGDocumentSummary } from "../types";
 import { renderRg } from "./renderRg";
@@ -50,9 +51,14 @@ function stubApi(routes: Record<string, () => Response>) {
 
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status });
 
-beforeEach(() => setRgDataSource("api"));
+// These tests check result pages, not the Analyze replay; hand over as soon as a result exists.
+beforeEach(() => {
+  setRgDataSource("api");
+  setAnalysisProgressInstant(true);
+});
 afterEach(() => {
   setRgDataSource(null);
+  setAnalysisProgressInstant(false);
   vi.unstubAllGlobals();
 });
 
@@ -72,14 +78,14 @@ it("labels a stored fixture run as not reportable and reads prefixed graph ids",
   renderRg(`/rg/spirit-2013-2025/doc/${DOC}?item=SPIRIT-2025:28`);
 
   expect(await screen.findByRole("note", { name: "Result status" })).toHaveTextContent(/Not a reportable result/);
-  expect(screen.getByText(/precomputed analysis/)).toBeVisible();
+  expect(screen.getByRole("list", { name: "Analysis details" })).toHaveTextContent(/Saved analysis/);
 
-  const dialog = await screen.findByRole("dialog", { name: "SPIRIT-2025:28" });
-  const path = within(dialog).getByRole("list", { name: "Version-graph path as text" });
-  expect(path).toHaveTextContent("Merged + Split (xw-spirit-mock-11, enforced as advisory, candidate)");
-  expect(path).toHaveTextContent(/Declared hard; runs as advisory until the user adjudicates/);
-  expect(within(dialog).getByText("Neighbourhood edges (1)")).toBeInTheDocument();
-  fireEvent.click(within(dialog).getByRole("button", { name: "Close item details" }));
+  const panel = await screen.findByRole("complementary", { name: "Item 28" });
+  const path = within(panel).getByRole("list", { name: "Mapping as text" });
+  expect(path).toHaveTextContent(/Merged \+ Split/);
+  expect(path).toHaveTextContent(/until the research team reviews this mapping/);
+  expect(within(panel).getByText("Other links to these items (1)")).toBeInTheDocument();
+  fireEvent.click(within(panel).getByRole("button", { name: "Close item details" }));
 
   fireEvent.click(screen.getByRole("tab", { name: "Compare systems" }));
   const table = await screen.findByRole("table");
@@ -99,7 +105,7 @@ it("shows a readable empty state when no system runs are stored, and still analy
   renderRg(`/rg/spirit-2013-2025/doc/${DOC}?tab=compare`);
   expect(await screen.findByRole("heading", { name: "No stored system runs for this document yet" })).toBeVisible();
   expect(screen.queryByRole("alert")).toBeNull();
-  expect(screen.getByText(/analysed on request/)).toBeVisible();
+  expect(screen.getByText(/Analysed on request/)).toBeVisible();
 });
 
 it("explains when a document has no stored run and the deployment runs no model", async () => {
@@ -111,7 +117,7 @@ it("explains when a document has no stored run and the deployment runs no model"
   expect(await screen.findByRole("alert")).toHaveTextContent(/No precomputed RegBridge analysis is stored for this document yet/);
 });
 
-it("lists showcase documents first and hides the rest behind a toggle", async () => {
+it("shows showcase documents as cards and hides the rest behind a quiet toggle", async () => {
   const docs: RGDocumentSummary[] = [
     { doc_id: "scctm-prot-0001", pair_id: "spirit-2013-2025", doc_type: "protocol", title: "Showcase one", showcase: true, split: "dev" },
     { doc_id: "scctm-prot-0004", pair_id: "spirit-2013-2025", doc_type: "protocol", title: "Held-out four", showcase: false, split: "heldout" },
@@ -120,7 +126,7 @@ it("lists showcase documents first and hides the rest behind a toggle", async ()
     "/pairs": () => json({ pairs: [{ pair_id: "spirit-2013-2025", available: true, license: ["CC-BY-4.0"] }, { pair_id: "consort-2010-2025", available: false }, { pair_id: "prisma-2009-2020", available: true }] }),
     "/documents?pair_id=spirit-2013-2025": () => json({ documents: docs }),
   });
-  renderRg("/rg");
+  renderRg("/rg/start");
   expect(await screen.findByRole("radio", { name: /Showcase one/ })).toBeChecked();
   expect(screen.queryByRole("radio", { name: /Held-out four/ })).toBeNull();
   expect(screen.getByRole("radio", { name: /CONSORT 2010 → 2025/ })).toBeDisabled();
@@ -171,7 +177,7 @@ it("hides GPT-5.5 runs and shows the open-weight model of each run", () => {
   expect(JSON.stringify(normalised)).not.toMatch(/gpt-5/);
 });
 
-it("defaults to gpt-oss-120b although the API lists Beam runs first, and switches model on request", async () => {
+it("defaults to gpt-oss-120b although the API lists Beam and DeepSeek runs first, and switches model on request", async () => {
   const live = (runId: string, systemId: string, profile: string, decision: AnalysisResult["decisions"][number]["decision"]) => ({
     run_id: runId,
     system_id: systemId,
@@ -182,7 +188,7 @@ it("defaults to gpt-oss-120b although the API lists Beam runs first, and switche
       ...apiResult(),
       system_id: systemId,
       model_mode: "live" as const,
-      model_name: profile === "beam" ? "beam:cloud" : "gpt-oss:120b-cloud",
+      model_name: { beam: "beam:cloud", "deepseek-v4.1-flash": "deepseek-v4.1-flash:1017-cloud" }[profile] ?? "gpt-oss:120b-cloud",
       decisions: apiResult().decisions.map((item) => ({ ...item, decision })),
     },
   });
@@ -190,26 +196,43 @@ it("defaults to gpt-oss-120b although the API lists Beam runs first, and switche
     doc_id: DOC,
     systems: [
       live("heldout-headline-b-lc-beam", "b-lc", "beam", "REUSE_AS_IS"),
+      live("heldout-headline-b-lc-deepseek-v4.1-flash", "b-lc", "deepseek-v4.1-flash", "REUSE_AS_IS"),
       live("heldout-headline-b-lc-gpt-oss-120b", "b-lc", "gpt-oss-120b", "REUSE_AS_IS"),
       live("heldout-headline-regbridge-beam", "regbridge", "beam", "HUMAN_EXPERT_REVIEW"),
+      live("heldout-headline-regbridge-deepseek-v4.1-flash", "regbridge", "deepseek-v4.1-flash", "DO_NOT_REUSE"),
       live("heldout-headline-regbridge-gpt-oss-120b", "regbridge", "gpt-oss-120b", "ADD_REQUIRED_CONTENT"),
     ],
   };
   const normalised = normaliseComparison(DOC, payload);
-  expect(normalised.models).toEqual(["gpt-oss-120b", "beam"]);
+  expect(normalised.models).toEqual(["gpt-oss-120b", "beam", "deepseek-v4.1-flash"]);
   expect(normalised.systems.map((system) => system.run_id)).toEqual([
     "heldout-headline-regbridge-gpt-oss-120b",
     "heldout-headline-b-lc-gpt-oss-120b",
   ]);
   expect(normaliseComparison(DOC, payload, "beam").systems.map((system) => system.model_profile)).toEqual(["beam", "beam"]);
+  expect(normaliseComparison(DOC, payload, "deepseek-v4.1-flash").systems.map((system) => system.run_id)).toEqual([
+    "heldout-headline-regbridge-deepseek-v4.1-flash",
+    "heldout-headline-b-lc-deepseek-v4.1-flash",
+  ]);
 
   stubApi({ [`/comparison/${DOC}`]: () => json(payload), [`/documents/${DOC}`]: () => json(MOCK_SPIRIT_DOC) });
   renderRg(`/rg/spirit-2013-2025/doc/${DOC}`);
-  const select = await screen.findByRole("combobox", { name: "Model for model-based systems" });
+  const select = await screen.findByRole("combobox", { name: "Model" });
   expect(select).toHaveValue("gpt-oss-120b");
-  expect(screen.getByText(/gpt-oss:120b-cloud/)).toBeVisible();
+  // Plain model names in the switch, never the raw model ids.
+  expect(within(select).getAllByRole("option").map((option) => option.textContent)).toEqual([
+    "gpt-oss-120b",
+    "Beam",
+    "DeepSeek-V4.1-Flash",
+  ]);
   fireEvent.change(select, { target: { value: "beam" } });
-  expect(await screen.findByText(/beam:cloud/)).toBeVisible();
+  expect(await screen.findByText(/made with Beam/)).toBeVisible();
+  // The page re-renders its header after a switch, so look the select up again.
+  fireEvent.change(screen.getByRole("combobox", { name: "Model" }), {
+    target: { value: "deepseek-v4.1-flash" },
+  });
+  expect(await screen.findByText(/made with DeepSeek-V4\.1-Flash/)).toBeVisible();
+  expect(document.body.textContent).not.toMatch(/1017-cloud|beam:cloud/);
 });
 
 it("shows only open-weight, fixture or model-free runs", () => {
@@ -220,7 +243,9 @@ it("shows only open-weight, fixture or model-free runs", () => {
       { run_id: "r2", system_id: "regbridge", result: result("regbridge", "fixture:lexical-v1") },
       { run_id: "r3", system_id: "b-rules", result: result("b-rules", null) },
       { run_id: "r4", system_id: "b-rag", model: { profile: "beam" }, result: result("b-rag", "beam:cloud") },
+      { run_id: "r5", system_id: "b-agent", model: { profile: "deepseek-v4.1-flash" }, result: result("b-agent", "deepseek-v4.1-flash:1017-cloud") },
+      { run_id: "r6", system_id: "b-lc", model: { profile: "gpt-5.5" }, result: result("b-lc", "gpt-5.5") },
     ],
   });
-  expect(normalised.systems.map((system) => system.run_id)).toEqual(["r2", "r4", "r3"]);
+  expect(normalised.systems.map((system) => system.run_id)).toEqual(["r2", "r5", "r4", "r3"]);
 });

@@ -1,9 +1,11 @@
-import { InfoCircle, ShieldAlert } from "iconoir-react";
+import { ShieldAlert } from "iconoir-react";
 
-/** Persistent research-prototype disclaimer, shown on every RG screen. */
-export function PrototypeBanner() {
+/**
+ * Research-prototype disclaimer (AGENTS.md §4, §13). It sits at the top of the footer on every RG screen.
+ */
+export function PrototypeNotice() {
   return (
-    <aside className="rg-banner" aria-label="Research prototype disclaimer">
+    <aside className="rg-footer-notice" aria-label="Research prototype disclaimer">
       <ShieldAlert aria-hidden="true" width={18} height={18} />
       <p>
         <strong>Research prototype.</strong> RegBridge is a decision-support risk analyzer for reusing text under a new
@@ -14,22 +16,11 @@ export function PrototypeBanner() {
   );
 }
 
-export function MockDataBanner() {
-  return (
-    <aside className="rg-banner rg-banner-mock" role="status" aria-label="Mock data notice">
-      <InfoCircle aria-hidden="true" width={18} height={18} />
-      <p>
-        <strong>Mock data.</strong> The RegBridge API is not connected, so this page shows invented UI fixtures. They
-        are not model outputs or benchmark results.
-      </p>
-    </aside>
-  );
-}
-
-/** Data-licence attribution footer (CC BY / CC BY-SA), per AGENTS.md §3. */
+/** Footer: the research-prototype disclaimer, then data-licence attribution (CC BY / CC BY-SA, AGENTS.md §3). */
 export function LicenceFooter() {
   return (
     <footer className="rg-footer" aria-label="Sources and licences">
+      <PrototypeNotice />
       <h2 className="rg-footer-title">Sources and licences</h2>
       <ul>
         <li>

@@ -50,7 +50,7 @@ def test_parse_cell_keeps_text_and_parses_value(text: str, expected: dict) -> No
 def test_index_lists_open_weight_profiles_and_pending_tier_h(client: TestClient) -> None:
     body = client.get("/api/v2/rg/evaluation").json()
     profiles = {p["profile"]: p for p in body["profiles"]}
-    assert set(profiles) <= {"gpt-oss-120b", "beam"}
+    assert set(profiles) <= {"gpt-oss-120b", "beam", "deepseek-v4.1-flash"}
     assert "gpt-oss-120b" in profiles
     assert all(p["open_weight"] for p in profiles.values())
     assert body["read_only"] is True
@@ -126,6 +126,22 @@ def test_tier_h_is_pending_until_its_table_exists(
     index = client.get("/api/v2/rg/evaluation").json()
     assert index["profiles"][0]["tiers_scored"] == (["P", "H"] if tier_h else ["P"])
     assert index["layout_change"] is None
+
+
+def test_tier_h_prefers_the_human_judgement_tables(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, client: TestClient
+) -> None:
+    _fake_results(tmp_path, tier_h=True)
+    header = "System,Unsafe FNR % [95% CI],Macro-F1\n"
+    human = tmp_path / "heldout-tables-human" / "beam" / "all24"
+    _write(
+        human / "heldout_beam_human_all24_main_tierH.csv",
+        header + 'ItemWise,"10.8 [7.7, 14.9]",0.514\nRegBridge,"0.0 [0.0, 1.3]",0.497\n',
+    )
+    monkeypatch.setenv("RG_RESULTS_DIR", str(tmp_path))
+    rows = client.get("/api/v2/rg/evaluation/beam").json()["tiers"]["H"]["main"]["rows"]
+    assert [r["system"] for r in rows] == ["ItemWise", "RegBridge"]
+    assert rows[1]["cells"]["Macro-F1"]["value"] == 0.497
 
 
 def test_closed_model_directory_is_ignored(

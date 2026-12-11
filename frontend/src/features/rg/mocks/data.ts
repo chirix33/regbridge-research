@@ -2,8 +2,8 @@
  * Typed mock data for developing the RG demo UI before W3's /api/v2/rg API is available.
  *
  * Everything here is MOCK: the documents are invented, item numbers are illustrative, and standard
- * "quotes" are placeholders, not official checklist wording. The UI shows a "Mock data" banner whenever
- * these fixtures are in use. Never cite them as results.
+ * "quotes" are placeholders, not official checklist wording. Mock document titles end in "(mock)".
+ * Never cite them as results.
  */
 import type {
   AnalysisResult,

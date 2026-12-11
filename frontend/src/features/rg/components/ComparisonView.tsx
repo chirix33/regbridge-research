@@ -1,8 +1,12 @@
 import { useId, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 
-import { DECISION_LABELS, itemKey, itemLabel, needsAction, sortDecisions } from "../presentation";
+import { modelDisplayName } from "../api";
+import { decisionHeading, useItemCatalogue, type DecisionHeading } from "../items";
+import { displayDecision } from "../plain";
+import { DECISION_LABELS, itemKey, needsAction, sortDecisions } from "../presentation";
 import type { ComparisonResponse, ItemDecision, SystemResult } from "../types";
-import { DecisionBadge } from "./DecisionBadge";
+import { newVersionOf } from "./documentText";
 
 interface ComparisonViewProps {
   comparison: ComparisonResponse | undefined;
@@ -13,7 +17,7 @@ interface ComparisonViewProps {
 
 interface Row {
   key: string;
-  label: string;
+  heading: DecisionHeading;
   reference: ItemDecision | undefined;
   cells: (ItemDecision | undefined)[];
   disagree: boolean;
@@ -21,8 +25,9 @@ interface Row {
 
 /**
  * Other systems' precomputed decisions for the same document, side by side with RegBridge.
- * RegBridge is the reference column for highlighting only; it is not gold. Benchmark scores live in the
- * paper tables, computed against the reference labels.
+ * RegBridge is the reference column for highlighting only; it is not gold. Scores against the reference
+ * labels are on the Evaluation page. Rows are named by item number and checklist name; cells use the
+ * same plain decision labels as the Decisions tab (the decision class itself is unchanged).
  */
 export function ComparisonView({ comparison, loading, error, onOpenItem }: ComparisonViewProps) {
   const [onlyDisagreements, setOnlyDisagreements] = useState(false);
@@ -39,6 +44,9 @@ export function ComparisonView({ comparison, loading, error, onOpenItem }: Compa
       ablationCount: rest.filter((system) => isAblation(system.system_id)).length,
     };
   }, [comparison, showAblations]);
+  const pairId = comparison?.pair_id ?? reference?.result.pair_id ?? null;
+  const catalogue = useItemCatalogue(pairId);
+  const newVersion = newVersionOf(pairId);
   const shown = reference ? [reference, ...others] : [];
   const unreportable = shown.filter((system) => system.reportable === false);
 
@@ -55,13 +63,13 @@ export function ComparisonView({ comparison, loading, error, onOpenItem }: Compa
       const cells = indexed.map((map) => map.get(key));
       return {
         key,
-        label: itemLabel(sample),
+        heading: decisionHeading(sample, catalogue, newVersion),
         reference: ref,
         cells,
         disagree: cells.some((cell) => cell?.decision !== ref?.decision),
       };
     });
-  }, [reference, others]);
+  }, [reference, others, catalogue, newVersion]);
 
   const misses = others.map((_, column) =>
     rows.filter((row) => row.reference && needsAction(row.reference) && row.cells[column]?.decision === "REUSE_AS_IS").length,
@@ -90,8 +98,9 @@ export function ComparisonView({ comparison, loading, error, onOpenItem }: Compa
       <div className="rg-panel-head">
         <h2 id="rg-compare-title" className="rg-panel-title">Same document, other systems</h2>
         <p className="rg-muted rg-small">
-          Precomputed outputs from the evaluation harness. Highlighted cells differ from RegBridge. RegBridge is a
-          reference column here, not gold: see the paper for scores against reference labels.
+          Stored outputs of each system on this document. Highlighted cells differ from RegBridge, which is shown
+          for comparison, not as the correct answer. Scores against reference labels are on the{" "}
+          <Link to="/rg/evaluation">Evaluation page</Link>.
         </p>
       </div>
 
@@ -148,15 +157,18 @@ export function ComparisonView({ comparison, loading, error, onOpenItem }: Compa
             {visible.map((row) => (
               <tr key={row.key} data-disagree={row.disagree}>
                 <th scope="row">
-                  <button type="button" className="rg-link-button" onClick={() => onOpenItem(row.key)}>{row.label}</button>
+                  <button type="button" className="rg-link-button" onClick={() => onOpenItem(row.key)} aria-label={row.heading.accessible}>
+                    {row.heading.text}
+                  </button>
+                  {row.heading.context ? <span className="rg-col-model" aria-hidden="true">{row.heading.context}</span> : null}
                 </th>
-                <td>{row.reference ? <DecisionBadge decision={row.reference.decision} abstained={row.reference.abstained} /> : <span className="rg-muted">no decision</span>}</td>
+                <td>{row.reference ? <PlainBadge decision={row.reference} /> : <span className="rg-muted">no decision</span>}</td>
                 {row.cells.map((cell, column) => {
                   const differs = cell?.decision !== row.reference?.decision;
                   const unsafe = Boolean(row.reference && needsAction(row.reference) && cell?.decision === "REUSE_AS_IS");
                   return (
                     <td key={others[column]?.system_id ?? column} data-differs={differs} data-unsafe={unsafe}>
-                      {cell ? <DecisionBadge decision={cell.decision} abstained={cell.abstained} /> : <span className="rg-muted">no decision</span>}
+                      {cell ? <PlainBadge decision={cell} /> : <span className="rg-muted">no decision</span>}
                       {unsafe ? <span className="rg-cell-flag">possible unsafe reuse</span> : differs ? <span className="rg-cell-flag rg-cell-flag-soft">differs</span> : null}
                     </td>
                   );
@@ -170,12 +182,24 @@ export function ComparisonView({ comparison, loading, error, onOpenItem }: Compa
   );
 }
 
+/** A decision in plain words (e.g. "No matching 2025 item" for a removed old item); the tone follows the record. */
+function PlainBadge({ decision }: { decision: ItemDecision }) {
+  const display = displayDecision(decision);
+  return (
+    <span className="rg-badge" data-tone={display.tone} title={display.help}>
+      {display.label}
+      {decision.abstained ? <span className="rg-badge-flag"> · abstained</span> : null}
+    </span>
+  );
+}
+
 function columnLabel(system: SystemResult) {
   return (
     <>
       {system.label}
-      {system.model_profile && system.model_mode !== "fixture" && system.model_mode !== "none" ? (
-        <span className="rg-col-model">{system.model_profile}</span>
+      {/* Baseline runs record model_mode "none" but still name their model profile; rule-only runs have none. */}
+      {system.model_profile && system.model_mode !== "fixture" ? (
+        <span className="rg-col-model">{modelDisplayName(system.model_profile)}</span>
       ) : null}
       {system.reportable === false ? <span className="rg-col-note">not reportable</span> : null}
     </>

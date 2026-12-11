@@ -4,7 +4,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from app import __version__
 from app.config import get_settings
 from app.rg.api import router as rg_router
+from app.rg_live.api import router as rg_live_router
 from app.rg_results.api import router as rg_results_router
+from app.rg_results.api import stored_router as rg_stored_router
 
 
 def create_app() -> FastAPI:
@@ -30,7 +32,9 @@ def create_app() -> FastAPI:
         allow_headers=["Content-Type", "Accept"],
     )
     application.include_router(rg_router)
+    application.include_router(rg_live_router)
     application.include_router(rg_results_router)
+    application.include_router(rg_stored_router)
     return application
 
 

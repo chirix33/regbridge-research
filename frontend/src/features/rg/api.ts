@@ -133,7 +133,7 @@ function isAnalysisResult(value: unknown): value is AnalysisResult {
 /** Accepts `{systems:[{system_id,result}]}`, `{systems:{id:result}}`, `{results:[...]}` or `[...]`. */
 /**
  * Runs the demo must never show. User decision (7 Dec 2026): GPT-5.5 was removed from the project; only the
- * open-weight models (gpt-oss-120b and Beam on Ollama Cloud) appear. Matches run ids, model profiles, model
+ * open-weight models (gpt-oss-120b, Beam and DeepSeek-V4.1-Flash on Ollama Cloud) appear. Matches run ids, model profiles, model
  * names and the OpenAI API host recorded in run manifests.
  */
 const EXCLUDED_RUN = /gpt-5|api\.openai\.com/i;
@@ -149,7 +149,7 @@ function modelProfile(model: unknown, result: AnalysisResult): string | null {
 }
 
 /** Model profiles the demo may show: the open-weight models, the offline fixture, or no model (rule-only). */
-const ALLOWED_PROFILE = /^(gpt-oss|beam|fixture|none)/i;
+const ALLOWED_PROFILE = /^(gpt-oss|beam|deepseek-v4\.1-flash|fixture|none)/i;
 
 export function isExcludedRun(runId: string | null | undefined, model: unknown, result: AnalysisResult): boolean {
   const haystack = [runId ?? "", JSON.stringify(model ?? ""), result.model_name ?? "", result.analysis_id].join(" ");
@@ -162,7 +162,20 @@ export function isExcludedRun(runId: string | null | undefined, model: unknown, 
 export const DEFAULT_MODEL = "gpt-oss-120b";
 
 /** Model profiles a reader can switch between (open-weight runs only). */
-const SELECTABLE_MODEL = /^(gpt-oss|beam)/i;
+const SELECTABLE_MODEL = /^(gpt-oss|beam|deepseek-v4\.1-flash)/i;
+
+/** Plain names of the open-weight models, matched on a run's profile ("beam") or model name ("beam:cloud"). */
+const MODEL_NAMES: [RegExp, string][] = [
+  [/^gpt-oss[-:]?120b/i, "gpt-oss-120b"],
+  [/^beam\b/i, "Beam"],
+  [/^deepseek-v4\.1-flash\b/i, "DeepSeek-V4.1-Flash"],
+];
+
+/** The plain model name for a profile or model id; any other id is returned unchanged. */
+export function modelDisplayName(id: string | null | undefined): string | null {
+  if (!id) return null;
+  return MODEL_NAMES.find(([pattern]) => pattern.test(id))?.[1] ?? id;
+}
 
 /**
  * One run per system for the chosen model. The API lists every stored run (reportable first,
@@ -256,6 +269,21 @@ export async function listDocuments(source: DataSource, pairId: string): Promise
   if (source === "mock") return MOCK_DOCUMENT_SUMMARIES.filter((doc) => doc.pair_id === pairId);
   const payload = await request<unknown>(`/documents?pair_id=${encodeURIComponent(pairId)}`);
   return unwrapList<RGDocumentSummary>(payload, ["documents", "items"]);
+}
+
+/**
+ * Documents of a pair that open a stored RegBridge analysis, so the pick page offers only those.
+ * `null` means "no filter": mock data, or an API without the route.
+ */
+export async function listStoredDocIds(source: DataSource, pairId: string): Promise<string[] | null> {
+  if (source === "mock") return null;
+  try {
+    const payload = await request<{ documents?: { doc_id?: unknown }[] }>(`/stored-analyses?pair_id=${encodeURIComponent(pairId)}`);
+    return (payload.documents ?? []).map((doc) => doc.doc_id).filter((id): id is string => typeof id === "string");
+  } catch (error) {
+    if (error instanceof RgApiError && error.status === 404) return null;
+    throw error;
+  }
 }
 
 export async function getDocument(source: DataSource, docId: string): Promise<RGDocument> {

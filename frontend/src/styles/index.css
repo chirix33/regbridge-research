@@ -95,6 +95,12 @@
   --duration-control-entry: 180ms;
   --duration-collapse: 220ms;
   --duration-entry: 220ms;
+  /* Showcase motion (landing, analyze, results, graph). Always pair with a prefers-reduced-motion fallback. */
+  --duration-reveal: 480ms;
+  --duration-scene: 720ms;
+  --duration-stagger: 60ms;
+  --ease-emphasis: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 
   color: var(--color-text-primary);
   background: var(--color-bg-page);
@@ -1117,7 +1123,6 @@ select optgroup {
   grid-template-columns: minmax(0, 1fr) auto;
   gap: var(--space-5);
   padding: var(--space-8);
-  border-inline-start: 7px solid var(--color-warning-solid);
 }
 
 .decision-card > svg {
@@ -1209,10 +1214,6 @@ select optgroup {
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-control);
   background: var(--color-bg-sunken);
-}
-
-.finding-list article {
-  border-inline-start: 4px solid var(--color-accent-solid);
 }
 
 .finding-list p {

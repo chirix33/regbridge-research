@@ -1,0 +1,29 @@
+# Build context for the Dockerfile: only what the image copies, never secrets or local outputs.
+.git
+.github
+.venv
+**/node_modules
+**/__pycache__
+**/*.py[cod]
+**/.pytest_cache
+**/.ruff_cache
+**/*.egg-info
+.env
+.env.*
+**/.env
+**/.env.*
+
+frontend/dist
+frontend/coverage
+frontend/test-results
+backend/tests
+backend/results
+paper
+docs
+scripts
+*.sqlite3
+
+# Raw downloads, annotation packets and local run logs (the image filter removes them too).
+data/rg-corpus/_cache
+data/rg-corpus/annotation
+results/rg/**/run_log.jsonl

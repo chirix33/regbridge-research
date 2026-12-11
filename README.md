@@ -189,15 +189,46 @@ npm --prefix frontend run dev
 
 Open http://127.0.0.1:5173/. The demo shows stored results, so it needs no model key:
 
-- **Analyze**: pick a document and see each new item's decision, evidence sentences, the path in the
-  standards graph, the rules that fired, the repair and the uncertainty. The comparison tab shows what
-  each baseline decided for the same items.
-- **Evaluation**: the frozen held-out tables for gpt-oss-120b and Beam. (The DeepSeek-V4.1-Flash
-  tables are in `results/rg/heldout-tables/deepseek-v4.1-flash/` but not yet on this page.)
+- **Home**: what RegBridge does and a summary of the held-out results.
+- **Analyze**: pick a guideline change and a benchmark document with a stored analysis. The result
+  page groups the new items by what must change and shows, for each item, the decision, the cited
+  sentences, the path in the standards graph, the rules that fired, the repair and the uncertainty.
+  Its tabs are **Decisions**, **Document** (the text with each sentence's item tags), **Graph** and
+  **Compare systems** (what each baseline decided for the same items with the same model). Items can
+  be filtered, ticked off and exported as CSV or Markdown.
+- **Evaluation**: the frozen held-out tables for gpt-oss-120b, Beam and DeepSeek-V4.1-Flash.
 - **About**: scope, data sources and limits.
 
 Stored model outputs are shipped only for documents whose full text is in this repository. API
 documentation is at http://127.0.0.1:8000/docs.
+
+### Live analysis of new text
+
+With a model key, the demo can also analyze pasted text or an uploaded PubMed Central XML file with
+any of the three models. Live runs are off by default. To turn them on locally:
+
+```powershell
+$env:RG_API_LIVE_ENABLED = "true"
+$env:OLLAMA_API_KEY = "<your key>"
+cd backend; ..\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+Runs are queued, rate-limited per visitor (10 per hour by default) and capped per day; the limits
+are listed in `.env.example`. A run takes from under a minute to several minutes. Only submit
+public text you may share: it is sent to the model provider.
+
+### One container
+
+The `Dockerfile` builds the web app and the API into one image that serves both from the same
+origin, as on the public demo. Its build removes any text that may not be redistributed.
+
+```powershell
+docker build -t regbridge-demo .
+docker run --rm -p 8000:8000 regbridge-demo
+```
+
+Then open http://127.0.0.1:8000/. `docs/deploy/railway.md` describes the hosted setup and its
+settings.
 
 ## Rerun live models
 

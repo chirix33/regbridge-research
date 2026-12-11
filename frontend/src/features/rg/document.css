@@ -1,0 +1,21 @@
+/* Document tab additions (DocumentPane). Base sentence styles live in results.css. */
+
+/* Section headings from the document: shown as headings, never marked or outlined as evidence. */
+.rgr-heading-sentence {
+  margin-block-start: var(--space-4);
+  font-size: var(--text-body);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-text-primary);
+}
+.rgr-heading-sentence .rgr-sid { font-weight: 400; }
+.rgr-heading-cites {
+  grid-column: 2;
+  font-size: var(--text-caption);
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 40rem) {
+  .rgr-heading-cites { grid-column: 1; }
+}
