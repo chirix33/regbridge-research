@@ -152,8 +152,8 @@ describe("pick page with live runs", () => {
 
   async function chooseUpload() {
     renderRg("/rg/start");
-    fireEvent.click(await screen.findByRole("radio", { name: "Upload XML" }));
-    fireEvent.change(screen.getByLabelText(/Upload a PMC JATS XML file/), {
+    fireEvent.click(await screen.findByRole("radio", { name: "Upload PMC article" }));
+    fireEvent.change(screen.getByLabelText(/PMC JATS XML file/), {
       target: { files: [new File(["<article><body/></article>"], "trial.nxml")] },
     });
     await screen.findByRole("group", { name: /Chosen file: trial\.nxml/ });

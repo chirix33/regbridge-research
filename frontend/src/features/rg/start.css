@@ -258,6 +258,7 @@
 }
 .rgs-doc-search-field input:focus { outline: none; }
 .rgs-doc-search-field input::placeholder { color: var(--color-text-secondary); }
+.rgs-doc-origin { margin: 0; font-size: var(--text-caption); color: var(--color-text-secondary); }
 .rgs-doc-search-count { margin: 0; font-size: var(--text-caption); color: var(--color-text-secondary); }
 
 .rgs-quiet-link { font-size: var(--text-caption); color: var(--color-text-secondary); text-decoration-color: var(--color-border-strong); }
@@ -325,6 +326,12 @@
 }
 .rgs-drop-label:hover .rgs-browse { background: var(--color-accent-solid); }
 .rgs-drop-limits { font-size: var(--text-caption); color: var(--color-text-secondary); }
+.rgs-drop-help { display: grid; gap: var(--space-2); font-size: var(--text-caption); color: var(--color-text-secondary); }
+.rgs-drop-help p { margin: 0; }
+.rgs-drop-where summary { width: fit-content; cursor: pointer; }
+.rgs-drop-where summary:hover { color: var(--color-text-primary); }
+.rgs-drop-where p { margin-block-start: var(--space-2); max-width: 70ch; }
+.rgs-drop-where code { overflow-wrap: anywhere; }
 
 .rgs-inline-error {
   margin: 0;

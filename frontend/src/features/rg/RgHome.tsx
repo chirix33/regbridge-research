@@ -34,7 +34,7 @@ const MIN_TEXT = 40;
 
 const MODES = [
   { value: "document", label: "Benchmark document", Icon: Page },
-  { value: "jats", label: "Upload XML", Icon: CloudUpload },
+  { value: "jats", label: "Upload PMC article", Icon: CloudUpload },
   { value: "text", label: "Paste text", Icon: PageEdit },
 ] as const;
 
@@ -298,7 +298,7 @@ export function RgHome() {
           : mode === "jats"
             ? jats
               ? `${runs} ${duration}`
-              : "Choose a JATS XML file to continue."
+              : "Choose the article's JATS XML file to continue."
             : textTooLong
               ? `Shorten the text to ${maxText?.toLocaleString("en")} characters or fewer.`
               : textLength > MIN_TEXT
@@ -394,7 +394,7 @@ export function RgHome() {
                   </div>
                 </div>
               ) : mode === "jats" ? (
-                <UploadDrop file={jats} onFile={setJats} describedBy={ids.notice} />
+                <UploadDrop file={jats} onFile={setJats} describedBy={ids.notice} onPasteInstead={() => setMode("text")} />
               ) : (
                 <div className="rgs-paste">
                   <label htmlFor={ids.text}>Legacy document text</label>

@@ -331,13 +331,39 @@ describe("pick page", () => {
 
     fireEvent.change(search, { target: { value: "no such trial" } });
     expect(screen.getByRole("status")).toHaveTextContent("No documents match “no such trial”.");
+    // Some sources here carry no PMCID, so the page makes no claim about where the texts came from.
+    expect(screen.queryByText(/full text of a PubMed Central article/)).toBeNull();
     expect(screen.getByRole("button", { name: /Open analysis/ })).toBeDisabled();
+  });
+
+  it("names each benchmark document's source format and says they are PMC full texts", async () => {
+    const sourced: RGDocumentSummary[] = [
+      { doc_id: "scctm-prot-0001", pair_id: "spirit-2013-2025", doc_type: "protocol", title: "Corpus protocol", showcase: true, split: "dev", source: { dataset: "SPIRIT-CONSORT-TM", pmcid: "PMC1", license: "CC-BY-4.0" } },
+      { doc_id: "prisma-suda2025-10", pair_id: "spirit-2013-2025", doc_type: "systematic_review", title: "XML review", showcase: true, split: "heldout", source: { dataset: "PRISMA-AI", pmcid: "PMC2", fulltext_source: "Europe PMC fullTextXML", license: "cc-by" } },
+    ];
+    const base = vi.mocked(fetch).getMockImplementation() as (url: string) => Promise<Response>;
+    vi.mocked(fetch).mockImplementation(((url: string) =>
+      url.includes("/documents?pair_id=spirit") ? Promise.resolve(json({ documents: sourced })) : base(url)) as typeof fetch);
+    renderRg("/rg/start?pair=spirit-2013-2025");
+
+    expect(await screen.findByRole("radio", { name: "Corpus protocol" })).toHaveAccessibleDescription(/Development split · Text from SPIRIT-CONSORT-TM/);
+    expect(screen.getByRole("radio", { name: "XML review" })).toHaveAccessibleDescription(/Test set · JATS XML from Europe PMC/);
+    expect(screen.getByText(/full text of a PubMed Central article/)).toBeInTheDocument();
+  });
+
+  it("points visitors without the XML file to pasting text", async () => {
+    renderRg("/rg/start");
+    fireEvent.click(await screen.findByRole("radio", { name: "Upload PMC article" }));
+    expect(screen.getByText("Where do I get this file?")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Paste your text instead" }));
+    expect(screen.getByRole("radio", { name: "Paste text" })).toBeChecked();
+    expect(screen.getByLabelText("Legacy document text")).toBeInTheDocument();
   });
 
   it("validates uploads inline and shows a removable file card", async () => {
     renderRg("/rg/start");
-    fireEvent.click(await screen.findByRole("radio", { name: "Upload XML" }));
-    const input = screen.getByLabelText(/Upload a PMC JATS XML file/);
+    fireEvent.click(await screen.findByRole("radio", { name: "Upload PMC article" }));
+    const input = screen.getByLabelText(/PMC JATS XML file/);
     expect(screen.getByRole("button", { name: /Run analysis/ })).toBeDisabled();
     expect(screen.getByText(/public or properly de-identified material only/)).toBeVisible();
 
@@ -360,14 +386,14 @@ describe("pick page", () => {
     expect(screen.getByRole("button", { name: /Run analysis/ })).toBeEnabled();
 
     fireEvent.click(within(fileCard).getByRole("button", { name: "Remove trial.nxml" }));
-    expect(screen.getByLabelText(/Upload a PMC JATS XML file/)).toHaveFocus();
+    expect(screen.getByLabelText(/PMC JATS XML file/)).toHaveFocus();
     expect(screen.getByRole("button", { name: /Run analysis/ })).toBeDisabled();
   });
 
   it("shows the drag-over state and accepts a dropped file", async () => {
     renderRg("/rg/start");
-    fireEvent.click(await screen.findByRole("radio", { name: "Upload XML" }));
-    const zone = screen.getByLabelText(/Upload a PMC JATS XML file/).closest(".rgs-drop") as HTMLElement;
+    fireEvent.click(await screen.findByRole("radio", { name: "Upload PMC article" }));
+    const zone = screen.getByLabelText(/PMC JATS XML file/).closest(".rgs-drop") as HTMLElement;
     fireEvent.dragEnter(zone);
     expect(zone).toHaveAttribute("data-dragging", "true");
     expect(zone).toHaveTextContent("Drop to add the file");
@@ -378,8 +404,8 @@ describe("pick page", () => {
   it("turns into the Analyze view while the upload is analysed, then opens the result", async () => {
     setReducedMotion(false);
     renderRg("/rg/start");
-    fireEvent.click(await screen.findByRole("radio", { name: "Upload XML" }));
-    fireEvent.change(screen.getByLabelText(/Upload a PMC JATS XML file/), {
+    fireEvent.click(await screen.findByRole("radio", { name: "Upload PMC article" }));
+    fireEvent.change(screen.getByLabelText(/PMC JATS XML file/), {
       target: { files: [new File(["<article><body/></article>"], "trial.nxml")] },
     });
     await screen.findByRole("group", { name: /Chosen file: trial\.nxml/ });

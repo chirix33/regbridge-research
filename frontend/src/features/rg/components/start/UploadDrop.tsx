@@ -12,9 +12,11 @@ interface UploadDropProps {
   onFile: (file: JatsFile | null) => void;
   /** Describes the upload rules; referenced by the input. */
   describedBy?: string;
+  /** Switches to the paste-text panel, for visitors without the article's XML. */
+  onPasteInstead?: () => void;
 }
 
-export function UploadDrop({ file, onFile, describedBy }: UploadDropProps) {
+export function UploadDrop({ file, onFile, describedBy, onPasteInstead }: UploadDropProps) {
   const inputId = useId();
   const errorId = useId();
   const [error, setError] = useState<string | null>(null);
@@ -119,7 +121,7 @@ export function UploadDrop({ file, onFile, describedBy }: UploadDropProps) {
           className="rgs-drop-input"
           type="file"
           accept={ACCEPT}
-          aria-label="Upload a PMC JATS XML file (.xml or .nxml, up to 4 MB)"
+          aria-label="Upload the article's PMC JATS XML file (.xml or .nxml, up to 4 MB)"
           aria-describedby={described}
           aria-invalid={Boolean(error)}
           onChange={(event) => void take(event.target.files)}
@@ -129,7 +131,7 @@ export function UploadDrop({ file, onFile, describedBy }: UploadDropProps) {
             <CloudUpload width={28} height={28} />
           </span>
           <span className="rgs-drop-title">{dragging ? "Drop to add the file" : checking ? "Checking the file…" : "Drag and drop"}</span>
-          <span className="rgs-drop-or">or browse for a PMC JATS XML file</span>
+          <span className="rgs-drop-or">or browse for the article's JATS XML file</span>
           <span className="rgs-browse" aria-hidden="true">
             Browse
           </span>
@@ -141,6 +143,26 @@ export function UploadDrop({ file, onFile, describedBy }: UploadDropProps) {
           {error}
         </p>
       ) : null}
+      <div className="rgs-drop-help">
+        <p>
+          No file?{" "}
+          {onPasteInstead ? (
+            <button type="button" className="rg-link-button" onClick={onPasteInstead}>
+              Paste your text instead
+            </button>
+          ) : (
+            "Paste your text instead."
+          )}
+        </p>
+        <details className="rgs-drop-where">
+          <summary>Where do I get this file?</summary>
+          <p>
+            PubMed Central stores its articles as JATS XML. For an open-access article, Europe PMC serves the file at{" "}
+            <code>https://www.ebi.ac.uk/europepmc/webservices/rest/PMC…/fullTextXML</code>, with the article's PMCID in
+            place of <code>PMC…</code>.
+          </p>
+        </details>
+      </div>
     </div>
   );
 }

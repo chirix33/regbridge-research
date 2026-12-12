@@ -23,10 +23,21 @@ function docTypeLabel(docType: string): string {
   return DOC_TYPE[docType] ?? docType.replace(/_/g, " ").replace(/^./, (c) => c.toUpperCase());
 }
 
-/** What a document card shows below the title: pair, type, split, licence, size. */
+/** The form the document's full text was read from, as its source record states it. */
+function docFormat(doc: RGDocumentSummary): string | null {
+  const source = doc.source;
+  if (!source) return null;
+  if (typeof source.fulltext_source === "string" && /fullTextXML/i.test(source.fulltext_source)) return "JATS XML from Europe PMC";
+  if (source.dataset === "SPIRIT-CONSORT-TM") return "Text from SPIRIT-CONSORT-TM";
+  return null;
+}
+
+/** What a document card shows below the title: pair, type, split, source format, licence, size. */
 function docFacts(doc: RGDocumentSummary): string[] {
   const facts = [prettyPair(doc.pair_id), docTypeLabel(doc.doc_type)];
   if (doc.split) facts.push(SPLIT[doc.split] ?? `${doc.split} split`);
+  const format = docFormat(doc);
+  if (format) facts.push(format);
   const licence = formatLicence(textLicence(doc.source));
   if (licence) facts.push(`Article licence ${licence}`);
   return facts;
@@ -71,6 +82,8 @@ export function DocumentCards({
   const searching = searchable && query.trim().length > 0;
   const listOthers = searching || showAll;
   const shown = docs.length + (listOthers ? others.length : 0);
+  const listed = [...docs, ...others];
+  const fromPmc = listed.length > 0 && listed.every((doc) => typeof doc.source?.pmcid === "string" && doc.source.pmcid);
 
   // Collapsing the list would pull the toggle up and out of view; keep it where it was instead.
   const toggle = useRef<HTMLButtonElement>(null);
@@ -113,6 +126,11 @@ export function DocumentCards({
               : `${total} documents with a stored analysis.`}
           </p>
         </div>
+      ) : null}
+      {fromPmc ? (
+        <p className="rgs-doc-origin">
+          Each benchmark document is the full text of a PubMed Central article, split into its sections and sentences.
+        </p>
       ) : null}
       <div role="radiogroup" aria-labelledby={labelledBy} className="rgs-doc-grid" key={pairId}>
         {docs.map((doc, index) => {
